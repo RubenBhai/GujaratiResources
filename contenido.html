@@ -69,7 +69,7 @@
     .rc:hover, .rc:focus-visible { border-color:var(--saffron,#B8863D); outline:none; }
     .rc-ico { font-size:1.7rem; line-height:1; }
     .rc-dot { position:absolute; top:7px; right:9px; width:10px; height:10px; border-radius:50%; background:#A3C945; box-shadow:0 0 0 3px rgba(163,201,69,.18); }
-    @media (min-width:700px) { .carril { flex-wrap:wrap; -webkit-mask-image:none; mask-image:none; } .rc { flex:1 1 120px; } }
+    @media (min-width:700px) { .carril { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); -webkit-mask-image:none; mask-image:none; } }
   </style>
   <div id="continuar" hidden></div>
   <div class="bienvenida" id="bienvenida" hidden>
