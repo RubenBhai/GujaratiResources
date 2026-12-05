@@ -1263,9 +1263,339 @@
       "size": 8220
     },
     {
+      "url": "audios/tarjetas/tr_m17_d1_h.mp3",
+      "lastModified": 224728994049725,
+      "size": 14960
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_d1_m.mp3",
+      "lastModified": 3377453543255,
+      "size": 12139
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_d2_h.mp3",
+      "lastModified": 225191610932854,
+      "size": 11825
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_d2_m.mp3",
+      "lastModified": 217125228338621,
+      "size": 7280
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_d3_h.mp3",
+      "lastModified": 115017632998712,
+      "size": 12452
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_d3_m.mp3",
+      "lastModified": 16916664012898,
+      "size": 9788
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_d4_h.mp3",
+      "lastModified": 189082041118806,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_d4_m.mp3",
+      "lastModified": 32875799645652,
+      "size": 6810
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r1_h.mp3",
+      "lastModified": 159766764405386,
+      "size": 6339
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r1_m.mp3",
+      "lastModified": 98807807692689,
+      "size": 7280
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r2_h.mp3",
+      "lastModified": 189974336976482,
+      "size": 6810
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r2_m.mp3",
+      "lastModified": 145837814249432,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r3_h.mp3",
+      "lastModified": 167251767191885,
+      "size": 10258
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r3_m.mp3",
+      "lastModified": 206887454636381,
+      "size": 8847
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r4_h.mp3",
+      "lastModified": 233265045674412,
+      "size": 6339
+    },
+    {
+      "url": "audios/tarjetas/tr_m17_r4_m.mp3",
+      "lastModified": 60990642007476,
+      "size": 5869
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d1_h.mp3",
+      "lastModified": 44955927612636,
+      "size": 13392
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d1_m.mp3",
+      "lastModified": 251551762727917,
+      "size": 10728
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d2_h.mp3",
+      "lastModified": 184329565194367,
+      "size": 18565
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d2_m.mp3",
+      "lastModified": 183631925441834,
+      "size": 11668
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d3_h.mp3",
+      "lastModified": 198362177015069,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d3_m.mp3",
+      "lastModified": 86549227214899,
+      "size": 8847
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d4_h.mp3",
+      "lastModified": 137182274379341,
+      "size": 14960
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_d4_m.mp3",
+      "lastModified": 118045180994605,
+      "size": 14019
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r1_h.mp3",
+      "lastModified": 18086706289553,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r1_m.mp3",
+      "lastModified": 13300957022796,
+      "size": 11668
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r2_h.mp3",
+      "lastModified": 209634918834113,
+      "size": 11198
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r2_m.mp3",
+      "lastModified": 83516527679233,
+      "size": 9788
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r3_h.mp3",
+      "lastModified": 124305560886587,
+      "size": 7750
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r3_m.mp3",
+      "lastModified": 210544378731517,
+      "size": 7750
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r4_h.mp3",
+      "lastModified": 75111656464344,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m18_r4_m.mp3",
+      "lastModified": 98264935882564,
+      "size": 9788
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d1_h.mp3",
+      "lastModified": 28965471510628,
+      "size": 8220
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d1_m.mp3",
+      "lastModified": 272600234647909,
+      "size": 6810
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d2_h.mp3",
+      "lastModified": 183745438321452,
+      "size": 8847
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d2_m.mp3",
+      "lastModified": 4567444110800,
+      "size": 6810
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d3_h.mp3",
+      "lastModified": 130434396350310,
+      "size": 11825
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d3_m.mp3",
+      "lastModified": 109311126221908,
+      "size": 7280
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d4_h.mp3",
+      "lastModified": 115222037831152,
+      "size": 13392
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d4_m.mp3",
+      "lastModified": 241553266419854,
+      "size": 9788
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d5_h.mp3",
+      "lastModified": 270752931157816,
+      "size": 7750
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_d5_m.mp3",
+      "lastModified": 82643768853978,
+      "size": 6339
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r1_h.mp3",
+      "lastModified": 120888153269300,
+      "size": 10258
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r1_m.mp3",
+      "lastModified": 73547358910544,
+      "size": 10728
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r2_h.mp3",
+      "lastModified": 136132076509138,
+      "size": 5869
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r2_m.mp3",
+      "lastModified": 175320454523283,
+      "size": 6339
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r3_h.mp3",
+      "lastModified": 258543660354577,
+      "size": 5869
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r3_m.mp3",
+      "lastModified": 111857093228067,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r4_h.mp3",
+      "lastModified": 254279731250372,
+      "size": 5869
+    },
+    {
+      "url": "audios/tarjetas/tr_m19_r4_m.mp3",
+      "lastModified": 122358788115579,
+      "size": 4929
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d1_h.mp3",
+      "lastModified": 238270357643184,
+      "size": 11355
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d1_m.mp3",
+      "lastModified": 91089969555450,
+      "size": 7280
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d2_h.mp3",
+      "lastModified": 49735982194976,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d2_m.mp3",
+      "lastModified": 174098378145641,
+      "size": 9317
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d3_h.mp3",
+      "lastModified": 16607348552884,
+      "size": 14960
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d3_m.mp3",
+      "lastModified": 202346491690086,
+      "size": 12139
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d4_h.mp3",
+      "lastModified": 99592357385649,
+      "size": 14490
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_d4_m.mp3",
+      "lastModified": 43758936174406,
+      "size": 11668
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r1_h.mp3",
+      "lastModified": 17211180676520,
+      "size": 5869
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r1_m.mp3",
+      "lastModified": 226669131898451,
+      "size": 7280
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r2_h.mp3",
+      "lastModified": 281062945851765,
+      "size": 7280
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r2_m.mp3",
+      "lastModified": 95244405407719,
+      "size": 7280
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r3_h.mp3",
+      "lastModified": 79610339014160,
+      "size": 5399
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r3_m.mp3",
+      "lastModified": 263251124990090,
+      "size": 6339
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r4_h.mp3",
+      "lastModified": 30913611660635,
+      "size": 8220
+    },
+    {
+      "url": "audios/tarjetas/tr_m20_r4_m.mp3",
+      "lastModified": 251274165110378,
+      "size": 8847
+    },
+    {
       "url": "data/tarjetas/tarjetas_rapidas.json",
-      "lastModified": 1795220466086,
-      "size": 24960
+      "lastModified": 1796443360022,
+      "size": 30415
     }
   ]
 }
