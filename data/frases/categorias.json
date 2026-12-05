@@ -7,6 +7,12 @@
       "nombre": "Frases para predicar",
       "descripcion": "Para iniciar y sostener una conversación al predicar.",
       "icono": "📖"
+    },
+    {
+      "set": "conversar",
+      "nombre": "Frases para conversar",
+      "descripcion": "Para charlar con los hermanos y los vecinos.",
+      "icono": "💬"
     }
   ]
 }
