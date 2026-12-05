@@ -1,0 +1,227 @@
+{
+ "titulo": "Gramática del gujarati",
+ "intro": "Un curso para los que ya leen bien y quieren entender cómo funciona el gujarati por dentro. Va de la oración simple a la compleja, tema por tema, con el vocabulario de la predicación, las reuniones y la vida diaria.",
+ "como": [
+  "<b>Cómo estudiarlo.</b> Los temas van en orden y cada uno usa lo que se vio antes. Conviene hacerlos de uno en uno, con calma y con un cuaderno a mano.",
+  "Cada tema tiene una explicación, ejemplos con dos traducciones (la <b>literal</b>, palabra por palabra, para ver cómo piensa el gujarati, y la <b>natural</b>) y una práctica al final.",
+  "Tu avance se guarda en este teléfono o computadora. Los temas que dicen «En preparación» se irán sumando."
+ ],
+ "unidades": [
+  {
+   "titulo": "La oración simple",
+   "desc": "Cómo se ordenan las palabras, el verbo <g>છે</g>, el género, las posposiciones, los pronombres y las preguntas.",
+   "temas": [
+    {
+     "id": "orden",
+     "titulo": "El orden de la oración",
+     "desc": "El verbo va al final: <g>હું બાઇબલ વાંચું છું</g>.",
+     "listo": true
+    },
+    {
+     "id": "chhe",
+     "titulo": "છે: ser, estar, haber y tener",
+     "desc": "Las formas de <g>છે</g>, el pasado <g>હતું</g> y el negativo <g>નથી</g>.",
+     "listo": true
+    },
+    {
+     "id": "genero",
+     "titulo": "Masculino, femenino y neutro",
+     "desc": "Por qué se dice <g>સારો ભાઈ</g>, <g>સારી બહેન</g> y <g>સારું પુસ્તક</g>.",
+     "listo": true
+    },
+    {
+     "id": "posposiciones",
+     "titulo": "Las posposiciones",
+     "desc": "<g>-માં, -થી, -ને, -નો</g>… van después de la palabra.",
+     "listo": true
+    },
+    {
+     "id": "pronombres",
+     "titulo": "Los pronombres y sus formas",
+     "desc": "<g>હું, મને, મારું, મેં</g>… y la diferencia entre <g>અમે</g> y <g>આપણે</g>.",
+     "listo": true
+    },
+    {
+     "id": "preguntas",
+     "titulo": "Las preguntas",
+     "desc": "Dónde van <g>શું, ક્યાં, ક્યારે</g>… y cómo se pregunta sí o no.",
+     "listo": true
+    }
+   ]
+  },
+  {
+   "titulo": "El verbo: los tiempos",
+   "desc": "Presente, pasado, futuro, imperativo y subjuntivo, con lo que más se usa al predicar.",
+   "temas": [
+    {
+     "id": "presente",
+     "titulo": "El presente",
+     "desc": "<g>વાંચું છું, વાંચે છે</g>… y el negativo <g>વાંચતો નથી</g>.",
+     "listo": true
+    },
+    {
+     "id": "pasado",
+     "titulo": "El pasado y el sujeto con -એ",
+     "desc": "<g>તે ગયો</g>, pero <g>મેં વાંચ્યું</g>: cuándo cambia el sujeto.",
+     "listo": true
+    },
+    {
+     "id": "futuro",
+     "titulo": "El futuro",
+     "desc": "<g>જઈશ, જશે, જઈશું</g>… y el negativo <g>નહિ જાઉં</g>.",
+     "listo": true
+    },
+    {
+     "id": "imperativo",
+     "titulo": "Pedir y mandar",
+     "desc": "<g>કર, કરો, કરજો</g> y <g>ન કરો</g>.",
+     "listo": true
+    },
+    {
+     "id": "subjuntivo",
+     "titulo": "El subjuntivo",
+     "desc": "Proponer, desear y dudar: <g>ચાલો જઈએ</g>, <g>હું શું કરું?</g>",
+     "listo": true
+    },
+    {
+     "id": "habitual",
+     "titulo": "Lo habitual y lo que ya pasó",
+     "desc": "<g>કરતો હતો</g>, <g>હોય છે</g>, <g>આવ્યો છું</g> y <g>આવ્યો હતો</g>.",
+     "listo": true
+    }
+   ]
+  },
+  {
+   "titulo": "Verbos que se juntan",
+   "desc": "El gujarati arma muchos significados juntando dos verbos.",
+   "temas": [
+    {
+     "id": "ine",
+     "titulo": "-ીને: «habiendo hecho»",
+     "desc": "<g>જમીને આવો</g>, <g>વાંચીને સમજાવો</g>.",
+     "listo": false
+    },
+    {
+     "id": "completar",
+     "titulo": "Terminar la acción",
+     "desc": "<g>-ી જવું</g>, <g>-ી દેવું</g>, <g>-ી લેવું</g>: el segundo verbo cambia el matiz.",
+     "listo": false
+    },
+    {
+     "id": "poder",
+     "titulo": "Poder, empezar y seguir",
+     "desc": "<g>-ી શકવું</g>, <g>-વા લાગવું</g>, <g>-તા રહેવું</g>, <g>-ી રહ્યા છે</g>.",
+     "listo": false
+    },
+    {
+     "id": "deber",
+     "titulo": "Deber, tener que y querer",
+     "desc": "<g>-વું જોઈએ</g>, <g>-વું પડે</g>, <g>-વાનું છે</g>, <g>-વા માંગવું</g>.",
+     "listo": false
+    },
+    {
+     "id": "dejar",
+     "titulo": "Dejar, llegar a y «se puede»",
+     "desc": "<g>-વા દેવું</g>, <g>-વા મળવું</g>, <g>-ી શકાય</g>, <g>કહેવાય</g>.",
+     "listo": false
+    }
+   ]
+  },
+  {
+   "titulo": "Unir ideas",
+   "desc": "La oración compuesta: causa, fin, contraste y tiempo.",
+   "temas": [
+    {
+     "id": "y-pero",
+     "titulo": "Y, pero, o, aun así",
+     "desc": "<g>અને, પણ, કે, છતાં, તોપણ</g>.",
+     "listo": false
+    },
+    {
+     "id": "causa",
+     "titulo": "Causa y consecuencia",
+     "desc": "<g>કેમ કે, કારણ કે, એટલે, તેથી</g>.",
+     "listo": false
+    },
+    {
+     "id": "fin",
+     "titulo": "Para y para que",
+     "desc": "<g>-વા માટે, જેથી, એ માટે</g>.",
+     "listo": false
+    },
+    {
+     "id": "tiempo",
+     "titulo": "Antes, después, cuando, mientras",
+     "desc": "<g>-યા પછી, -તા પહેલાં, ત્યારે, -તી વખતે</g>.",
+     "listo": false
+    }
+   ]
+  },
+  {
+   "titulo": "La oración compleja",
+   "desc": "Condiciones, relativos, lo que alguien dijo y lo que pudo pasar.",
+   "temas": [
+    {
+     "id": "condicion",
+     "titulo": "Si…, entonces…",
+     "desc": "<g>જો … તો</g>, <g>-વું હોય તો</g>, <g>હશે તો</g>.",
+     "listo": false
+    },
+    {
+     "id": "relativos",
+     "titulo": "El que…, donde…, como…",
+     "desc": "<g>જે … તે</g>, <g>જ્યાં … ત્યાં</g>, <g>જેમ … તેમ</g>.",
+     "listo": false
+    },
+    {
+     "id": "indirecto",
+     "titulo": "Lo que alguien dijo o pensó",
+     "desc": "<g>કહ્યું કે</g>, <g>પૂછ્યું કે</g>, <g>લાગે છે કે</g>.",
+     "listo": false
+    },
+    {
+     "id": "hipotetico",
+     "titulo": "Lo que pudo pasar y lo probable",
+     "desc": "<g>હોત</g>, <g>હશે</g>, <g>કદાચ</g>.",
+     "listo": false
+    },
+    {
+     "id": "comparar",
+     "titulo": "Comparar",
+     "desc": "<g>કરતાં</g>, <g>સૌથી</g>, <g>જેટલું … એટલું</g>, <g>જેવું</g>.",
+     "listo": false
+    }
+   ]
+  },
+  {
+   "titulo": "El gujarati de las reuniones y la predicación",
+   "desc": "El respeto, las expresiones fijas y el estilo de las publicaciones.",
+   "temas": [
+    {
+     "id": "registro",
+     "titulo": "Respeto y registro",
+     "desc": "<g>તમે</g> y <g>તું</g>, lo que se dice al hablar y lo que se escribe.",
+     "listo": false
+    },
+    {
+     "id": "fijas",
+     "titulo": "Expresiones fijas de la Biblia y las reuniones",
+     "desc": "<g>યહોવાની નજીક આવવું</g>, <g>દાખલા તરીકે</g>…",
+     "listo": false
+    },
+    {
+     "id": "preguntas-estudio",
+     "titulo": "Las preguntas de estudio",
+     "desc": "Cómo están armadas las preguntas de La Atalaya.",
+     "listo": false
+    },
+    {
+     "id": "errores",
+     "titulo": "Del español al gujarati: errores comunes",
+     "desc": "Lo que más se nos escapa al hablar.",
+     "listo": false
+    }
+   ]
+  }
+ ]
+}

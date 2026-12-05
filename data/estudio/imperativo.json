@@ -1,0 +1,196 @@
+{
+ "id": "imperativo",
+ "titulo": "Pedir y mandar",
+ "objetivos": [
+  "Pedir y mandar con <g>તું</g> y con <g>તમે</g>.",
+  "Usar la forma amable en <g>-જો</g>.",
+  "Prohibir con <g>ન</g> y suavizar un pedido."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El imperativo es la forma para pedir o mandar. Con <g>તું</g> es la raíz sola; con <g>તમે</g> se agrega <g>-ો</g>."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Verbo",
+    "con <g>તું</g>",
+    "con <g>તમે</g>",
+    "amable o para después"
+   ],
+   "filas": [
+    [
+     "<g>આવવું</g> venir",
+     "<g>આવ</g>",
+     "<g>આવો</g>",
+     "<g>આવજો</g>"
+    ],
+    [
+     "<g>બેસવું</g> sentarse",
+     "<g>બેસ</g>",
+     "<g>બેસો</g>",
+     "<g>બેસજો</g>"
+    ],
+    [
+     "<g>કરવું</g> hacer",
+     "<g>કર</g>",
+     "<g>કરો</g>",
+     "<g>કરજો</g>"
+    ],
+    [
+     "<g>જવું</g> ir",
+     "<g>જા</g>",
+     "<g>જાઓ</g>",
+     "<g>જજો</g>"
+    ],
+    [
+     "<g>લેવું</g> tomar",
+     "<g>લે</g>",
+     "<g>લો</g>",
+     "<g>લેજો</g>"
+    ],
+    [
+     "<g>વાંચવું</g> leer",
+     "<g>વાંચ</g>",
+     "<g>વાંચો</g>",
+     "<g>વાંચજો</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "La forma en <g>-જો</g> es más cortés y muchas veces se refiere a algo que se hará más tarde: <g>આવજો</g> es el «adiós» de todos los días (literalmente «venga después»), <g>ફોન કરજો</g> (llámeme), <g>યાદ રાખજો</g> (acuérdese)."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "અંદર આવો, બેસો.",
+     "lit": "adentro · venga, · siéntese",
+     "es": "Pase, siéntese."
+    },
+    {
+     "gu": "આ કલમ વાંચો.",
+     "lit": "este · versículo · lea",
+     "es": "Lea este versículo."
+    },
+    {
+     "gu": "ઘરે બધાને મારી યાદ આપજો.",
+     "lit": "casa-en · todos-a · mi · recuerdo · dé (después)",
+     "es": "Salude a todos en su casa de mi parte."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "Prohibir"
+  },
+  {
+   "tipo": "p",
+   "t": "Para decir «no» se pone <g>ન</g> antes del imperativo: <g>ચિંતા ન કરો</g> (no se preocupe), <g>ન જાઓ</g> (no se vaya). Más suave todavía es el futuro + <g>નહિ</g> del tema 9: <g>ગભરાશો નહિ</g>."
+  },
+  {
+   "tipo": "sec",
+   "t": "Suavizar el pedido"
+  },
+  {
+   "tipo": "p",
+   "t": "Para pedir con más cortesía se agrega <g>જરા</g> (un poquito), <g>ને</g> al final (<g>આવો ને!</g>, ¡venga, pues!) o, en lo formal, <g>કૃપા કરીને</g> (por favor). En la conversación diaria, <g>જરા</g> y <g>ને</g> son lo más común."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જરા ધીમે બોલો ને.",
+     "lit": "un poco · despacio · hable · pues",
+     "es": "Hable un poquito más despacio, por favor."
+    },
+    {
+     "gu": "ચિંતા ન કરો, યહોવા તમને મદદ કરશે.",
+     "lit": "preocupación · no · haga, · Jehová · a usted · ayuda · hará",
+     "es": "No se preocupe, Jehová lo va a ayudar."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con los niños se usa <g>તું</g>: <g>અહીં આવ</g>, <g>બેસ</g>. La forma amable con <g>તું</g> termina en <g>-જે</g>: <g>ધ્યાન રાખજે</g> (cuídate)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>તું</g>: la raíz sola (<g>આવ</g>). <g>તમે</g>: <g>-ો</g> (<g>આવો</g>). Amable o para después: <g>-જો</g> (<g>આવજો</g>). Prohibir: <g>ન</g> + imperativo."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Le pides al amo de casa que lea un versículo:",
+   "ops": [
+    "આ કલમ વાંચ.",
+    "આ કલમ વાંચો."
+   ],
+   "ok": 1,
+   "exp": "Con un adulto, <g>તમે</g>: <g>વાંચો</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Adiós» de todos los días:",
+   "ops": [
+    "આવો",
+    "આવજો",
+    "આવ"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«No se preocupe»:",
+   "ops": [
+    "ચિંતા ન કરો.",
+    "ચિંતા નથી કરો.",
+    "ચિંતા કરો નહિ છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "A un niño: «Siéntate aquí».",
+   "ops": [
+    "અહીં બેસ.",
+    "અહીં બેસો.",
+    "અહીં બેસજો."
+   ],
+   "ok": 0,
+   "exp": "Con un niño, <g>તું</g>: la raíz sola."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Llámeme» (amable, para después):",
+   "ops": [
+    "મને ફોન કર.",
+    "મને ફોન કરજો.",
+    "મને ફોન કરશે."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "Pase, siéntese.",
+   "piezas": [
+    "અંદર",
+    "આવો,",
+    "બેસો."
+   ],
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "No se preocupe, Jehová lo va a ayudar.",
+   "gu": "ચિંતા ન કરો, યહોવા તમને મદદ કરશે."
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "preguntas",
+ "titulo": "Las preguntas",
+ "objetivos": [
+  "Hacer preguntas de sí o no.",
+  "Poner la palabra de pregunta en su lugar.",
+  "Usar <g>શું, કોણ, ક્યાં, ક્યારે, કેમ, કેવી રીતે, કેટલું, કયું, શા માટે</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para preguntar «sí o no» no hace falta cambiar nada: basta con la entonación y el signo de pregunta. Muchas veces se pone <g>શું</g> al principio, que aquí no significa «qué»: solo avisa que viene una pregunta."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "શું તમે બાઇબલ વાંચો છો?",
+     "lit": "¿acaso · usted · Biblia · lee · está?",
+     "es": "¿Usted lee la Biblia?"
+    },
+    {
+     "gu": "તમે અહીં નવા છો?",
+     "lit": "usted · aquí · nuevo · está",
+     "es": "¿Es nuevo aquí?"
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "La palabra de pregunta no se mueve"
+  },
+  {
+   "tipo": "p",
+   "t": "En español la palabra de pregunta va al principio: «¿Dónde vive usted?». En gujarati se queda <b>donde iría la respuesta</b>: <g>તમે ક્યાં રહો છો?</g> → <g>હું સુરતમાં રહું છું.</g> Es muy cómodo: la respuesta se arma cambiando una sola palabra."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Palabra",
+    "Significa",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "<g>શું</g>",
+     "qué",
+     "<g>તમારું નામ શું છે?</g>"
+    ],
+    [
+     "<g>કોણ</g>",
+     "quién",
+     "<g>આ કોણ છે?</g>"
+    ],
+    [
+     "<g>કોને</g>, <g>કોનું</g>",
+     "a quién, de quién",
+     "<g>આ પુસ્તક કોનું છે?</g>"
+    ],
+    [
+     "<g>ક્યાં</g>",
+     "dónde, adónde",
+     "<g>સભા ક્યાં છે?</g>"
+    ],
+    [
+     "<g>ક્યારે</g>",
+     "cuándo",
+     "<g>તમે ક્યારે આવશો?</g>"
+    ],
+    [
+     "<g>કેમ</g>",
+     "por qué; cómo (en saludos)",
+     "<g>તમે કેમ ન આવ્યા?</g> · <g>કેમ છો?</g>"
+    ],
+    [
+     "<g>કેવી રીતે</g>, <g>કઈ રીતે</g>",
+     "cómo, de qué manera",
+     "<g>આ શબ્દ કેવી રીતે લખાય?</g>"
+    ],
+    [
+     "<g>કેટલું</g>",
+     "cuánto",
+     "<g>તમારે કેટલાં બાળકો છે?</g>"
+    ],
+    [
+     "<g>કયું</g>",
+     "cuál",
+     "<g>કઈ કલમ વાંચીએ?</g>"
+    ],
+    [
+     "<g>શા માટે</g>",
+     "por qué, para qué",
+     "<g>આપણે શા માટે પ્રાર્થના કરીએ છીએ?</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "<g>કયું</g>, <g>કેવું</g> y <g>કેટલું</g> cambian como adjetivos: <g>કયો દિવસ?</g>, <g>કઈ કલમ?</g>, <g>કયું પુસ્તક?</g>"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "સભા કેટલા વાગે શરૂ થાય છે?",
+     "lit": "reunión · cuántas · horas-a · comienzo · se hace · es",
+     "es": "¿A qué hora empieza la reunión?"
+    },
+    {
+     "gu": "આ શબ્દનો અર્થ શું છે?",
+     "lit": "esta · palabra-de · significado · qué · es",
+     "es": "¿Qué significa esta palabra?"
+    },
+    {
+     "gu": "આપણે શા માટે ઘરડા થઈએ છીએ?",
+     "lit": "nosotros · por qué · viejos · nos volvemos · estamos",
+     "es": "¿Por qué envejecemos?",
+     "nota": "Así empiezan muchas preguntas de las publicaciones."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>કેમ</g> tiene dos usos: «por qué» (<g>કેમ ન આવ્યા?</g>) y «cómo» en el saludo (<g>કેમ છો?</g>). <g>શા માટે</g> es «por qué» más formal: es el de las publicaciones."
+  },
+  {
+   "tipo": "clave",
+   "t": "Para preguntar, deja la oración igual y pon la palabra de pregunta donde iría la respuesta. <g>શું</g> al principio solo anuncia una pregunta de sí o no."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ___ રહો છો?</g> (¿Dónde vive?)",
+   "ops": [
+    "ક્યાં",
+    "ક્યારે",
+    "કોણ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>સભા ___ શરૂ થશે?</g> (¿Cuándo…?)",
+   "ops": [
+    "ક્યાં",
+    "ક્યારે",
+    "કેટલું"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ કલમ વાંચીએ?</g> (¿Qué versículo leemos?)",
+   "ops": [
+    "કયો",
+    "કઈ",
+    "કયું"
+   ],
+   "ok": 1,
+   "exp": "<g>કલમ</g> es femenino: <g>કઈ</g>."
+  },
+  {
+   "tipo": "ordena",
+   "es": "¿Cuál es su nombre?",
+   "piezas": [
+    "તમારું",
+    "નામ",
+    "શું",
+    "છે?"
+   ],
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "¿Dónde es la reunión?",
+   "piezas": [
+    "સભા",
+    "ક્યાં",
+    "છે?"
+   ],
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "En <g>શું તમે બાઇબલ વાંચો છો?</g>, la palabra <g>શું</g>…",
+   "ops": [
+    "significa «qué»",
+    "solo anuncia una pregunta de sí o no"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "¿Por qué envejecemos?",
+   "gu": "આપણે શા માટે ઘરડા થઈએ છીએ?",
+   "nota": "Al hablar también: <g>આપણે કેમ ઘરડા થઈએ છીએ?</g>"
+  }
+ ]
+}

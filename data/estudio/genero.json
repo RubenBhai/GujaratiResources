@@ -1,0 +1,224 @@
+{
+ "id": "genero",
+ "titulo": "Masculino, femenino y neutro",
+ "objetivos": [
+  "Reconocer el género de un nombre por su terminación, cuando la tiene.",
+  "Hacer concordar los adjetivos que cambian: <g>સારો, સારી, સારું, સારા</g>.",
+  "Formar el plural."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El gujarati tiene tres géneros: <b>masculino</b>, <b>femenino</b> y <b>neutro</b>. Importan porque los adjetivos, el «de» (<g>-નો, -ની, -નું</g>) y el verbo en pasado cambian según el género."
+  },
+  {
+   "tipo": "sec",
+   "t": "Cómo se reconoce"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Terminación",
+    "Género",
+    "Ejemplos"
+   ],
+   "filas": [
+    [
+     "<g>-ો</g>",
+     "masculino",
+     "<g>છોકરો</g> (muchacho), <g>દીકરો</g> (hijo), <g>સંદેશો</g> (mensaje)"
+    ],
+    [
+     "<g>-ી</g>, y muchas en <g>-ા</g>",
+     "femenino",
+     "<g>છોકરી</g> (muchacha), <g>દીકરી</g> (hija), <g>સભા</g> (reunión), <g>પત્રિકા</g> (folleto)"
+    ],
+    [
+     "<g>-ું</g>",
+     "neutro",
+     "<g>છોકરું</g> (niño pequeño), <g>કેળું</g> (plátano), <g>સપનું</g> (sueño)"
+    ],
+    [
+     "otras",
+     "hay que aprenderlo",
+     "<g>ઘર</g> (n.), <g>દિવસ</g> (m.), <g>વાત</g> (f.), <g>પુસ્તક</g> (n.)"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Ojo con algunas en <g>-ા</g> que son masculinas: <g>રાજા</g> (rey), <g>પિતા</g> (padre). El mejor truco es aprender cada palabra nueva <b>con un adjetivo</b>: <g>સારો દિવસ</g>, <g>સારી વાત</g>, <g>સારું ઘર</g>. Así el género se queda pegado."
+  },
+  {
+   "tipo": "sec",
+   "t": "Los adjetivos que cambian"
+  },
+  {
+   "tipo": "p",
+   "t": "Solo cambian los adjetivos que terminan en <g>-ું</g> (<g>સારું, મોટું, નાનું, નવું, આખું</g>…). Los demás quedan iguales: <g>સરસ, સુંદર, લાલ, ખુશ, બીમાર</g>."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "",
+    "singular",
+    "plural"
+   ],
+   "filas": [
+    [
+     "masculino",
+     "<g>સારો ભાઈ</g>",
+     "<g>સારા ભાઈઓ</g>"
+    ],
+    [
+     "femenino",
+     "<g>સારી બહેન</g>",
+     "<g>સારી બહેનો</g>"
+    ],
+    [
+     "neutro",
+     "<g>સારું પુસ્તક</g>",
+     "<g>સારાં પુસ્તકો</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ વાત સાચી છે.",
+     "lit": "esta · cosa · verdadera · es",
+     "es": "Esto es verdad.",
+     "nota": "<g>વાત</g> es femenino: <g>સાચી</g>."
+    },
+    {
+     "gu": "અમારું ઘર નાનું છે, પણ સરસ છે.",
+     "lit": "nuestra · casa · pequeña · es, · pero · bonita · es",
+     "es": "Nuestra casa es pequeña, pero bonita.",
+     "nota": "<g>નાનું</g> cambia (neutro); <g>સરસ</g> no cambia nunca."
+    },
+    {
+     "gu": "તમારો દીકરો બહુ હોશિયાર છે.",
+     "lit": "su · hijo · muy · inteligente · es",
+     "es": "Su hijo es muy inteligente.",
+     "nota": "<g>હોશિયાર</g> no cambia; <g>તમારો</g> sí (masculino)."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "El plural"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Singular",
+    "Plural",
+    "Regla"
+   ],
+   "filas": [
+    [
+     "<g>છોકરો</g>",
+     "<g>છોકરા</g>",
+     "<g>-ો</g> → <g>-ા</g>"
+    ],
+    [
+     "<g>છોકરી</g>",
+     "<g>છોકરીઓ</g>",
+     "+ <g>-ઓ</g>"
+    ],
+    [
+     "<g>છોકરું</g>",
+     "<g>છોકરાં</g>",
+     "<g>-ું</g> → <g>-ાં</g>"
+    ],
+    [
+     "<g>ભાઈ, બહેન, પુસ્તક</g>",
+     "<g>ભાઈઓ, બહેનો, પુસ્તકો</g>",
+     "+ <g>-ઓ</g>; con un número muchas veces se omite: <g>બે ભાઈ</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con <g>તમે</g>, aunque se le hable a una sola persona, se usa el plural: <g>તમે થાકેલા છો?</g> (¿está cansado?). Es la forma de respeto, la que conviene usar al predicar."
+  },
+  {
+   "tipo": "clave",
+   "t": "Aprende cada nombre con un adjetivo. Solo cambian los adjetivos en <g>-ું</g>: <g>સારો</g> (m.), <g>સારી</g> (f.), <g>સારું</g> (n.), <g>સારા</g> (plural y respeto)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>___ દિવસ!</g> (¡Buen día!)",
+   "ops": [
+    "સારો",
+    "સારી",
+    "સારું"
+   ],
+   "ok": 0,
+   "exp": "<g>દિવસ</g> es masculino."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આ ___ વાત છે.</g> (Es una buena noticia.)",
+   "ops": [
+    "સારો",
+    "સારી",
+    "સારું"
+   ],
+   "ok": 1,
+   "exp": "<g>વાત</g> es femenino."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આ પુસ્તક બહુ ___ છે.</g> (muy bueno)",
+   "ops": [
+    "સારો",
+    "સારી",
+    "સારું"
+   ],
+   "ok": 2,
+   "exp": "<g>પુસ્તક</g> es neutro."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આજની સભા ___ હતી.</g> (bonita)",
+   "ops": [
+    "સરસ",
+    "સરસી",
+    "સરસું"
+   ],
+   "ok": 0,
+   "exp": "<g>સરસ</g> no termina en <g>-ું</g>: no cambia nunca."
+  },
+  {
+   "tipo": "elige",
+   "q": "Plural de <g>છોકરો</g>:",
+   "ops": [
+    "છોકરો",
+    "છોકરા",
+    "છોકરીઓ"
+   ],
+   "ok": 1,
+   "exp": "<g>-ો</g> pasa a <g>-ા</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમે બહુ ___ લાગો છો.</g> (Se le ve muy cansado.)",
+   "ops": [
+    "થાકેલો",
+    "થાકેલા",
+    "થાકેલું"
+   ],
+   "ok": 1,
+   "exp": "Con <g>તમે</g> va el plural de respeto: <g>થાકેલા</g>."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Nuestra casa es pequeña, pero bonita.",
+   "gu": "અમારું ઘર નાનું છે, પણ સરસ છે."
+  }
+ ]
+}

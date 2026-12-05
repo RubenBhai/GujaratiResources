@@ -76,6 +76,28 @@
     <div><b>¿Primera vez aquí?</b> Empieza por la lección 1.1.1 y mira cómo aprovechar cada recurso.</div>
     <div class="bv-btns"><a href="guia.html" id="bv-guia">🧭 ¿Por dónde empiezo?</a><button type="button" id="bv-cerrar" aria-label="Cerrar">✕</button></div>
   </div>
+  <!-- «Para estudiar en serio» (Claude, 5-dic-2026): curso de gramática con acceso propio, más a la vista que el carril (pedido de Rubén) -->
+  <style>
+    .estudio-serio { display:flex; align-items:center; gap:14px; background:var(--surface,#362C28); border:1px solid var(--saffron,#B8863D);
+      box-shadow:inset 5px 0 0 var(--saffron,#B8863D); border-radius:16px; padding:16px 18px 16px 22px; margin:0 0 18px; color:inherit; text-decoration:none; position:relative; }
+    .estudio-serio:hover, .estudio-serio:focus-visible { outline:none; box-shadow:inset 5px 0 0 var(--saffron,#B8863D), 0 0 0 2px rgba(184,134,61,.35); }
+    .estudio-serio .es-ico { font-size:2.3rem; line-height:1; }
+    .estudio-serio b { display:block; font-family:'Fraunces',serif; font-size:1.3rem; line-height:1.2; }
+    .estudio-serio .es-txt > span { display:block; font-size:.92rem; opacity:.85; line-height:1.4; margin-top:3px; }
+    .estudio-serio .es-fl { margin-left:auto; font-size:1.5rem; color:var(--saffron,#B8863D); }
+  </style>
+  <a class="estudio-serio" href="estudio.html" id="estudio-serio">
+    <span class="es-ico">📚</span>
+    <span class="es-txt"><b>Para estudiar en serio</b><span>Curso de gramática: de la oración simple a la compleja, con el vocabulario de la predicación y las reuniones.</span></span>
+    <span class="es-fl">→</span>
+  </a>
+  <script>
+  (function () {
+    var a = document.getElementById('estudio-serio'), k = 'recurso_visto_estudio', f = '2026-12-05';
+    try { if (localStorage.getItem(k) !== f) { var d = document.createElement('span'); d.className = 'rc-dot'; d.title = 'Nuevo'; a.appendChild(d); } } catch (e) {}
+    a.addEventListener('click', function () { try { localStorage.setItem(k, f); } catch (e) {} });
+  })();
+  </script>
   <div class="recursos-top"><div class="recursos-lbl">Recursos para practicar</div><a class="guia-link" href="guia.html">🧭 ¿Por dónde empiezo?</a></div>
   <nav class="carril" id="carril" aria-label="Recursos para practicar">
     <a class="rc" href="tip.html" data-id="tip"><span class="rc-ico">💡</span>Tip de la semana</a>

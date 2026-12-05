@@ -1,0 +1,221 @@
+{
+ "id": "pronombres",
+ "titulo": "Los pronombres y sus formas",
+ "objetivos": [
+  "Conocer las formas de cada pronombre: a mí, mi, por mí…",
+  "Elegir bien entre <g>અમે</g> y <g>આપણે</g>.",
+  "Distinguir <g>આ</g>, <g>એ</g> y <g>તે</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Cada pronombre tiene varias formas según su papel en la oración. Conviene aprenderlas como una familia."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "",
+    "sujeto",
+    "a… (<g>-ને</g>)",
+    "mi, tu… (<g>-નું</g>)",
+    "por… (<g>-થી</g>)",
+    "sujeto en pasado (<g>-એ</g>)"
+   ],
+   "filas": [
+    [
+     "yo",
+     "<g>હું</g>",
+     "<g>મને</g>",
+     "<g>મારું</g>",
+     "<g>મારાથી</g>",
+     "<g>મેં</g>"
+    ],
+    [
+     "tú",
+     "<g>તું</g>",
+     "<g>તને</g>",
+     "<g>તારું</g>",
+     "<g>તારાથી</g>",
+     "<g>તેં</g>"
+    ],
+    [
+     "él, ella",
+     "<g>તે</g>",
+     "<g>તેને</g>",
+     "<g>તેનું</g>",
+     "<g>તેનાથી</g>",
+     "<g>તેણે</g>"
+    ],
+    [
+     "nosotros (sin el que escucha)",
+     "<g>અમે</g>",
+     "<g>અમને</g>",
+     "<g>અમારું</g>",
+     "<g>અમારાથી</g>",
+     "<g>અમે</g>"
+    ],
+    [
+     "nosotros (con el que escucha)",
+     "<g>આપણે</g>",
+     "<g>આપણને</g>",
+     "<g>આપણું</g>",
+     "<g>આપણાથી</g>",
+     "<g>આપણે</g>"
+    ],
+    [
+     "usted, ustedes",
+     "<g>તમે</g>",
+     "<g>તમને</g>",
+     "<g>તમારું</g>",
+     "<g>તમારાથી</g>",
+     "<g>તમે</g>"
+    ],
+    [
+     "ellos, ellas",
+     "<g>તેઓ</g>",
+     "<g>તેઓને</g>",
+     "<g>તેઓનું</g>",
+     "<g>તેઓથી</g>",
+     "<g>તેઓએ</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Los posesivos (<g>મારું, તમારું, આપણું</g>…) cambian como un adjetivo en <g>-ું</g>: <g>મારો દીકરો, મારી દીકરી, મારું ઘર, મારા દોસ્તો</g>."
+  },
+  {
+   "tipo": "sec",
+   "t": "Dos «nosotros»: <g>અમે</g> y <g>આપણે</g>"
+  },
+  {
+   "tipo": "p",
+   "t": "El gujarati tiene dos palabras para «nosotros». <g>અમે</g> deja fuera al que escucha: «nosotros, no usted». <g>આપણે</g> lo incluye: «nosotros, usted y yo». En la predicación la diferencia importa mucho."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "અમે યહોવાના સાક્ષીઓ છીએ.",
+     "lit": "nosotros · Jehová-de · testigos · somos",
+     "es": "Somos testigos de Jehová.",
+     "nota": "<g>અમે</g>: el amo de casa no está incluido."
+    },
+    {
+     "gu": "આપણે બધા સુખી થવા માંગીએ છીએ, ખરું ને?",
+     "lit": "nosotros · todos · felices · ser · queremos · estamos, · ¿verdad?",
+     "es": "Todos queremos ser felices, ¿verdad?",
+     "nota": "<g>આપણે</g>: el amo de casa sí está incluido. Acerca a la persona."
+    },
+    {
+     "gu": "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ.",
+     "lit": "nosotros · su · para · un · folleto · traído · estamos",
+     "es": "Le trajimos un folleto."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "<g>આ</g>, <g>એ</g> y <g>તે</g>"
+  },
+  {
+   "tipo": "p",
+   "t": "<g>આ</g> es «este» (cerca). <g>એ</g> es «ese» o «él, ella», y es lo más común al hablar. <g>તે</g> también es «él, ella» o «eso», un poco más formal: es el que más se ve en las publicaciones. Para hablar con respeto de una persona mayor o importante se usa el plural: <g>તેઓ</g>, <g>તેમને</g>, <g>તેમનું</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ પુસ્તક તમારા માટે છે.",
+     "lit": "este · libro · su · para · es",
+     "es": "Este libro es para usted."
+    },
+    {
+     "gu": "એ મારા પપ્પા છે.",
+     "lit": "ese · mis · papá · es",
+     "es": "Él es mi papá.",
+     "nota": "Por respeto, el posesivo va en plural: <g>મારા</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>તમે</g> es la forma normal para hablar con cualquier adulto, aunque sea uno solo. <g>તું</g> se usa con niños, amigos muy cercanos y familiares de la misma edad o menores."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>અમે</g> = nosotros sin el que escucha; <g>આપણે</g> = nosotros con él. Los posesivos (<g>મારું, તમારું</g>) cambian como <g>સારું</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Le dices al amo de casa «Somos testigos de Jehová»:",
+   "ops": [
+    "અમે યહોવાના સાક્ષીઓ છીએ.",
+    "આપણે યહોવાના સાક્ષીઓ છીએ."
+   ],
+   "ok": 0,
+   "exp": "El amo de casa no es testigo: <g>અમે</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Todos queremos vivir en paz» (incluyes al amo de casa):",
+   "ops": [
+    "અમે બધા શાંતિથી જીવવા માંગીએ છીએ.",
+    "આપણે બધા શાંતિથી જીવવા માંગીએ છીએ."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ નામ પ્રીતિ છે.</g> (Mi nombre)",
+   "ops": [
+    "મને",
+    "મારું",
+    "મેં"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમારો ફોન નંબર ___ આપશો?</g> (¿Me da su número?)",
+   "ops": [
+    "મને",
+    "મારું",
+    "હું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ દીકરી ક્યાં છે?</g> (su hija, de usted)",
+   "ops": [
+    "તમારો",
+    "તમારી",
+    "તમારું"
+   ],
+   "ok": 1,
+   "exp": "<g>દીકરી</g> es femenino: <g>તમારી</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Él me ayudó»:",
+   "ops": [
+    "તે મને મદદ કરી.",
+    "તેણે મને મદદ કરી."
+   ],
+   "ok": 1,
+   "exp": "En pasado, con un verbo como <g>કરવું</g>, el sujeto toma <g>-એ</g>: <g>તેણે</g>. Se explica en el tema 8."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Le trajimos un folleto.",
+   "gu": "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ.",
+   "nota": "Más corto: <g>અમે તમારા માટે પત્રિકા લાવ્યા છીએ.</g>"
+  }
+ ]
+}

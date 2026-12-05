@@ -1,0 +1,205 @@
+{
+ "id": "chhe",
+ "titulo": "છે: ser, estar, haber y tener",
+ "objetivos": [
+  "Usar <g>છે</g> con cada persona.",
+  "Decir «no es», «no hay» y «no tengo» con <g>નથી</g>.",
+  "Contar en pasado con <g>હતો, હતી, હતું, હતા</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>છે</g> hace el trabajo de cuatro verbos del español: <b>ser</b>, <b>estar</b>, <b>haber</b> y, con ayuda de otras palabras, <b>tener</b>. Además es el auxiliar del presente (<g>વાંચું છું</g>), así que aparece en casi todas las oraciones."
+  },
+  {
+   "tipo": "sec",
+   "t": "Las formas"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Persona",
+    "Presente",
+    "Negativo",
+    "Pasado"
+   ],
+   "filas": [
+    [
+     "yo — <g>હું</g>",
+     "<g>છું</g>",
+     "<g>નથી</g>",
+     "<g>હતો</g> (hombre) · <g>હતી</g> (mujer)"
+    ],
+    [
+     "tú — <g>તું</g>",
+     "<g>છે</g>",
+     "<g>નથી</g>",
+     "<g>હતો · હતી</g>"
+    ],
+    [
+     "él, ella, eso — <g>તે</g>",
+     "<g>છે</g>",
+     "<g>નથી</g>",
+     "<g>હતો · હતી · હતું</g>"
+    ],
+    [
+     "nosotros — <g>અમે, આપણે</g>",
+     "<g>છીએ</g>",
+     "<g>નથી</g>",
+     "<g>હતા</g>"
+    ],
+    [
+     "usted, ustedes — <g>તમે</g>",
+     "<g>છો</g>",
+     "<g>નથી</g>",
+     "<g>હતા</g>"
+    ],
+    [
+     "ellos — <g>તેઓ</g>",
+     "<g>છે</g>",
+     "<g>નથી</g>",
+     "<g>હતા</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>નથી</g> sirve para todas las personas: <g>હું નથી, તમે નથી, તેઓ નથી</g>. El pasado, en cambio, cambia según sea hombre, mujer o cosa: <g>હતો, હતી, હતું</g>, y <g>હતા</g> en plural o con <g>તમે</g>."
+  },
+  {
+   "tipo": "sec",
+   "t": "Ser, estar y haber"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "યહોવા પ્રેમાળ ઈશ્વર છે.",
+     "lit": "Jehová · amoroso · Dios · es",
+     "es": "Jehová es un Dios amoroso."
+    },
+    {
+     "gu": "આજે મારી બહેન બીમાર છે.",
+     "lit": "hoy · mi · hermana · enferma · está",
+     "es": "Hoy mi hermana está enferma."
+    },
+    {
+     "gu": "આજે સાંજે સભા છે.",
+     "lit": "hoy · tarde-en · reunión · hay",
+     "es": "Hoy en la tarde hay reunión."
+    },
+    {
+     "gu": "ગઈ કાલે બહુ ગરમી હતી.",
+     "lit": "ayer · mucho · calor · había",
+     "es": "Ayer hacía mucho calor.",
+     "nota": "<g>ગરમી</g> es femenino, por eso <g>હતી</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "Tener"
+  },
+  {
+   "tipo": "p",
+   "t": "El gujarati no tiene un verbo «tener». Para lo que uno lleva o posee se usa <g>પાસે</g> (cerca de): <g>મારી પાસે બાઇબલ છે</g>, «cerca de mí hay una Biblia». Para la familia, el tiempo de la persona y lo que le pasa al cuerpo se usa <g>-ને</g> o <g>-એ</g>: <g>મારે બે દીકરા છે</g>, <g>મને તાવ છે</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મારી પાસે તમારા માટે એક પત્રિકા છે.",
+     "lit": "mi · cerca · su · para · un · folleto · hay",
+     "es": "Tengo un folleto para usted."
+    },
+    {
+     "gu": "તમારે કેટલાં બાળકો છે?",
+     "lit": "a usted · cuántos · niños · hay",
+     "es": "¿Cuántos hijos tiene?"
+    },
+    {
+     "gu": "મને તાવ છે.",
+     "lit": "a mí · fiebre · hay",
+     "es": "Tengo fiebre."
+    },
+    {
+     "gu": "મારી પાસે અત્યારે સમય નથી.",
+     "lit": "mi · cerca · ahora · tiempo · no hay",
+     "es": "Ahora no tengo tiempo."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Para lo que es así siempre o normalmente, el gujarati usa <g>હોય છે</g> en vez de <g>છે</g>: <g>સવારે અહીં ઠંડી હોય છે</g> (aquí en las mañanas suele hacer frío). Lo verás en el tema 12."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>અમે યહોવાના સાક્ષીઓ ___.</g>",
+   "ops": [
+    "છે",
+    "છીએ",
+    "છો"
+   ],
+   "ok": 1,
+   "exp": "Con <g>અમે</g> va <g>છીએ</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ક્યાંથી ___?</g> (¿De dónde es usted?)",
+   "ops": [
+    "છો",
+    "છું",
+    "છે"
+   ],
+   "ok": 0,
+   "exp": "Con <g>તમે</g> va <g>છો</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ગઈ કાલે મારી મમ્મી બીમાર ___.</g>",
+   "ops": [
+    "હતો",
+    "હતી",
+    "હતું"
+   ],
+   "ok": 1,
+   "exp": "La mamá es mujer: <g>હતી</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«No tengo tiempo» se dice:",
+   "ops": [
+    "મારી પાસે સમય નથી.",
+    "હું સમય નથી.",
+    "મને સમય નથી છે."
+   ],
+   "ok": 0,
+   "exp": "Para «tener», <g>મારી પાસે … છે</g>; en negativo, <g>નથી</g> reemplaza a <g>છે</g> (nunca van juntos)."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આજે સભા ___.</g> (Hoy no hay reunión.)",
+   "ops": [
+    "નથી",
+    "છે",
+    "હતી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Tengo un folleto para usted.",
+   "gu": "મારી પાસે તમારા માટે એક પત્રિકા છે."
+  },
+  {
+   "tipo": "traduce",
+   "es": "¿Cuántos hijos tiene?",
+   "gu": "તમારે કેટલાં બાળકો છે?",
+   "nota": "También se oye <g>તમને કેટલાં બાળકો છે?</g>"
+  }
+ ]
+}
