@@ -1,0 +1,104 @@
+{
+ "id": "no-ni-nu",
+ "titulo": "El «de» que concuerda: -નો, -ની, -નું",
+ "objetivos": [
+  "Elegir bien entre <g>-નો, -ની, -નું, -ના</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El «de» de pertenencia concuerda con <b>lo que se tiene</b>, no con el dueño. Funciona igual que un adjetivo en <g>-ું</g>:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Lo que se tiene",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "masculino",
+     "<g>યહોવાનો દીકરો</g> — el hijo de Jehová"
+    ],
+    [
+     "femenino",
+     "<g>યહોવાની ઇચ્છા</g> — la voluntad de Jehová"
+    ],
+    [
+     "neutro",
+     "<g>યહોવાનું નામ</g> — el nombre de Jehová"
+    ],
+    [
+     "plural",
+     "<g>યહોવાના સાક્ષીઓ</g> — los testigos de Jehová"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ ઈસુનો સંદેશો છે.",
+     "lit": "este · Jesús-de · mensaje · es",
+     "es": "Este es el mensaje de Jesús."
+    },
+    {
+     "gu": "બાઇબલની સલાહ ખૂબ ઉપયોગી છે.",
+     "lit": "Biblia-de · consejo · muy · útil · es",
+     "es": "Los consejos de la Biblia son muy útiles.",
+     "nota": "<g>સલાહ</g> es femenino: <g>બાઇબલની</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Mira lo que se tiene, no al dueño: <g>-નો</g> (m.), <g>-ની</g> (f.), <g>-નું</g> (n.), <g>-ના</g> (plural)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>યહોવા___ નામ</g>",
+   "ops": [
+    "નો",
+    "ની",
+    "નું"
+   ],
+   "ok": 2,
+   "exp": "<g>નામ</g> es neutro."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>બાઇબલ___ સલાહ</g>",
+   "ops": [
+    "નો",
+    "ની",
+    "નું"
+   ],
+   "ok": 1,
+   "exp": "<g>સલાહ</g> es femenino."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ઈસુ___ સંદેશો</g>",
+   "ops": [
+    "નો",
+    "ની",
+    "નું"
+   ],
+   "ok": 0,
+   "exp": "<g>સંદેશો</g> es masculino."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>યહોવા___ સાક્ષીઓ</g>",
+   "ops": [
+    "નું",
+    "ના",
+    "ની"
+   ],
+   "ok": 1,
+   "exp": "Plural: <g>-ના</g>."
+  }
+ ]
+}

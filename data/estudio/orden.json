@@ -1,49 +1,13 @@
 {
  "id": "orden",
- "titulo": "El orden de la oración",
+ "titulo": "El verbo va al final",
  "objetivos": [
-  "Ordenar una oración como la arma un gujarati: el verbo al final.",
-  "Saber dónde van el tiempo, el lugar y el objeto.",
-  "Ver que lo que describe va siempre antes de lo descrito."
+  "Poner el verbo al final, como lo hace un gujarati."
  ],
  "bloques": [
   {
    "tipo": "p",
-   "t": "En español el verbo va casi siempre en medio: «Leo la Biblia». En gujarati va <b>al final</b>: <g>હું બાઇબલ વાંચું છું</g>, que palabra por palabra es «yo Biblia leo estoy». Es el cambio más grande para un hispanohablante, y conviene acostumbrar el oído desde el principio."
-  },
-  {
-   "tipo": "sec",
-   "t": "El orden básico"
-  },
-  {
-   "tipo": "p",
-   "t": "El orden normal es: <b>quién</b> + <b>cuándo</b> + <b>dónde</b> + <b>a quién o qué</b> + <b>la acción</b>. No es una regla rígida, pero si la sigues, tu gujarati va a sonar natural."
-  },
-  {
-   "tipo": "tabla",
-   "cab": [
-    "Quién",
-    "Cuándo",
-    "Dónde",
-    "Qué",
-    "Acción"
-   ],
-   "filas": [
-    [
-     "<g>અમે</g>",
-     "<g>કાલે</g>",
-     "<g>બજારમાં</g>",
-     "<g>પત્રિકાઓ</g>",
-     "<g>આપીશું</g>"
-    ],
-    [
-     "nosotros",
-     "mañana",
-     "en el mercado",
-     "folletos",
-     "daremos"
-    ]
-   ]
+   "t": "Empecemos por lo que más cambia respecto del español. Nosotros decimos «Leo la Biblia», con el verbo en medio. En gujarati el verbo va <b>al final</b> de la oración:"
   },
   {
    "tipo": "ej",
@@ -52,11 +16,20 @@
      "gu": "હું બાઇબલ વાંચું છું.",
      "lit": "yo · Biblia · leo · estoy",
      "es": "Leo la Biblia."
-    },
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "<g>છું</g> también es parte del verbo; lo verás en la unidad 2. Todo lo demás va antes, y la acción se dice al final:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
     {
-     "gu": "અમે રવિવારે સભામાં જઈએ છીએ.",
-     "lit": "nosotros · domingo-en · reunión-a · vamos · estamos",
-     "es": "Los domingos vamos a la reunión."
+     "gu": "અમે પ્રચાર કરીએ છીએ.",
+     "lit": "nosotros · predicación · hacemos · estamos",
+     "es": "Predicamos."
     },
     {
      "gu": "મારી પત્ની ગુજરાતી શીખે છે.",
@@ -64,39 +37,19 @@
      "es": "Mi esposa está aprendiendo gujarati."
     },
     {
-     "gu": "ભાઈએ મને એક સરસ પુસ્તક આપ્યું.",
-     "lit": "hermano-(por) · a mí · un · bonito · libro · dio",
-     "es": "El hermano me dio un libro muy bonito.",
-     "nota": "Primero va a quién (<g>મને</g>) y después qué (<g>એક સરસ પુસ્તક</g>). El <g>-એ</g> de <g>ભાઈએ</g> se explica en el tema 8."
-    }
-   ]
-  },
-  {
-   "tipo": "sec",
-   "t": "Lo que describe va antes"
-  },
-  {
-   "tipo": "p",
-   "t": "En gujarati, lo que describe va siempre <b>antes</b> de lo descrito: el adjetivo antes del nombre (<g>સરસ પુસ્તક</g>, libro bonito), el dueño antes de lo que tiene (<g>યહોવાનું નામ</g>, el nombre de Jehová) y la «preposición» después de la palabra (<g>સભામાં</g>, en la reunión). Pensar «de atrás para adelante» ayuda mucho."
-  },
-  {
-   "tipo": "ej",
-   "items": [
-    {
-     "gu": "યહોવાના સાક્ષીઓનું રાજ્યગૃહ",
-     "lit": "Jehová-de · testigos-de · Salón del Reino",
-     "es": "el Salón del Reino de los testigos de Jehová",
-     "nota": "En español el orden es Salón → testigos → Jehová. En gujarati, al revés: Jehová → testigos → Salón."
+     "gu": "ભાઈ ચા પીએ છે.",
+     "lit": "hermano · té · bebe · está",
+     "es": "El hermano está tomando té."
     }
    ]
   },
   {
    "tipo": "ojo",
-   "t": "Al hablar, el orden se afloja: a veces algo se agrega después del verbo, como si uno se acordara al final: <g>હું જાઉં છું, સભામાં</g> (me voy, a la reunión). Pero al escribir, y para empezar, el verbo va al final."
+   "t": "Al hablar, a veces se agrega algo después del verbo, como si uno se acordara al final: <g>હું જાઉં છું, સભામાં</g> (me voy, a la reunión). Pero lo normal, y lo que conviene practicar, es el verbo al final."
   },
   {
    "tipo": "clave",
-   "t": "Primero quién, después cuándo y dónde, después qué, y al final la acción. Lo que describe va antes: <g>સરસ પુસ્તક</g>, <g>યહોવાનું નામ</g>, <g>સભામાં</g>."
+   "t": "Primero se dice todo lo demás y, al final, lo que pasa."
   }
  ],
  "practica": [
@@ -113,17 +66,14 @@
   },
   {
    "tipo": "ordena",
-   "es": "Mañana vamos a predicar.",
+   "es": "Predicamos.",
    "piezas": [
-    "કાલે",
     "અમે",
-    "પ્રચારમાં",
-    "જઈશું."
+    "પ્રચાર",
+    "કરીએ",
+    "છીએ."
    ],
-   "exp": "El tiempo puede ir antes o después del sujeto: también vale <g>અમે કાલે પ્રચારમાં જઈશું.</g>",
-   "otras": [
-    "અમે કાલે પ્રચારમાં જઈશું."
-   ]
+   "exp": ""
   },
   {
    "tipo": "elige",
@@ -137,16 +87,6 @@
    "exp": "El verbo (<g>વાંચું છું</g>) va al final."
   },
   {
-   "tipo": "elige",
-   "q": "«El nombre de Jehová» se dice:",
-   "ops": [
-    "નામ યહોવાનું",
-    "યહોવાનું નામ"
-   ],
-   "ok": 1,
-   "exp": "El dueño va antes: <g>યહોવાનું નામ</g>."
-  },
-  {
    "tipo": "ordena",
    "es": "Mi esposa está aprendiendo gujarati.",
    "piezas": [
@@ -157,24 +97,6 @@
     "છે."
    ],
    "exp": ""
-  },
-  {
-   "tipo": "ordena",
-   "es": "El hermano me dio un libro.",
-   "piezas": [
-    "ભાઈએ",
-    "મને",
-    "એક",
-    "પુસ્તક",
-    "આપ્યું."
-   ],
-   "exp": ""
-  },
-  {
-   "tipo": "traduce",
-   "es": "Los domingos vamos a la reunión.",
-   "gu": "અમે રવિવારે સભામાં જઈએ છીએ.",
-   "nota": "También: <g>રવિવારે અમે સભામાં જઈએ છીએ.</g>"
   }
  ]
 }

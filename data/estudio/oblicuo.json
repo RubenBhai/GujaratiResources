@@ -1,0 +1,100 @@
+{
+ "id": "oblicuo",
+ "titulo": "La palabra que cambia antes de la posposición",
+ "objetivos": [
+  "Saber cuándo una palabra cambia antes de una posposición."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Antes de una posposición, los nombres masculinos en <g>-ો</g> y los neutros en <g>-ું</g> pasan a <g>-ા</g>:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Solo",
+    "Con posposición"
+   ],
+   "filas": [
+    [
+     "<g>દીકરો</g>",
+     "<g>દીકરાને</g> — al hijo"
+    ],
+    [
+     "<g>ઓરડો</g>",
+     "<g>ઓરડામાં</g> — en el cuarto"
+    ],
+    [
+     "<g>કેળું</g>",
+     "<g>કેળાનો</g> — del plátano"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Lo mismo les pasa a los adjetivos y posesivos en <g>-ું</g> que van delante: <g>મારો દીકરો → મારા દીકરાને</g>, <g>મોટું ઘર → મોટા ઘરમાં</g>. Las demás palabras no cambian: <g>બહેનને</g>, <g>ઘરમાં</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મેં મારા દીકરાને બાઇબલ આપ્યું.",
+     "lit": "yo · mi · hijo-a · Biblia · di",
+     "es": "Le di una Biblia a mi hijo."
+    },
+    {
+     "gu": "તેઓ એક મોટા ઘરમાં રહે છે.",
+     "lit": "ellos · una · grande · casa-en · viven · están",
+     "es": "Viven en una casa grande."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Antes de una posposición, <g>-ો</g> y <g>-ું</g> pasan a <g>-ા</g>. Lo demás queda igual."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«a mi hijo»:",
+   "ops": [
+    "મારો દીકરોને",
+    "મારા દીકરાને",
+    "મારું દીકરાને"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«en una casa grande»:",
+   "ops": [
+    "એક મોટું ઘરમાં",
+    "એક મોટા ઘરમાં"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«a la hermana»:",
+   "ops": [
+    "બહેનને",
+    "બહેનાને"
+   ],
+   "ok": 0,
+   "exp": "Las palabras que no terminan en <g>-ો</g> o <g>-ું</g> no cambian."
+  },
+  {
+   "tipo": "elige",
+   "q": "«en el cuarto» (<g>ઓરડો</g>):",
+   "ops": [
+    "ઓરડોમાં",
+    "ઓરડામાં"
+   ],
+   "ok": 1,
+   "exp": ""
+  }
+ ]
+}

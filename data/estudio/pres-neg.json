@@ -1,0 +1,101 @@
+{
+ "id": "pres-neg",
+ "titulo": "El presente negativo",
+ "objetivos": [
+  "Decir el presente en negativo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El presente negativo se arma distinto: no con el verbo conjugado, sino con la forma en <g>-તો</g> + <g>નથી</g>. <g>-તો</g> cambia según quién hace la acción:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Quién",
+    "Forma",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "un hombre",
+     "<g>-તો નથી</g>",
+     "<g>હું માંસ ખાતો નથી</g>"
+    ],
+    [
+     "una mujer",
+     "<g>-તી નથી</g>",
+     "<g>હું માંસ ખાતી નથી</g>"
+    ],
+    [
+     "varios, o <g>તમે</g>",
+     "<g>-તા નથી</g>",
+     "<g>અમે માંસ ખાતા નથી</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તે અંગ્રેજી બોલતી નથી.",
+     "lit": "ella · inglés · hablando · no está",
+     "es": "Ella no habla inglés."
+    },
+    {
+     "gu": "અમે બીડી-સિગારેટ પીતા નથી.",
+     "lit": "nosotros · bidi-cigarro · bebiendo · no estamos",
+     "es": "No fumamos.",
+     "nota": "En gujarati el tabaco se «bebe»: <g>પીવું</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Al hablar también se oye <g>નથી</g> antes del verbo: <g>હું નથી જાણતો</g> (no sé)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Negativo del presente: <g>-તો / -તી / -તા</g> + <g>નથી</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>હું ચા ___.</g> (No tomo té; habla un hombre.)",
+   "ops": [
+    "પીતો નથી",
+    "પીતી નથી",
+    "પીઉં નથી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>મારી દીકરી હજી ___.</g> (Todavía no lee.)",
+   "ops": [
+    "વાંચતો નથી",
+    "વાંચતી નથી",
+    "વાંચે નથી"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>અમે ત્યાં ___.</g> (No vamos allí.)",
+   "ops": [
+    "જતા નથી",
+    "જઈએ નથી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Ella no habla inglés.",
+   "gu": "તે અંગ્રેજી બોલતી નથી."
+  }
+ ]
+}

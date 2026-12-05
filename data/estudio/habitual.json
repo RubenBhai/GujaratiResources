@@ -1,19 +1,13 @@
 {
  "id": "habitual",
- "titulo": "Lo habitual y lo que ya pasó",
+ "titulo": "Lo que se hacía: -તો હતો",
  "objetivos": [
-  "Contar lo que se hacía antes: <g>કરતો હતો</g>.",
-  "Decir lo que suele pasar: <g>હોય છે</g>.",
-  "Distinguir <g>આવ્યો</g>, <g>આવ્યો છું</g> y <g>આવ્યો હતો</g>."
+  "Contar lo que se hacía antes."
  ],
  "bloques": [
   {
-   "tipo": "sec",
-   "t": "Lo que se hacía: <g>-તો હતો</g>"
-  },
-  {
    "tipo": "p",
-   "t": "Para contar lo que pasaba o se hacía antes (el «leía», «iba» del español) se usa la forma en <g>-તો</g> + <g>હતો</g>. Las dos partes concuerdan con el sujeto: <g>હું જતો હતો</g> (yo iba, hombre), <g>હું જતી હતી</g> (mujer), <g>અમે જતા હતા</g>."
+   "t": "Para contar lo que se hacía o pasaba antes (el «iba», «vivía» del español) se usa la forma en <g>-તો</g> + <g>હતો</g>. Las dos partes concuerdan con quien hace la acción:"
   },
   {
    "tipo": "ej",
@@ -21,7 +15,8 @@
     {
      "gu": "નાનપણમાં હું દર ઉનાળે મામાના ઘરે જતો હતો.",
      "lit": "infancia-en · yo · cada · verano-en · tío materno-de · casa-a · iba",
-     "es": "De niño iba a casa de mi tío cada verano."
+     "es": "De niño iba a casa de mi tío cada verano.",
+     "nota": "Si lo dice una mujer: <g>જતી હતી</g>."
     },
     {
      "gu": "તે સમયે અમે મુંબઈમાં રહેતા હતા.",
@@ -36,59 +31,8 @@
    ]
   },
   {
-   "tipo": "ojo",
-   "t": "Al contar recuerdos muchas veces se omite <g>હતો</g>: <g>નાનપણમાં હું રોજ ત્યાં જતો</g> (de niño iba ahí todos los días)."
-  },
-  {
-   "tipo": "sec",
-   "t": "Lo que suele pasar: <g>હોય છે</g>"
-  },
-  {
-   "tipo": "p",
-   "t": "Para lo que es así siempre o normalmente se usa <g>હોય છે</g> en vez de <g>છે</g>. Con otros verbos, el presente ya expresa la costumbre: <g>અહીં ઘણો વરસાદ પડે છે</g> (aquí llueve mucho)."
-  },
-  {
-   "tipo": "ej",
-   "items": [
-    {
-     "gu": "મોટા ભાગના લોકો સારા હોય છે.",
-     "lit": "grande · parte-de · gente · buenos · suelen ser",
-     "es": "La mayoría de la gente es buena."
-    },
-    {
-     "gu": "સવારે અહીં બહુ ઠંડી હોય છે.",
-     "lit": "mañana-en · aquí · mucho · frío · suele haber",
-     "es": "Aquí en las mañanas hace mucho frío."
-    }
-   ]
-  },
-  {
-   "tipo": "sec",
-   "t": "<g>આવ્યો</g>, <g>આવ્યો છું</g> y <g>આવ્યો હતો</g>"
-  },
-  {
-   "tipo": "p",
-   "t": "El pasado simple cuenta lo que pasó: <g>તે ગઈ કાલે આવ્યો</g> (vino ayer). Con <g>છે</g>, el resultado sigue ahora: <g>હું તમને મળવા આવ્યો છું</g> (vine a verlo, y aquí estoy). Con <g>હતો</g>, es algo que ya pasó antes de otro momento: <g>હું પહેલાં પણ અહીં આવ્યો હતો</g> (ya había venido antes)."
-  },
-  {
-   "tipo": "ej",
-   "items": [
-    {
-     "gu": "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ.",
-     "lit": "nosotros · su · para · un · folleto · traído · estamos",
-     "es": "Le hemos traído un folleto."
-    },
-    {
-     "gu": "ગયા અઠવાડિયે પણ અમે આવ્યા હતા.",
-     "lit": "pasada · semana-en · también · nosotros · venido · habíamos",
-     "es": "La semana pasada también vinimos.",
-     "nota": "Muy común al hacer una revisita."
-    }
-   ]
-  },
-  {
    "tipo": "clave",
-   "t": "<g>જતો હતો</g> = iba (costumbre, o algo que pasaba en ese momento). <g>હોય છે</g> = suele ser. <g>આવ્યો છું</g> = he venido (y sigo aquí). <g>આવ્યો હતો</g> = había venido, vine aquella vez."
+   "t": "<g>જતો હતો</g> = iba: una costumbre, o algo que estaba pasando en ese momento."
   }
  ],
  "practica": [
@@ -97,8 +41,7 @@
    "q": "«En ese tiempo vivíamos en Mumbai»:",
    "ops": [
     "તે સમયે અમે મુંબઈમાં રહીએ છીએ.",
-    "તે સમયે અમે મુંબઈમાં રહેતા હતા.",
-    "તે સમયે અમે મુંબઈમાં રહીશું."
+    "તે સમયે અમે મુંબઈમાં રહેતા હતા."
    ],
    "ok": 1,
    "exp": ""
@@ -112,42 +55,7 @@
     "હતો"
    ],
    "ok": 0,
-   "exp": "Habla una mujer, en pasado: <g>જમતી હતી</g>."
-  },
-  {
-   "tipo": "elige",
-   "q": "«Los niños suelen ser curiosos»:",
-   "ops": [
-    "બાળકો જિજ્ઞાસુ હોય છે.",
-    "બાળકો જિજ્ઞાસુ હતા."
-   ],
-   "ok": 0,
-   "exp": ""
-  },
-  {
-   "tipo": "elige",
-   "q": "Al llegar a una revisita: «La semana pasada también vinimos».",
-   "ops": [
-    "ગયા અઠવાડિયે પણ અમે આવ્યા હતા.",
-    "ગયા અઠવાડિયે પણ અમે આવીશું."
-   ],
-   "ok": 0,
-   "exp": ""
-  },
-  {
-   "tipo": "elige",
-   "q": "«He venido a verlo» (y aquí estoy):",
-   "ops": [
-    "હું તમને મળવા આવ્યો છું.",
-    "હું તમને મળવા આવતો હતો."
-   ],
-   "ok": 0,
-   "exp": ""
-  },
-  {
-   "tipo": "traduce",
-   "es": "Cuando usted llegó, yo estaba leyendo la Biblia (habla una mujer).",
-   "gu": "તમે આવ્યા ત્યારે હું બાઇબલ વાંચતી હતી."
+   "exp": "Habla una mujer, en pasado."
   },
   {
    "tipo": "traduce",

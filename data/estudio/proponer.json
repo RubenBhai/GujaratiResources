@@ -1,0 +1,82 @@
+{
+ "id": "proponer",
+ "titulo": "Proponer: «vamos a…»",
+ "objetivos": [
+  "Proponer algo con el subjuntivo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El subjuntivo gujarati es muy fácil: es el presente <b>sin</b> <g>છું, છે, છીએ, છો</g>. Para proponer algo se usa la forma de «nosotros», muchas veces con <g>ચાલો</g> delante:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Presente",
+    "Subjuntivo"
+   ],
+   "filas": [
+    [
+     "<g>અમે કરીએ છીએ</g>",
+     "<g>આપણે કરીએ</g> — hagamos"
+    ],
+    [
+     "<g>અમે જઈએ છીએ</g>",
+     "<g>આપણે જઈએ</g> — vamos"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "ચાલો, આપણે પ્રાર્થના કરીએ.",
+     "lit": "vamos, · nosotros · oración · hagamos",
+     "es": "Oremos."
+    },
+    {
+     "gu": "આપણે સાથે બાઇબલ વાંચીએ?",
+     "lit": "nosotros · juntos · Biblia · leamos",
+     "es": "¿Leemos juntos la Biblia?"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Proponer: <g>ચાલો</g> + verbo en <g>-ીએ</g>, sin <g>છીએ</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Oremos»:",
+   "ops": [
+    "ચાલો, આપણે પ્રાર્થના કરીએ.",
+    "ચાલો, આપણે પ્રાર્થના કરીએ છીએ."
+   ],
+   "ok": 0,
+   "exp": "Para proponer, sin <g>છીએ</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿Leemos juntos la Biblia?»:",
+   "ops": [
+    "આપણે સાથે બાઇબલ વાંચીએ?",
+    "આપણે સાથે બાઇબલ વાંચીએ છીએ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "¿Leemos juntos la Biblia?",
+   "piezas": [
+    "આપણે",
+    "સાથે",
+    "બાઇબલ",
+    "વાંચીએ?"
+   ],
+   "exp": ""
+  }
+ ]
+}

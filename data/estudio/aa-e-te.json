@@ -1,0 +1,84 @@
+{
+ "id": "aa-e-te",
+ "titulo": "Este, ese, él: આ, એ, તે",
+ "objetivos": [
+  "Distinguir <g>આ</g>, <g>એ</g> y <g>તે</g>.",
+  "Hablar con respeto de otra persona."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>આ</g> es «este» (cerca). <g>એ</g> es «ese» o «él, ella», y es lo más común al hablar. <g>તે</g> también es «él, ella» o «eso», un poco más formal: es el que más se ve en las publicaciones."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ પુસ્તક તમારા માટે છે.",
+     "lit": "este · libro · su · para · es",
+     "es": "Este libro es para usted."
+    },
+    {
+     "gu": "એ મારો દીકરો છે.",
+     "lit": "ese · mi · hijo · es",
+     "es": "Él es mi hijo."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "Para hablar con respeto de alguien"
+  },
+  {
+   "tipo": "p",
+   "t": "Al hablar de una persona mayor o importante se usa el plural: <g>તેઓ</g>, <g>તેમને</g>, <g>તેમનું</g>, y los posesivos en plural:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "એ મારા પપ્પા છે.",
+     "lit": "ese · mis · papá · es",
+     "es": "Él es mi papá.",
+     "nota": "Por respeto, <g>મારા</g> y no <g>મારો</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>આ</g> este · <g>એ</g> ese, él (al hablar) · <g>તે</g> él, eso (más formal). Para respetar, plural."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«este libro»:",
+   "ops": [
+    "આ પુસ્તક",
+    "એ પુસ્તક"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Él es mi papá» (con respeto):",
+   "ops": [
+    "એ મારા પપ્પા છે.",
+    "એ મારો પપ્પા છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«su nombre», hablando de un anciano con respeto:",
+   "ops": [
+    "તેમનું નામ",
+    "તેનું નામ"
+   ],
+   "ok": 0,
+   "exp": ""
+  }
+ ]
+}

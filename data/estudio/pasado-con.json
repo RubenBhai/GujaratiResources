@@ -1,0 +1,114 @@
+{
+ "id": "pasado-con",
+ "titulo": "El pasado con objeto: મેં, તેણે",
+ "objetivos": [
+  "Saber cuándo el sujeto cambia en pasado."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Ahora viene lo más distinto del español. Cuando el verbo tiene un objeto —leer <b>algo</b>, decir <b>algo</b>, dar <b>algo</b>—, en pasado el que hace la acción toma la terminación <g>-એ</g>:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Sujeto",
+    "En pasado con objeto"
+   ],
+   "filas": [
+    [
+     "<g>હું</g>",
+     "<g>મેં</g>"
+    ],
+    [
+     "<g>તું</g>",
+     "<g>તેં</g>"
+    ],
+    [
+     "<g>તે</g>",
+     "<g>તેણે</g>"
+    ],
+    [
+     "<g>તેઓ</g>",
+     "<g>તેઓએ</g>"
+    ],
+    [
+     "<g>ભાઈ, બહેન</g>",
+     "<g>ભાઈએ, બહેને</g>"
+    ],
+    [
+     "<g>અમે, આપણે, તમે</g>",
+     "no cambian"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મેં બાઇબલ વાંચ્યું.",
+     "lit": "yo-(por) · Biblia · leído",
+     "es": "Leí la Biblia.",
+     "nota": "Es como decir «por mí fue leída la Biblia»."
+    },
+    {
+     "gu": "તેણે મને મદદ કરી.",
+     "lit": "él-(por) · a mí · ayuda · hecha",
+     "es": "Me ayudó."
+    },
+    {
+     "gu": "ભાઈએ સરસ પ્રવચન આપ્યું.",
+     "lit": "hermano-(por) · bonito · discurso · dado",
+     "es": "El hermano dio un discurso muy bonito."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Verbo con objeto en pasado: <g>મેં, તેણે, ભાઈએ</g>… El resto de las personas queda igual."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Leí la Biblia»:",
+   "ops": [
+    "હું બાઇબલ વાંચ્યું.",
+    "મેં બાઇબલ વાંચ્યું."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ મને મદદ કરી.</g> (Él me ayudó.)",
+   "ops": [
+    "તે",
+    "તેણે",
+    "તેને"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«El hermano dio un discurso»:",
+   "ops": [
+    "ભાઈ પ્રવચન આપ્યું.",
+    "ભાઈએ પ્રવચન આપ્યું."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Fuimos a la reunión» (sin objeto):",
+   "ops": [
+    "અમે સભામાં ગયા.",
+    "અમેએ સભામાં ગયા."
+   ],
+   "ok": 0,
+   "exp": "<g>જવું</g> no tiene objeto, y <g>અમે</g> además no cambia nunca."
+  }
+ ]
+}

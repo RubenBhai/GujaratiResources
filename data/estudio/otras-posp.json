@@ -1,0 +1,113 @@
+{
+ "id": "otras-posp",
+ "titulo": "Con, para, sobre, hasta",
+ "objetivos": [
+  "Usar <g>સાથે, માટે, વિશે, પર, સુધી</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Estas posposiciones van separadas de la palabra, pero también <b>después</b> de ella:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Posposición",
+    "Significa",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "<g>સાથે</g>",
+     "con (compañía)",
+     "<g>મારી પત્ની સાથે</g> — con mi esposa"
+    ],
+    [
+     "<g>માટે</g>",
+     "para",
+     "<g>તમારા માટે</g> — para usted"
+    ],
+    [
+     "<g>વિશે</g>",
+     "sobre, acerca de",
+     "<g>બાઇબલ વિશે</g> — sobre la Biblia"
+    ],
+    [
+     "<g>પર</g>",
+     "sobre, encima de",
+     "<g>ટેબલ પર</g> — sobre la mesa"
+    ],
+    [
+     "<g>સુધી</g>",
+     "hasta",
+     "<g>નવ વાગ્યા સુધી</g> — hasta las nueve"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ પત્રિકા તમારા માટે છે.",
+     "lit": "este · folleto · su · para · es",
+     "es": "Este folleto es para usted."
+    },
+    {
+     "gu": "અમે બાઇબલ વિશે વાત કરવા આવ્યા છીએ.",
+     "lit": "nosotros · Biblia · sobre · conversación · hacer-para · venido · estamos",
+     "es": "Vinimos a hablar de la Biblia."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>સાથે</g> con · <g>માટે</g> para · <g>વિશે</g> acerca de · <g>પર</g> encima · <g>સુધી</g> hasta."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>આ પત્રિકા તમારા ___ છે.</g> (para usted)",
+   "ops": [
+    "માટે",
+    "સાથે",
+    "સુધી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>હું મારી પત્ની ___ આવ્યો છું.</g> (con mi esposa)",
+   "ops": [
+    "વિશે",
+    "સાથે",
+    "પર"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>અમે બાઇબલ ___ વાત કરવા આવ્યા છીએ.</g> (sobre la Biblia)",
+   "ops": [
+    "વિશે",
+    "સુધી",
+    "પર"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>સભા નવ વાગ્યા ___ ચાલે છે.</g> (hasta las nueve)",
+   "ops": [
+    "માટે",
+    "સુધી",
+    "સાથે"
+   ],
+   "ok": 1,
+   "exp": ""
+  }
+ ]
+}

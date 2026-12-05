@@ -8,11 +8,19 @@ mark { background:rgba(163,201,69,.22); color:inherit; border-radius:4px; paddin
 .es-barra { flex:1; height:8px; border-radius:4px; background:rgba(184,134,61,.15); overflow:hidden; }
 .es-barra i { display:block; height:100%; background:var(--verde); border-radius:4px; }
 /* índice */
-.es-unidad { margin:0 0 22px; }
-.es-unidad h2 { font-family:'Fraunces',serif; font-size:1.3rem; margin:0 0 4px; }
-.es-unidad h2 small { display:block; font-family:'Source Sans 3',sans-serif; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--saffron); margin-bottom:2px; }
-.es-unidad > p { color:var(--ink-soft); font-size:.95rem; line-height:1.5; margin:0 0 10px; }
-.es-tema { display:grid; grid-template-columns:2.2em minmax(0,1fr) auto; gap:4px 12px; align-items:center; background:var(--surface);
+.es-unidad { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-md); margin:0 0 10px; padding:0 12px; }
+.es-unidad[open] { padding-bottom:6px; }
+.es-unidad summary { list-style:none; cursor:pointer; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 12px; align-items:center; padding:14px 4px; }
+.es-unidad summary::-webkit-details-marker { display:none; }
+.es-unidad summary .un { grid-column:1; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--saffron); }
+.es-unidad summary .ut { grid-column:1; font-family:'Fraunces',serif; font-size:1.15rem; line-height:1.3; }
+.es-unidad summary .ue { grid-column:2; grid-row:1 / span 2; font-size:.82rem; color:var(--ink-soft); white-space:nowrap; }
+.es-unidad summary .ue.ok { color:var(--verde); font-weight:700; }
+.es-unidad summary::after { content:'▾'; grid-column:2; grid-row:1 / span 2; justify-self:end; align-self:end; color:var(--saffron); font-size:.8rem; transition:transform .2s; }
+.es-unidad[open] summary::after { transform:rotate(180deg); }
+.es-unidad > p { color:var(--ink-soft); font-size:.92rem; line-height:1.5; margin:0 4px 10px; }
+.es-unidad .es-tema { background:rgba(0,0,0,.12); }
+.es-tema { display:grid; grid-template-columns:2.6em minmax(0,1fr) auto; gap:4px 12px; align-items:center; background:var(--surface);
   border:1px solid var(--border); border-radius:var(--r-sm); padding:12px 14px; margin-bottom:8px; color:inherit; text-decoration:none; }
 a.es-tema:hover, a.es-tema:focus-visible { border-color:var(--saffron); outline:none; }
 .es-tema .n { color:var(--saffron); font-weight:700; text-align:right; font-variant-numeric:tabular-nums; }

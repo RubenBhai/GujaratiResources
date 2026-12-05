@@ -1,0 +1,85 @@
+{
+ "id": "tame-tu",
+ "titulo": "Usted y tú: તમે y તું",
+ "objetivos": [
+  "Saber a quién se le habla con <g>તમે</g> y a quién con <g>તું</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>તમે</g> es la forma normal para hablarle a cualquier adulto, aunque sea uno solo. <g>તું</g> se usa con niños, amigos muy cercanos y familiares de la misma edad o menores."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "",
+    "con <g>તમે</g>",
+    "con <g>તું</g>"
+   ],
+   "filas": [
+    [
+     "¿cómo está(s)?",
+     "<g>તમે કેમ છો?</g>",
+     "<g>તું કેમ છે?</g>"
+    ],
+    [
+     "su / tu nombre",
+     "<g>તમારું નામ</g>",
+     "<g>તારું નામ</g>"
+    ],
+    [
+     "venga / ven",
+     "<g>આવો</g>",
+     "<g>આવ</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "બેટા, તારું નામ શું છે?",
+     "lit": "hijo, · tu · nombre · qué · es",
+     "es": "¿Cómo te llamas, hijo?",
+     "nota": "<g>બેટા</g> es la forma cariñosa de hablarle a un niño."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Al predicar y en la congregación, <g>તમે</g>. Con los niños, <g>તું</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Saludas al amo de casa:",
+   "ops": [
+    "તમે કેમ છો?",
+    "તું કેમ છે?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "A un niño: «¿Cómo te llamas?»",
+   "ops": [
+    "બેટા, તારું નામ શું છે?",
+    "બેટા, તમારું નામ શું છે?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ક્યાંથી ___?</g>",
+   "ops": [
+    "છો",
+    "છે"
+   ],
+   "ok": 0,
+   "exp": ""
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "desear",
+ "titulo": "Desear",
+ "objetivos": [
+  "Expresar un deseo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para desear algo a otra persona se usa también la forma corta. Con <g>તે</g> o un nombre, termina en <g>-ે</g>:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "યહોવા તમને આશીર્વાદ આપે.",
+     "lit": "Jehová · a usted · bendición · dé",
+     "es": "Que Jehová lo bendiga."
+    },
+    {
+     "gu": "તમારી મુસાફરી સારી રહે.",
+     "lit": "su · viaje · buena · quede",
+     "es": "Que tenga un buen viaje."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "No hay que confundirlo con el futuro: <g>યહોવા તમને આશીર્વાદ આપશે</g> es «Jehová lo va a bendecir», una afirmación."
+  },
+  {
+   "tipo": "clave",
+   "t": "Desear: <g>… આપે</g>, <g>… રહે</g>: la forma corta, sin <g>છે</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Que Jehová lo bendiga»:",
+   "ops": [
+    "યહોવા તમને આશીર્વાદ આપે છે.",
+    "યહોવા તમને આશીર્વાદ આપે.",
+    "યહોવા તમને આશીર્વાદ આપશે."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Que tenga un buen viaje»:",
+   "ops": [
+    "તમારી મુસાફરી સારી રહે.",
+    "તમારી મુસાફરી સારી રહે છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  }
+ ]
+}

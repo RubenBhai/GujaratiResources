@@ -1,0 +1,112 @@
+{
+ "id": "raiz-vocal",
+ "titulo": "Verbos con raíz en vocal",
+ "objetivos": [
+  "Conjugar los verbos cuya raíz termina en vocal."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Algunos verbos tienen una raíz que termina en vocal: <g>જવું</g> (ir) usa <g>જા-</g>, <g>ખાવું</g> (comer) usa <g>ખા-</g>, <g>લેવું</g> (tomar) usa <g>લે-</g>. Para que suene bien, la terminación se acomoda un poco:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Persona",
+    "<g>જવું</g>",
+    "<g>ખાવું</g>",
+    "<g>લેવું</g>"
+   ],
+   "filas": [
+    [
+     "<g>હું</g>",
+     "<g>જાઉં છું</g>",
+     "<g>ખાઉં છું</g>",
+     "<g>લઉં છું</g>"
+    ],
+    [
+     "<g>તે</g>, <g>તેઓ</g>",
+     "<g>જાય છે</g>",
+     "<g>ખાય છે</g>",
+     "<g>લે છે</g>"
+    ],
+    [
+     "<g>અમે</g>",
+     "<g>જઈએ છીએ</g>",
+     "<g>ખાઈએ છીએ</g>",
+     "<g>લઈએ છીએ</g>"
+    ],
+    [
+     "<g>તમે</g>",
+     "<g>જાઓ છો</g>",
+     "<g>ખાઓ છો</g>",
+     "<g>લો છો</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે ક્યાં જાઓ છો?",
+     "lit": "usted · dónde · va · está",
+     "es": "¿A dónde va?"
+    },
+    {
+     "gu": "અમે રવિવારે સભામાં જઈએ છીએ.",
+     "lit": "nosotros · domingo-en · reunión-a · vamos · estamos",
+     "es": "Los domingos vamos a la reunión."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Con raíz en vocal: <g>જાઉં, જાય, જઈએ, જાઓ</g>. Si te aprendes <g>જવું</g>, los demás salen igual."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>તેઓ શું ___?</g> (¿Qué comen?)",
+   "ops": [
+    "ખાય છે",
+    "ખાએ છે",
+    "ખાવે છે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>હું ઘરે ___.</g> (Voy a casa.)",
+   "ops": [
+    "જાઉં છું",
+    "જાય છું",
+    "જઉં છું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>અમે સભામાં ___.</g>",
+   "ops": [
+    "જાઈએ છીએ",
+    "જઈએ છીએ"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ચા ___?</g> (¿Toma té?)",
+   "ops": [
+    "લો છો",
+    "લે છો",
+    "લેઓ છો"
+   ],
+   "ok": 0,
+   "exp": ""
+  }
+ ]
+}

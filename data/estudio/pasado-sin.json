@@ -1,0 +1,107 @@
+{
+ "id": "pasado-sin",
+ "titulo": "El pasado de los verbos sin objeto",
+ "objetivos": [
+  "Contar en pasado lo que alguien hizo, cuando no hay «algo» que se hace."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El pasado se forma con la raíz + <g>-યો</g>, <g>-ી</g>, <g>-યું</g> o <g>-યા</g>, según sea hombre, mujer, cosa o varios. Con verbos como ir, venir, llegar o dormir, todo es como en español: el verbo concuerda con el que hace la acción."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Quién",
+    "<g>આવવું</g> (venir)",
+    "<g>જવું</g> (ir)"
+   ],
+   "filas": [
+    [
+     "un hombre",
+     "<g>આવ્યો</g>",
+     "<g>ગયો</g>"
+    ],
+    [
+     "una mujer",
+     "<g>આવી</g>",
+     "<g>ગઈ</g>"
+    ],
+    [
+     "una cosa",
+     "<g>આવ્યું</g>",
+     "<g>ગયું</g>"
+    ],
+    [
+     "varios, o <g>તમે</g>",
+     "<g>આવ્યા</g>",
+     "<g>ગયા</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તે ગઈ કાલે સભામાં આવી.",
+     "lit": "ella · ayer · reunión-en · vino",
+     "es": "Ella vino ayer a la reunión."
+    },
+    {
+     "gu": "મારો દીકરો સુરત ગયો.",
+     "lit": "mi · hijo · Surat · fue",
+     "es": "Mi hijo fue a Surat."
+    },
+    {
+     "gu": "અમે સમયસર પહોંચ્યા.",
+     "lit": "nosotros · a tiempo · llegamos",
+     "es": "Llegamos a tiempo."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Sin «algo» que se hace, el pasado concuerda con quien hace la acción: <g>ગયો, ગઈ, ગયા</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>મારી પત્ની ગઈ કાલે સુરત ___.</g>",
+   "ops": [
+    "ગયો",
+    "ગઈ",
+    "ગયું"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>અમે સમયસર ___.</g>",
+   "ops": [
+    "પહોંચ્યો",
+    "પહોંચી",
+    "પહોંચ્યા"
+   ],
+   "ok": 2,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ભાઈ ગઈ કાલે ___.</g> (El hermano vino ayer.)",
+   "ops": [
+    "આવ્યો",
+    "આવી",
+    "આવ્યું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Ella vino ayer a la reunión.",
+   "gu": "તે ગઈ કાલે સભામાં આવી."
+  }
+ ]
+}

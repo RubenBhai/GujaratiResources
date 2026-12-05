@@ -1,0 +1,64 @@
+{
+ "id": "fut-neg",
+ "titulo": "«No voy a…»",
+ "objetivos": [
+  "Decir el futuro en negativo, como lo dice un gujarati."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para decir «no voy a…», lo más natural es <g>નહિ</g> + la forma corta del verbo (la misma del presente, pero sin <g>છું</g>): <g>હું નહિ આવું</g> (no voy a venir)."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આજે હું નહિ આવું, કેમ કે મને તાવ છે.",
+     "lit": "hoy · yo · no · venga, · porque · a mí · fiebre · hay",
+     "es": "Hoy no voy a ir, porque tengo fiebre."
+    },
+    {
+     "gu": "હું આ વાત ક્યારેય નહિ ભૂલું.",
+     "lit": "yo · esta · cosa · nunca · no · olvide",
+     "es": "Nunca voy a olvidar esto."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Con <g>તમે</g>, el futuro + <g>નહિ</g> sirve para aconsejar con suavidad: <g>ગભરાશો નહિ</g> (no tenga miedo), <g>ભૂલશો નહિ</g> (no se olvide)."
+  },
+  {
+   "tipo": "clave",
+   "t": "«No voy a…» = <g>નહિ</g> + <g>આવું, જાઉં, કરું</g>. Para aconsejar: <g>… -શો નહિ</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«No voy a ir» (lo más natural):",
+   "ops": [
+    "હું નહિ જાઉં.",
+    "હું જઈશ નથી.",
+    "હું નથી જઈશ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ગભરાશો ___.</g> (No tenga miedo.)",
+   "ops": [
+    "નહિ",
+    "નથી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Nunca voy a olvidar esto.",
+   "gu": "હું આ વાત ક્યારેય નહિ ભૂલું."
+  }
+ ]
+}

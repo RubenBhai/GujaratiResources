@@ -1,0 +1,66 @@
+{
+ "id": "perfecto",
+ "titulo": "He venido y había venido",
+ "objetivos": [
+  "Distinguir <g>આવ્યો</g>, <g>આવ્યો છું</g> y <g>આવ્યો હતો</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El pasado simple cuenta lo que pasó: <g>તે ગઈ કાલે આવ્યો</g> (vino ayer). Con <g>છે</g>, el resultado sigue ahora; con <g>હતો</g>, ya pasó antes de otro momento:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "હું તમને મળવા આવ્યો છું.",
+     "lit": "yo · a usted · encontrar-para · venido · estoy",
+     "es": "Vine a verlo.",
+     "nota": "Y aquí estoy: el resultado sigue."
+    },
+    {
+     "gu": "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ.",
+     "lit": "nosotros · su · para · un · folleto · traído · estamos",
+     "es": "Le trajimos un folleto."
+    },
+    {
+     "gu": "ગયા અઠવાડિયે પણ અમે આવ્યા હતા.",
+     "lit": "pasada · semana-en · también · nosotros · venido · habíamos",
+     "es": "La semana pasada también vinimos.",
+     "nota": "Muy común al hacer una revisita."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>આવ્યો છું</g> = vine (y aquí estoy). <g>આવ્યો હતો</g> = vine aquella vez, o había venido."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Al llegar a una revisita: «La semana pasada también vinimos».",
+   "ops": [
+    "ગયા અઠવાડિયે પણ અમે આવ્યા હતા.",
+    "ગયા અઠવાડિયે પણ અમે આવીશું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Vine a verlo» (y aquí estoy):",
+   "ops": [
+    "હું તમને મળવા આવ્યો છું.",
+    "હું તમને મળવા આવતો હતો."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Le trajimos un folleto.",
+   "gu": "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ."
+  }
+ ]
+}

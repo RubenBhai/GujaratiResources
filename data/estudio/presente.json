@@ -1,68 +1,51 @@
 {
  "id": "presente",
- "titulo": "El presente",
+ "titulo": "La raíz y el presente",
  "objetivos": [
-  "Conjugar cualquier verbo en presente.",
-  "Decir el presente negativo, que se arma distinto.",
-  "Saber qué expresa el presente gujarati."
+  "Conjugar un verbo en presente."
  ],
  "bloques": [
   {
    "tipo": "p",
-   "t": "Los verbos se citan en infinitivo, que termina en <g>-વું</g>: <g>વાંચવું</g> (leer), <g>જવું</g> (ir), <g>કરવું</g> (hacer). Si se le quita <g>-વું</g>, queda la <b>raíz</b>: <g>વાંચ-</g>, <g>કર-</g>, <g>બોલ-</g>. El presente es: raíz + terminación + <g>છે</g>."
+   "t": "Los verbos se citan en infinitivo, que termina en <g>-વું</g>: <g>વાંચવું</g> (leer), <g>કરવું</g> (hacer). Si se le quita <g>-વું</g>, queda la <b>raíz</b>: <g>વાંચ-</g>, <g>કર-</g>."
+  },
+  {
+   "tipo": "p",
+   "t": "El presente es: raíz + una terminación + la forma de <g>છે</g> que ya conoces."
   },
   {
    "tipo": "tabla",
    "cab": [
     "Persona",
-    "Terminación",
     "<g>વાંચવું</g> (leer)",
-    "<g>જવું</g> (ir)"
+    "<g>કરવું</g> (hacer)"
    ],
    "filas": [
     [
      "<g>હું</g>",
-     "<g>-ું છું</g>",
      "<g>વાંચું છું</g>",
-     "<g>જાઉં છું</g>"
+     "<g>કરું છું</g>"
     ],
     [
-     "<g>તું</g>, <g>તે</g>",
-     "<g>-ે છે</g>",
+     "<g>તું</g>, <g>તે</g>, <g>તેઓ</g>",
      "<g>વાંચે છે</g>",
-     "<g>જાય છે</g>"
+     "<g>કરે છે</g>"
     ],
     [
      "<g>અમે, આપણે</g>",
-     "<g>-ીએ છીએ</g>",
      "<g>વાંચીએ છીએ</g>",
-     "<g>જઈએ છીએ</g>"
+     "<g>કરીએ છીએ</g>"
     ],
     [
      "<g>તમે</g>",
-     "<g>-ો છો</g>",
      "<g>વાંચો છો</g>",
-     "<g>જાઓ છો</g>"
-    ],
-    [
-     "<g>તેઓ</g>",
-     "<g>-ે છે</g>",
-     "<g>વાંચે છે</g>",
-     "<g>જાય છે</g>"
+     "<g>કરો છો</g>"
     ]
    ]
   },
   {
    "tipo": "p",
-   "t": "Los verbos cuya raíz termina en vocal (<g>જા-</g> de <g>જવું</g>, <g>ખા-, થા-, લે-, દે-</g>) meten una vocal o una <g>ય</g> para que suene bien: <g>ખાઉં, ખાય, ખાઈએ, ખાઓ</g>; <g>થાઉં, થાય, થઈએ, થાઓ</g>; <g>લઉં, લે, લઈએ, લો</g>."
-  },
-  {
-   "tipo": "sec",
-   "t": "Qué expresa"
-  },
-  {
-   "tipo": "p",
-   "t": "El presente sirve para lo que se hace siempre y para lo que pasa ahora: <g>હું બાઇબલ વાંચું છું</g> puede ser «leo la Biblia» (costumbre) o «estoy leyendo la Biblia». Para insistir en que está pasando <b>en este momento</b> se usa <g>-ી રહ્યો છું</g>: <g>હું બાઇબલ વાંચી રહ્યો છું</g> (tema 15)."
+   "t": "Sirve para lo que se hace siempre y para lo que pasa ahora: <g>હું બાઇબલ વાંચું છું</g> puede ser «leo la Biblia» o «estoy leyendo la Biblia»."
   },
   {
    "tipo": "ej",
@@ -73,12 +56,6 @@
      "es": "Estudiamos la Biblia cada semana."
     },
     {
-     "gu": "મારા પતિ રોજ સવારે વહેલા ઊઠે છે.",
-     "lit": "mis · esposo · cada día · mañana-en · temprano · se levanta · está",
-     "es": "Mi esposo se levanta temprano todas las mañanas.",
-     "nota": "Por respeto, <g>મારા</g> y <g>વહેલા</g> van en plural."
-    },
-    {
      "gu": "તમે ગુજરાતી સરસ બોલો છો.",
      "lit": "usted · gujarati · bonito · habla · está",
      "es": "Usted habla muy bien gujarati."
@@ -86,42 +63,8 @@
    ]
   },
   {
-   "tipo": "sec",
-   "t": "El negativo"
-  },
-  {
-   "tipo": "p",
-   "t": "El presente negativo no se arma poniendo <g>નથી</g> junto al verbo conjugado, sino con la forma en <g>-તો</g> + <g>નથી</g>. <g>-તો</g> cambia según quién hace la acción: <g>-તો</g> (hombre), <g>-તી</g> (mujer), <g>-તું</g> (cosa), <g>-તા</g> (plural y <g>તમે</g>)."
-  },
-  {
-   "tipo": "ej",
-   "items": [
-    {
-     "gu": "હું માંસ ખાતો નથી.",
-     "lit": "yo · carne · comiendo · no estoy",
-     "es": "No como carne.",
-     "nota": "Si habla una mujer: <g>હું માંસ ખાતી નથી.</g>"
-    },
-    {
-     "gu": "તે અંગ્રેજી બોલતી નથી.",
-     "lit": "ella · inglés · hablando · no está",
-     "es": "Ella no habla inglés."
-    },
-    {
-     "gu": "અમે બીડી-સિગારેટ પીતા નથી.",
-     "lit": "nosotros · bidi-cigarro · bebiendo · no estamos",
-     "es": "No fumamos.",
-     "nota": "En gujarati se «bebe» el tabaco: <g>પીવું</g>."
-    }
-   ]
-  },
-  {
-   "tipo": "ojo",
-   "t": "Al hablar también se oye <g>નથી</g> antes del verbo: <g>હું નથી જાણતો</g> (no sé), <g>એ નથી આવતી</g> (ella no viene)."
-  },
-  {
    "tipo": "clave",
-   "t": "Presente = raíz + <g>-ું છું, -ે છે, -ીએ છીએ, -ો છો</g>. Negativo = raíz + <g>-તો, -તી, -તા</g> + <g>નથી</g>."
+   "t": "Raíz + <g>-ું છું</g>, <g>-ે છે</g>, <g>-ીએ છીએ</g>, <g>-ો છો</g>."
   }
  ],
  "practica": [
@@ -138,44 +81,22 @@
   },
   {
    "tipo": "elige",
-   "q": "<g>તમે ક્યાં ___?</g> (¿Dónde trabaja?)",
+   "q": "<g>તમે ક્યાં કામ ___?</g> (¿Dónde trabaja?)",
    "ops": [
-    "કામ કરે છે",
-    "કામ કરો છો",
-    "કામ કરું છું"
+    "કરે છે",
+    "કરો છો",
+    "કરું છું"
    ],
    "ok": 1,
    "exp": ""
   },
   {
    "tipo": "elige",
-   "q": "<g>હું ચા ___.</g> (No tomo té; habla un hombre.)",
+   "q": "<g>મારી દીકરી રોજ બાઇબલ ___.</g>",
    "ops": [
-    "પીતો નથી",
-    "પીતી નથી",
-    "પીઉં નથી"
-   ],
-   "ok": 0,
-   "exp": ""
-  },
-  {
-   "tipo": "elige",
-   "q": "<g>મારી દીકરી હજી ___.</g> (Todavía no lee.)",
-   "ops": [
-    "વાંચતો નથી",
-    "વાંચતી નથી",
-    "વાંચે નથી"
-   ],
-   "ok": 1,
-   "exp": ""
-  },
-  {
-   "tipo": "elige",
-   "q": "Presente de <g>ખાવું</g> con <g>તેઓ</g>:",
-   "ops": [
-    "ખાય છે",
-    "ખાએ છે",
-    "ખાવે છે"
+    "વાંચે છે",
+    "વાંચું છું",
+    "વાંચીએ છીએ"
    ],
    "ok": 0,
    "exp": ""
@@ -193,11 +114,6 @@
     "છીએ."
    ],
    "exp": ""
-  },
-  {
-   "tipo": "traduce",
-   "es": "Usted habla muy bien gujarati.",
-   "gu": "તમે ગુજરાતી બહુ સરસ બોલો છો."
   }
  ]
 }

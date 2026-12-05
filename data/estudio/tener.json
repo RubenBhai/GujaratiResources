@@ -1,0 +1,108 @@
+{
+ "id": "tener",
+ "titulo": "Tener",
+ "objetivos": [
+  "Decir «tener» de las tres maneras del gujarati."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El gujarati no tiene un verbo «tener». Se dice con <g>છે</g> y una palabra que indica de quién es:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Para…",
+    "Se dice",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "lo que uno lleva o posee",
+     "<g>મારી પાસે … છે</g>",
+     "<g>મારી પાસે બાઇબલ છે</g> — tengo una Biblia"
+    ],
+    [
+     "la familia",
+     "<g>મારે … છે</g>",
+     "<g>મારે બે દીકરા છે</g> — tengo dos hijos"
+    ],
+    [
+     "lo que se siente",
+     "<g>મને … છે</g>",
+     "<g>મને તાવ છે</g> — tengo fiebre"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "<g>પાસે</g> quiere decir «cerca de»: <g>મારી પાસે બાઇબલ છે</g> es, palabra por palabra, «cerca de mí hay una Biblia»."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મારી પાસે તમારા માટે એક પત્રિકા છે.",
+     "lit": "mi · cerca · su · para · un · folleto · hay",
+     "es": "Tengo un folleto para usted."
+    },
+    {
+     "gu": "તમારે કેટલાં બાળકો છે?",
+     "lit": "a usted · cuántos · niños · hay",
+     "es": "¿Cuántos hijos tiene?"
+    },
+    {
+     "gu": "મારી પાસે અત્યારે સમય નથી.",
+     "lit": "mi · cerca · ahora · tiempo · no hay",
+     "es": "Ahora no tengo tiempo."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con la familia también se oye <g>મને</g>: <g>મને બે દીકરા છે</g>. Las dos formas son normales."
+  },
+  {
+   "tipo": "clave",
+   "t": "Tener cosas: <g>મારી પાસે</g>. Tener familia: <g>મારે</g>. Tener fiebre, hambre o miedo: <g>મને</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Tengo un folleto para usted»:",
+   "ops": [
+    "મારી પાસે તમારા માટે એક પત્રિકા છે.",
+    "હું તમારા માટે એક પત્રિકા છું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Tengo fiebre»:",
+   "ops": [
+    "મારી પાસે તાવ છે.",
+    "મને તાવ છે."
+   ],
+   "ok": 1,
+   "exp": "Lo que se siente va con <g>મને</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«No tengo tiempo»:",
+   "ops": [
+    "મારી પાસે સમય નથી.",
+    "મારી પાસે સમય નથી છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "¿Cuántos hijos tiene?",
+   "gu": "તમારે કેટલાં બાળકો છે?",
+   "nota": "También se oye <g>તમને કેટલાં બાળકો છે?</g>"
+  }
+ ]
+}

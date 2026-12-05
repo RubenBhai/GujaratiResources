@@ -1,0 +1,66 @@
+{
+ "id": "dudar",
+ "titulo": "Dudar y pedir permiso",
+ "objetivos": [
+  "Pensar en voz alta y pedir permiso con el subjuntivo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "La misma forma corta sirve para pensar en voz alta o pedir permiso. Con <g>હું</g> es la forma sin <g>છું</g>:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "હવે હું શું કરું?",
+     "lit": "ahora · yo · qué · haga",
+     "es": "¿Y ahora qué hago?"
+    },
+    {
+     "gu": "હું તમને એક સવાલ પૂછું?",
+     "lit": "yo · a usted · una · pregunta · pregunte",
+     "es": "¿Le puedo hacer una pregunta?",
+     "nota": "Muy útil en la predicación."
+    },
+    {
+     "gu": "હું તમને મદદ કરું?",
+     "lit": "yo · a usted · ayuda · haga",
+     "es": "¿Lo ayudo?"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Dudar o pedir permiso: <g>હું … કરું?</g>, sin <g>છું</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«¿Le puedo hacer una pregunta?»:",
+   "ops": [
+    "હું તમને એક સવાલ પૂછું?",
+    "હું તમને એક સવાલ પૂછું છું?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>હવે હું શું ___?</g>",
+   "ops": [
+    "કરું",
+    "કરું છું",
+    "કરીશ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "¿Lo ayudo?",
+   "gu": "હું તમને મદદ કરું?"
+  }
+ ]
+}

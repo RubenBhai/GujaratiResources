@@ -1,0 +1,70 @@
+{
+ "id": "jo",
+ "titulo": "La forma amable: -જો",
+ "objetivos": [
+  "Usar el imperativo en <g>-જો</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Con <g>તમે</g> hay otra forma, en <g>-જો</g>, más cortés. Muchas veces se refiere a algo que se hará más tarde:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "સારું, આવજો!",
+     "lit": "bien, · ¡venga (después)!",
+     "es": "Bueno, ¡adiós!",
+     "nota": "El «adiós» de todos los días es, literalmente, «venga después»."
+    },
+    {
+     "gu": "પહોંચીને મને ફોન કરજો.",
+     "lit": "llegando · a mí · teléfono · haga (después)",
+     "es": "Llámeme cuando llegue."
+    },
+    {
+     "gu": "ઘરે બધાને મારી યાદ આપજો.",
+     "lit": "casa-en · todos-a · mi · recuerdo · dé (después)",
+     "es": "Salude a todos en su casa de mi parte."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con <g>તું</g> la terminación es <g>-જે</g>: <g>ધ્યાન રાખજે</g> (cuídate)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-જો</g> = pedido amable o para más tarde: <g>આવજો</g>, <g>ફોન કરજો</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Adiós» de todos los días:",
+   "ops": [
+    "આવો",
+    "આવજો",
+    "આવ"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Llámeme» (amable, para después):",
+   "ops": [
+    "મને ફોન કર.",
+    "મને ફોન કરજો."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Salude a todos en su casa de mi parte.",
+   "gu": "ઘરે બધાને મારી યાદ આપજો."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "nathi",
+ "titulo": "No es: નથી",
+ "objetivos": [
+  "Decir «no» con <g>નથી</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para el negativo hay una buena noticia: <g>નથી</g> sirve para <b>todas</b> las personas y <b>reemplaza</b> a <g>છે</g>. Nunca van juntos."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Afirmativo",
+    "Negativo"
+   ],
+   "filas": [
+    [
+     "<g>હું છું</g>",
+     "<g>હું નથી</g>"
+    ],
+    [
+     "<g>તમે છો</g>",
+     "<g>તમે નથી</g>"
+    ],
+    [
+     "<g>અમે છીએ</g>",
+     "<g>અમે નથી</g>"
+    ],
+    [
+     "<g>તે છે</g>",
+     "<g>તે નથી</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "હું ડૉક્ટર નથી.",
+     "lit": "yo · doctor · no soy",
+     "es": "No soy doctor."
+    },
+    {
+     "gu": "આ મારું પુસ્તક નથી.",
+     "lit": "este · mi · libro · no es",
+     "es": "Este libro no es mío."
+    },
+    {
+     "gu": "અમે અહીંના નથી.",
+     "lit": "nosotros · de aquí · no somos",
+     "es": "No somos de aquí."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Un error muy común es decir <g>નથી છે</g>. No hace falta: <g>નથી</g> ya incluye al verbo."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>નથી</g> = no soy, no es, no somos… para todas las personas, y va solo."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«No somos de aquí»:",
+   "ops": [
+    "અમે અહીંના નથી છીએ.",
+    "અમે અહીંના નથી."
+   ],
+   "ok": 1,
+   "exp": "<g>નથી</g> va solo."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આ મારું પુસ્તક ___.</g> (no es)",
+   "ops": [
+    "નથી",
+    "નથી છે",
+    "ના"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Él no es mi hermano»:",
+   "ops": [
+    "તે મારો ભાઈ નથી.",
+    "તે નથી મારો ભાઈ છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "No soy doctor.",
+   "gu": "હું ડૉક્ટર નથી."
+  }
+ ]
+}

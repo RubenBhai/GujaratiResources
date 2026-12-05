@@ -1,0 +1,128 @@
+{
+ "id": "palabras-pregunta",
+ "titulo": "Las palabras de pregunta",
+ "objetivos": [
+  "Usar las palabras de pregunta y ponerlas en su lugar."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "En español la palabra de pregunta va al principio: «¿Dónde vive usted?». En gujarati se queda <b>donde iría la respuesta</b>:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે ક્યાં રહો છો?",
+     "lit": "usted · dónde · vive · está",
+     "es": "¿Dónde vive?"
+    },
+    {
+     "gu": "હું સુરતમાં રહું છું.",
+     "lit": "yo · Surat-en · vivo · estoy",
+     "es": "Vivo en Surat.",
+     "nota": "La respuesta se arma cambiando una sola palabra."
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Palabra",
+    "Significa"
+   ],
+   "filas": [
+    [
+     "<g>શું</g>",
+     "qué"
+    ],
+    [
+     "<g>કોણ</g>",
+     "quién"
+    ],
+    [
+     "<g>ક્યાં</g>",
+     "dónde"
+    ],
+    [
+     "<g>ક્યારે</g>",
+     "cuándo"
+    ],
+    [
+     "<g>કેમ</g>",
+     "por qué; cómo (en <g>કેમ છો?</g>)"
+    ],
+    [
+     "<g>કેવી રીતે</g>",
+     "cómo, de qué manera"
+    ],
+    [
+     "<g>કેટલું</g>",
+     "cuánto"
+    ],
+    [
+     "<g>કયું</g>",
+     "cuál"
+    ],
+    [
+     "<g>શા માટે</g>",
+     "por qué (más formal)"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "<g>કયું</g> y <g>કેટલું</g> cambian como adjetivos: <g>કયો દિવસ?</g>, <g>કઈ કલમ?</g>, <g>કયું પુસ્તક?</g>"
+  },
+  {
+   "tipo": "clave",
+   "t": "Deja la oración como si fuera la respuesta y pon la palabra de pregunta en el lugar de lo que no sabes."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ___ રહો છો?</g> (¿Dónde vive?)",
+   "ops": [
+    "ક્યાં",
+    "ક્યારે",
+    "કોણ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>સભા ___ શરૂ થશે?</g> (¿Cuándo…?)",
+   "ops": [
+    "ક્યાં",
+    "ક્યારે",
+    "કેટલું"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ કલમ વાંચીએ?</g> (¿Qué versículo leemos?)",
+   "ops": [
+    "કયો",
+    "કઈ",
+    "કયું"
+   ],
+   "ok": 1,
+   "exp": "<g>કલમ</g> es femenino."
+  },
+  {
+   "tipo": "ordena",
+   "es": "¿Cuál es su nombre?",
+   "piezas": [
+    "તમારું",
+    "નામ",
+    "શું",
+    "છે?"
+   ],
+   "exp": ""
+  }
+ ]
+}

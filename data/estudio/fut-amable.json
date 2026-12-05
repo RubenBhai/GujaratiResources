@@ -1,0 +1,65 @@
+{
+ "id": "fut-amable",
+ "titulo": "Ofrecer y pedir con el futuro",
+ "objetivos": [
+  "Ofrecer o pedir algo con amabilidad."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El futuro con <g>તમે</g> es la forma amable de ofrecer o pedir. Suena más suave que el imperativo:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે ચા લેશો?",
+     "lit": "usted · té · tomará",
+     "es": "¿Quiere un té?"
+    },
+    {
+     "gu": "તમે આ કલમ વાંચશો?",
+     "lit": "usted · este · versículo · leerá",
+     "es": "¿Leería este versículo?"
+    },
+    {
+     "gu": "મને તમારો નંબર આપશો?",
+     "lit": "a mí · su · número · dará",
+     "es": "¿Me daría su número?"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Para ofrecer o pedir con amabilidad: <g>તમે … -શો?</g>"
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«¿Quiere un té?» (amable):",
+   "ops": [
+    "ચા લો.",
+    "તમે ચા લેશો?",
+    "તમે ચા લીધી."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Le pides al amo de casa que lea un versículo, con amabilidad:",
+   "ops": [
+    "આ કલમ વાંચ.",
+    "તમે આ કલમ વાંચશો?"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "¿Me daría su número?",
+   "gu": "મને તમારો નંબર આપશો?"
+  }
+ ]
+}

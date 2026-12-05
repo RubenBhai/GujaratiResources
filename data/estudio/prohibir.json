@@ -1,0 +1,79 @@
+{
+ "id": "prohibir",
+ "titulo": "Prohibir y suavizar",
+ "objetivos": [
+  "Decir «no lo haga».",
+  "Pedir algo con más cortesía."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para decir «no», se pone <g>ન</g> antes del imperativo:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "ચિંતા ન કરો.",
+     "lit": "preocupación · no · haga",
+     "es": "No se preocupe."
+    },
+    {
+     "gu": "ચિંતા ન કરો, યહોવા તમને મદદ કરશે.",
+     "lit": "preocupación · no · haga, · Jehová · a usted · ayuda · hará",
+     "es": "No se preocupe, Jehová lo va a ayudar."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Para pedir con más cortesía se agrega <g>જરા</g> (un poquito) o <g>ને</g> al final. En lo formal también se dice <g>કૃપા કરીને</g> (por favor), pero al hablar casi no se usa:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જરા ધીમે બોલો ને.",
+     "lit": "un poco · despacio · hable · pues",
+     "es": "Hable un poquito más despacio, por favor."
+    },
+    {
+     "gu": "આવો ને!",
+     "lit": "venga · pues",
+     "es": "¡Venga, pues!"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Prohibir: <g>ન</g> + imperativo. Suavizar: <g>જરા</g>, <g>ને</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«No se preocupe»:",
+   "ops": [
+    "ચિંતા ન કરો.",
+    "ચિંતા નથી કરો."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Hable un poquito más despacio, por favor»:",
+   "ops": [
+    "જરા ધીમે બોલો ને.",
+    "ધીમે બોલ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "No se preocupe, Jehová lo va a ayudar.",
+   "gu": "ચિંતા ન કરો, યહોવા તમને મદદ કરશે."
+  }
+ ]
+}

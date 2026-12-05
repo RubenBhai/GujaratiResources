@@ -1,0 +1,111 @@
+{
+ "id": "cuando-donde",
+ "titulo": "Dónde van el cuándo y el dónde",
+ "objetivos": [
+  "Ordenar una oración completa: quién, cuándo, dónde, qué y la acción."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Con las dos lecciones anteriores ya se puede armar una oración larga. El orden más común es este:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Quién",
+    "Cuándo",
+    "Dónde",
+    "Qué",
+    "Acción"
+   ],
+   "filas": [
+    [
+     "<g>અમે</g>",
+     "<g>કાલે</g>",
+     "<g>બજારમાં</g>",
+     "<g>પત્રિકાઓ</g>",
+     "<g>આપીશું</g>"
+    ],
+    [
+     "nosotros",
+     "mañana",
+     "en el mercado",
+     "folletos",
+     "daremos"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "અમે રવિવારે સભામાં જઈએ છીએ.",
+     "lit": "nosotros · domingo-en · reunión-a · vamos · estamos",
+     "es": "Los domingos vamos a la reunión."
+    },
+    {
+     "gu": "ભાઈએ મને એક સરસ પુસ્તક આપ્યું.",
+     "lit": "hermano · a mí · un · bonito · libro · dio",
+     "es": "El hermano me dio un libro muy bonito.",
+     "nota": "Primero va a quién (<g>મને</g>) y después qué (<g>એક સરસ પુસ્તક</g>)."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "El cuándo también puede ir primero: <g>કાલે અમે…</g> o <g>અમે કાલે…</g>. Las dos son correctas."
+  },
+  {
+   "tipo": "clave",
+   "t": "Quién + cuándo + dónde + qué + acción. No es una ley, pero si la sigues, tu gujarati suena natural."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "ordena",
+   "es": "Mañana vamos a predicar.",
+   "piezas": [
+    "કાલે",
+    "અમે",
+    "પ્રચારમાં",
+    "જઈશું."
+   ],
+   "exp": "También vale <g>અમે કાલે પ્રચારમાં જઈશું.</g>",
+   "otras": [
+    "અમે કાલે પ્રચારમાં જઈશું."
+   ]
+  },
+  {
+   "tipo": "ordena",
+   "es": "Los domingos vamos a la reunión.",
+   "piezas": [
+    "અમે",
+    "રવિવારે",
+    "સભામાં",
+    "જઈએ",
+    "છીએ."
+   ],
+   "exp": "También vale <g>રવિવારે અમે સભામાં જઈએ છીએ.</g>",
+   "otras": [
+    "રવિવારે અમે સભામાં જઈએ છીએ."
+   ]
+  },
+  {
+   "tipo": "ordena",
+   "es": "El hermano me dio un libro.",
+   "piezas": [
+    "ભાઈએ",
+    "મને",
+    "એક",
+    "પુસ્તક",
+    "આપ્યું."
+   ],
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Mañana vamos a dar folletos en el mercado.",
+   "gu": "કાલે અમે બજારમાં પત્રિકાઓ આપીશું."
+  }
+ ]
+}

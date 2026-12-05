@@ -1,0 +1,130 @@
+{
+ "id": "ser",
+ "titulo": "Ser: છું, છે, છીએ, છો",
+ "objetivos": [
+  "Usar la forma de <g>છે</g> que corresponde a cada persona."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>છે</g> es el verbo que más vas a oír. En esta lección lo vemos como «ser». Cambia un poco según la persona:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Persona",
+    "Forma"
+   ],
+   "filas": [
+    [
+     "yo — <g>હું</g>",
+     "<g>છું</g>"
+    ],
+    [
+     "tú — <g>તું</g>",
+     "<g>છે</g>"
+    ],
+    [
+     "él, ella — <g>તે</g>",
+     "<g>છે</g>"
+    ],
+    [
+     "nosotros — <g>અમે, આપણે</g>",
+     "<g>છીએ</g>"
+    ],
+    [
+     "usted, ustedes — <g>તમે</g>",
+     "<g>છો</g>"
+    ],
+    [
+     "ellos — <g>તેઓ</g>",
+     "<g>છે</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Solo hay tres formas especiales: <g>છું</g> (yo), <g>છીએ</g> (nosotros) y <g>છો</g> (usted). Para todos los demás, <g>છે</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "હું રૂબેન છું.",
+     "lit": "yo · Rubén · soy",
+     "es": "Soy Rubén."
+    },
+    {
+     "gu": "યહોવા પ્રેમાળ ઈશ્વર છે.",
+     "lit": "Jehová · amoroso · Dios · es",
+     "es": "Jehová es un Dios amoroso."
+    },
+    {
+     "gu": "અમે યહોવાના સાક્ષીઓ છીએ.",
+     "lit": "nosotros · Jehová-de · testigos · somos",
+     "es": "Somos testigos de Jehová."
+    },
+    {
+     "gu": "તમે ક્યાંના છો?",
+     "lit": "usted · de dónde · es",
+     "es": "¿De dónde es usted?"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>હું છું</g>, <g>અમે છીએ</g>, <g>તમે છો</g>; para todos los demás, <g>છે</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>અમે યહોવાના સાક્ષીઓ ___.</g>",
+   "ops": [
+    "છે",
+    "છીએ",
+    "છો"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ક્યાંના ___?</g>",
+   "ops": [
+    "છો",
+    "છું",
+    "છે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>હું પ્રીતિ ___.</g>",
+   "ops": [
+    "છે",
+    "છું",
+    "છીએ"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તેઓ મારા દોસ્તો ___.</g>",
+   "ops": [
+    "છો",
+    "છીએ",
+    "છે"
+   ],
+   "ok": 2,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Jehová es un Dios amoroso.",
+   "gu": "યહોવા પ્રેમાળ ઈશ્વર છે."
+  }
+ ]
+}

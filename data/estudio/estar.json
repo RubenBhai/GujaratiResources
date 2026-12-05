@@ -1,0 +1,80 @@
+{
+ "id": "estar",
+ "titulo": "Estar",
+ "objetivos": [
+  "Usar <g>છે</g> para decir cómo o dónde está algo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "En español distinguimos «ser» y «estar». El gujarati no: <g>છે</g> sirve para los dos. Para decir cómo está alguien o dónde está algo, se usa el mismo verbo."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આજે મારી બહેન બીમાર છે.",
+     "lit": "hoy · mi · hermana · enferma · está",
+     "es": "Hoy mi hermana está enferma."
+    },
+    {
+     "gu": "પપ્પા ઘરે નથી.",
+     "lit": "papá · casa-en · no está",
+     "es": "Papá no está en casa."
+    },
+    {
+     "gu": "તમે થાકેલા છો?",
+     "lit": "usted · cansado · está",
+     "es": "¿Está cansado?"
+    },
+    {
+     "gu": "બાઇબલ ટેબલ પર છે.",
+     "lit": "Biblia · mesa · sobre · está",
+     "es": "La Biblia está sobre la mesa."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "«Ser» y «estar» son el mismo verbo en gujarati: <g>છે</g>. El sentido lo da el resto de la oración."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Hoy mi hermana está enferma»:",
+   "ops": [
+    "આજે મારી બહેન બીમાર છે.",
+    "આજે મારી બહેન બીમાર છું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Papá no está en casa»:",
+   "ops": [
+    "પપ્પા ઘરે નથી.",
+    "પપ્પા ઘરે નથી છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમે થાકેલા ___?</g>",
+   "ops": [
+    "છો",
+    "છે",
+    "છું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "La Biblia está sobre la mesa.",
+   "gu": "બાઇબલ ટેબલ પર છે."
+  }
+ ]
+}

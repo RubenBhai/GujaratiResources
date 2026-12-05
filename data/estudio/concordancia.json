@@ -1,0 +1,84 @@
+{
+ "id": "concordancia",
+ "titulo": "El verbo concuerda con lo que se hizo",
+ "objetivos": [
+  "Hacer concordar el pasado con el objeto."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "En el pasado con <g>મેં</g>, <g>તેણે</g>…, el verbo no concuerda con quien hace la acción, sino con <b>lo que se hizo</b>. Por eso un hombre dice <g>મેં પત્રિકા આપી</g>: <g>આપી</g> es femenino porque <g>પત્રિકા</g> es femenino."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મેં એક પત્રિકા આપી.",
+     "lit": "yo-(por) · un · folleto · dada",
+     "es": "Di un folleto.",
+     "nota": "<g>પત્રિકા</g> es femenino."
+    },
+    {
+     "gu": "મેં એક પુસ્તક આપ્યું.",
+     "lit": "yo-(por) · un · libro · dado",
+     "es": "Di un libro.",
+     "nota": "<g>પુસ્તક</g> es neutro."
+    },
+    {
+     "gu": "તેણે મને ફોન કર્યો.",
+     "lit": "él-(por) · a mí · teléfono · hecho",
+     "es": "Me llamó.",
+     "nota": "<g>ફોન</g> es masculino."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Aunque el objeto lleve <g>-ને</g>, el verbo concuerda con él: <g>મેં પ્રીતિને જોઈ</g> (vi a Priti). Y si no hay un objeto concreto, queda en neutro: <g>મેં કહ્યું કે…</g> (dije que…)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Pasado con <g>મેં</g>: mira lo que se hizo y concuerda con eso."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>મેં એક પત્રિકા ___.</g>",
+   "ops": [
+    "આપ્યો",
+    "આપી",
+    "આપ્યું"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ભાઈએ સરસ પ્રવચન ___.</g>",
+   "ops": [
+    "આપ્યો",
+    "આપી",
+    "આપ્યું"
+   ],
+   "ok": 2,
+   "exp": "<g>પ્રવચન</g> es neutro."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તેણે મને ફોન ___.</g>",
+   "ops": [
+    "કર્યો",
+    "કરી",
+    "કર્યું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Di un libro.",
+   "gu": "મેં એક પુસ્તક આપ્યું."
+  }
+ ]
+}

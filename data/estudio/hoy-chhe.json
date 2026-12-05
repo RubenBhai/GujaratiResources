@@ -1,0 +1,58 @@
+{
+ "id": "hoy-chhe",
+ "titulo": "Lo que suele pasar: હોય છે",
+ "objetivos": [
+  "Decir lo que es así normalmente."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para lo que es así siempre o normalmente se usa <g>હોય છે</g> en vez de <g>છે</g>:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મોટા ભાગના લોકો સારા હોય છે.",
+     "lit": "grande · parte-de · gente · buenos · suelen ser",
+     "es": "La mayoría de la gente es buena."
+    },
+    {
+     "gu": "સવારે અહીં બહુ ઠંડી હોય છે.",
+     "lit": "mañana-en · aquí · mucho · frío · suele haber",
+     "es": "Aquí en las mañanas hace mucho frío."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Con otros verbos no hace falta: el presente ya expresa la costumbre: <g>અહીં ઘણો વરસાદ પડે છે</g> (aquí llueve mucho)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>છે</g> = es ahora. <g>હોય છે</g> = suele ser."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Los niños suelen ser curiosos»:",
+   "ops": [
+    "બાળકો જિજ્ઞાસુ હોય છે.",
+    "બાળકો જિજ્ઞાસુ હતા."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Aquí en las mañanas hace mucho frío»:",
+   "ops": [
+    "સવારે અહીં બહુ ઠંડી હોય છે.",
+    "સવારે અહીં બહુ ઠંડી હતી."
+   ],
+   "ok": 0,
+   "exp": ""
+  }
+ ]
+}

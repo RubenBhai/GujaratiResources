@@ -1,0 +1,105 @@
+{
+ "id": "maa-thi",
+ "titulo": "En y desde: -માં, -થી",
+ "objetivos": [
+  "Decir «en» y «desde» con <g>-માં</g> y <g>-થી</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Las preposiciones del español en gujarati van <b>después</b> de la palabra, y muchas veces pegadas a ella. Empecemos por las dos más usadas:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Posposición",
+    "Significa",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "<g>-માં</g>",
+     "en, dentro de",
+     "<g>સભામાં</g> — en la reunión"
+    ],
+    [
+     "<g>-થી</g>",
+     "desde, de",
+     "<g>સુરતથી</g> — desde Surat"
+    ],
+    [
+     "<g>-થી</g>",
+     "con (de qué manera)",
+     "<g>પ્રેમથી</g> — con amor"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "અમે રાજ્યગૃહમાં મળીએ છીએ.",
+     "lit": "nosotros · Salón del Reino-en · nos encontramos · estamos",
+     "es": "Nos reunimos en el Salón del Reino."
+    },
+    {
+     "gu": "તે મુંબઈથી આવ્યો.",
+     "lit": "él · Mumbai-desde · vino",
+     "es": "Vino de Mumbai."
+    },
+    {
+     "gu": "યહોવા આપણને પ્રેમથી શીખવે છે.",
+     "lit": "Jehová · a nosotros · amor-con · enseña · está",
+     "es": "Jehová nos enseña con amor."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-માં</g> = en. <g>-થી</g> = desde, y también «con» cuando dice de qué manera."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>અમે રવિવારે સભા___ જઈએ છીએ.</g>",
+   "ops": [
+    "માં",
+    "થી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿De dónde es usted?»:",
+   "ops": [
+    "તમે ક્યાંથી છો?",
+    "તમે ક્યાંમાં છો?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«con amor»:",
+   "ops": [
+    "પ્રેમથી",
+    "પ્રેમમાં"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "Nos reunimos en el Salón del Reino.",
+   "piezas": [
+    "અમે",
+    "રાજ્યગૃહમાં",
+    "મળીએ",
+    "છીએ."
+   ],
+   "exp": ""
+  }
+ ]
+}

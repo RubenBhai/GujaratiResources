@@ -1,10 +1,8 @@
 {
  "id": "futuro",
- "titulo": "El futuro",
+ "titulo": "Las formas del futuro",
  "objetivos": [
-  "Conjugar el futuro.",
-  "Ofrecer y pedir con amabilidad usando el futuro.",
-  "Decir el futuro negativo como lo dice un gujarati."
+  "Conjugar el futuro."
  ],
  "bloques": [
   {
@@ -15,34 +13,29 @@
    "tipo": "tabla",
    "cab": [
     "Persona",
-    "<g>કરવું</g>",
-    "<g>જવું</g>",
-    "<g>આવવું</g>"
+    "<g>આવવું</g>",
+    "<g>જવું</g>"
    ],
    "filas": [
     [
      "<g>હું</g>, <g>તું</g>",
-     "<g>કરીશ</g>",
-     "<g>જઈશ</g>",
-     "<g>આવીશ</g>"
+     "<g>આવીશ</g>",
+     "<g>જઈશ</g>"
     ],
     [
      "<g>તે</g>, <g>તેઓ</g>",
-     "<g>કરશે</g>",
-     "<g>જશે</g>",
-     "<g>આવશે</g>"
+     "<g>આવશે</g>",
+     "<g>જશે</g>"
     ],
     [
      "<g>અમે, આપણે</g>",
-     "<g>કરીશું</g>",
-     "<g>જઈશું</g>",
-     "<g>આવીશું</g>"
+     "<g>આવીશું</g>",
+     "<g>જઈશું</g>"
     ],
     [
      "<g>તમે</g>",
-     "<g>કરશો</g>",
-     "<g>જશો</g>",
-     "<g>આવશો</g>"
+     "<g>આવશો</g>",
+     "<g>જશો</g>"
     ]
    ]
   },
@@ -58,52 +51,12 @@
      "gu": "યહોવા આ દુનિયાને સુંદર બનાવશે.",
      "lit": "Jehová · este · mundo-a · hermoso · hará",
      "es": "Jehová hará de este mundo un lugar hermoso."
-    },
-    {
-     "gu": "તમે સંમેલનમાં આવશો?",
-     "lit": "usted · asamblea-en · vendrá",
-     "es": "¿Va a venir a la asamblea?"
     }
    ]
-  },
-  {
-   "tipo": "sec",
-   "t": "Para ofrecer y pedir con amabilidad"
-  },
-  {
-   "tipo": "p",
-   "t": "El futuro con <g>તમે</g> es la forma amable de ofrecer o pedir: <g>તમે ચા લેશો?</g> (¿quiere un té?), <g>તમે આ વાંચશો?</g> (¿leería esto?), <g>મને તમારો નંબર આપશો?</g> (¿me daría su número?). Suena más suave que el imperativo."
-  },
-  {
-   "tipo": "sec",
-   "t": "El futuro negativo"
-  },
-  {
-   "tipo": "p",
-   "t": "Para decir «no voy a…», lo normal es <g>નહિ</g> + la forma corta del verbo (el subjuntivo, tema 11): <g>હું નહિ આવું</g> (no voy a venir), <g>તે નહિ માને</g> (no lo va a creer). También se oye el futuro con <g>નહિ</g> después: <g>હું ભૂલીશ નહિ</g> (no lo olvidaré)."
-  },
-  {
-   "tipo": "ej",
-   "items": [
-    {
-     "gu": "આજે હું નહિ આવું, કેમ કે મને તાવ છે.",
-     "lit": "hoy · yo · no · venga, · porque · a mí · fiebre · hay",
-     "es": "Hoy no voy a ir, porque tengo fiebre."
-    },
-    {
-     "gu": "હું આ વાત ક્યારેય નહિ ભૂલું.",
-     "lit": "yo · esta · cosa · nunca · no · olvide",
-     "es": "Nunca voy a olvidar esto."
-    }
-   ]
-  },
-  {
-   "tipo": "ojo",
-   "t": "<g>તમે</g> + futuro + <g>નહિ</g> sirve para un consejo o una prohibición suave: <g>ગભરાશો નહિ</g> (no tenga miedo), <g>ભૂલશો નહિ</g> (no se olvide)."
   },
   {
    "tipo": "clave",
-   "t": "Futuro = raíz + <g>-ીશ, -શે, -ીશું, -શો</g>. Para ofrecer con amabilidad: <g>તમે … -શો?</g> Para el negativo: <g>નહિ</g> + <g>આવું, જાઉં, કરું</g>."
+   "t": "<g>-ીશ</g> yo · <g>-શે</g> él, ellos · <g>-ીશું</g> nosotros · <g>-શો</g> usted."
   }
  ],
  "practica": [
@@ -131,33 +84,11 @@
   },
   {
    "tipo": "elige",
-   "q": "«No voy a ir» (lo más natural):",
+   "q": "<g>હું કાલે ફોન ___.</g> (Mañana llamaré.)",
    "ops": [
-    "હું નહિ જાઉં.",
-    "હું જઈશ નથી.",
-    "હું નથી જઈશ."
-   ],
-   "ok": 0,
-   "exp": ""
-  },
-  {
-   "tipo": "elige",
-   "q": "«¿Quiere un té?» (amable):",
-   "ops": [
-    "ચા લો.",
-    "તમે ચા લેશો?",
-    "તમે ચા લીધી."
-   ],
-   "ok": 1,
-   "exp": ""
-  },
-  {
-   "tipo": "elige",
-   "q": "<g>ગભરાશો ___.</g> (No tenga miedo.)",
-   "ops": [
-    "નહિ",
-    "નથી",
-    "ના છે"
+    "કરીશ",
+    "કરશે",
+    "કરીશું"
    ],
    "ok": 0,
    "exp": ""
@@ -173,11 +104,6 @@
     "બનાવશે."
    ],
    "exp": ""
-  },
-  {
-   "tipo": "traduce",
-   "es": "Mañana vendremos a verlo otra vez.",
-   "gu": "કાલે અમે તમને ફરી મળવા આવીશું."
   }
  ]
 }

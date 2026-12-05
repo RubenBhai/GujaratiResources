@@ -1,0 +1,121 @@
+{
+ "id": "irregulares",
+ "titulo": "Pasados que hay que aprender",
+ "objetivos": [
+  "Reconocer los pasados que no siguen la regla."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Unos pocos verbos muy usados tienen un pasado especial. Vale la pena aprenderlos de memoria:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Infinitivo",
+    "Pasado",
+    "Significa"
+   ],
+   "filas": [
+    [
+     "<g>જવું</g>",
+     "<g>ગયું</g>",
+     "fue"
+    ],
+    [
+     "<g>કરવું</g>",
+     "<g>કર્યું</g>",
+     "hizo"
+    ],
+    [
+     "<g>લેવું</g>",
+     "<g>લીધું</g>",
+     "tomó"
+    ],
+    [
+     "<g>દેવું</g>",
+     "<g>દીધું</g>",
+     "dio"
+    ],
+    [
+     "<g>ખાવું</g>",
+     "<g>ખાધું</g>",
+     "comió"
+    ],
+    [
+     "<g>પીવું</g>",
+     "<g>પીધું</g>",
+     "bebió"
+    ],
+    [
+     "<g>કહેવું</g>",
+     "<g>કહ્યું</g>",
+     "dijo"
+    ],
+    [
+     "<g>જોવું</g>",
+     "<g>જોયું</g>",
+     "vio"
+    ],
+    [
+     "<g>થવું</g>",
+     "<g>થયું</g>",
+     "pasó, se volvió"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Todos cambian igual que los demás: <g>ગયો, ગઈ, ગયું, ગયા</g>; <g>કર્યો, કરી, કર્યું, કર્યા</g>."
+  },
+  {
+   "tipo": "clave",
+   "t": "Aprende estos nueve: <g>ગયું, કર્યું, લીધું, દીધું, ખાધું, પીધું, કહ્યું, જોયું, થયું</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Pasado de <g>કરવું</g>:",
+   "ops": [
+    "કરયું",
+    "કર્યું",
+    "કરીધું"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Pasado de <g>લેવું</g>:",
+   "ops": [
+    "લેયું",
+    "લીધું",
+    "લીયું"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Pasado de <g>કહેવું</g>:",
+   "ops": [
+    "કહ્યું",
+    "કહેયું",
+    "કહીધું"
+   ],
+   "ok": 0,
+   "exp": "Al hablar también se oye <g>કીધું</g>, pero lo escrito es <g>કહ્યું</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "Pasado de <g>જોવું</g>:",
+   "ops": [
+    "જોધું",
+    "જોયું"
+   ],
+   "ok": 1,
+   "exp": ""
+  }
+ ]
+}

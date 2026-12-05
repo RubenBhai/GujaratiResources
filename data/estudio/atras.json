@@ -1,0 +1,97 @@
+{
+ "id": "atras",
+ "titulo": "Lo que describe va antes",
+ "objetivos": [
+  "Ver que el adjetivo, el dueño y la «preposición» van del lado contrario al español."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "En gujarati, lo que describe a una palabra va siempre <b>antes</b> de ella. Con el adjetivo es fácil:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "સરસ પુસ્તક",
+     "lit": "bonito · libro",
+     "es": "un libro bonito"
+    },
+    {
+     "gu": "નવું ઘર",
+     "lit": "nueva · casa",
+     "es": "una casa nueva"
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Con el dueño pasa lo mismo: primero el dueño y después lo que tiene. Es al revés del español:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "યહોવાનું નામ",
+     "lit": "Jehová-de · nombre",
+     "es": "el nombre de Jehová"
+    },
+    {
+     "gu": "મારી બહેનનો દીકરો",
+     "lit": "mi · hermana-de · hijo",
+     "es": "el hijo de mi hermana"
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Y lo que en español es una preposición se pega al <b>final</b> de la palabra: <g>સભામાં</g> (reunión-en), <g>સુરતથી</g> (Surat-desde). Lo verás con calma en la unidad 4."
+  },
+  {
+   "tipo": "clave",
+   "t": "Lee «de atrás para adelante»: el adjetivo y el dueño van antes; la preposición va después."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«El nombre de Jehová»:",
+   "ops": [
+    "નામ યહોવાનું",
+    "યહોવાનું નામ"
+   ],
+   "ok": 1,
+   "exp": "El dueño va antes."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Una casa nueva»:",
+   "ops": [
+    "ઘર નવું",
+    "નવું ઘર"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«El hijo de mi hermana»:",
+   "ops": [
+    "મારી બહેનનો દીકરો",
+    "દીકરો મારી બહેનનો"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«En la reunión»:",
+   "ops": [
+    "માં સભા",
+    "સભામાં"
+   ],
+   "ok": 1,
+   "exp": "La «preposición» va al final de la palabra."
+  }
+ ]
+}

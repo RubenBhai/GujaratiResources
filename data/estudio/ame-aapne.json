@@ -1,0 +1,66 @@
+{
+ "id": "ame-aapne",
+ "titulo": "Dos «nosotros»: અમે y આપણે",
+ "objetivos": [
+  "Elegir bien entre <g>અમે</g> y <g>આપણે</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El gujarati tiene dos palabras para «nosotros». <g>અમે</g> deja fuera al que escucha: «nosotros, no usted». <g>આપણે</g> lo incluye: «nosotros, usted y yo». En la predicación la diferencia importa mucho."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "અમે યહોવાના સાક્ષીઓ છીએ.",
+     "lit": "nosotros · Jehová-de · testigos · somos",
+     "es": "Somos testigos de Jehová.",
+     "nota": "<g>અમે</g>: el amo de casa no está incluido."
+    },
+    {
+     "gu": "આપણે બધા સુખી થવા માંગીએ છીએ, ખરું ને?",
+     "lit": "nosotros · todos · felices · ser · queremos · estamos, · ¿verdad?",
+     "es": "Todos queremos ser felices, ¿verdad?",
+     "nota": "<g>આપણે</g>: el amo de casa sí está incluido. Acerca a la persona."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>અમે</g> = nosotros, sin el que escucha. <g>આપણે</g> = nosotros, con él."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Le dices al amo de casa «Somos testigos de Jehová»:",
+   "ops": [
+    "અમે યહોવાના સાક્ષીઓ છીએ.",
+    "આપણે યહોવાના સાક્ષીઓ છીએ."
+   ],
+   "ok": 0,
+   "exp": "El amo de casa no es testigo: <g>અમે</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Todos queremos vivir en paz» (incluyes al amo de casa):",
+   "ops": [
+    "અમે બધા શાંતિથી જીવવા માંગીએ છીએ.",
+    "આપણે બધા શાંતિથી જીવવા માંગીએ છીએ."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Le trajimos un folleto»:",
+   "ops": [
+    "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ.",
+    "આપણે તમારા માટે એક પત્રિકા લાવ્યા છીએ."
+   ],
+   "ok": 0,
+   "exp": "Los que trajeron el folleto son ustedes, no el amo de casa."
+  }
+ ]
+}

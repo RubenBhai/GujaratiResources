@@ -1,0 +1,118 @@
+{
+ "id": "hatu",
+ "titulo": "Era, estaba, había: હતો, હતી, હતું",
+ "objetivos": [
+  "Usar el pasado de <g>છે</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El pasado de <g>છે</g> tiene una diferencia importante: no cambia según la persona, sino según sea <b>hombre, mujer o cosa</b>."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Quién",
+    "Pasado"
+   ],
+   "filas": [
+    [
+     "un hombre (yo, tú, él)",
+     "<g>હતો</g>"
+    ],
+    [
+     "una mujer",
+     "<g>હતી</g>"
+    ],
+    [
+     "una cosa neutra",
+     "<g>હતું</g>"
+    ],
+    [
+     "varios, o <g>તમે</g>",
+     "<g>હતા</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "હું ગઈ કાલે બીમાર હતો.",
+     "lit": "yo · ayer · enfermo · estaba",
+     "es": "Ayer estaba enfermo.",
+     "nota": "Si lo dice una mujer: <g>હું ગઈ કાલે બીમાર હતી.</g>"
+    },
+    {
+     "gu": "ગઈ કાલે બહુ ગરમી હતી.",
+     "lit": "ayer · mucho · calor · había",
+     "es": "Ayer hacía mucho calor.",
+     "nota": "<g>ગરમી</g> es femenino, por eso <g>હતી</g>."
+    },
+    {
+     "gu": "અમે ઘરે હતા.",
+     "lit": "nosotros · casa-en · estábamos",
+     "es": "Estábamos en casa."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "El negativo es <g>નહોતો</g> (o <g>ન હતો</g>): <g>હું ત્યાં નહોતો</g>, yo no estaba allí."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>હતો</g> (hombre), <g>હતી</g> (mujer), <g>હતું</g> (cosa), <g>હતા</g> (varios y usted)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>ગઈ કાલે મારી મમ્મી બીમાર ___.</g>",
+   "ops": [
+    "હતો",
+    "હતી",
+    "હતું"
+   ],
+   "ok": 1,
+   "exp": "La mamá es mujer."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>અમે ઘરે ___.</g>",
+   "ops": [
+    "હતો",
+    "હતી",
+    "હતા"
+   ],
+   "ok": 2,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ત્યાં એક નાનું ગામ ___.</g> (Allí había un pueblo pequeño.)",
+   "ops": [
+    "હતો",
+    "હતું",
+    "હતી"
+   ],
+   "ok": 1,
+   "exp": "<g>ગામ</g> es neutro."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Yo no estaba allí» (habla un hombre):",
+   "ops": [
+    "હું ત્યાં નહોતો.",
+    "હું ત્યાં નથી હતો છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Ayer hacía mucho calor.",
+   "gu": "ગઈ કાલે બહુ ગરમી હતી."
+  }
+ ]
+}

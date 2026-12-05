@@ -24,17 +24,21 @@
     var h = '<span class="badge">Para estudiar en serio</span><h1>📚 ' + E(IDX.titulo) + '</h1><p class="es-intro">' + H(IDX.intro) + '</p>';
     h += '<div class="es-caja">' + IDX.como.map(function (p) { return '<p>' + H(p) + '</p>'; }).join('') + '</div>';
     var pct = listos.length ? Math.round(hechos.length * 100 / listos.length) : 0;
-    h += '<div class="es-progreso"><span>' + hechos.length + ' de ' + listos.length + ' temas</span><div class="es-barra"><i style="width:' + pct + '%"></i></div></div>';
-    var n = 0;
+    h += '<div class="es-progreso"><span>' + hechos.length + ' de ' + listos.length + ' lecciones</span><div class="es-barra"><i style="width:' + pct + '%"></i></div></div>';
+    // Unidades cerradas para no abrumar (Rubén, 5-dic: «nunca como una inundación de información»). Se abre la que toca.
+    var abierta = -1;
+    IDX.unidades.forEach(function (u, ui) { if (abierta < 0 && u.temas.some(function (t) { return t.listo && !HECHO[t.id]; })) abierta = ui; });
     IDX.unidades.forEach(function (u, ui) {
-      h += '<section class="es-unidad"><h2><small>Unidad ' + (ui + 1) + '</small>' + E(u.titulo) + '</h2><p>' + H(u.desc) + '</p>';
-      u.temas.forEach(function (t) {
-        n++;
-        var est = !t.listo ? '<span class="e">En preparación</span>' : HECHO[t.id] ? '<span class="e ok">✓ ' + HECHO[t.id].ok + '/' + HECHO[t.id].de + '</span>' : '<span class="e">Empezar →</span>';
-        var cuerpo = '<span class="n">' + n + '</span><div><div class="t">' + E(t.titulo) + '</div><div class="d">' + H(t.desc) + '</div></div>' + est;
+      var lis = u.temas.filter(function (t) { return t.listo; }), hec = lis.filter(function (t) { return HECHO[t.id]; });
+      var est = !lis.length ? 'En preparación' : hec.length === lis.length ? '✓ ' + hec.length + '/' + lis.length : hec.length + '/' + lis.length;
+      h += '<details class="es-unidad"' + (ui === abierta ? ' open' : '') + '><summary><span class="un">Unidad ' + (ui + 1) + '</span><span class="ut">' + E(u.titulo) + '</span>' +
+        '<span class="ue' + (lis.length && hec.length === lis.length ? ' ok' : '') + '">' + est + '</span></summary><p>' + H(u.desc) + '</p>';
+      u.temas.forEach(function (t, ti) {
+        var e = !t.listo ? '<span class="e">En preparación</span>' : HECHO[t.id] ? '<span class="e ok">✓ ' + HECHO[t.id].ok + '/' + HECHO[t.id].de + '</span>' : '<span class="e">Empezar →</span>';
+        var cuerpo = '<span class="n">' + (ui + 1) + '.' + (ti + 1) + '</span><div><div class="t">' + E(t.titulo) + '</div><div class="d">' + H(t.desc) + '</div></div>' + e;
         h += t.listo ? '<a class="es-tema" href="#t/' + t.id + '">' + cuerpo + '</a>' : '<div class="es-tema pronto">' + cuerpo + '</div>';
       });
-      h += '</section>';
+      h += '</details>';
     });
     app.innerHTML = h;
   }
@@ -147,7 +151,8 @@
     app.innerHTML = '<p class="cargando">Cargando…</p>';
     (CACHE[id] ? Promise.resolve(CACHE[id]) : fetchJSON('data/estudio/' + id + '.json')).then(function (d) {
       CACHE[id] = d;
-      var h = '<span class="badge">Unidad ' + (cur.ui + 1) + ' · Tema ' + (pos + 1) + '</span><h1>' + E(d.titulo) + '</h1>';
+      var ti = IDX.unidades[cur.ui].temas.indexOf(cur.t);
+      var h = '<span class="badge">Lección ' + (cur.ui + 1) + '.' + (ti + 1) + ' · ' + E(IDX.unidades[cur.ui].titulo) + '</span><h1>' + E(d.titulo) + '</h1>';
       if (d.objetivos) h += '<ul class="es-obj">' + d.objetivos.map(function (o) { return '<li>' + H(o) + '</li>'; }).join('') + '</ul>';
       h += d.bloques.map(bloque).join('');
       if (d.practica && d.practica.length) {

@@ -1,0 +1,89 @@
+{
+ "id": "ne",
+ "titulo": "A quién: -ને",
+ "objetivos": [
+  "Marcar con <g>-ને</g> a quién se le da o se le dice algo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>-ને</g> marca a <b>quién</b> se le da, se le dice o se le muestra algo. Es como el «a» del español:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મેં ભાઈને બાઇબલ આપ્યું.",
+     "lit": "yo · hermano-a · Biblia · di",
+     "es": "Le di una Biblia al hermano."
+    },
+    {
+     "gu": "તમારા પતિને મારા નમસ્તે કહેજો.",
+     "lit": "su · esposo-a · mis · saludos · diga (después)",
+     "es": "Salude a su esposo de mi parte."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "También marca a la persona en «me gusta», «necesito», «me parece». En español también decimos «<b>a</b> mí me gusta»:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મને આ ગીત બહુ ગમે છે.",
+     "lit": "a mí · esta · canción · mucho · gusta · está",
+     "es": "Me gusta mucho esta canción."
+    },
+    {
+     "gu": "તમને શું જોઈએ છે?",
+     "lit": "a usted · qué · se necesita · es",
+     "es": "¿Qué necesita?"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-ને</g> = a quién. Y la persona de «me gusta» o «necesito»: <g>મને</g>, <g>તમને</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Le di la Biblia al hermano»:",
+   "ops": [
+    "મેં ભાઈને બાઇબલ આપ્યું.",
+    "મેં ભાઈ બાઇબલને આપ્યું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Me gusta»:",
+   "ops": [
+    "હું ગમે છે.",
+    "મને ગમે છે."
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમ___ શું જોઈએ છે?</g>",
+   "ops": [
+    "ને",
+    "માં",
+    "થી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Me gusta mucho esta canción.",
+   "gu": "મને આ ગીત બહુ ગમે છે."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "si-no",
+ "titulo": "Preguntas de sí o no",
+ "objetivos": [
+  "Hacer preguntas de sí o no."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para preguntar «sí o no» no hace falta cambiar nada: la oración queda igual, con signo de pregunta y entonación de pregunta."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે અહીં નવા છો?",
+     "lit": "usted · aquí · nuevo · está",
+     "es": "¿Es nuevo aquí?"
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Muchas veces se pone <g>શું</g> al principio. Aquí no significa «qué»: solo avisa que viene una pregunta."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "શું તમે બાઇબલ વાંચો છો?",
+     "lit": "¿acaso · usted · Biblia · lee · está?",
+     "es": "¿Usted lee la Biblia?"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "La oración queda igual. <g>શું</g> al principio solo anuncia la pregunta."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "En <g>શું તમે બાઇબલ વાંચો છો?</g>, la palabra <g>શું</g>…",
+   "ops": [
+    "significa «qué»",
+    "solo anuncia una pregunta de sí o no"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿Es nuevo aquí?»:",
+   "ops": [
+    "તમે અહીં નવા છો?",
+    "નવા છો તમે અહીં."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "¿Usted lee la Biblia?",
+   "piezas": [
+    "શું",
+    "તમે",
+    "બાઇબલ",
+    "વાંચો",
+    "છો?"
+   ],
+   "exp": ""
+  }
+ ]
+}

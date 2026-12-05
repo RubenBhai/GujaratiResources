@@ -1,0 +1,85 @@
+{
+ "id": "haber",
+ "titulo": "Hay y no hay",
+ "objetivos": [
+  "Decir que algo hay o no hay."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Hay» también se dice con <g>છે</g>, y «no hay» con <g>નથી</g>. El lugar o el tiempo van primero, y al final el verbo:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આજે સાંજે સભા છે.",
+     "lit": "hoy · tarde-en · reunión · hay",
+     "es": "Hoy en la tarde hay reunión."
+    },
+    {
+     "gu": "અહીં નજીક એક દુકાન છે.",
+     "lit": "aquí · cerca · una · tienda · hay",
+     "es": "Aquí cerca hay una tienda."
+    },
+    {
+     "gu": "આજે સભા નથી.",
+     "lit": "hoy · reunión · no hay",
+     "es": "Hoy no hay reunión."
+    },
+    {
+     "gu": "આ ગામમાં ઘણાં ઘર છે.",
+     "lit": "este · pueblo-en · muchas · casas · hay",
+     "es": "En este pueblo hay muchas casas."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con <g>ઘણાં</g> (muchos) o con un número, el nombre muchas veces queda como en singular: <g>ઘણાં ઘર</g>, <g>ત્રણ ભાઈ</g>."
+  },
+  {
+   "tipo": "clave",
+   "t": "«Hay» = <g>છે</g>; «no hay» = <g>નથી</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Hoy hay reunión»:",
+   "ops": [
+    "આજે સભા છે.",
+    "આજે સભા છીએ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Hoy no hay reunión»:",
+   "ops": [
+    "આજે સભા નથી.",
+    "આજે સભા ન છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "Aquí cerca hay una tienda.",
+   "piezas": [
+    "અહીં",
+    "નજીક",
+    "એક",
+    "દુકાન",
+    "છે."
+   ],
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "En este pueblo hay muchas casas.",
+   "gu": "આ ગામમાં ઘણાં ઘર છે."
+  }
+ ]
+}

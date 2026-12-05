@@ -1,0 +1,105 @@
+{
+ "id": "adjetivos",
+ "titulo": "Los adjetivos que cambian",
+ "objetivos": [
+  "Hacer concordar los adjetivos que cambian."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "No todos los adjetivos cambian. Solo los que terminan en <g>-ું</g>: <g>સારું, મોટું, નાનું, નવું</g>… Los demás quedan siempre iguales: <g>સરસ, સુંદર, ખુશ, બીમાર</g>."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "filas": [
+    [
+     "masculino",
+     "<g>સારો ભાઈ</g>",
+     "<g>સારા ભાઈઓ</g>"
+    ],
+    [
+     "femenino",
+     "<g>સારી બહેન</g>",
+     "<g>સારી બહેનો</g>"
+    ],
+    [
+     "neutro",
+     "<g>સારું પુસ્તક</g>",
+     "<g>સારાં પુસ્તકો</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ વાત સાચી છે.",
+     "lit": "esta · cosa · verdadera · es",
+     "es": "Esto es verdad.",
+     "nota": "<g>વાત</g> es femenino: <g>સાચી</g>."
+    },
+    {
+     "gu": "અમારું ઘર નાનું છે, પણ સરસ છે.",
+     "lit": "nuestra · casa · pequeña · es, · pero · bonita · es",
+     "es": "Nuestra casa es pequeña, pero bonita.",
+     "nota": "<g>નાનું</g> cambia; <g>સરસ</g> no cambia nunca."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Solo cambian los adjetivos en <g>-ું</g>: <g>સારો</g> (m.), <g>સારી</g> (f.), <g>સારું</g> (n.)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>___ દિવસ!</g> (¡Buen día!)",
+   "ops": [
+    "સારો",
+    "સારી",
+    "સારું"
+   ],
+   "ok": 0,
+   "exp": "<g>દિવસ</g> es masculino."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આ ___ વાત છે.</g> (Es una buena noticia.)",
+   "ops": [
+    "સારો",
+    "સારી",
+    "સારું"
+   ],
+   "ok": 1,
+   "exp": "<g>વાત</g> es femenino."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આ પુસ્તક બહુ ___ છે.</g> (muy bueno)",
+   "ops": [
+    "સારો",
+    "સારી",
+    "સારું"
+   ],
+   "ok": 2,
+   "exp": "<g>પુસ્તક</g> es neutro."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આજની સભા ___ હતી.</g> (bonita)",
+   "ops": [
+    "સરસ",
+    "સરસી",
+    "સરસું"
+   ],
+   "ok": 0,
+   "exp": "<g>સરસ</g> no termina en <g>-ું</g>: no cambia."
+  }
+ ]
+}

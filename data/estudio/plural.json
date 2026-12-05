@@ -1,0 +1,115 @@
+{
+ "id": "plural",
+ "titulo": "El plural",
+ "objetivos": [
+  "Formar el plural.",
+  "Usar el plural de respeto con <g>તમે</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Singular",
+    "Plural",
+    "Regla"
+   ],
+   "filas": [
+    [
+     "<g>છોકરો</g>",
+     "<g>છોકરા</g>",
+     "<g>-ો</g> pasa a <g>-ા</g>"
+    ],
+    [
+     "<g>છોકરી</g>",
+     "<g>છોકરીઓ</g>",
+     "se agrega <g>-ઓ</g>"
+    ],
+    [
+     "<g>છોકરું</g>",
+     "<g>છોકરાં</g>",
+     "<g>-ું</g> pasa a <g>-ાં</g>"
+    ],
+    [
+     "<g>ભાઈ, બહેન, પુસ્તક</g>",
+     "<g>ભાઈઓ, બહેનો, પુસ્તકો</g>",
+     "se agrega <g>-ઓ</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Con un número, el <g>-ઓ</g> muchas veces se omite: <g>બે ભાઈ</g> (dos hermanos)."
+  },
+  {
+   "tipo": "sec",
+   "t": "El plural de respeto"
+  },
+  {
+   "tipo": "p",
+   "t": "Con <g>તમે</g>, aunque se le hable a una sola persona, todo va en plural. Es la forma de respeto, la que conviene usar al predicar:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે થાકેલા છો?",
+     "lit": "usted · cansados · está",
+     "es": "¿Está cansado?"
+    },
+    {
+     "gu": "તમે ક્યાંના છો?",
+     "lit": "usted · de dónde · es",
+     "es": "¿De dónde es usted?"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-ો</g> → <g>-ા</g>; <g>-ું</g> → <g>-ાં</g>; los demás, <g>-ઓ</g>. Con <g>તમે</g>, plural de respeto."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Plural de <g>છોકરો</g>:",
+   "ops": [
+    "છોકરો",
+    "છોકરા",
+    "છોકરીઓ"
+   ],
+   "ok": 1,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Plural de <g>છોકરી</g>:",
+   "ops": [
+    "છોકરીઓ",
+    "છોકરા"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Plural de <g>કેળું</g>:",
+   "ops": [
+    "કેળાં",
+    "કેળીઓ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તમે બહુ ___ લાગો છો.</g> (Se le ve muy cansado.)",
+   "ops": [
+    "થાકેલો",
+    "થાકેલા",
+    "થાકેલું"
+   ],
+   "ok": 1,
+   "exp": "Con <g>તમે</g>, plural de respeto."
+  }
+ ]
+}
