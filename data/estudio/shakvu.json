@@ -1,0 +1,98 @@
+{
+ "id": "shakvu",
+ "titulo": "Poder: -ી શકવું",
+ "objetivos": [
+  "Decir que alguien puede hacer algo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Poder» es el verbo en <g>-ી</g> + <g>શકવું</g>. Solo se conjuga <g>શકવું</g>:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Persona",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "<g>હું</g>",
+     "<g>હું આવી શકું છું</g>"
+    ],
+    [
+     "<g>તે</g>, <g>તેઓ</g>",
+     "<g>તે આવી શકે છે</g>"
+    ],
+    [
+     "<g>અમે, આપણે</g>",
+     "<g>અમે આવી શકીએ છીએ</g>"
+    ],
+    [
+     "<g>તમે</g>",
+     "<g>તમે આવી શકો છો</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "યહોવા તમને મદદ કરી શકે છે.",
+     "lit": "Jehová · a usted · ayuda · hecho · puede · está",
+     "es": "Jehová lo puede ayudar."
+    },
+    {
+     "gu": "શું હું તમારી સાથે થોડી વાત કરી શકું?",
+     "lit": "¿acaso · yo · usted-de · con · un poco · conversación · hecho · pueda?",
+     "es": "¿Puedo conversar un momento con usted?"
+    },
+    {
+     "gu": "માફ કરજો, આજે હું નહિ આવી શકું.",
+     "lit": "perdone, · hoy · yo · no · venido · pueda",
+     "es": "Perdone, hoy no voy a poder ir."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Poder = verbo en <g>-ી</g> + <g>શકું, શકે, શકીએ, શકો</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>યહોવા તમને મદદ કરી ___.</g>",
+   "ops": [
+    "શકે છે",
+    "શકું છું",
+    "શકો છો"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿Puedo hacerle una pregunta?»:",
+   "ops": [
+    "હું તમને એક સવાલ પૂછી શકું?",
+    "હું તમને એક સવાલ પૂછી શકે?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "Jehová lo puede ayudar.",
+   "piezas": [
+    "યહોવા",
+    "તમને",
+    "મદદ",
+    "કરી",
+    "શકે",
+    "છે."
+   ],
+   "exp": ""
+  }
+ ]
+}

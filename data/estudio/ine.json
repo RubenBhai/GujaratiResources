@@ -1,0 +1,94 @@
+{
+ "id": "ine",
+ "titulo": "«Habiendo hecho»: -ીને",
+ "objetivos": [
+  "Unir dos acciones seguidas sin repetir el verbo conjugado."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Cuando una misma persona hace dos cosas seguidas, el gujarati pone la primera con <g>-ીને</g> y conjuga solo la última. Es como decir «habiendo comido, venga»."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Verbo",
+    "Con <g>-ીને</g>"
+   ],
+   "filas": [
+    [
+     "<g>જમવું</g> comer",
+     "<g>જમીને</g>"
+    ],
+    [
+     "<g>કરવું</g> hacer",
+     "<g>કરીને</g>"
+    ],
+    [
+     "<g>જવું</g> ir",
+     "<g>જઈને</g>"
+    ],
+    [
+     "<g>લેવું</g> tomar",
+     "<g>લઈને</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જમીને આવો.",
+     "lit": "habiendo comido · venga",
+     "es": "Venga ya comido."
+    },
+    {
+     "gu": "હું ઘરે જઈને તમને ફોન કરીશ.",
+     "lit": "yo · casa-a · habiendo ido · a usted · teléfono · haré",
+     "es": "Llego a casa y lo llamo."
+    },
+    {
+     "gu": "તેણે બાઇબલ ખોલીને કલમ વાંચી.",
+     "lit": "él · Biblia · habiendo abierto · versículo · leyó",
+     "es": "Abrió la Biblia y leyó el versículo."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>કરીને</g> está en dos expresiones que ya conoces: <g>કૃપા કરીને</g> (por favor) y <g>ખાસ કરીને</g> (sobre todo)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Dos acciones seguidas: la primera con <g>-ીને</g>; solo la última se conjuga."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Abrió la Biblia y leyó»:",
+   "ops": [
+    "તેણે બાઇબલ ખોલીને વાંચ્યું.",
+    "તેણે બાઇબલ ખોલીને વાંચીને."
+   ],
+   "ok": 0,
+   "exp": "Solo la última acción se conjuga."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>હું ઘરે ___ તમને ફોન કરીશ.</g>",
+   "ops": [
+    "જઈને",
+    "જાઉં છું",
+    "ગયો"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Abrió la Biblia y leyó el versículo.",
+   "gu": "તેણે બાઇબલ ખોલીને કલમ વાંચી."
+  }
+ ]
+}

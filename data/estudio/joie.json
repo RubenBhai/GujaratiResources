@@ -1,0 +1,85 @@
+{
+ "id": "joie",
+ "titulo": "Hay que: -વું જોઈએ",
+ "objetivos": [
+  "Decir lo que uno debería hacer."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Debería» o «hay que» es el infinitivo + <g>જોઈએ</g>, que no cambia. El que debe va con <g>-એ</g>:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Quién",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "yo",
+     "<g>મારે જવું જોઈએ</g>"
+    ],
+    [
+     "usted",
+     "<g>તમારે જવું જોઈએ</g>"
+    ],
+    [
+     "nosotros",
+     "<g>આપણે જવું જોઈએ</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આપણે દરરોજ બાઇબલ વાંચવું જોઈએ.",
+     "lit": "nosotros · cada día · Biblia · leer · se necesita",
+     "es": "Deberíamos leer la Biblia todos los días."
+    },
+    {
+     "gu": "મારે હવે જવું જોઈએ.",
+     "lit": "a mí · ahora · ir · se necesita",
+     "es": "Ya me debería ir."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con un objeto, el infinitivo a veces concuerda con él: <g>આપણે પ્રાર્થના કરવી જોઈએ</g>, porque <g>પ્રાર્થના</g> es femenino. Lo verás mucho en las publicaciones."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>મારે / તમારે / આપણે</g> + <g>-વું જોઈએ</g> = debería, hay que."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Ya me debería ir»:",
+   "ops": [
+    "મારે હવે જવું જોઈએ.",
+    "હું હવે જવું જોઈએ."
+   ],
+   "ok": 0,
+   "exp": "El que debe va con <g>-એ</g>: <g>મારે</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ દરરોજ બાઇબલ વાંચવું જોઈએ.</g> (usted)",
+   "ops": [
+    "તમારે",
+    "તમે",
+    "તમને"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Deberíamos leer la Biblia todos los días.",
+   "gu": "આપણે દરરોજ બાઇબલ વાંચવું જોઈએ."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "va-mate",
+ "titulo": "Para: -વા માટે",
+ "objetivos": [
+  "Decir para qué se hace algo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Para + verbo» es el infinitivo en <g>-વા</g> + <g>માટે</g>. Es el mismo cambio de la lección 4.5: antes de una posposición, <g>-વું</g> pasa a <g>-વા</g>."
+  },
+  {
+   "tipo": "p",
+   "t": "Con verbos de movimiento (venir, ir) basta con <g>-વા</g>: <g>તમને મળવા આવ્યા</g> (vinimos a verlo)."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "બાઇબલ સમજવા માટે આ પુસ્તક તમને મદદ કરશે.",
+     "lit": "Biblia · entender-para · este · libro · a usted · ayuda · hará",
+     "es": "Este libro lo va a ayudar a entender la Biblia."
+    },
+    {
+     "gu": "અમે તમને એક સારા સમાચાર જણાવવા આવ્યા છીએ.",
+     "lit": "nosotros · a usted · una · buena · noticia · contar-a · venido · estamos",
+     "es": "Vinimos a contarle una buena noticia."
+    },
+    {
+     "gu": "પ્રચારમાં જવા માટે હું વહેલો ઊઠું છું.",
+     "lit": "predicación-a · ir-para · yo · temprano · me levanto · estoy",
+     "es": "Me levanto temprano para ir a predicar."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Lo mismo con otras posposiciones: <g>દરરોજ બાઇબલ વાંચવાથી આપણને શક્તિ મળે છે</g> (leer la Biblia cada día nos da fuerzas)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Para + verbo = <g>-વા માટે</g>. Con venir o ir, basta <g>-વા</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«para entender la Biblia»:",
+   "ops": [
+    "બાઇબલ સમજવા માટે",
+    "બાઇબલ સમજવું માટે"
+   ],
+   "ok": 0,
+   "exp": "<g>-વું</g> pasa a <g>-વા</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Vinimos a verlo»:",
+   "ops": [
+    "અમે તમને મળવા આવ્યા છીએ.",
+    "અમે તમને મળવું આવ્યા છીએ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Me levanto temprano para ir a predicar.",
+   "gu": "પ્રચારમાં જવા માટે હું વહેલો ઊઠું છું.",
+   "nota": "También: <g>હું પ્રચારમાં જવા માટે વહેલો ઊઠું છું.</g>"
+  }
+ ]
+}

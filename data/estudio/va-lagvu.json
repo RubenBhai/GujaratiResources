@@ -1,0 +1,69 @@
+{
+ "id": "va-lagvu",
+ "titulo": "Empezar a: -વા લાગવું",
+ "objetivos": [
+  "Decir que algo empezó."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Empezar a» es el infinitivo en <g>-વા</g> + <g>લાગવું</g>. Casi siempre va en pasado, y <g>લાગ્યો, લાગી, લાગ્યા</g> concuerda con el que empieza."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "અચાનક વરસાદ પડવા લાગ્યો.",
+     "lit": "de repente · lluvia · caer-a · empezó",
+     "es": "De repente empezó a llover."
+    },
+    {
+     "gu": "તે દરરોજ પ્રાર્થના કરવા લાગી.",
+     "lit": "ella · cada día · oración · hacer-a · empezó",
+     "es": "Empezó a orar todos los días."
+    },
+    {
+     "gu": "બધા હસવા લાગ્યા.",
+     "lit": "todos · reír-a · empezaron",
+     "es": "Todos se pusieron a reír."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "En las publicaciones también se ve <g>-વાનું શરૂ કર્યું</g>: <g>તેણે બાઇબલ વાંચવાનું શરૂ કર્યું</g> (empezó a leer la Biblia)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Empezar a = <g>-વા</g> + <g>લાગ્યો / લાગી / લાગ્યા</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>અચાનક વરસાદ પડવા ___.</g>",
+   "ops": [
+    "લાગ્યો",
+    "લાગી",
+    "લાગ્યું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Empezó a orar todos los días» (ella):",
+   "ops": [
+    "તે દરરોજ પ્રાર્થના કરવા લાગી.",
+    "તે દરરોજ પ્રાર્થના કરવું લાગી."
+   ],
+   "ok": 0,
+   "exp": "Antes de <g>લાગવું</g>, <g>-વું</g> pasa a <g>-વા</g>."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Todos se pusieron a reír.",
+   "gu": "બધા હસવા લાગ્યા."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "jethi",
+ "titulo": "Para que: જેથી",
+ "objetivos": [
+  "Decir «para que» cuando hay otra persona."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Cuando el «para» tiene otro sujeto («para que él…»), se usa <g>જેથી</g> + la forma corta del verbo (lección 9.4), muchas veces con <g>શકે</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "ધીમે બોલો, જેથી બધા સમજી શકે.",
+     "lit": "despacio · hable, · para que · todos · entendido · puedan",
+     "es": "Hable despacio, para que todos puedan entender."
+    },
+    {
+     "gu": "યહોવાએ આપણને બાઇબલ આપ્યું, જેથી આપણે તેમને ઓળખી શકીએ.",
+     "lit": "Jehová · a nosotros · Biblia · dio, · para que · nosotros · a él · conocido · podamos",
+     "es": "Jehová nos dio la Biblia para que podamos conocerlo."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Para que = <g>જેથી</g> + <g>શકે</g>, <g>શકીએ</g>… (la forma corta, sin <g>છે</g>)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>ધીમે બોલો, ___ બધા સમજી શકે.</g>",
+   "ops": [
+    "જેથી",
+    "કેમ કે",
+    "છતાં"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«para que podamos conocerlo»:",
+   "ops": [
+    "જેથી આપણે તેમને ઓળખી શકીએ",
+    "જેથી આપણે તેમને ઓળખી શકીએ છીએ"
+   ],
+   "ok": 0,
+   "exp": "Después de <g>જેથી</g>, la forma corta."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Hable despacio, para que todos puedan entender.",
+   "gu": "ધીમે બોલો, જેથી બધા સમજી શકે."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "kahyu-ke",
+ "titulo": "Lo que alguien dijo: કહ્યું કે",
+ "objetivos": [
+  "Contar lo que otra persona dijo o preguntó."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para contar lo que alguien dijo se pone <g>કહ્યું કે</g> y después las palabras casi tal como se dijeron, sin cambiar el tiempo ni la persona."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તેણે કહ્યું કે હું કાલે આવીશ.",
+     "lit": "él · dijo · que · yo · mañana · vendré",
+     "es": "Dijo que vendría mañana.",
+     "nota": "Ese «yo» es el que habló, no tú."
+    },
+    {
+     "gu": "બહેને પૂછ્યું કે તમે ક્યારે આવશો.",
+     "lit": "hermana · preguntó · que · usted · cuándo · vendrá",
+     "es": "La hermana preguntó cuándo va a venir usted."
+    },
+    {
+     "gu": "મેં તેને કહ્યું કે ચિંતા ન કરો.",
+     "lit": "yo · a él · dije · que · preocupación · no · haga",
+     "es": "Le dije que no se preocupara."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>કહ્યું કે</g> + las palabras tal como se dijeron. Para preguntas: <g>પૂછ્યું કે</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Dijo que vendría mañana»:",
+   "ops": [
+    "તેણે કહ્યું કે હું કાલે આવીશ.",
+    "તેણે કહ્યું કે હું કાલે આવતો હતો."
+   ],
+   "ok": 0,
+   "exp": "Las palabras van tal como se dijeron: «yo vendré»."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>બહેને ___ કે તમે ક્યારે આવશો.</g>",
+   "ops": [
+    "પૂછ્યું",
+    "આપ્યું",
+    "લીધું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Le dije que no se preocupara.",
+   "gu": "મેં તેને કહ્યું કે ચિંતા ન કરો."
+  }
+ ]
+}

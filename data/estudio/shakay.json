@@ -1,0 +1,73 @@
+{
+ "id": "shakay",
+ "titulo": "«Se puede» y «se dice»",
+ "objetivos": [
+  "Decir algo sin decir quién lo hace."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para hablar sin decir quién hace la acción, se agrega <g>-ાય</g> a la raíz: <g>કર-</g> → <g>કરાય</g> (se hace). Si la raíz termina en vocal, va <g>-વાય</g>: <g>કહે-</g> → <g>કહેવાય</g> (se dice)."
+  },
+  {
+   "tipo": "p",
+   "t": "Con <g>શકવું</g> queda «se puede»: <g>બેસી શકાય</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "ગુજરાતીમાં આને શું કહેવાય?",
+     "lit": "gujarati-en · esto-a · qué · se dice",
+     "es": "¿Cómo se dice esto en gujarati?",
+     "nota": "Muy útil para aprender."
+    },
+    {
+     "gu": "અહીં બેસી શકાય?",
+     "lit": "aquí · sentado · se puede",
+     "es": "¿Se puede sentar aquí?"
+    },
+    {
+     "gu": "આવું ન કરાય.",
+     "lit": "así · no · se hace",
+     "es": "Eso no se hace."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>કહેવાય</g> también es «se llama» o «se considera»: <g>એને જ સાચો પ્રેમ કહેવાય</g> (eso sí es amor verdadero)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Sin decir quién: raíz + <g>-ાય</g>. <g>-ી શકાય</g> = se puede. <g>કહેવાય</g> = se dice."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«¿Cómo se dice esto en gujarati?»:",
+   "ops": [
+    "ગુજરાતીમાં આને શું કહેવાય?",
+    "ગુજરાતીમાં આને શું કહું છું?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿Se puede sentar aquí?»:",
+   "ops": [
+    "અહીં બેસી શકાય?",
+    "અહીં બેસવું શકાય?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Eso no se hace.",
+   "gu": "આવું ન કરાય."
+  }
+ ]
+}

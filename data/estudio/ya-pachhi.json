@@ -1,0 +1,69 @@
+{
+ "id": "ya-pachhi",
+ "titulo": "Después de: -યા પછી",
+ "objetivos": [
+  "Decir lo que pasa después de otra cosa."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Después de + verbo» es la forma del pasado en <g>-યા</g> + <g>પછી</g>: <g>જમ્યા પછી</g>, <g>ગયા પછી</g>, <g>લીધા પછી</g>. No cambia según quién lo hace."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જમ્યા પછી આપણે વાત કરીશું.",
+     "lit": "comido · después · nosotros · conversación · haremos",
+     "es": "Después de comer conversamos."
+    },
+    {
+     "gu": "સભા પૂરી થયા પછી અમે ચા પીધી.",
+     "lit": "reunión · completa · hecho · después · nosotros · té · bebimos",
+     "es": "Después de la reunión tomamos té."
+    },
+    {
+     "gu": "બાપ્તિસ્મા લીધા પછી તેનું જીવન બદલાઈ ગયું.",
+     "lit": "bautismo · tomado · después · su · vida · cambiada · fue",
+     "es": "Después de bautizarse, su vida cambió."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con un nombre basta <g>પછી</g>: <g>સભા પછી</g> (después de la reunión)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Después de = <g>-યા પછી</g>: <g>જમ્યા પછી</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Después de comer»:",
+   "ops": [
+    "જમ્યા પછી",
+    "જમવા પછી",
+    "જમતા પછી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Después de bautizarse»:",
+   "ops": [
+    "બાપ્તિસ્મા લીધા પછી",
+    "બાપ્તિસ્મા લેવા પછી"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Después de comer conversamos.",
+   "gu": "જમ્યા પછી આપણે વાત કરીશું."
+  }
+ ]
+}

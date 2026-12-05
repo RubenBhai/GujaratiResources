@@ -1,0 +1,71 @@
+{
+ "id": "lage-chhe",
+ "titulo": "Me parece que: લાગે છે કે",
+ "objetivos": [
+  "Opinar con suavidad.",
+  "Preguntar la opinión del otro."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para opinar con suavidad se dice <g>મને લાગે છે કે…</g> (me parece que…). El que opina va con <g>-ને</g>, como en <g>મને ગમે છે</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મને લાગે છે કે આ સાચું છે.",
+     "lit": "a mí · parece · está · que · esto · verdad · es",
+     "es": "Me parece que esto es verdad."
+    },
+    {
+     "gu": "તમને શું લાગે છે?",
+     "lit": "a usted · qué · parece · está",
+     "es": "¿Qué le parece?",
+     "nota": "La mejor pregunta para que el amo de casa hable."
+    },
+    {
+     "gu": "મને લાગ્યું કે તમે ઘરે નથી.",
+     "lit": "a mí · pareció · que · usted · casa-en · no está",
+     "es": "Pensé que no estaba en casa."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Sin <g>કે</g>, <g>લાગવું</g> es «verse» o «sentir»: <g>તમે થાકેલા લાગો છો</g> (se ve cansado), <g>મને ભૂખ લાગી છે</g> (tengo hambre)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>મને લાગે છે કે</g> = me parece que. <g>તમને શું લાગે છે?</g> = ¿qué le parece?"
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Le preguntas su opinión al amo de casa:",
+   "ops": [
+    "તમને શું લાગે છે?",
+    "તમે શું લાગો છો?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ લાગે છે કે આ સાચું છે.</g>",
+   "ops": [
+    "મને",
+    "હું",
+    "મારે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Pensé que no estaba en casa.",
+   "gu": "મને લાગ્યું કે તમે ઘરે નથી."
+  }
+ ]
+}

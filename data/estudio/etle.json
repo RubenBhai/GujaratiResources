@@ -1,0 +1,65 @@
+{
+ "id": "etle",
+ "titulo": "Por eso: એટલે, તેથી",
+ "objetivos": [
+  "Decir la consecuencia de algo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para la consecuencia se pone <g>એટલે</g> (al hablar) o <g>તેથી</g> (escrito) al comienzo de la segunda parte."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મને તાવ હતો, એટલે હું ન આવ્યો.",
+     "lit": "a mí · fiebre · había, · por eso · yo · no · vine",
+     "es": "Tenía fiebre, por eso no fui."
+    },
+    {
+     "gu": "યહોવા આપણને પ્રેમ કરે છે, તેથી તે આપણી કાળજી રાખે છે.",
+     "lit": "Jehová · a nosotros · amor · hace · está, · por eso · él · nuestro · cuidado · tiene · está",
+     "es": "Jehová nos ama, por eso nos cuida."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>એટલે કે</g> es «es decir». Se usa mucho al explicar un versículo."
+  },
+  {
+   "tipo": "clave",
+   "t": "Consecuencia: <g>એટલે</g>, <g>તેથી</g>. Para explicar: <g>એટલે કે</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>મને તાવ હતો, ___ હું ન આવ્યો.</g>",
+   "ops": [
+    "એટલે",
+    "કેમ કે",
+    "પણ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Al explicar un versículo: «es decir…»",
+   "ops": [
+    "એટલે કે",
+    "કેમ કે",
+    "છતાં"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Jehová nos ama, por eso nos cuida.",
+   "gu": "યહોવા આપણને પ્રેમ કરે છે, તેથી તે આપણી કાળજી રાખે છે."
+  }
+ ]
+}

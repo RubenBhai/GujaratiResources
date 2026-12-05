@@ -1,0 +1,69 @@
+{
+ "id": "je-te",
+ "titulo": "El que…: જે … તે",
+ "objetivos": [
+  "Decir «el que…», «lo que…»."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El gujarati arma el «que» en dos partes, como el «cuando»: <g>જે</g> (el que) abre la primera y <g>તે</g> (ese) abre la segunda. Es como decir «quien ama, ese…»."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જે પ્રેમ કરે છે, તે ધીરજ રાખે છે.",
+     "lit": "quien · amor · hace · está, · ese · paciencia · tiene · está",
+     "es": "El que ama es paciente."
+    },
+    {
+     "gu": "જે પુસ્તક મેં તમને આપ્યું, તે વાંચ્યું?",
+     "lit": "que · libro · yo · a usted · di, · ese · leyó",
+     "es": "¿Leyó el libro que le di?"
+    },
+    {
+     "gu": "જે લોકો યહોવાને પ્રેમ કરે છે, તેઓ તેમની આજ્ઞાઓ પાળે છે.",
+     "lit": "que · personas · Jehová-a · amor · hacen · están, · ellos · sus · mandatos · cumplen · están",
+     "es": "Los que aman a Jehová cumplen sus mandatos."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>જે</g> cambia antes de una posposición, como los demás pronombres: <g>જેને</g> (a quien), <g>જેનું</g> (cuyo), <g>જેમાં</g> (en el que)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>જે …, તે …</g> = el que…, ese… Primero la descripción, después lo que se dice."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>જે પ્રેમ કરે છે, ___ ધીરજ રાખે છે.</g>",
+   "ops": [
+    "તે",
+    "જે",
+    "તો"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿Leyó el libro que le di?»:",
+   "ops": [
+    "જે પુસ્તક મેં તમને આપ્યું, તે વાંચ્યું?",
+    "તે પુસ્તક મેં તમને આપ્યું, જે વાંચ્યું?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "El que ama es paciente.",
+   "gu": "જે પ્રેમ કરે છે, તે ધીરજ રાખે છે."
+  }
+ ]
+}

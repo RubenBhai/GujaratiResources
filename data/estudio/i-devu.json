@@ -1,0 +1,65 @@
+{
+ "id": "i-devu",
+ "titulo": "Hacer para otro o del todo: -ી દેવું",
+ "objetivos": [
+  "Usar <g>દેવું</g> como segundo verbo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Con <g>દેવું</g> (dar) detrás, la acción va hacia otra persona, o se hace de una vez, sin dudar. El pasado de <g>દેવું</g> es <g>દીધું</g>, y como es un verbo con objeto, el sujeto lleva <g>-એ</g>: <g>મેં</g>, <g>તેણે</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મેં તેને બધું કહી દીધું.",
+     "lit": "yo · a él · todo · dicho · di",
+     "es": "Se lo dije todo."
+    },
+    {
+     "gu": "આ પત્રિકા તમારા પડોશીને પણ આપી દેજો.",
+     "lit": "este · folleto · su · vecino-a · también · dado · dé (después)",
+     "es": "Déle este folleto también a su vecino."
+    },
+    {
+     "gu": "ચિંતા છોડી દો.",
+     "lit": "preocupación · dejado · dé",
+     "es": "Deje de preocuparse."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-ી દેવું</g> = hacia otro, o de una vez: <g>કહી દીધું</g>, <g>આપી દો</g>, <g>છોડી દો</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Se lo dije todo»:",
+   "ops": [
+    "મેં તેને બધું કહી દીધું.",
+    "હું તેને બધું કહી દીધો."
+   ],
+   "ok": 0,
+   "exp": "Con <g>દેવું</g>, el pasado lleva <g>મેં</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ચિંતા છોડી ___.</g> (Deje de preocuparse.)",
+   "ops": [
+    "દો",
+    "લો",
+    "જાઓ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Déle este folleto también a su vecino.",
+   "gu": "આ પત્રિકા તમારા પડોશીને પણ આપી દેજો."
+  }
+ ]
+}

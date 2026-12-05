@@ -1,0 +1,69 @@
+{
+ "id": "ane-pan",
+ "titulo": "Y, pero: અને, પણ",
+ "objetivos": [
+  "Unir dos ideas y contrastarlas."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>અને</g> es «y». <g>પણ</g> tiene dos usos: al comienzo de la segunda parte es «pero»; después de una palabra es «también»."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ મારી પત્ની છે અને આ મારો દીકરો.",
+     "lit": "esta · mi · esposa · es · y · este · mi · hijo",
+     "es": "Esta es mi esposa y este es mi hijo."
+    },
+    {
+     "gu": "હું ગુજરાતી વાંચું છું, પણ હજી બરાબર બોલી શકતો નથી.",
+     "lit": "yo · gujarati · leo · estoy, · pero · todavía · bien · hablado · pudiendo · no estoy",
+     "es": "Leo gujarati, pero todavía no lo hablo bien."
+    },
+    {
+     "gu": "તે પણ આવશે.",
+     "lit": "él · también · vendrá",
+     "es": "Él también va a venir."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "En las publicaciones, «pero» también se escribe <g>પરંતુ</g>."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>અને</g> = y. <g>પણ</g> al comienzo = pero; después de una palabra = también."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>હું ગુજરાતી વાંચું છું, ___ હજી બરાબર બોલી શકતો નથી.</g>",
+   "ops": [
+    "પણ",
+    "અને",
+    "કે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Él también va a venir»:",
+   "ops": [
+    "તે પણ આવશે.",
+    "પણ તે આવશે."
+   ],
+   "ok": 0,
+   "exp": "Al comienzo, <g>પણ</g> sería «pero él va a venir»."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Esta es mi esposa y este es mi hijo.",
+   "gu": "આ મારી પત્ની છે અને આ મારો દીકરો."
+  }
+ ]
+}

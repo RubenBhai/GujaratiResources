@@ -1,0 +1,65 @@
+{
+ "id": "karta",
+ "titulo": "Comparar: કરતાં, સૌથી",
+ "objetivos": [
+  "Comparar dos cosas.",
+  "Decir «el más…»."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El adjetivo no cambia: se compara con <g>કરતાં</g> (que) después de lo comparado. <g>વધારે</g> (más) es opcional. «El más…» es <g>સૌથી</g> (de todos)."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મારો ભાઈ મારા કરતાં મોટો છે.",
+     "lit": "mi · hermano · mí · que · grande · es",
+     "es": "Mi hermano es mayor que yo."
+    },
+    {
+     "gu": "પૈસા કરતાં કુટુંબ વધારે મહત્ત્વનું છે.",
+     "lit": "dinero · que · familia · más · importante · es",
+     "es": "La familia es más importante que el dinero."
+    },
+    {
+     "gu": "બાઇબલ દુનિયાનું સૌથી જાણીતું પુસ્તક છે.",
+     "lit": "Biblia · mundo-de · de todos · conocido · libro · es",
+     "es": "La Biblia es el libro más conocido del mundo."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>A, B કરતાં (વધારે) …</g> = A es más… que B. <g>સૌથી</g> = el más."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Mi hermano es mayor que yo»:",
+   "ops": [
+    "મારો ભાઈ મારા કરતાં મોટો છે.",
+    "મારો ભાઈ હું કરતાં મોટો છે."
+   ],
+   "ok": 0,
+   "exp": "Antes de <g>કરતાં</g> va <g>મારા</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«el libro más conocido»:",
+   "ops": [
+    "સૌથી જાણીતું પુસ્તક",
+    "વધારે જાણીતું પુસ્તક"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "La familia es más importante que el dinero.",
+   "gu": "પૈસા કરતાં કુટુંબ વધારે મહત્ત્વનું છે."
+  }
+ ]
+}

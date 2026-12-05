@@ -1,0 +1,101 @@
+{
+ "id": "fijas",
+ "titulo": "Expresiones fijas de la Biblia",
+ "objetivos": [
+  "Reconocer expresiones que se usan como bloques."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Muchas expresiones de las publicaciones conviene aprenderlas enteras. Varias usan posposiciones: <g>તરીકે</g> (como, en calidad de), <g>પ્રમાણે</g> (según), <g>નજીક</g> (cerca de)."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Expresión",
+    "Literal",
+    "Significado"
+   ],
+   "filas": [
+    [
+     "<g>દાખલા તરીકે</g>",
+     "ejemplo · como",
+     "por ejemplo"
+    ],
+    [
+     "<g>બાઇબલ પ્રમાણે</g>",
+     "Biblia · según",
+     "según la Biblia"
+    ],
+    [
+     "<g>યહોવાની નજીક આવવું</g>",
+     "Jehová-de · cerca · venir",
+     "acercarse a Jehová"
+    ],
+    [
+     "<g>ઈશ્વરનું રાજ્ય</g>",
+     "Dios-de · reino",
+     "el Reino de Dios"
+    ],
+    [
+     "<g>છેલ્લા દિવસો</g>",
+     "últimos · días",
+     "los últimos días"
+    ],
+    [
+     "<g>પવિત્ર શક્તિ</g>",
+     "santa · fuerza",
+     "el espíritu santo"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "બાઇબલ પ્રમાણે, આપણે છેલ્લા દિવસોમાં જીવીએ છીએ.",
+     "lit": "Biblia · según, · nosotros · últimos · días-en · vivimos · estamos",
+     "es": "Según la Biblia, vivimos en los últimos días."
+    },
+    {
+     "gu": "દાખલા તરીકે, માથ્થી ૨૪:૧૪ વાંચીએ.",
+     "lit": "ejemplo · como, · Mateo · 24:14 · leamos",
+     "es": "Por ejemplo, leamos Mateo 24:14."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Aprende estas expresiones como bloques: <g>દાખલા તરીકે</g>, <g>બાઇબલ પ્રમાણે</g>, <g>યહોવાની નજીક આવવું</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«por ejemplo»:",
+   "ops": [
+    "દાખલા તરીકે",
+    "દાખલા પ્રમાણે",
+    "દાખલાની નજીક"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«acercarse a Jehová»:",
+   "ops": [
+    "યહોવાની નજીક આવવું",
+    "યહોવા નજીક આવવું",
+    "યહોવાને નજીક આવવું"
+   ],
+   "ok": 0,
+   "exp": "<g>નજીક</g> pide <g>-ની</g>."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Según la Biblia, vivimos en los últimos días.",
+   "gu": "બાઇબલ પ્રમાણે, આપણે છેલ્લા દિવસોમાં જીવીએ છીએ."
+  }
+ ]
+}

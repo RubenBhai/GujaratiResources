@@ -1,0 +1,69 @@
+{
+ "id": "tyare",
+ "titulo": "Cuando: ત્યારે, જ્યારે",
+ "objetivos": [
+  "Decir cuándo pasó algo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Cuando» se arma en dos partes: <g>જ્યારે</g> (cuando) en la primera y <g>ત્યારે</g> (entonces) en la segunda."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જ્યારે હું નાનો હતો, ત્યારે અમે ગામમાં રહેતા હતા.",
+     "lit": "cuando · yo · pequeño · era, · entonces · nosotros · pueblo-en · vivíamos",
+     "es": "Cuando era niño, vivíamos en un pueblo."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Al hablar casi siempre se omite <g>જ્યારે</g>, y queda solo <g>ત્યારે</g> al final de la primera parte:"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે ફોન કર્યો ત્યારે હું સભામાં હતો.",
+     "lit": "usted · teléfono · hizo · entonces · yo · reunión-en · estaba",
+     "es": "Cuando usted llamó, yo estaba en la reunión."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>જ્યારે …, ત્યારે …</g> = cuando… Al hablar: <g>… ત્યારે</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ફોન કર્યો ___ હું સભામાં હતો.</g>",
+   "ops": [
+    "ત્યારે",
+    "એટલે",
+    "પણ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Cuando era niño…» (habla un hombre):",
+   "ops": [
+    "હું નાનો હતો ત્યારે…",
+    "હું નાની હતી ત્યારે…"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Cuando usted llamó, yo estaba en la reunión.",
+   "gu": "તમે ફોન કર્યો ત્યારે હું સભામાં હતો."
+  }
+ ]
+}

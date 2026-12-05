@@ -1,0 +1,74 @@
+{
+ "id": "ke-o",
+ "titulo": "O: કે, અથવા",
+ "objetivos": [
+  "Ofrecer dos opciones."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "En las preguntas, «o» es <g>કે</g>. En las afirmaciones y en lo escrito se usa <g>અથવા</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે ચા લેશો કે કૉફી?",
+     "lit": "usted · té · tomará · o · café",
+     "es": "¿Quiere té o café?"
+    },
+    {
+     "gu": "આજે કે કાલે?",
+     "lit": "hoy · o · mañana",
+     "es": "¿Hoy o mañana?"
+    },
+    {
+     "gu": "તમે શનિવારે અથવા રવિવારે આવી શકો છો.",
+     "lit": "usted · sábado-en · o · domingo-en · venido · puede · está",
+     "es": "Puede venir el sábado o el domingo."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>કે</g> también significa «que». Ese uso lo verás en la lección 14.5."
+  },
+  {
+   "tipo": "clave",
+   "t": "«O» en preguntas: <g>કે</g>. En afirmaciones: <g>અથવા</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>તમે ચા લેશો ___ કૉફી?</g>",
+   "ops": [
+    "કે",
+    "પણ",
+    "અને"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Puede venir el sábado o el domingo»:",
+   "ops": [
+    "તમે શનિવારે અથવા રવિવારે આવી શકો છો.",
+    "તમે શનિવારે પણ રવિવારે આવી શકો છો."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "¿Hoy o mañana?",
+   "piezas": [
+    "આજે",
+    "કે",
+    "કાલે?"
+   ],
+   "exp": ""
+  }
+ ]
+}

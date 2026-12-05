@@ -1,0 +1,66 @@
+{
+ "id": "jo-to",
+ "titulo": "Si…, entonces…: જો … તો",
+ "objetivos": [
+  "Poner una condición."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "La condición va primero, con <g>જો</g> (si), y lo que sigue va después, con <g>તો</g> (entonces). El <g>જો</g> se puede omitir; el <g>તો</g>, casi nunca. En la condición, el verbo va en la forma corta."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જો વરસાદ પડે, તો આપણે ઘરે રહીશું.",
+     "lit": "si · lluvia · caiga, · entonces · nosotros · casa-en · quedaremos",
+     "es": "Si llueve, nos quedamos en casa."
+    },
+    {
+     "gu": "તમને સમય હોય, તો હું એક કલમ બતાવું?",
+     "lit": "a usted · tiempo · haya, · entonces · yo · un · versículo · muestre",
+     "es": "Si tiene tiempo, ¿le muestro un versículo?",
+     "nota": "Muy útil en la predicación."
+    },
+    {
+     "gu": "તમે ઇચ્છો તો આવતા અઠવાડિયે ફરી આવીશું.",
+     "lit": "usted · quiera · entonces · próxima · semana-en · otra vez · vendremos",
+     "es": "Si quiere, volvemos la próxima semana."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>(જો) …, તો …</g> = si…, entonces… El <g>તો</g> no se omite."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>તમને સમય હોય, ___ હું એક કલમ બતાવું?</g>",
+   "ops": [
+    "તો",
+    "જો",
+    "કે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Si llueve, nos quedamos en casa»:",
+   "ops": [
+    "જો વરસાદ પડે, તો આપણે ઘરે રહીશું.",
+    "તો વરસાદ પડે, જો આપણે ઘરે રહીશું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Si quiere, volvemos la próxima semana.",
+   "gu": "તમે ઇચ્છો તો આવતા અઠવાડિયે ફરી આવીશું."
+  }
+ ]
+}

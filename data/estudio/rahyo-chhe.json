@@ -1,0 +1,90 @@
+{
+ "id": "rahyo-chhe",
+ "titulo": "Estar haciendo: -ી રહ્યો છે",
+ "objetivos": [
+  "Subrayar que algo está pasando ahora mismo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para decir que algo está pasando en este momento: el verbo en <g>-ી</g> + <g>રહ્યો છે</g>. <g>રહ્યો</g> concuerda con quien hace la acción:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Quién",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "un hombre",
+     "<g>હું વાંચી રહ્યો છું</g>"
+    ],
+    [
+     "una mujer",
+     "<g>હું વાંચી રહી છું</g>"
+    ],
+    [
+     "varios, o <g>તમે</g>",
+     "<g>અમે વાંચી રહ્યા છીએ</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "અમે અમારા પડોશીઓની મુલાકાત લઈ રહ્યા છીએ.",
+     "lit": "nosotros · nuestros · vecinos-de · visita · tomando · estamos",
+     "es": "Estamos visitando a nuestros vecinos."
+    },
+    {
+     "gu": "બહાર વરસાદ પડી રહ્યો છે.",
+     "lit": "afuera · lluvia · cayendo · está",
+     "es": "Está lloviendo afuera."
+    },
+    {
+     "gu": "આજે દુનિયામાં શું થઈ રહ્યું છે?",
+     "lit": "hoy · mundo-en · qué · pasando · está",
+     "es": "¿Qué está pasando hoy en el mundo?"
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "El presente simple ya puede decir «estoy leyendo» (lección 6.1). Esta forma solo subraya «ahora mismo»."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-ી રહ્યો છે</g> = lo está haciendo ahora mismo. <g>રહ્યો</g> concuerda como un adjetivo."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>બહાર વરસાદ પડી ___.</g>",
+   "ops": [
+    "રહ્યો છે",
+    "રહી છે",
+    "રહ્યું છે"
+   ],
+   "ok": 0,
+   "exp": "<g>વરસાદ</g> es masculino."
+  },
+  {
+   "tipo": "elige",
+   "q": "Ella dice: «Estoy cocinando».",
+   "ops": [
+    "હું રસોઈ બનાવી રહી છું.",
+    "હું રસોઈ બનાવી રહ્યો છું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Estamos visitando a nuestros vecinos.",
+   "gu": "અમે અમારા પડોશીઓની મુલાકાત લઈ રહ્યા છીએ."
+  }
+ ]
+}

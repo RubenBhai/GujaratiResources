@@ -1,0 +1,69 @@
+{
+ "id": "vanu-chhe",
+ "titulo": "Tengo que (algo pendiente): -વાનું છે",
+ "objetivos": [
+  "Hablar de lo que uno tiene planeado o pendiente."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para lo que está en la agenda (un plan, algo pendiente) se usa el infinitivo en <g>-વાનું</g> + <g>છે</g>, con <g>મારે</g>, <g>તમારે</g>… No es una obligación: es lo que toca."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મારે આજે બજારે જવાનું છે.",
+     "lit": "a mí · hoy · mercado-a · ir-de · es",
+     "es": "Hoy tengo que ir al mercado."
+    },
+    {
+     "gu": "તમારે ક્યાં જવાનું છે?",
+     "lit": "a usted · dónde · ir-de · es",
+     "es": "¿A dónde tiene que ir?",
+     "nota": "Lo que pregunta el chofer de rickshaw."
+    },
+    {
+     "gu": "આવતા અઠવાડિયે અમારે સંમેલનમાં જવાનું છે.",
+     "lit": "próxima · semana-en · a nosotros · asamblea-a · ir-de · es",
+     "es": "La próxima semana vamos a la asamblea."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "En pasado: <g>મારે જવાનું હતું</g> = tenía que ir (era el plan)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>મારે … -વાનું છે</g> = tengo que (está en mis planes)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«¿A dónde tiene que ir?»:",
+   "ops": [
+    "તમારે ક્યાં જવાનું છે?",
+    "તમે ક્યાં જવાનું છો?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Hoy tengo que ir al mercado» (un plan):",
+   "ops": [
+    "મારે આજે બજારે જવાનું છે.",
+    "હું આજે બજારે જવાનું છું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "La próxima semana vamos a la asamblea.",
+   "gu": "આવતા અઠવાડિયે અમારે સંમેલનમાં જવાનું છે."
+  }
+ ]
+}

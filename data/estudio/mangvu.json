@@ -1,0 +1,78 @@
+{
+ "id": "mangvu",
+ "titulo": "Querer: -વા માંગવું",
+ "objetivos": [
+  "Decir lo que uno quiere hacer.",
+  "Pedir una cosa."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Querer hacer algo» es el infinitivo en <g>-વા</g> + <g>માંગવું</g>, conjugado como cualquier verbo: <g>હું શીખવા માંગું છું</g>."
+  },
+  {
+   "tipo": "p",
+   "t": "Al conversar es todavía más común <g>મારે … -વું છે</g>: <g>મારે ઘરે જવું છે</g> (quiero irme a casa)."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "હું બાઇબલ વિશે વધારે જાણવા માંગું છું.",
+     "lit": "yo · Biblia · sobre · más · saber-a · quiero · estoy",
+     "es": "Quiero saber más sobre la Biblia."
+    },
+    {
+     "gu": "તમે શું જાણવા માંગો છો?",
+     "lit": "usted · qué · saber-a · quiere · está",
+     "es": "¿Qué quiere saber?"
+    },
+    {
+     "gu": "મારે એક બાઇબલ જોઈએ છે.",
+     "lit": "a mí · una · Biblia · se necesita · está",
+     "es": "Quiero una Biblia.",
+     "nota": "Para una cosa: <g>મારે … જોઈએ છે</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Querer hacer: <g>-વા માંગું છું</g> o <g>મારે … -વું છે</g>. Querer una cosa: <g>મારે … જોઈએ છે</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>હું બાઇબલ વિશે વધારે જાણવા ___.</g>",
+   "ops": [
+    "માંગું છું",
+    "માંગે છે",
+    "જોઈએ છે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Quiero una Biblia»:",
+   "ops": [
+    "મારે એક બાઇબલ જોઈએ છે.",
+    "હું એક બાઇબલ માંગું છું."
+   ],
+   "ok": 0,
+   "exp": "Para una cosa, <g>જોઈએ છે</g>. Con <g>માંગવું</g> solo, sería «pedir»."
+  },
+  {
+   "tipo": "ordena",
+   "es": "¿Qué quiere saber?",
+   "piezas": [
+    "તમે",
+    "શું",
+    "જાણવા",
+    "માંગો",
+    "છો?"
+   ],
+   "exp": ""
+  }
+ ]
+}

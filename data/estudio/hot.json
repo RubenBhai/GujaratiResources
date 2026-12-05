@@ -1,0 +1,65 @@
+{
+ "id": "hot",
+ "titulo": "Lo que pudo pasar: હોત",
+ "objetivos": [
+  "Hablar de lo que no pasó: «si hubiera…, habría…»."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para lo que no pasó se usa <g>હોત</g> en las dos partes: <g>… હોત, તો … હોત</g>. <g>હોત</g> no cambia."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મને ખબર હોત, તો હું વહેલો આવ્યો હોત.",
+     "lit": "a mí · noticia · hubiera, · entonces · yo · temprano · venido · habría",
+     "es": "Si hubiera sabido, habría venido antes."
+    },
+    {
+     "gu": "તમે ફોન કર્યો હોત, તો હું ઘરે રહ્યો હોત.",
+     "lit": "usted · teléfono · hecho · hubiera, · entonces · yo · casa-en · quedado · habría",
+     "es": "Si me hubiera llamado, me habría quedado en casa."
+    },
+    {
+     "gu": "કાશ, મેં તેને પહેલાં કહ્યું હોત!",
+     "lit": "ojalá, · yo · a él · antes · dicho · hubiera",
+     "es": "¡Ojalá se lo hubiera dicho antes!"
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Lo que no pasó: <g>… હોત, તો … હોત</g>. <g>કાશ … હોત!</g> = ¡ojalá…!"
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Si hubiera sabido, habría venido»:",
+   "ops": [
+    "મને ખબર હોત, તો હું આવ્યો હોત.",
+    "મને ખબર છે, તો હું આવીશ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>કાશ, મેં તેને પહેલાં કહ્યું ___!</g>",
+   "ops": [
+    "હોત",
+    "હતું",
+    "છે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Si me hubiera llamado, me habría quedado en casa.",
+   "gu": "તમે ફોન કર્યો હોત, તો હું ઘરે રહ્યો હોત."
+  }
+ ]
+}

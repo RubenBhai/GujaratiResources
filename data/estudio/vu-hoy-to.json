@@ -1,0 +1,65 @@
+{
+ "id": "vu-hoy-to",
+ "titulo": "Si quiere…: -વું હોય તો",
+ "objetivos": [
+  "Decir «si quiere…» con amabilidad."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Si quiere + verbo» es <g>(તમારે)</g> + infinitivo + <g>હોય તો</g>. Es la condición de <g>મારે … -વું છે</g> (lección 12.4)."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમારે આવવું હોય તો મને જણાવજો.",
+     "lit": "a usted · venir · haya · entonces · a mí · haga saber",
+     "es": "Si quiere venir, avíseme."
+    },
+    {
+     "gu": "વધારે જાણવું હોય તો આ વેબસાઇટ જુઓ.",
+     "lit": "más · saber · haya · entonces · este · sitio web · vea",
+     "es": "Si quiere saber más, vea este sitio web."
+    },
+    {
+     "gu": "બેસવું હોય તો અહીં બેસો.",
+     "lit": "sentarse · haya · entonces · aquí · siéntese",
+     "es": "Si se quiere sentar, siéntese aquí."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>(તમારે) … -વું હોય તો</g> = si quiere…"
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Si quiere venir, avíseme»:",
+   "ops": [
+    "તમારે આવવું હોય તો મને જણાવજો.",
+    "તમે આવવું છે તો મને જણાવજો."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>બેસવું ___ તો અહીં બેસો.</g>",
+   "ops": [
+    "હોય",
+    "છે",
+    "હતું"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Si quiere saber más, vea este sitio web.",
+   "gu": "વધારે જાણવું હોય તો આ વેબસાઇટ જુઓ."
+  }
+ ]
+}

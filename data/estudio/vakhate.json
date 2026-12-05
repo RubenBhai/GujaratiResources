@@ -1,0 +1,63 @@
+{
+ "id": "vakhate",
+ "titulo": "Mientras: -તી વખતે",
+ "objetivos": [
+  "Decir lo que pasa mientras se hace otra cosa."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Mientras» o «al + verbo» es la forma en <g>-તી</g> + <g>વખતે</g> (en el momento). Esta forma no cambia según quién lo hace."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "પ્રચાર કરતી વખતે હંમેશાં નમ્ર રહો.",
+     "lit": "predicación · haciendo · momento-en · siempre · humilde · quede",
+     "es": "Al predicar, sea siempre amable."
+    },
+    {
+     "gu": "ગાડી ચલાવતી વખતે ફોન પર વાત ન કરો.",
+     "lit": "carro · manejando · momento-en · teléfono · sobre · conversación · no · haga",
+     "es": "No hable por teléfono mientras maneja."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Al hablar también se repite la forma en <g>-તાં</g>: <g>ચાલતાં ચાલતાં અમે વાત કરી</g> (fuimos conversando mientras caminábamos)."
+  },
+  {
+   "tipo": "clave",
+   "t": "Mientras, al + verbo = <g>-તી વખતે</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«mientras maneja»:",
+   "ops": [
+    "ગાડી ચલાવતી વખતે",
+    "ગાડી ચલાવ્યા વખતે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«al predicar»:",
+   "ops": [
+    "પ્રચાર કરતી વખતે",
+    "પ્રચાર કરવા વખતે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "No hable por teléfono mientras maneja.",
+   "gu": "ગાડી ચલાવતી વખતે ફોન પર વાત ન કરો."
+  }
+ ]
+}

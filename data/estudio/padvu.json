@@ -1,0 +1,64 @@
+{
+ "id": "padvu",
+ "titulo": "Tener que: -વું પડે",
+ "objetivos": [
+  "Decir lo que uno tiene que hacer porque no queda otra."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Cuando no queda otra opción, se usa <g>પડવું</g> (caer): «me cae ir». El que tiene que va con <g>-એ</g>, como con <g>જોઈએ</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "માફ કરજો, મારે જવું પડશે.",
+     "lit": "perdone, · a mí · ir · caerá",
+     "es": "Perdone, me tengo que ir."
+    },
+    {
+     "gu": "કાલે મારે વહેલા ઊઠવું પડશે.",
+     "lit": "mañana · a mí · temprano · levantarse · caerá",
+     "es": "Mañana me voy a tener que levantar temprano."
+    },
+    {
+     "gu": "અમારે બહુ દૂર ચાલવું પડ્યું.",
+     "lit": "a nosotros · muy · lejos · caminar · cayó",
+     "es": "Tuvimos que caminar mucho."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>જોઈએ</g> = debería (es lo correcto). <g>પડે</g> = tengo que (no queda otra)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Tuvimos que caminar mucho»:",
+   "ops": [
+    "અમારે બહુ દૂર ચાલવું પડ્યું.",
+    "અમે બહુ દૂર ચાલવું પડ્યું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "No queda otra: «Me voy a tener que levantar temprano».",
+   "ops": [
+    "મારે વહેલા ઊઠવું પડશે.",
+    "મારે વહેલા ઊઠવું જોઈએ."
+   ],
+   "ok": 0,
+   "exp": "<g>જોઈએ</g> sería «debería»."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Perdone, me tengo que ir.",
+   "gu": "માફ કરજો, મારે જવું પડશે."
+  }
+ ]
+}

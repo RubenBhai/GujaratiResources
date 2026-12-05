@@ -1,0 +1,69 @@
+{
+ "id": "jevu",
+ "titulo": "Como, parecido a: જેવું",
+ "objetivos": [
+  "Decir que algo es como otra cosa."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>જેવું</g> (como, parecido a) va después de la palabra y cambia como un adjetivo: <g>જેવો, જેવી, જેવું, જેવા</g>, según lo que describe."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમારા જેવા લોકો બહુ ઓછા છે.",
+     "lit": "usted-de · como · personas · muy · pocas · son",
+     "es": "Hay muy pocas personas como usted."
+    },
+    {
+     "gu": "તે તેના પપ્પા જેવો દેખાય છે.",
+     "lit": "él · su · papá · como · se ve · está",
+     "es": "Se parece a su papá."
+    },
+    {
+     "gu": "યહોવા જેવો બીજો કોઈ નથી.",
+     "lit": "Jehová · como · otro · nadie · no hay",
+     "es": "No hay nadie como Jehová."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "<g>આવું</g> y <g>એવું</g> son «así»: <g>આવું ન કરાય</g> (eso no se hace), <g>એવું ન કહો</g> (no diga eso)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>… જેવો / જેવી / જેવું</g> = como…, parecido a… Concuerda con lo que describe."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>યહોવા ___ બીજો કોઈ નથી.</g>",
+   "ops": [
+    "જેવો",
+    "જેવી",
+    "કરતાં"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Se parece a su mamá» (una hija):",
+   "ops": [
+    "તે તેની મમ્મી જેવી દેખાય છે.",
+    "તે તેની મમ્મી જેવો દેખાય છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Hay muy pocas personas como usted.",
+   "gu": "તમારા જેવા લોકો બહુ ઓછા છે."
+  }
+ ]
+}

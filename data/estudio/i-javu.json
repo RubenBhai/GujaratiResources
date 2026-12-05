@@ -1,0 +1,79 @@
+{
+ "id": "i-javu",
+ "titulo": "La acción se completa: -ી જવું",
+ "objetivos": [
+  "Decir que algo ya pasó del todo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Si a un verbo le sigue <g>જવું</g>, este ya no significa «ir»: le da a la acción un tono de «ya está, del todo». El primer verbo va en <g>-ી</g> y <g>જવું</g> se conjuga: <g>ગયો, ગઈ, ગયું, ગયા</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "હા, હવે હું સમજી ગયો.",
+     "lit": "sí, · ahora · yo · entendido · fui",
+     "es": "Sí, ahora entendí."
+    },
+    {
+     "gu": "કામ થઈ ગયું.",
+     "lit": "trabajo · hecho · fue",
+     "es": "Ya está hecho."
+    },
+    {
+     "gu": "બાળક ઊંઘી ગયું.",
+     "lit": "niño · dormido · fue",
+     "es": "El niño se durmió."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con <g>જવું</g> el sujeto queda igual en pasado, sin <g>-એ</g>: <g>હું સમજી ગયો</g>, no <g>મેં</g>."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-ી ગયો / ગઈ / ગયું</g> = ya, del todo: <g>સમજી ગયો</g>, <g>થઈ ગયું</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Ahora entendí» (habla una mujer):",
+   "ops": [
+    "હવે હું સમજી ગઈ.",
+    "હવે મેં સમજી ગઈ.",
+    "હવે હું સમજી ગયો."
+   ],
+   "ok": 0,
+   "exp": "Con <g>જવું</g> el sujeto queda como <g>હું</g> y concuerda con quien habla."
+  },
+  {
+   "tipo": "elige",
+   "q": "«El niño se durmió»:",
+   "ops": [
+    "બાળક ઊંઘી ગયું.",
+    "બાળક ઊંઘી ગયો."
+   ],
+   "ok": 0,
+   "exp": "<g>બાળક</g> es neutro."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Se me olvidó» (habla un hombre):",
+   "ops": [
+    "હું ભૂલી ગયો.",
+    "હું ભૂલી ગઈ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Ya está hecho.",
+   "gu": "કામ થઈ ગયું."
+  }
+ ]
+}

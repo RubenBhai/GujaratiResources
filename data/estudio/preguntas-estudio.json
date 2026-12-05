@@ -1,0 +1,95 @@
+{
+ "id": "preguntas-estudio",
+ "titulo": "Las preguntas de estudio",
+ "objetivos": [
+  "Reconocer qué pide cada pregunta antes de leer el párrafo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Las preguntas del estudio siguen unos pocos moldes. Si reconoces el molde, sabes qué buscar en el párrafo. Recuerda que la palabra de pregunta se queda donde iría la respuesta (lección 5.6)."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Molde",
+    "Qué pide"
+   ],
+   "filas": [
+    [
+     "<g>શા માટે…?</g>",
+     "una razón: ¿por qué?"
+    ],
+    [
+     "<g>કેવી રીતે…?</g>",
+     "una manera: ¿cómo?"
+    ],
+    [
+     "<g>… શું શીખવા મળે છે?</g>",
+     "una lección: ¿qué aprendemos?"
+    ],
+    [
+     "<g>… વિશે શું કહે છે?</g>",
+     "lo que dice un texto: ¿qué dice… sobre…?"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "ઈસુએ શા માટે ધીરજ રાખી?",
+     "lit": "Jesús · por qué · paciencia · tuvo",
+     "es": "¿Por qué tuvo paciencia Jesús?"
+    },
+    {
+     "gu": "આપણે કેવી રીતે બીજાઓને ઉત્તેજન આપી શકીએ?",
+     "lit": "nosotros · cómo · otros-a · ánimo · dado · podamos",
+     "es": "¿Cómo podemos animar a otros?"
+    },
+    {
+     "gu": "આ અહેવાલમાંથી આપણને શું શીખવા મળે છે?",
+     "lit": "este · relato-de · a nosotros · qué · aprender-a · se encuentra · está",
+     "es": "¿Qué aprendemos de este relato?"
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Las preguntas usan <g>આપણે</g> y <g>આપણને</g>: todos estamos incluidos (lección 5.2)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>શા માટે</g> pide una razón; <g>કેવી રીતે</g>, una manera; <g>શું શીખવા મળે છે</g>, una lección."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>શા માટે…?</g> pide:",
+   "ops": [
+    "una razón",
+    "un lugar",
+    "una fecha"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આપણે કેવી રીતે બીજાઓને ઉત્તેજન આપી શકીએ?</g> pide:",
+   "ops": [
+    "una manera",
+    "una razón",
+    "un nombre"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "¿Qué aprendemos de este relato?",
+   "gu": "આ અહેવાલમાંથી આપણને શું શીખવા મળે છે?"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "i-levu",
+ "titulo": "Hacer para uno mismo: -ી લેવું",
+ "objetivos": [
+  "Distinguir <g>-ી લેવું</g> de <g>-ી દેવું</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Con <g>લેવું</g> (tomar) detrás, la acción queda para el que la hace, o se aprovecha el momento. Es la pareja de <g>દેવું</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "પહેલાં જમી લો, પછી વાત કરીએ.",
+     "lit": "primero · comido · tome, · después · conversación · hagamos",
+     "es": "Coma primero; después conversamos."
+    },
+    {
+     "gu": "આ કલમ લખી લો.",
+     "lit": "este · versículo · escrito · tome",
+     "es": "Anote este versículo."
+    },
+    {
+     "gu": "મેં ગુજરાતી મૂળાક્ષરો શીખી લીધા.",
+     "lit": "yo · gujarati · letras · aprendido · tomé",
+     "es": "Ya me aprendí las letras gujaratis."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>લખી દો</g> = escríbalo (para otro). <g>લખી લો</g> = anótelo (para usted)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "Al estudiante: «Anote este versículo» (para él):",
+   "ops": [
+    "આ કલમ લખી લો.",
+    "આ કલમ લખી દો."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Coma primero»:",
+   "ops": [
+    "પહેલાં જમી લો.",
+    "પહેલાં જમી દો."
+   ],
+   "ok": 0,
+   "exp": "Comer es para uno mismo: <g>લેવું</g>."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Coma primero; después conversamos.",
+   "gu": "પહેલાં જમી લો, પછી વાત કરીએ."
+  }
+ ]
+}

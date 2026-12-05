@@ -1,0 +1,61 @@
+{
+ "id": "kem-ke",
+ "titulo": "Porque: કેમ કે, કારણ કે",
+ "objetivos": [
+  "Dar una razón."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "<g>કેમ?</g> es «¿por qué?». La respuesta empieza con <g>કેમ કે</g> o, más formal, <g>કારણ કે</g>. Como en español, la razón va después."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "—કેમ મોડા આવ્યા? —કેમ કે બસ ન મળી.",
+     "lit": "—por qué · tarde · vinieron? —porque · bus · no · se encontró",
+     "es": "—¿Por qué llegó tarde? —Porque no pasaba el bus."
+    },
+    {
+     "gu": "અમે તમને મળવા આવ્યા છીએ, કારણ કે અમને તમારી ચિંતા છે.",
+     "lit": "nosotros · a usted · encontrar-para · venido · estamos, · porque · a nosotros · su · preocupación · hay",
+     "es": "Vinimos a verlo porque nos importa usted."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>કેમ?</g> = ¿por qué? <g>કેમ કે</g>, <g>કારણ કે</g> = porque."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>આજે હું નહિ આવું, ___ મને તાવ છે.</g>",
+   "ops": [
+    "કેમ કે",
+    "એટલે",
+    "છતાં"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿Por qué?»:",
+   "ops": [
+    "કેમ?",
+    "કેમ કે?",
+    "ક્યાં?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "—¿Por qué llegó tarde? —Porque no pasaba el bus.",
+   "gu": "—કેમ મોડા આવ્યા? —કેમ કે બસ ન મળી."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "chhata",
+ "titulo": "Aun así: છતાં, તોપણ",
+ "objetivos": [
+  "Decir que algo pasó a pesar de otra cosa."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para decir «aun así», se pone <g>છતાં</g> o <g>તોપણ</g> al comienzo de la segunda parte."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "વરસાદ હતો, છતાં બધા સભામાં આવ્યા.",
+     "lit": "lluvia · había, · aun así · todos · reunión-a · vinieron",
+     "es": "Llovía, y aun así todos vinieron a la reunión."
+    },
+    {
+     "gu": "હું થાકી ગયો હતો, તોપણ મેં તેને મદદ કરી.",
+     "lit": "yo · cansado · fui · había, · aun así · yo · a él · ayuda · hice",
+     "es": "Estaba cansado, pero igual lo ayudé."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "<g>છતાં</g> también puede ir después de un verbo en <g>-વા</g>: <g>બીમાર હોવા છતાં તે આવી</g> (aunque estaba enferma, vino)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>છતાં</g>, <g>તોપણ</g> = aun así. <g>… હોવા છતાં</g> = aunque."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>વરસાદ હતો, ___ બધા આવ્યા.</g>",
+   "ops": [
+    "છતાં",
+    "એટલે",
+    "કેમ કે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Aunque estaba enferma, vino»:",
+   "ops": [
+    "બીમાર હોવા છતાં તે આવી.",
+    "બીમાર છતાં હોવા તે આવી."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Estaba cansado, pero igual lo ayudé.",
+   "gu": "હું થાકી ગયો હતો, તોપણ મેં તેને મદદ કરી."
+  }
+ ]
+}

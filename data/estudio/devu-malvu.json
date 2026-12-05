@@ -1,0 +1,69 @@
+{
+ "id": "devu-malvu",
+ "titulo": "Dejar y tener la oportunidad",
+ "objetivos": [
+  "Decir «deje que…».",
+  "Decir «tuve la oportunidad de…»."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El infinitivo en <g>-વા</g> + <g>દેવું</g> es «dejar que alguien haga algo»: <g>મને બોલવા દો</g> (déjeme hablar)."
+  },
+  {
+   "tipo": "p",
+   "t": "Con <g>મળવું</g> (encontrar, recibir) es «tener la oportunidad», algo que a uno le toca: <g>મને જોવા મળ્યું</g> (pude verlo, me tocó verlo)."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મને એક મિનિટ બોલવા દો.",
+     "lit": "a mí · un · minuto · hablar-a · dé",
+     "es": "Déjeme hablar un minuto."
+    },
+    {
+     "gu": "બાળકોને રમવા દો.",
+     "lit": "niños-a · jugar-a · dé",
+     "es": "Deje que los niños jueguen."
+    },
+    {
+     "gu": "સંમેલનમાં અમને ઘણું શીખવા મળ્યું.",
+     "lit": "asamblea-en · a nosotros · mucho · aprender-a · se encontró",
+     "es": "En la asamblea aprendimos mucho."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-વા દો</g> = deje que. <g>મને … -વા મળ્યું</g> = tuve la oportunidad de."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Déjeme hablar»:",
+   "ops": [
+    "મને બોલવા દો.",
+    "મને બોલવા મળો."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«En la asamblea aprendimos mucho» (nos tocó):",
+   "ops": [
+    "સંમેલનમાં અમને ઘણું શીખવા મળ્યું.",
+    "સંમેલનમાં અમને ઘણું શીખવા દીધું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Deje que los niños jueguen.",
+   "gu": "બાળકોને રમવા દો."
+  }
+ ]
+}

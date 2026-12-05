@@ -1,0 +1,108 @@
+{
+ "id": "errores",
+ "titulo": "Errores comunes de los hispanohablantes",
+ "objetivos": [
+  "Repasar lo que más se nos escapa al hablar."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para terminar, un repaso de lo que más se nos escapa. Cada error tiene su lección, por si quieres volver a verla."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Así no",
+    "Así sí",
+    "Lección"
+   ],
+   "filas": [
+    [
+     "<g>હું વાંચું છું બાઇબલ</g>",
+     "<g>હું બાઇબલ વાંચું છું</g>",
+     "1.1"
+    ],
+    [
+     "<g>હું પત્રિકા આપી</g>",
+     "<g>મેં પત્રિકા આપી</g>",
+     "7.3"
+    ],
+    [
+     "<g>મેં પત્રિકા આપ્યો</g>",
+     "<g>મેં પત્રિકા આપી</g>",
+     "7.4"
+    ],
+    [
+     "<g>મારો દીકરોને</g>",
+     "<g>મારા દીકરાને</g>",
+     "4.5"
+    ],
+    [
+     "<g>હું નથી વાંચું છું</g>",
+     "<g>હું વાંચતો નથી</g>",
+     "6.3"
+    ],
+    [
+     "<g>ચાલો, પ્રાર્થના કરીએ છીએ</g>",
+     "<g>ચાલો, પ્રાર્થના કરીએ</g>",
+     "9.4"
+    ],
+    [
+     "<g>હું જવું જોઈએ</g>",
+     "<g>મારે જવું જોઈએ</g>",
+     "12.1"
+    ]
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Y al amo de casa: <g>આપણે</g> cuando lo incluyes, <g>અમે</g> cuando no (lección 5.2)."
+  },
+  {
+   "tipo": "clave",
+   "t": "El verbo al final, <g>મેં</g> en el pasado con objeto, <g>-ા</g> antes de una posposición y <g>મારે</g> para «debo»."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "¿Cuál está bien?",
+   "ops": [
+    "મેં પત્રિકા આપી.",
+    "હું પત્રિકા આપી."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "¿Cuál está bien?",
+   "ops": [
+    "હું વાંચતો નથી.",
+    "હું નથી વાંચું છું."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Al amo de casa: «Todos queremos ser felices».",
+   "ops": [
+    "આપણે બધા સુખી થવા માંગીએ છીએ.",
+    "અમે બધા સુખી થવા માંગીએ છીએ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«a mi hijo»:",
+   "ops": [
+    "મારા દીકરાને",
+    "મારો દીકરોને"
+   ],
+   "ok": 0,
+   "exp": ""
+  }
+ ]
+}

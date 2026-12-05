@@ -4,7 +4,7 @@
  "como": [
   "<b>Cómo estudiarlo.</b> Cada lección explica una sola cosa y se hace en pocos minutos. Van en orden: cada una se apoya en las anteriores.",
   "Los ejemplos traen dos traducciones: la <b>literal</b>, palabra por palabra, para ver cómo piensa el gujarati, y la <b>natural</b>. Al final hay una práctica corta.",
-  "Tu avance se guarda en este teléfono o computadora. Las lecciones que dicen «En preparación» se irán sumando."
+  "Tu avance se guarda en este teléfono o computadora."
  ],
  "unidades": [
   {
@@ -327,49 +327,49 @@
      "id": "ine",
      "titulo": "«Habiendo hecho»: -ીને",
      "desc": "<g>જમીને આવો</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "i-javu",
      "titulo": "La acción se completa: -ી જવું",
      "desc": "<g>સમજી ગયો</g>, <g>થઈ ગયું</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "i-devu",
      "titulo": "Hacer para otro o del todo: -ી દેવું",
      "desc": "<g>કહી દીધું</g>, <g>આપી દો</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "i-levu",
      "titulo": "Hacer para uno mismo: -ી લેવું",
      "desc": "<g>જમી લો</g>, <g>શીખી લીધું</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "shakvu",
      "titulo": "Poder: -ી શકવું",
      "desc": "<g>હું આવી શકું</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "rahyo-chhe",
      "titulo": "Estar haciendo: -ી રહ્યો છે",
      "desc": "<g>હું વાંચી રહ્યો છું</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "va-lagvu",
      "titulo": "Empezar a: -વા લાગવું",
      "desc": "<g>વરસાદ પડવા લાગ્યો</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "ta-rahevu",
      "titulo": "Seguir haciendo: -તા રહેવું",
      "desc": "<g>પ્રાર્થના કરતા રહો</g>.",
-     "listo": false
+     "listo": true
     }
    ]
   },
@@ -381,37 +381,37 @@
      "id": "joie",
      "titulo": "Hay que: -વું જોઈએ",
      "desc": "<g>આપણે જવું જોઈએ</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "padvu",
      "titulo": "Tener que: -વું પડે",
      "desc": "<g>મારે જવું પડશે</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "vanu-chhe",
      "titulo": "Tengo que (algo pendiente): -વાનું છે",
      "desc": "<g>મારે કામ પર જવાનું છે</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "mangvu",
      "titulo": "Querer: -વા માંગવું",
      "desc": "<g>હું શીખવા માંગું છું</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "devu-malvu",
      "titulo": "Dejar y tener la oportunidad",
      "desc": "<g>-વા દેવું</g>, <g>-વા મળવું</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "shakay",
      "titulo": "«Se puede» y «se dice»",
      "desc": "<g>બેસી શકાય</g>, <g>કહેવાય</g>.",
-     "listo": false
+     "listo": true
     }
    ]
   },
@@ -423,67 +423,67 @@
      "id": "ane-pan",
      "titulo": "Y, pero: અને, પણ",
      "desc": "Unir y contrastar.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "ke-o",
      "titulo": "O: કે, અથવા",
      "desc": "<g>આજે કે કાલે?</g>",
-     "listo": false
+     "listo": true
     },
     {
      "id": "chhata",
      "titulo": "Aun así: છતાં, તોપણ",
      "desc": "<g>વરસાદ હતો, છતાં બધા આવ્યા</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "kem-ke",
      "titulo": "Porque: કેમ કે, કારણ કે",
      "desc": "La razón va después.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "etle",
      "titulo": "Por eso: એટલે, તેથી",
      "desc": "La consecuencia.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "va-mate",
      "titulo": "Para: -વા માટે",
      "desc": "<g>બાઇબલ સમજવા માટે</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "jethi",
      "titulo": "Para que: જેથી",
      "desc": "<g>જેથી તે સમજી શકે</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "ya-pachhi",
      "titulo": "Después de: -યા પછી",
      "desc": "<g>જમ્યા પછી</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "ta-pahela",
      "titulo": "Antes de: -તા પહેલાં",
      "desc": "<g>જમતા પહેલાં</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "tyare",
      "titulo": "Cuando: ત્યારે, જ્યારે",
      "desc": "<g>હું નાનો હતો ત્યારે</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "vakhate",
      "titulo": "Mientras: -તી વખતે",
      "desc": "<g>પ્રચાર કરતી વખતે</g>.",
-     "listo": false
+     "listo": true
     }
    ]
   },
@@ -495,61 +495,61 @@
      "id": "jo-to",
      "titulo": "Si…, entonces…: જો … તો",
      "desc": "<g>જો વરસાદ પડે, તો…</g>",
-     "listo": false
+     "listo": true
     },
     {
      "id": "vu-hoy-to",
      "titulo": "Si quiere…: -વું હોય તો",
      "desc": "<g>તમારે આવવું હોય તો…</g>",
-     "listo": false
+     "listo": true
     },
     {
      "id": "je-te",
      "titulo": "El que…: જે … તે",
      "desc": "<g>જે પ્રેમ કરે છે, તે…</g>",
-     "listo": false
+     "listo": true
     },
     {
      "id": "jya-tya",
      "titulo": "Donde… y como…: જ્યાં, જેમ",
      "desc": "<g>જ્યાં … ત્યાં</g>, <g>જેમ … તેમ</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "kahyu-ke",
      "titulo": "Lo que alguien dijo: કહ્યું કે",
      "desc": "El estilo indirecto.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "lage-chhe",
      "titulo": "Me parece que: લાગે છે કે",
      "desc": "Opinar con suavidad.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "hot",
      "titulo": "Lo que pudo pasar: હોત",
      "desc": "<g>મને ખબર હોત તો…</g>",
-     "listo": false
+     "listo": true
     },
     {
      "id": "hashe",
      "titulo": "Lo probable: હશે",
      "desc": "<g>તમે થાકી ગયા હશો</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "karta",
      "titulo": "Comparar: કરતાં, સૌથી",
      "desc": "<g>મારા કરતાં મોટો</g>.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "jevu",
      "titulo": "Como, parecido a: જેવું",
      "desc": "<g>તમારા જેવા લોકો</g>.",
-     "listo": false
+     "listo": true
     }
    ]
   },
@@ -560,26 +560,26 @@
     {
      "id": "hablado-escrito",
      "titulo": "Lo que se dice y lo que se escribe",
-     "desc": "<g>નહિ</g> y <g>ના</g>, <g>કહ્યું</g> y <g>કીધું</g>.",
-     "listo": false
+     "desc": "<g>તેથી</g> y <g>એટલે</g>, <g>કહ્યું</g> y <g>કીધું</g>.",
+     "listo": true
     },
     {
      "id": "fijas",
      "titulo": "Expresiones fijas de la Biblia",
      "desc": "<g>યહોવાની નજીક આવવું</g>, <g>દાખલા તરીકે</g>…",
-     "listo": false
+     "listo": true
     },
     {
      "id": "preguntas-estudio",
      "titulo": "Las preguntas de estudio",
      "desc": "Cómo están armadas las preguntas de La Atalaya.",
-     "listo": false
+     "listo": true
     },
     {
      "id": "errores",
      "titulo": "Errores comunes de los hispanohablantes",
      "desc": "Lo que más se nos escapa al hablar.",
-     "listo": false
+     "listo": true
     }
    ]
   }

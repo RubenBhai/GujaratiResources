@@ -1,0 +1,112 @@
+{
+ "id": "hablado-escrito",
+ "titulo": "Lo que se dice y lo que se escribe",
+ "objetivos": [
+  "Reconocer las formas escritas y las habladas."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Las publicaciones usan un gujarati cuidado; en la calle se oyen formas más cortas. Las dos son correctas y conviene reconocerlas:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Escrito",
+    "Hablado",
+    ""
+   ],
+   "filas": [
+    [
+     "<g>તે</g>, <g>તેઓ</g>",
+     "<g>એ</g>, <g>એ લોકો</g>",
+     "él, ellos"
+    ],
+    [
+     "<g>કહ્યું</g>",
+     "<g>કીધું</g>",
+     "dijo"
+    ],
+    [
+     "<g>નહિ</g>",
+     "<g>નઈ</g>",
+     "no"
+    ],
+    [
+     "<g>તેથી</g>",
+     "<g>એટલે</g>",
+     "por eso"
+    ],
+    [
+     "<g>પરંતુ</g>",
+     "<g>પણ</g>",
+     "pero"
+    ],
+    [
+     "<g>કારણ કે</g>",
+     "<g>કેમ કે</g>",
+     "porque"
+    ],
+    [
+     "<g>બાળકો</g>",
+     "<g>છોકરાં</g>",
+     "niños"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તેણે મને કહ્યું. / એણે મને કીધું.",
+     "lit": "él · a mí · dijo",
+     "es": "Me lo dijo.",
+     "nota": "Lo mismo, escrito y hablado."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Al leer un párrafo en la reunión, se lee tal como está escrito. Al conversar en la puerta, la forma hablada suena más cercana."
+  },
+  {
+   "tipo": "clave",
+   "t": "Escrito: <g>તે, તેથી, કહ્યું</g>. Hablado: <g>એ, એટલે, કીધું</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "La forma hablada de <g>તેણે કહ્યું</g>:",
+   "ops": [
+    "એણે કીધું",
+    "એણે કહેશે",
+    "તેને કીધો"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "La forma escrita de <g>એ લોકો</g>:",
+   "ops": [
+    "તેઓ",
+    "તમે",
+    "અમે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "La forma hablada de <g>પરંતુ</g>:",
+   "ops": [
+    "પણ",
+    "કે",
+    "અને"
+   ],
+   "ok": 0,
+   "exp": ""
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "ta-pahela",
+ "titulo": "Antes de: -તા પહેલાં",
+ "objetivos": [
+  "Decir lo que pasa antes de otra cosa."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Antes de + verbo» es la forma en <g>-તા</g> + <g>પહેલાં</g>: <g>જમતા પહેલાં</g>, <g>જતા પહેલાં</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જમતા પહેલાં અમે પ્રાર્થના કરીએ છીએ.",
+     "lit": "comiendo · antes · nosotros · oración · hacemos · estamos",
+     "es": "Antes de comer oramos."
+    },
+    {
+     "gu": "સૂતા પહેલાં હું બાઇબલનો એક અધ્યાય વાંચું છું.",
+     "lit": "durmiendo · antes · yo · Biblia-de · un · capítulo · leo · estoy",
+     "es": "Antes de dormir leo un capítulo de la Biblia."
+    },
+    {
+     "gu": "જતા પહેલાં મને ફોન કરજો.",
+     "lit": "yendo · antes · a mí · teléfono · haga (después)",
+     "es": "Llámeme antes de irse."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "A veces se escribe con el puntito: <g>જમતાં પહેલાં</g>. Es lo mismo. Con un nombre basta <g>પહેલાં</g>: <g>સભા પહેલાં</g>."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-તા પહેલાં</g> = antes de. <g>-યા પછી</g> = después de."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Antes de comer»:",
+   "ops": [
+    "જમતા પહેલાં",
+    "જમ્યા પહેલાં",
+    "જમવું પહેલાં"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "«Antes de la reunión»:",
+   "ops": [
+    "સભા પહેલાં",
+    "સભાતા પહેલાં"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Llámeme antes de irse.",
+   "gu": "જતા પહેલાં મને ફોન કરજો."
+  }
+ ]
+}

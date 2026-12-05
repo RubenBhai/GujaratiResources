@@ -1,0 +1,96 @@
+{
+ "id": "jya-tya",
+ "titulo": "Donde… y como…: જ્યાં, જેમ",
+ "objetivos": [
+  "Usar las parejas <g>જ્યાં … ત્યાં</g> y <g>જેમ … તેમ</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Es el mismo molde de <g>જે … તે</g> y <g>જ્યારે … ત્યારે</g>. Las palabras con <g>જ-</g> abren y las de <g>ત-</g> cierran:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Pregunta",
+    "Abre",
+    "Cierra"
+   ],
+   "filas": [
+    [
+     "<g>કોણ?</g> quién",
+     "<g>જે</g>",
+     "<g>તે</g>"
+    ],
+    [
+     "<g>ક્યારે?</g> cuándo",
+     "<g>જ્યારે</g>",
+     "<g>ત્યારે</g>"
+    ],
+    [
+     "<g>ક્યાં?</g> dónde",
+     "<g>જ્યાં</g>",
+     "<g>ત્યાં</g>"
+    ],
+    [
+     "<g>કેમ?</g> cómo",
+     "<g>જેમ</g>",
+     "<g>તેમ</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "જ્યાં પ્રેમ છે, ત્યાં શાંતિ છે.",
+     "lit": "donde · amor · hay, · allí · paz · hay",
+     "es": "Donde hay amor, hay paz."
+    },
+    {
+     "gu": "જેમ ઈસુએ કર્યું, તેમ આપણે પણ કરીએ.",
+     "lit": "como · Jesús · hizo, · así · nosotros · también · hagamos",
+     "es": "Hagamos como hizo Jesús."
+    },
+    {
+     "gu": "તમને ગમે તેમ કરો.",
+     "lit": "a usted · guste · así · haga",
+     "es": "Hágalo como usted prefiera."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>જ્યાં … ત્યાં</g> = donde… allí. <g>જેમ … તેમ</g> = como… así."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>જ્યાં પ્રેમ છે, ___ શાંતિ છે.</g>",
+   "ops": [
+    "ત્યાં",
+    "ત્યારે",
+    "તેમ"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>___ ઈસુએ કર્યું, તેમ આપણે પણ કરીએ.</g>",
+   "ops": [
+    "જેમ",
+    "જ્યાં",
+    "જે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Hágalo como usted prefiera.",
+   "gu": "તમને ગમે તેમ કરો."
+  }
+ ]
+}

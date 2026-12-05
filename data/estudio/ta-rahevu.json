@@ -1,0 +1,69 @@
+{
+ "id": "ta-rahevu",
+ "titulo": "Seguir haciendo: -તા રહેવું",
+ "objetivos": [
+  "Decir que alguien sigue haciendo algo."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "«Seguir haciendo» es la forma en <g>-તા</g> + <g>રહેવું</g> conjugado. Se oye mucho en los consejos y en los discursos."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "પ્રાર્થના કરતા રહો.",
+     "lit": "oración · haciendo · queden",
+     "es": "Sigan orando."
+    },
+    {
+     "gu": "ચાલો, યહોવાની સેવા કરતા રહીએ.",
+     "lit": "vamos, · Jehová-de · servicio · haciendo · quedemos",
+     "es": "Sigamos sirviendo a Jehová."
+    },
+    {
+     "gu": "તે આખો દિવસ ફોન પર વાત કરતી રહી.",
+     "lit": "ella · todo · día · teléfono · sobre · conversación · haciendo · quedó",
+     "es": "Se pasó todo el día hablando por teléfono."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Seguir haciendo = <g>-તા</g> + <g>રહો, રહીએ, રહ્યો</g>… <g>પ્રાર્થના કરતા રહો</g>."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Sigan orando»:",
+   "ops": [
+    "પ્રાર્થના કરતા રહો.",
+    "પ્રાર્થના કરવા લાગો."
+   ],
+   "ok": 0,
+   "exp": "<g>-વા લાગવું</g> es «empezar a»."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Sigamos sirviendo a Jehová»:",
+   "ops": [
+    "ચાલો, યહોવાની સેવા કરતા રહીએ.",
+    "ચાલો, યહોવાની સેવા કરી દઈએ."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "ordena",
+   "es": "Sigan orando.",
+   "piezas": [
+    "પ્રાર્થના",
+    "કરતા",
+    "રહો."
+   ],
+   "exp": ""
+  }
+ ]
+}
