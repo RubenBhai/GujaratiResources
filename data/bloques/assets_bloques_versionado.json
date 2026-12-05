@@ -4,78 +4,628 @@
   "assets": [
     {
       "url": "audios/bloques/blq_thai_javu_1.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 8847
     },
     {
       "url": "audios/bloques/blq_thai_javu_2.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 15430
     },
     {
       "url": "audios/bloques/blq_hashe_1.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 7280
     },
     {
       "url": "audios/bloques/blq_hashe_2.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 9788
     },
     {
       "url": "audios/bloques/blq_hashe_3.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 19819
     },
     {
       "url": "audios/bloques/blq_hoy_chhe_1.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 14019
     },
     {
       "url": "audios/bloques/blq_hoy_chhe_2.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 17938
     },
     {
       "url": "audios/bloques/blq_hoy_chhe_3.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 11198
     },
     {
       "url": "audios/bloques/blq_eva_samaye_1.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 13079
     },
     {
       "url": "audios/bloques/blq_jo_evu_1.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 6810
     },
     {
       "url": "audios/bloques/blq_jo_evu_2.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 13549
     },
     {
       "url": "audios/bloques/blq_jo_evu_4.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 10728
     },
     {
       "url": "audios/bloques/blq_ni_madadthi_1.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 17468
     },
     {
       "url": "audios/bloques/blq_ni_madadthi_2.mp3",
-      "lastModified": 1795291752000,
+      "lastModified": 1796442885000,
       "size": 10728
     },
     {
+      "url": "audios/bloques/blq_thai_javu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_thai_javu_4.mp3",
+      "lastModified": 1796442885000,
+      "size": 6810
+    },
+    {
+      "url": "audios/bloques/blq_hashe_4.mp3",
+      "lastModified": 1796442885000,
+      "size": 10728
+    },
+    {
+      "url": "audios/bloques/blq_hoy_chhe_4.mp3",
+      "lastModified": 1796442885000,
+      "size": 15430
+    },
+    {
+      "url": "audios/bloques/blq_eva_samaye_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 28909
+    },
+    {
+      "url": "audios/bloques/blq_jo_evu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 21229
+    },
+    {
+      "url": "audios/bloques/blq_ni_madadthi_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 26558
+    },
+    {
+      "url": "audios/bloques/blq_imper_jo_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 7750
+    },
+    {
+      "url": "audios/bloques/blq_imper_jo_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 14960
+    },
+    {
+      "url": "audios/bloques/blq_imper_jo_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 12139
+    },
+    {
+      "url": "audios/bloques/blq_kem_ke_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 17938
+    },
+    {
+      "url": "audios/bloques/blq_kem_ke_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 21229
+    },
+    {
+      "url": "audios/bloques/blq_kem_ke_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 18408
+    },
+    {
+      "url": "audios/bloques/blq_jethi_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 19819
+    },
+    {
+      "url": "audios/bloques/blq_jethi_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 20289
+    },
+    {
+      "url": "audios/bloques/blq_jethi_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 20289
+    },
+    {
+      "url": "audios/bloques/blq_nahi_to_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 17938
+    },
+    {
+      "url": "audios/bloques/blq_nahi_to_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_nahi_to_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 17938
+    },
+    {
+      "url": "audios/bloques/blq_ke_o_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 11668
+    },
+    {
+      "url": "audios/bloques/blq_ke_o_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 9788
+    },
+    {
+      "url": "audios/bloques/blq_ke_o_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 10258
+    },
+    {
+      "url": "audios/bloques/blq_chhata_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 15430
+    },
+    {
+      "url": "audios/bloques/blq_chhata_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 13549
+    },
+    {
+      "url": "audios/bloques/blq_chhata_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 18408
+    },
+    {
+      "url": "audios/bloques/blq_tyare_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 16527
+    },
+    {
+      "url": "audios/bloques/blq_tyare_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_tyare_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 19819
+    },
+    {
+      "url": "audios/bloques/blq_ya_pachhi_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 13549
+    },
+    {
+      "url": "audios/bloques/blq_ya_pachhi_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_ya_pachhi_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 16997
+    },
+    {
+      "url": "audios/bloques/blq_ta_pahela_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_ta_pahela_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 10258
+    },
+    {
+      "url": "audios/bloques/blq_ta_pahela_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 15430
+    },
+    {
+      "url": "audios/bloques/blq_vano_chhe_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 12139
+    },
+    {
+      "url": "audios/bloques/blq_vano_chhe_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 15430
+    },
+    {
+      "url": "audios/bloques/blq_vano_chhe_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 11198
+    },
+    {
+      "url": "audios/bloques/blq_joie_chhe_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 10728
+    },
+    {
+      "url": "audios/bloques/blq_joie_chhe_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 9788
+    },
+    {
+      "url": "audios/bloques/blq_joie_chhe_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 11668
+    },
+    {
+      "url": "audios/bloques/blq_mare_vanu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_mare_vanu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_mare_vanu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 11198
+    },
+    {
+      "url": "audios/bloques/blq_vu_hoy_to_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 10258
+    },
+    {
+      "url": "audios/bloques/blq_vu_hoy_to_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 23580
+    },
+    {
+      "url": "audios/bloques/blq_vu_hoy_to_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_shakay_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 8847
+    },
+    {
+      "url": "audios/bloques/blq_shakay_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 14019
+    },
+    {
+      "url": "audios/bloques/blq_shakay_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 11668
+    },
+    {
+      "url": "audios/bloques/blq_marathi_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 9788
+    },
+    {
+      "url": "audios/bloques/blq_marathi_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_marathi_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_va_devu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 7750
+    },
+    {
+      "url": "audios/bloques/blq_va_devu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_va_devu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_karta_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_karta_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 11668
+    },
+    {
+      "url": "audios/bloques/blq_karta_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 13549
+    },
+    {
+      "url": "audios/bloques/blq_saudhi_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_saudhi_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 16997
+    },
+    {
+      "url": "audios/bloques/blq_saudhi_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 14960
+    },
+    {
+      "url": "audios/bloques/blq_jevu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 14960
+    },
+    {
+      "url": "audios/bloques/blq_jevu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 10728
+    },
+    {
+      "url": "audios/bloques/blq_jevu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 14019
+    },
+    {
+      "url": "audios/bloques/blq_kahevay_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 15430
+    },
+    {
+      "url": "audios/bloques/blq_kahevay_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 6810
+    },
+    {
+      "url": "audios/bloques/blq_kahevay_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 16997
+    },
+    {
+      "url": "audios/bloques/blq_shu_karu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_shu_karu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 8847
+    },
+    {
+      "url": "audios/bloques/blq_shu_karu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_hot_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_hot_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 20759
+    },
+    {
+      "url": "audios/bloques/blq_hot_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 14960
+    },
+    {
+      "url": "audios/bloques/blq_vagar_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 12139
+    },
+    {
+      "url": "audios/bloques/blq_vagar_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 11668
+    },
+    {
+      "url": "audios/bloques/blq_vagar_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 14490
+    },
+    {
+      "url": "audios/bloques/blq_vakhate_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 17938
+    },
+    {
+      "url": "audios/bloques/blq_vakhate_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 21699
+    },
+    {
+      "url": "audios/bloques/blq_vakhate_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 14490
+    },
+    {
+      "url": "audios/bloques/blq_va_mangvu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_va_mangvu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 9788
+    },
+    {
+      "url": "audios/bloques/blq_va_mangvu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 18878
+    },
+    {
+      "url": "audios/bloques/blq_kevu_chale_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 10258
+    },
+    {
+      "url": "audios/bloques/blq_kevu_chale_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 7750
+    },
+    {
+      "url": "audios/bloques/blq_kevu_chale_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_kharu_ne_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 11668
+    },
+    {
+      "url": "audios/bloques/blq_kharu_ne_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 12139
+    },
+    {
+      "url": "audios/bloques/blq_kharu_ne_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 16997
+    },
+    {
+      "url": "audios/bloques/blq_chalo_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 11198
+    },
+    {
+      "url": "audios/bloques/blq_chalo_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 14490
+    },
+    {
+      "url": "audios/bloques/blq_chalo_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 14960
+    },
+    {
+      "url": "audios/bloques/blq_va_mate_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 11198
+    },
+    {
+      "url": "audios/bloques/blq_va_mate_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 14960
+    },
+    {
+      "url": "audios/bloques/blq_va_mate_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_va_mate_4.mp3",
+      "lastModified": 1796442885000,
+      "size": 9317
+    },
+    {
+      "url": "audios/bloques/blq_etle_ke_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 20289
+    },
+    {
+      "url": "audios/bloques/blq_etle_ke_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_etle_ke_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_va_lagvu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 10258
+    },
+    {
+      "url": "audios/bloques/blq_va_lagvu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 8847
+    },
+    {
+      "url": "audios/bloques/blq_va_lagvu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 17938
+    },
+    {
+      "url": "audios/bloques/blq_i_padvu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 11668
+    },
+    {
+      "url": "audios/bloques/blq_i_padvu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 13549
+    },
+    {
+      "url": "audios/bloques/blq_i_padvu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 12139
+    },
+    {
+      "url": "audios/bloques/blq_jem_ke_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 22170
+    },
+    {
+      "url": "audios/bloques/blq_jem_ke_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 25618
+    },
+    {
+      "url": "audios/bloques/blq_jem_ke_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 19348
+    },
+    {
+      "url": "audios/bloques/blq_va_malvu_1.mp3",
+      "lastModified": 1796442885000,
+      "size": 13079
+    },
+    {
+      "url": "audios/bloques/blq_va_malvu_2.mp3",
+      "lastModified": 1796442885000,
+      "size": 12609
+    },
+    {
+      "url": "audios/bloques/blq_va_malvu_3.mp3",
+      "lastModified": 1796442885000,
+      "size": 17468
+    },
+    {
       "url": "data/bloques/bloques.json",
-      "lastModified": 1795291667020,
-      "size": 11250
+      "lastModified": 1796442779939,
+      "size": 70525
     }
   ]
 }
