@@ -19,6 +19,30 @@
   {
    "id": "costumbre",
    "titulo": "Para lo de siempre"
+  },
+  {
+   "id": "razon",
+   "titulo": "Para explicar el porqué"
+  },
+  {
+   "id": "tiempo",
+   "titulo": "Para decir cuándo"
+  },
+  {
+   "id": "querer",
+   "titulo": "Para querer y deber"
+  },
+  {
+   "id": "poder",
+   "titulo": "Para poder y dejar"
+  },
+  {
+   "id": "comparar",
+   "titulo": "Para comparar"
+  },
+  {
+   "id": "conversar",
+   "titulo": "Para conversar"
   }
  ],
  "bloques": [
@@ -312,6 +336,1494 @@
       "કરી",
       "શકીએ",
       "છીએ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imper-jo",
+   "bloque": "…જો",
+   "que": "pedido amable o para después",
+   "cat": "conversar",
+   "explica": "El imperativo en <b>-જો</b> (con <b>તમે</b>) es <b>más amable</b> o se refiere a <b>más tarde</b>: <b>આવજો</b> (adiós; literalmente «venga después»), <b>યાદ રાખજો</b> (recuérdelo), <b>ફોન કરજો</b> (llámeme).",
+   "ojo": "Con <b>તું</b> la forma es <b>-જે</b>: <b>આવજે</b>, <b>ધ્યાન રાખજે</b> (cuídate).",
+   "marca": "[઀-૿]+જો(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.2",
+   "ejemplos": [
+    {
+     "gu": "સારું, આવજો!",
+     "literal": "bien, · ¡venga después!",
+     "natural": "Bueno, ¡adiós!",
+     "origen": "○"
+    },
+    {
+     "gu": "તમારા પતિને મારા નમસ્તે કહેજો.",
+     "literal": "su · esposo-a · mis · saludos · diga (después)",
+     "natural": "Salude a su esposo de mi parte.",
+     "origen": "○"
+    },
+    {
+     "gu": "જમીને જ જજો.",
+     "literal": "comiendo · mismo · vaya (después)",
+     "natural": "Quédese a comer antes de irse.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Salude a su esposo de mi parte.",
+     "piezas": [
+      "તમારા",
+      "પતિને",
+      "મારા",
+      "નમસ્તે",
+      "કહેજો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kem-ke",
+   "bloque": "કેમ કે / કારણ કે",
+   "que": "porque",
+   "cat": "razon",
+   "explica": "Une una idea con su <b>razón</b>, que va <b>después</b>. <b>કેમ કે</b> es lo más común al hablar; <b>કારણ કે</b> (literalmente «razón que») es igual, un poco más formal.",
+   "ojo": "La pregunta «¿por qué?» es <b>કેમ?</b> solo: <b>તમે કેમ ન આવ્યા?</b> (¿por qué no vino?). En la respuesta va <b>કેમ કે</b>.",
+   "marca": "કેમ કે|કારણ કે",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "આજે હું નહિ આવું, કેમ કે મને તાવ છે.",
+     "literal": "hoy · yo · no · vendré, · por qué · que · a mí · fiebre · hay",
+     "natural": "Hoy no voy, porque tengo fiebre.",
+     "origen": "○"
+    },
+    {
+     "gu": "તે આજે શાંત છે, કારણ કે તેના પતિ બીમાર છે.",
+     "literal": "ella · hoy · callada · está, · razón · que · su · esposo · enfermo · está",
+     "natural": "Hoy está callada porque su esposo está enfermo.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમે કેમ ન આવ્યા? — કેમ કે હું બીમાર હતો.",
+     "literal": "¿usted · por qué · no · vino? — por qué · que · yo · enfermo · estaba",
+     "natural": "¿Por qué no vino? —Porque estaba enfermo.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Hoy no voy, porque tengo fiebre.",
+     "piezas": [
+      "આજે",
+      "હું",
+      "નહિ",
+      "આવું,",
+      "કેમ",
+      "કે",
+      "મને",
+      "તાવ",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jethi",
+   "bloque": "જેથી",
+   "que": "para que",
+   "cat": "razon",
+   "explica": "Une una acción con <b>lo que se busca</b> con ella: «para que». Lo que viene después de <b>જેથી</b> lleva el verbo sin <b>છે</b>: <b>જેથી તે સમજી શકે</b> (para que él pueda entender).",
+   "ojo": "Lo mismo se dice con <b>… એ માટે</b> puesto después: <b>તમે સમજી શકો એ માટે</b> (para que usted pueda entender).",
+   "marca": "જેથી|એ માટે",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું તમને સરનામું આપું છું, જેથી તમે આવી શકો.",
+     "literal": "yo · a usted · dirección · doy · estoy, · para que · usted · venido · pueda",
+     "natural": "Le doy la dirección para que pueda venir.",
+     "origen": "○"
+    },
+    {
+     "gu": "હું ત્યાં રહીશ, જેથી તમે એકલા ન રહો.",
+     "literal": "yo · allí · me quedaré, · para que · usted · solo · no · quede",
+     "natural": "Me quedo allí para que usted no esté solo.",
+     "origen": "○"
+    },
+    {
+     "gu": "તેને પાણી આપો, જેથી તે શાંત થાય.",
+     "literal": "a él · agua · den, · para que · él · tranquilo · se vuelva",
+     "natural": "Dele agua para que se calme.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Le doy la dirección para que pueda venir.",
+     "piezas": [
+      "હું",
+      "તમને",
+      "સરનામું",
+      "આપું",
+      "છું,",
+      "જેથી",
+      "તમે",
+      "આવી",
+      "શકો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nahi-to",
+   "bloque": "નહિ તો",
+   "que": "si no, de lo contrario",
+   "cat": "unir",
+   "explica": "Advierte qué pasa <b>si no</b> se hace lo primero. Va después de un consejo o un pedido: <b>જલદી કરો, નહિ તો …</b>.",
+   "ojo": "Al hablar se oye mucho <b>નહીતર</b>, que significa lo mismo.",
+   "marca": "નહિ તો|નહીતર",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "જલદી કરો, નહિ તો બસ જતી રહેશે.",
+     "literal": "pronto · hagan, · no · entonces · bus · yendo · quedará",
+     "natural": "Apúrese, que si no se va el bus.",
+     "origen": "○"
+    },
+    {
+     "gu": "દવા લઈ લો, નહિ તો તાવ નહિ ઊતરે.",
+     "literal": "medicina · tomado · tomen, · no · entonces · fiebre · no · bajará",
+     "natural": "Tómese la medicina; si no, no le va a bajar la fiebre.",
+     "origen": "○"
+    },
+    {
+     "gu": "પાણી પીતા રહો, નહીતર થાકી જશો.",
+     "literal": "agua · bebiendo · sigan, · si no · cansado · irán",
+     "natural": "Siga tomando agua; si no, se va a cansar.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Apúrese, que si no se va el bus.",
+     "piezas": [
+      "જલદી",
+      "કરો,",
+      "નહિ",
+      "તો",
+      "બસ",
+      "જતી",
+      "રહેશે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ke-o",
+   "bloque": "કે",
+   "que": "o (para elegir)",
+   "cat": "unir",
+   "explica": "<b>કે</b> también significa <b>«o»</b> cuando se dan dos opciones, sobre todo en preguntas: <b>આજે કે કાલે?</b> (¿hoy o mañana?). Es la misma palabra que «que» (<b>કહ્યું કે …</b>); el sentido lo da la oración.",
+   "ojo": "En los libros también se lee <b>અથવા</b> (o), más formal.",
+   "marca": "(?<![઀-૿])કે(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમે પાણી લેશો કે શરબત?",
+     "literal": "usted · agua · tomará · o · refresco",
+     "natural": "¿Quiere agua o un refresco?",
+     "origen": "○"
+    },
+    {
+     "gu": "આજે આવશો કે કાલે?",
+     "literal": "hoy · vendrá · o · mañana",
+     "natural": "¿Viene hoy o mañana?",
+     "origen": "○"
+    },
+    {
+     "gu": "તમે આવશો કે નહિ?",
+     "literal": "usted · vendrá · o · no",
+     "natural": "¿Va a venir o no?",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Viene hoy o mañana?",
+     "piezas": [
+      "આજે",
+      "આવશો",
+      "કે",
+      "કાલે?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chhata",
+   "bloque": "છતાં",
+   "que": "aun así, a pesar de",
+   "cat": "unir",
+   "explica": "Une dos ideas que <b>chocan</b>: «aun así», «sin embargo». Con un verbo en <b>-વા</b> significa «a pesar de»: <b>બીમાર હોવા છતાં</b> (a pesar de estar enfermo).",
+   "ojo": "También se dice <b>તોપણ</b> (aun así). Con <b>-વા છતાં</b>, el verbo más común es <b>હોવા</b>.",
+   "marca": "[઀-૿]*વા છતાં|છતાં",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "વરસાદ હતો, છતાં તેઓ આવ્યા.",
+     "literal": "lluvia · había, · aun así · ellos · vinieron",
+     "natural": "Llovía, y aun así vinieron.",
+     "origen": "○"
+    },
+    {
+     "gu": "બીમાર હોવા છતાં તે આવી.",
+     "literal": "enferma · ser · a pesar de · ella · vino",
+     "natural": "Aunque estaba enferma, vino.",
+     "origen": "○"
+    },
+    {
+     "gu": "મેં બે વાર સમજાવ્યું, છતાં તે સમજ્યો નહિ.",
+     "literal": "yo · dos · veces · expliqué, · aun así · él · entendió · no",
+     "natural": "Se lo expliqué dos veces, y aun así no entendió.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Llovía, y aun así vinieron.",
+     "piezas": [
+      "વરસાદ",
+      "હતો,",
+      "છતાં",
+      "તેઓ",
+      "આવ્યા."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tyare",
+   "bloque": "જ્યારે … ત્યારે",
+   "que": "cuando",
+   "cat": "tiempo",
+   "explica": "<b>જ્યારે</b> (cuando) abre la primera parte y <b>ત્યારે</b> (entonces) la segunda. Al hablar casi siempre se dice solo <b>ત્યારે</b>, al final de la primera parte: <b>હું નાનો હતો ત્યારે</b> (cuando yo era niño).",
+   "ojo": "La pregunta «¿cuándo?» es <b>ક્યારે?</b>: <b>તમે ક્યારે આવશો?</b> (¿cuándo va a venir?).",
+   "marca": "જ્યારે|ત્યારે",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું નાનો હતો ત્યારે સુરતમાં રહેતો હતો.",
+     "literal": "yo · pequeño · era · entonces · Surat-en · viviendo · estaba",
+     "natural": "Cuando era niño, vivía en Surat.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમે આવો ત્યારે મને કહેજો.",
+     "literal": "usted · venga · entonces · a mí · diga (después)",
+     "natural": "Cuando llegue, avíseme.",
+     "origen": "○"
+    },
+    {
+     "gu": "જ્યારે તમે સુરત આવો, ત્યારે અમારે ત્યાં આવજો.",
+     "literal": "cuando · usted · Surat · venga, · entonces · nuestro · allá · venga (después)",
+     "natural": "Cuando venga a Surat, venga a nuestra casa.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Cuando era niño, vivía en Surat.",
+     "piezas": [
+      "હું",
+      "નાનો",
+      "હતો",
+      "ત્યારે",
+      "સુરતમાં",
+      "રહેતો",
+      "હતો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ya-pachhi",
+   "bloque": "…યા પછી",
+   "que": "después de + verbo",
+   "cat": "tiempo",
+   "explica": "Para decir <b>después de hacer</b> algo, el verbo va en <b>-યા</b> (o <b>-ા</b>) y después <b>પછી</b>: <b>જમ્યા પછી</b> (después de comer), <b>લીધા પછી</b> (después de tomar).",
+   "ojo": "Con un nombre basta <b>પછી</b>: <b>સભા પછી</b> (después de la reunión), <b>બે દિવસ પછી</b> (dos días después).",
+   "marca": "[઀-૿]+ા પછી",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "જમ્યા પછી આપણે વાત કરીશું.",
+     "literal": "comido · después · nosotros · conversación · haremos",
+     "natural": "Después de comer hablamos.",
+     "origen": "○"
+    },
+    {
+     "gu": "તેઓ આવ્યા પછી જ આપણે જમીશું.",
+     "literal": "ellos · venidos · después · mismo · nosotros · comeremos",
+     "natural": "Vamos a comer cuando ellos lleguen, no antes.",
+     "origen": "○"
+    },
+    {
+     "gu": "કામ પતાવ્યા પછી હું તમારે ત્યાં આવીશ.",
+     "literal": "trabajo · terminado · después · yo · suyo · allá · vendré",
+     "natural": "Después de terminar el trabajo, iré a su casa.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Después de comer hablamos.",
+     "piezas": [
+      "જમ્યા",
+      "પછી",
+      "આપણે",
+      "વાત",
+      "કરીશું."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ta-pahela",
+   "bloque": "…તા પહેલાં",
+   "que": "antes de + verbo",
+   "cat": "tiempo",
+   "explica": "Para decir <b>antes de hacer</b> algo, el verbo va en <b>-તા</b> y después <b>પહેલાં</b>: <b>જમતા પહેલાં</b> (antes de comer).",
+   "ojo": "Con una oración completa se usa <b>… એ પહેલાં</b>: <b>તે આવે એ પહેલાં</b> (antes de que él venga).",
+   "marca": "[઀-૿]+તા પહેલાં|એ પહેલાં",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "જતા પહેલાં મને કહેજો.",
+     "literal": "yendo · antes · a mí · diga (después)",
+     "natural": "Avíseme antes de irse.",
+     "origen": "○"
+    },
+    {
+     "gu": "બોલતા પહેલાં શાંત થઈ જાઓ.",
+     "literal": "hablando · antes · tranquilo · habiéndose vuelto · vaya",
+     "natural": "Antes de hablar, cálmese.",
+     "origen": "○"
+    },
+    {
+     "gu": "તે આવે એ પહેલાં હું તૈયાર થઈ જઈશ.",
+     "literal": "él · venga · eso · antes · yo · listo · habiéndome vuelto · iré",
+     "natural": "Antes de que él llegue, voy a estar lista.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Avíseme antes de irse.",
+     "piezas": [
+      "જતા",
+      "પહેલાં",
+      "મને",
+      "કહેજો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vano-chhe",
+   "bloque": "…વાનો છે",
+   "que": "va a…, piensa…",
+   "cat": "tiempo",
+   "explica": "Dice lo que <b>va a pasar</b> o lo que alguien <b>piensa hacer</b>: verbo en <b>-વાનો / -વાની / -વાના</b> + <b>છે</b>. Con <b>હતો</b> es «iba a…».",
+   "ojo": "Cambia como un adjetivo: <b>તે જવાનો છે</b> (él), <b>તે જવાની છે</b> (ella), <b>અમે જવાના છીએ</b> (nosotros).",
+   "marca": "[઀-૿]+વાન(?:ો|ી|ા|ું) (?:છે|છો|છીએ|છું|હતો|હતી|હતા)",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "કાલે અમે સુરત જવાના છીએ.",
+     "literal": "mañana · nosotros · Surat · ir-que-va · estamos",
+     "natural": "Mañana vamos a Surat.",
+     "origen": "○"
+    },
+    {
+     "gu": "સંમેલન ક્યારે શરૂ થવાનું છે?",
+     "literal": "asamblea · cuándo · comienzo · ser-que-va · es",
+     "natural": "¿Cuándo va a empezar la asamblea?",
+     "origen": "○"
+    },
+    {
+     "gu": "હું આજે ત્યાં જવાનો હતો.",
+     "literal": "yo · hoy · allá · ir-que-iba · estaba",
+     "natural": "Hoy iba a ir allá.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Mañana vamos a Surat.",
+     "piezas": [
+      "કાલે",
+      "અમે",
+      "સુરત",
+      "જવાના",
+      "છીએ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joie-chhe",
+   "bloque": "મને … જોઈએ છે",
+   "que": "necesito, quiero (algo)",
+   "cat": "querer",
+   "explica": "Para pedir o decir que se <b>necesita algo</b>. La persona va con <b>-ને</b> (મને, તમને) y la cosa va sola: <b>મને પાણી જોઈએ છે</b> (necesito agua). En negativo: <b>મને નથી જોઈતું</b> (no quiero, no necesito).",
+   "ojo": "Con un verbo en <b>-વું</b>, <b>જોઈએ</b> es «hay que, debe»: <b>આપણે જવું જોઈએ</b> (debemos ir).",
+   "marca": "જોઈએ છે|નથી જોઈતું",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મને પાણી જોઈએ છે.",
+     "literal": "a mí · agua · se necesita · es",
+     "natural": "Necesito agua.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમને બીજું કંઈ જોઈએ છે?",
+     "literal": "a usted · otra · cosa · se necesita · es",
+     "natural": "¿Necesita algo más?",
+     "origen": "○"
+    },
+    {
+     "gu": "ના, મને નથી જોઈતું.",
+     "literal": "no, · a mí · no · necesitado",
+     "natural": "No, no quiero.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Necesita algo más?",
+     "piezas": [
+      "તમને",
+      "બીજું",
+      "કંઈ",
+      "જોઈએ",
+      "છે?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mare-vanu",
+   "bloque": "મારે … વાનું છે",
+   "que": "tengo que…",
+   "cat": "querer",
+   "explica": "Dice lo que alguien <b>tiene que hacer</b>. La persona va en <b>-એ</b> (મારે, તમારે, અમારે) y el verbo en <b>-વાનું છે</b>: <b>મારે કામ પર જવાનું છે</b> (tengo que ir al trabajo).",
+   "ojo": "Con <b>-વું છે</b> es «quiero»: <b>મારે જવું છે</b> (quiero ir). Con <b>-વું પડશે</b> es una obligación más fuerte: <b>મારે જવું પડશે</b> (tendré que ir).",
+   "marca": "[઀-૿]+વાનું છે|[઀-૿]+વું છે|[઀-૿]+વું પડશે",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મારે આજે બજારમાં જવાનું છે.",
+     "literal": "a mí · hoy · mercado-en · ir-que · es",
+     "natural": "Hoy tengo que ir al mercado.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમારે ક્યાં જવું છે?",
+     "literal": "a usted · dónde · ir · es",
+     "natural": "¿A dónde quiere ir?",
+     "origen": "○"
+    },
+    {
+     "gu": "તમારે શું કરવાનું છે?",
+     "literal": "a usted · qué · hacer-que · es",
+     "natural": "¿Qué tiene que hacer?",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Hoy tengo que ir al mercado.",
+     "piezas": [
+      "મારે",
+      "આજે",
+      "બજારમાં",
+      "જવાનું",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vu-hoy-to",
+   "bloque": "…વું હોય તો",
+   "que": "si quiere…",
+   "cat": "querer",
+   "explica": "Para decir «<b>si quiere</b> hacer algo»: verbo en <b>-વું</b> (o <b>-વા</b>) + <b>હોય તો</b>. La persona, si se dice, va en <b>-એ</b> o <b>-ને</b>: <b>તમારે આવવું હોય તો …</b> (si quiere venir…).",
+   "ojo": "Es muy común en los videos para dar consejos. La persona también puede ir en <b>-ને</b>: <b>તમને જાણવું હોય તો …</b> (si quiere saber…).",
+   "marca": "[઀-૿]+(?:વું|વા) હોય તો",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમારે આવવું હોય તો આવો.",
+     "literal": "a usted · venir · sea · entonces · venga",
+     "natural": "Si quiere venir, venga.",
+     "origen": "○"
+    },
+    {
+     "gu": "સારા દોસ્ત બનાવવા હોય તો તમે પણ સારા દોસ્ત બનો.",
+     "literal": "buenos · amigos · hacer · sea · entonces · usted · también · buen · amigo · sea",
+     "natural": "Si quiere tener buenos amigos, sea usted también un buen amigo.",
+     "origen": "○"
+    },
+    {
+     "gu": "કંઈ પૂછવું હોય તો મને કહેજો.",
+     "literal": "algo · preguntar · sea · entonces · a mí · diga (después)",
+     "natural": "Si quiere preguntar algo, dígame.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Si quiere venir, venga.",
+     "piezas": [
+      "તમારે",
+      "આવવું",
+      "હોય",
+      "તો",
+      "આવો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shakay",
+   "bloque": "…ી શકાય",
+   "que": "se puede…",
+   "cat": "poder",
+   "explica": "Dice que algo <b>se puede hacer</b>, sin decir quién: verbo en <b>-ી</b> + <b>શકાય</b>: <b>અહીં બેસી શકાય</b> (aquí se puede sentar). En negativo: <b>ન શકાય</b>.",
+   "ojo": "Con una persona se usa <b>શકવું</b> normal: <b>તમે બેસી શકો</b> (usted puede sentarse).",
+   "marca": "[઀-૿]+(?: ન)? શકાય",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "શું અહીં બેસી શકાય?",
+     "literal": "¿acaso · aquí · sentado · se puede?",
+     "natural": "¿Se puede sentar aquí?",
+     "origen": "○"
+    },
+    {
+     "gu": "યહોવા પર વિશ્વાસ મૂકી શકાય.",
+     "literal": "Jehová · en · confianza · puesto · se puede",
+     "natural": "Se puede confiar en Jehová.",
+     "origen": "○"
+    },
+    {
+     "gu": "આ વાત કોઈને ન કહી શકાય.",
+     "literal": "esta · cosa · a nadie · no · dicho · se puede",
+     "natural": "Esto no se le puede decir a nadie.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Se puede sentar aquí?",
+     "piezas": [
+      "શું",
+      "અહીં",
+      "બેસી",
+      "શકાય?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marathi",
+   "bloque": "મારાથી નહિ થાય",
+   "que": "no puedo, no me es posible",
+   "cat": "poder",
+   "explica": "Una forma muy natural de decir que <b>uno no puede</b>: la persona en <b>-થી</b> (મારાથી, તમારાથી) + <b>નહિ</b> + el verbo en forma corta (<b>થાય, અવાય, ખવાય</b>): <b>મારાથી નહિ અવાય</b> (no voy a poder venir).",
+   "ojo": "Suena más suave que <b>હું નહિ આવી શકું</b>: dice que no es posible, no que uno no quiera. En positivo: <b>તમારાથી બને એટલું કરો</b> (haga lo que pueda).",
+   "marca": "(?:મારા|તમારા)થી|નહિ (?:અવાય|ખવાય|થાય)",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "આજે મારાથી નહિ અવાય.",
+     "literal": "hoy · mí-por · no · se viene",
+     "natural": "Hoy no voy a poder ir.",
+     "origen": "○"
+    },
+    {
+     "gu": "મારાથી આ નહિ થાય.",
+     "literal": "mí-por · esto · no · se hará",
+     "natural": "No puedo hacer esto.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમારાથી બને તો આવજો.",
+     "literal": "usted-por · se haga · entonces · venga (después)",
+     "natural": "Si puede, venga.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Hoy no voy a poder ir.",
+     "piezas": [
+      "આજે",
+      "મારાથી",
+      "નહિ",
+      "અવાય."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "va-devu",
+   "bloque": "…વા દેવું",
+   "que": "dejar + verbo",
+   "cat": "poder",
+   "explica": "Para decir que alguien <b>deja</b> o <b>permite</b> que otro haga algo: verbo en <b>-વા</b> + <b>દેવું</b>: <b>મને બોલવા દો</b> (déjeme hablar).",
+   "ojo": "En negativo: <b>જવા ન દીધા</b> (no los dejó ir). Para pedir permiso con cortesía: <b>મને … કરવા દેશો?</b> (¿me deja…?).",
+   "marca": "[઀-૿]+વા (?:દો|દીધા|દેશો|દે[઀-૿]*)",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મને પણ બોલવા દો.",
+     "literal": "a mí · también · hablar · dejen",
+     "natural": "Déjeme hablar a mí también.",
+     "origen": "○"
+    },
+    {
+     "gu": "અમને અંદર આવવા દેશો?",
+     "literal": "a nosotros · adentro · venir · dejará",
+     "natural": "¿Nos deja entrar?",
+     "origen": "○"
+    },
+    {
+     "gu": "તેઓને રમવા દો.",
+     "literal": "a ellos · jugar · dejen",
+     "natural": "Déjelos jugar.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Nos deja entrar?",
+     "piezas": [
+      "અમને",
+      "અંદર",
+      "આવવા",
+      "દેશો?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karta",
+   "bloque": "… કરતાં",
+   "que": "más… que",
+   "cat": "comparar",
+   "explica": "Para <b>comparar</b>: lo que se compara va con <b>કરતાં</b> (que) y después el adjetivo, a veces con <b>વધારે</b> (más) u <b>ઓછું</b> (menos): <b>આ તેના કરતાં સારું છે</b> (esto es mejor que eso).",
+   "ojo": "El orden es al revés del español: primero «que X» y después el adjetivo. <b>મારા કરતાં મોટો</b> = mayor que yo.",
+   "marca": "[઀-૿]+ કરતાં(?: વધારે)?",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મારી બહેન મારા કરતાં નાની છે.",
+     "literal": "mi · hermana · mí · que · pequeña · es",
+     "natural": "Mi hermana es menor que yo.",
+     "origen": "○"
+    },
+    {
+     "gu": "તે મારા કરતાં વહેલો આવ્યો.",
+     "literal": "él · mí · que · temprano · vino",
+     "natural": "Llegó más temprano que yo.",
+     "origen": "○"
+    },
+    {
+     "gu": "આજે તેને કાલ કરતાં સારું છે.",
+     "literal": "hoy · a él · ayer · que · bien · es",
+     "natural": "Hoy está mejor que ayer.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Mi hermana es menor que yo.",
+     "piezas": [
+      "મારી",
+      "બહેન",
+      "મારા",
+      "કરતાં",
+      "નાની",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saudhi",
+   "bloque": "સૌથી …",
+   "que": "el más…",
+   "cat": "comparar",
+   "explica": "<b>સૌથી</b> (literalmente «que todos») delante del adjetivo forma el <b>superlativo</b>: <b>સૌથી સારું</b> (lo mejor), <b>સૌથી મોટું</b> (el más grande).",
+   "ojo": "También se dice <b>બધા કરતાં</b>: <b>બધા કરતાં નાનો</b> (el más pequeño de todos).",
+   "marca": "સૌથી [઀-૿]+",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "યહોવા સૌથી મહાન છે.",
+     "literal": "Jehová · que todos · grande · es",
+     "natural": "Jehová es el más grande.",
+     "origen": "○"
+    },
+    {
+     "gu": "આ શહેરમાં સૌથી સારી દુકાન કઈ છે?",
+     "literal": "esta · ciudad-en · que todos · buena · tienda · cuál · es",
+     "natural": "¿Cuál es la mejor tienda de esta ciudad?",
+     "origen": "○"
+    },
+    {
+     "gu": "આ મારી સૌથી સારી દોસ્ત છે.",
+     "literal": "esta · mi · que todos · buena · amiga · es",
+     "natural": "Esta es mi mejor amiga.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Jehová es el más grande.",
+     "piezas": [
+      "યહોવા",
+      "સૌથી",
+      "મહાન",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jevu",
+   "bloque": "… જેવું",
+   "que": "como…, parecido a…",
+   "cat": "comparar",
+   "explica": "<b>જેવું</b> va <b>después</b> de la palabra y significa «como», «parecido a»: <b>ઘર જેવું</b> (como una casa). Cambia según lo que acompaña: <b>જેવો, જેવી, જેવા</b>.",
+   "ojo": "Con personas: <b>તમારા જેવા લોકો</b> (gente como usted). Con <b>જ</b> es «igualito a»: <b>તેના જેવું જ</b>.",
+   "marca": "[઀-૿]+ જેવ(?:ું|ો|ી|ા)",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમારા જેવા લોકો બહુ ઓછા છે.",
+     "literal": "su · como · gente · muy · pocos · son",
+     "natural": "Hay muy poca gente como usted.",
+     "origen": "○"
+    },
+    {
+     "gu": "તે તેના પિતા જેવો છે.",
+     "literal": "él · su · padre · como · es",
+     "natural": "Es como su padre.",
+     "origen": "○"
+    },
+    {
+     "gu": "આ શહેર સુરત જેવું છે.",
+     "literal": "esta · ciudad · Surat · como · es",
+     "natural": "Esta ciudad es como Surat.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Hay muy poca gente como usted.",
+     "piezas": [
+      "તમારા",
+      "જેવા",
+      "લોકો",
+      "બહુ",
+      "ઓછા",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kahevay",
+   "bloque": "… કહેવાય",
+   "que": "se considera; ¡qué…!",
+   "cat": "conversar",
+   "explica": "<b>કહેવાય</b> (literalmente «se dice») sirve para dar una <b>opinión</b>: <b>આ સારું કહેવાય</b> (esto se considera bueno). Al hablar, <b>સારું કહેવાય!</b> es «¡qué bien!».",
+   "ojo": "En negativo: <b>એ જૂઠું ન કહેવાય</b> (eso no se considera mentira). También sirve para preguntar cómo se dice algo: <b>આને ગુજરાતીમાં શું કહેવાય?</b>.",
+   "marca": "(?:ન )?કહેવાય",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમે પાસ થયા? સારું કહેવાય!",
+     "literal": "¿usted · aprobado · fue? · ¡bueno · se dice!",
+     "natural": "¿Aprobó? ¡Qué bien!",
+     "origen": "○"
+    },
+    {
+     "gu": "આને શું કહેવાય?",
+     "literal": "esto-a · qué · se dice",
+     "natural": "¿Cómo se llama esto?",
+     "origen": "○"
+    },
+    {
+     "gu": "બીજાને મદદ કરવી, એ જ પ્રેમ કહેવાય.",
+     "literal": "otros-a · ayuda · hacer, · eso · mismo · amor · se dice",
+     "natural": "Ayudar a los demás: eso es amor.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Ayudar a los demás: eso es amor.",
+     "piezas": [
+      "બીજાને",
+      "મદદ",
+      "કરવી,",
+      "એ",
+      "જ",
+      "પ્રેમ",
+      "કહેવાય."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shu-karu",
+   "bloque": "હું શું કરું?",
+   "que": "¿qué hago?, ¿le digo?",
+   "cat": "conversar",
+   "explica": "El verbo sin <b>છું</b> (<b>કરું, કહું, જાઉં</b>) en una pregunta sirve para <b>pensar en voz alta</b> o pedir consejo: «¿qué hago?», «¿le digo?».",
+   "ojo": "Con <b>આપણે</b>: <b>આપણે શું કરીએ?</b> (¿qué hacemos?). Con <b>કઈ રીતે</b>: <b>હું કઈ રીતે માનું?</b> (¿cómo voy a creerlo?).",
+   "marca": "[઀-૿]+(?:ું|ઉં)(?=\\?| કે)",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હવે હું શું કરું?",
+     "literal": "ahora · yo · qué · haga",
+     "natural": "¿Y ahora qué hago?",
+     "origen": "○"
+    },
+    {
+     "gu": "હું તેને કહું કે નહિ?",
+     "literal": "yo · a él · diga · o · no",
+     "natural": "¿Se lo digo o no?",
+     "origen": "○"
+    },
+    {
+     "gu": "હું તમને મદદ કરું?",
+     "literal": "yo · a usted · ayuda · haga",
+     "natural": "¿Lo ayudo?",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Y ahora qué hago?",
+     "piezas": [
+      "હવે",
+      "હું",
+      "શું",
+      "કરું?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hot",
+   "bloque": "હોત",
+   "que": "habría…, hubiera…",
+   "cat": "suponer",
+   "explica": "Para lo que <b>no pasó</b> pero pudo pasar: «si hubiera…, habría…». Se arma con el pasado + <b>હોત</b>: <b>જો તમે આવ્યા હોત, તો …</b> (si usted hubiera venido…).",
+   "ojo": "<b>હોત</b> no cambia; cambia el verbo de antes: <b>હું આવ્યો હોત</b>, <b>તે આવી હોત</b>, <b>અમે આવ્યા હોત</b>.",
+   "marca": "હોત",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મને જાણ હોત તો હું આવ્યો હોત.",
+     "literal": "a mí · conocimiento · hubiera · entonces · yo · venido · hubiera",
+     "natural": "Si lo hubiera sabido, habría venido.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમે વહેલા આવ્યા હોત તો તેમને જોઈ શક્યા હોત.",
+     "literal": "usted · temprano · venido · hubiera · entonces · a él · visto · podido · hubiera",
+     "natural": "Si hubiera llegado más temprano, lo habría podido ver.",
+     "origen": "○"
+    },
+    {
+     "gu": "કાશ, મેં એ વાત ન કહી હોત!",
+     "literal": "ojalá, · yo · esa · cosa · no · dicho · hubiera",
+     "natural": "¡Ojalá no lo hubiera dicho!",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Si lo hubiera sabido, habría venido.",
+     "piezas": [
+      "મને",
+      "જાણ",
+      "હોત",
+      "તો",
+      "હું",
+      "આવ્યો",
+      "હોત."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vagar",
+   "bloque": "… વગર",
+   "que": "sin…",
+   "cat": "unir",
+   "explica": "<b>વગર</b> significa «sin» y va <b>después</b> de la palabra: <b>પૈસા વગર</b> (sin dinero). Con un verbo se usa la forma en <b>-યા</b>: <b>ખાધા વગર</b> (sin comer), <b>પૂછ્યા વગર</b> (sin preguntar).",
+   "ojo": "También se oye <b>વિના</b>, con el mismo sentido: <b>તમારા વિના</b> (sin usted).",
+   "marca": "[઀-૿]+ વગર",
+   "cm": null,
+   "lee": "1.3.1",
+   "ejemplos": [
+    {
+     "gu": "તમારા વગર મજા નહિ આવે.",
+     "literal": "usted · sin · diversión · no · vendrá",
+     "natural": "Sin usted no va a ser lo mismo.",
+     "origen": "○"
+    },
+    {
+     "gu": "તે કંઈ કહ્યા વગર જતો રહ્યો.",
+     "literal": "él · algo · dicho · sin · yendo · quedó",
+     "natural": "Se fue sin decir nada.",
+     "origen": "○"
+    },
+    {
+     "gu": "પૂછ્યા વગર કોઈની વસ્તુ ન લો.",
+     "literal": "preguntado · sin · alguien-de · cosa · no · tomen",
+     "natural": "No tome las cosas de nadie sin preguntar.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Se fue sin decir nada.",
+     "piezas": [
+      "તે",
+      "કંઈ",
+      "કહ્યા",
+      "વગર",
+      "જતો",
+      "રહ્યો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vakhate",
+   "bloque": "…તી વખતે",
+   "que": "al + verbo, mientras",
+   "cat": "tiempo",
+   "explica": "<b>વખતે</b> significa «en el momento de». Con un verbo en <b>-તી</b>: <b>જતી વખતે</b> (al ir), <b>પ્રચાર કરતી વખતે</b> (mientras predicamos).",
+   "ojo": "<b>વખત</b> solo es «vez»: <b>ઘણી વખત</b> (muchas veces), <b>આ વખતે</b> (esta vez).",
+   "marca": "[઀-૿]+તી વખતે|વખતે",
+   "cm": null,
+   "lee": "1.3.1",
+   "ejemplos": [
+    {
+     "gu": "રસ્તો પાર કરતી વખતે બંને બાજુ જુઓ.",
+     "literal": "calle · cruce · haciendo · momento-en · ambos · lados · miren",
+     "natural": "Al cruzar la calle, mire a ambos lados.",
+     "origen": "○"
+    },
+    {
+     "gu": "પ્રચાર કરતી વખતે અમે બાઇબલ સાથે રાખીએ છીએ.",
+     "literal": "predicación · haciendo · momento-en · nosotros · Biblia · con · tenemos · estamos",
+     "natural": "Al predicar llevamos la Biblia.",
+     "origen": "○"
+    },
+    {
+     "gu": "આ વખતે હું સમયસર આવીશ.",
+     "literal": "esta · vez-en · yo · a tiempo · vendré",
+     "natural": "Esta vez llegaré a tiempo.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Al cruzar la calle, mire a ambos lados.",
+     "piezas": [
+      "રસ્તો",
+      "પાર",
+      "કરતી",
+      "વખતે",
+      "બંને",
+      "બાજુ",
+      "જુઓ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "va-mangvu",
+   "bloque": "…વા માંગવું",
+   "que": "querer + verbo",
+   "cat": "querer",
+   "explica": "Para decir que alguien <b>quiere hacer</b> algo: verbo en <b>-વા</b> + <b>માંગવું</b> conjugado: <b>હું શીખવા માંગું છું</b> (quiero aprender).",
+   "ojo": "En los libros también se lee <b>-વા ચાહવું</b>: <b>યહોવા આપણને મદદ કરવા ચાહે છે</b> (Jehová quiere ayudarnos).",
+   "marca": "[઀-૿]+વા માંગ[઀-૿]*|[઀-૿]+વા ચાહ[઀-૿]*",
+   "cm": null,
+   "lee": "1.3.1",
+   "ejemplos": [
+    {
+     "gu": "હું ગુજરાતી શીખવા માંગું છું.",
+     "literal": "yo · gujarati · aprender · quiero · estoy",
+     "natural": "Quiero aprender gujarati.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમે શું કહેવા માંગો છો?",
+     "literal": "usted · qué · decir · quiere · está",
+     "natural": "¿Qué quiere decir?",
+     "origen": "○"
+    },
+    {
+     "gu": "અમે તમને એક સરસ વાત કહેવા માંગીએ છીએ.",
+     "literal": "nosotros · a usted · una · bonita · cosa · decir · queremos · estamos",
+     "natural": "Queremos contarle algo bonito.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Quiero aprender gujarati.",
+     "piezas": [
+      "હું",
+      "ગુજરાતી",
+      "શીખવા",
+      "માંગું",
+      "છું."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kevu-chale",
+   "bloque": "કેવું ચાલે છે?",
+   "que": "¿cómo va?, ¿qué tal?",
+   "cat": "conversar",
+   "explica": "Saludo de todos los días entre conocidos: «¿cómo va (todo)?». Se responde <b>સારું ચાલે છે</b> (va bien). Para algo que ya pasó: <b>કેવું રહ્યું?</b> (¿cómo le fue?).",
+   "ojo": "<b>શું ચાલે છે?</b> es más informal: «¿qué hay?», «¿qué cuentas?».",
+   "marca": "(?:કેવું|કેવી|કેવો|સારું|શું) (?:ચાલે છે|રહ્યું|રહી)",
+   "cm": null,
+   "lee": "1.3.1",
+   "ejemplos": [
+    {
+     "gu": "કેમ છો? કેવું ચાલે છે?",
+     "literal": "¿cómo · está? · ¿cómo · anda · es?",
+     "natural": "¿Cómo está? ¿Qué tal todo?",
+     "origen": "○"
+    },
+    {
+     "gu": "સારું ચાલે છે.",
+     "literal": "bien · anda · es",
+     "natural": "Todo va bien.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમારું સંમેલન કેવું રહ્યું?",
+     "literal": "su · asamblea · cómo · quedó",
+     "natural": "¿Cómo le fue en la asamblea?",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Cómo está? ¿Qué tal todo?",
+     "piezas": [
+      "કેમ",
+      "છો?",
+      "કેવું",
+      "ચાલે",
+      "છે?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kharu-ne",
+   "bloque": "…, ખરું ને?",
+   "que": "¿verdad?, ¿no?",
+   "cat": "conversar",
+   "explica": "Se pone al final para <b>pedir que el otro confirme</b>: «¿verdad?», «¿no es así?». <b>ખરું ને?</b> es lo más común; también basta <b>ને?</b>.",
+   "ojo": "<b>ને</b> al final de un pedido lo suaviza: <b>આવો ને!</b> (¡venga, pues!).",
+   "marca": "ખરું ને\\?|, ને\\?",
+   "cm": null,
+   "lee": "1.3.1",
+   "ejemplos": [
+    {
+     "gu": "આજે ખૂબ ગરમી છે, ખરું ને?",
+     "literal": "hoy · mucho · calor · hay, · ¿verdad · no?",
+     "natural": "Hoy hace mucho calor, ¿verdad?",
+     "origen": "○"
+    },
+    {
+     "gu": "તમે સુરતમાં રહો છો, ને?",
+     "literal": "usted · Surat-en · vive · está, · ¿no?",
+     "natural": "Usted vive en Surat, ¿no?",
+     "origen": "○"
+    },
+    {
+     "gu": "યહોવા આપણને પ્રેમ કરે છે, ખરું ને?",
+     "literal": "Jehová · a nosotros · amor · hace · es, · ¿verdad · no?",
+     "natural": "Jehová nos ama, ¿verdad?",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Usted vive en Surat, ¿no?",
+     "piezas": [
+      "તમે",
+      "સુરતમાં",
+      "રહો",
+      "છો,",
+      "ને?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chalo",
+   "bloque": "ચાલો, …ીએ",
+   "que": "vamos a…, hagamos…",
+   "cat": "conversar",
+   "explica": "Para <b>invitar</b> a hacer algo juntos: <b>ચાલો</b> + el verbo en la forma de «nosotros» sin <b>છીએ</b>: <b>ચાલો, જઈએ</b> (vamos), <b>ચાલો, જોઈએ</b> (veamos).",
+   "ojo": "Sin <b>ચાલો</b> también sirve para proponer: <b>આપણે સાથે વાંચીએ?</b> (¿leemos juntos?).",
+   "marca": "ચાલો|[઀-૿]+(?:ીએ|ઈએ)",
+   "cm": null,
+   "lee": "1.3.1",
+   "ejemplos": [
+    {
+     "gu": "ચાલો, હવે જમી લઈએ.",
+     "literal": "vamos, · ahora · comido · tomemos",
+     "natural": "Vamos a comer ya.",
+     "origen": "○"
+    },
+    {
+     "gu": "ચાલો, આપણે સાથે વાંચીએ.",
+     "literal": "vamos, · nosotros · juntos · leamos",
+     "natural": "Vamos a leer juntos.",
+     "origen": "○"
+    },
+    {
+     "gu": "ચાલો જોઈએ, બાઇબલ શું કહે છે.",
+     "literal": "vamos · veamos, · Biblia · qué · dice · es",
+     "natural": "Veamos qué dice la Biblia.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Veamos qué dice la Biblia.",
+     "piezas": [
+      "ચાલો",
+      "જોઈએ,",
+      "બાઇબલ",
+      "શું",
+      "કહે",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "va-mate",
+   "bloque": "…વા માટે",
+   "que": "para + verbo",
+   "cat": "razon",
+   "explica": "Dice <b>para qué</b> se hace algo. El verbo va en <b>-વા</b> (કરવા, જોવા, મળવા) y después <b>માટે</b> (para). Con <b>જવું</b> y <b>આવવું</b> basta <b>-વા</b>: <b>તમને મળવા આવ્યો છું</b> (vine a verlo).",
+   "ojo": "Con un nombre va solo <b>માટે</b>: <b>બાળકો માટે</b> (para los niños), <b>તમારા માટે</b> (para usted).",
+   "marca": "[઀-૿]+ માટે|[઀-૿]+વા(?= (?:જા|આવ))",
+   "cm": null,
+   "lee": "1.3.2",
+   "ejemplos": [
+    {
+     "gu": "હું પાણી લેવા જાઉં છું.",
+     "literal": "yo · agua · tomar-para · voy · estoy",
+     "natural": "Voy a buscar agua.",
+     "origen": "○"
+    },
+    {
+     "gu": "આ પુસ્તક બાઇબલ સમજવા માટે છે.",
+     "literal": "este · libro · Biblia · entender · para · es",
+     "natural": "Este libro es para entender la Biblia.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમારી સાથે વાત કરવા આવ્યો છું.",
+     "literal": "su · con · conversación · hacer-para · venido · estoy",
+     "natural": "Vine a hablar con usted.",
+     "origen": "○"
+    },
+    {
+     "gu": "આ તમારા માટે છે.",
+     "literal": "esto · su · para · es",
+     "natural": "Esto es para usted.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Voy a buscar agua.",
+     "piezas": [
+      "હું",
+      "પાણી",
+      "લેવા",
+      "જાઉં",
+      "છું."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etle-ke",
+   "bloque": "એટલે કે",
+   "que": "es decir, o sea",
+   "cat": "unir",
+   "explica": "Aclara lo que se acaba de decir con <b>otras palabras</b>: «es decir», «o sea». <b>એટલે</b> solo une una causa con su resultado: «por eso», «así que».",
+   "ojo": "Para preguntar qué significa algo: <b>X એટલે શું?</b> (¿qué es X?, ¿qué quiere decir X?).",
+   "marca": "એટલે કે|એટલે શું|એટલે",
+   "cm": null,
+   "lee": "1.3.2",
+   "ejemplos": [
+    {
+     "gu": "અમે પરમ દિવસે આવીશું, એટલે કે સોમવારે.",
+     "literal": "nosotros · pasado mañana · día-en · vendremos, · eso · que · lunes-en",
+     "natural": "Vendremos pasado mañana, o sea, el lunes.",
+     "origen": "○"
+    },
+    {
+     "gu": "ઈશ્વરનું રાજ્ય એટલે શું?",
+     "literal": "Dios-de · reino · es decir · qué",
+     "natural": "¿Qué es el Reino de Dios?",
+     "origen": "○"
+    },
+    {
+     "gu": "વરસાદ હતો એટલે અમે ન આવ્યા.",
+     "literal": "lluvia · había · así que · nosotros · no · vinimos",
+     "natural": "Estaba lloviendo, por eso no vinimos.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Qué es el Reino de Dios?",
+     "piezas": [
+      "ઈશ્વરનું",
+      "રાજ્ય",
+      "એટલે",
+      "શું?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "va-lagvu",
+   "bloque": "…વા લાગવું",
+   "que": "empezar a…",
+   "cat": "cambio",
+   "explica": "Dice que algo <b>empezó</b> a pasar, casi siempre sin planearlo: verbo en <b>-વા</b> + <b>લાગવું</b>: <b>વરસાદ પડવા લાગ્યો</b> (empezó a llover).",
+   "ojo": "Para un comienzo planeado se usa <b>શરૂ કરવું</b>: <b>અમે સભા શરૂ કરી</b> (empezamos la reunión).",
+   "marca": "[઀-૿]+વા લાગ[઀-૿]*",
+   "cm": null,
+   "lee": "1.3.2",
+   "ejemplos": [
+    {
+     "gu": "વરસાદ પડવા લાગ્યો.",
+     "literal": "lluvia · caer · empezó",
+     "natural": "Empezó a llover.",
+     "origen": "○"
+    },
+    {
+     "gu": "તે રડવા લાગી.",
+     "literal": "ella · llorar · empezó",
+     "natural": "Se puso a llorar.",
+     "origen": "○"
+    },
+    {
+     "gu": "હવે મને ગુજરાતી સમજાવા લાગ્યું છે.",
+     "literal": "ahora · a mí · gujarati · entenderse · empezado · es",
+     "natural": "Ya empiezo a entender el gujarati.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Ya empiezo a entender el gujarati.",
+     "piezas": [
+      "હવે",
+      "મને",
+      "ગુજરાતી",
+      "સમજાવા",
+      "લાગ્યું",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i-padvu",
+   "bloque": "…ી પડવું",
+   "que": "de golpe, de repente",
+   "cat": "cambio",
+   "explica": "<b>પડવું</b> (caer) después de un verbo en <b>-ી</b> dice que la acción pasó <b>de golpe</b>: <b>રડી પડી</b> (rompió a llorar), <b>હસી પડ્યા</b> (soltaron la risa), <b>નીકળી પડ્યા</b> (salieron enseguida).",
+   "ojo": "No hay que confundirlo con <b>-વું પડશે</b> (tener que): <b>મારે જવું પડશે</b> (tendré que ir).",
+   "marca": "[઀-૿]+ી પડ[઀-૿]*",
+   "cm": null,
+   "lee": "1.3.2",
+   "ejemplos": [
+    {
+     "gu": "આ વાત જાણીને તે રડી પડી.",
+     "literal": "esta · cosa · sabiendo · ella · llorado · cayó",
+     "natural": "Al saber esto, rompió a llorar.",
+     "origen": "○"
+    },
+    {
+     "gu": "તેની વાત પર બધા હસી પડ્યા.",
+     "literal": "su · cosa · sobre · todos · reído · cayeron",
+     "natural": "Todos se echaron a reír con lo que dijo.",
+     "origen": "○"
+    },
+    {
+     "gu": "મકાન અચાનક તૂટી પડ્યું.",
+     "literal": "edificio · de repente · roto · cayó",
+     "natural": "El edificio se derrumbó de repente.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Al saber esto, rompió a llorar.",
+     "piezas": [
+      "આ",
+      "વાત",
+      "જાણીને",
+      "તે",
+      "રડી",
+      "પડી."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jem-ke",
+   "bloque": "જેમ કે",
+   "que": "por ejemplo, como",
+   "cat": "unir",
+   "explica": "Sirve para dar <b>ejemplos</b> o un caso concreto después de nombrar algo en general. Va después de una coma: <b>…, જેમ કે …</b>.",
+   "ojo": "También se dice <b>દાખલા તરીકે</b> (por ejemplo), que suele ir al principio de la oración.",
+   "marca": "જેમ કે|દાખલા તરીકે",
+   "cm": null,
+   "lee": "1.3.3",
+   "ejemplos": [
+    {
+     "gu": "મને ફળ ગમે છે, જેમ કે કેરી અને કેળાં.",
+     "literal": "a mí · fruta · gusta · es, · como · que · mango · y · plátanos",
+     "natural": "Me gustan las frutas, como el mango y el plátano.",
+     "origen": "○"
+    },
+    {
+     "gu": "બહુ લોકો બાઇબલમાંથી શીખે છે, જેમ કે મારા પડોશી.",
+     "literal": "muchas · personas · Biblia-de · aprenden · están, · como · que · mi · vecino",
+     "natural": "Mucha gente aprende de la Biblia, como mi vecino.",
+     "origen": "○"
+    },
+    {
+     "gu": "દાખલા તરીકે, તમે રોજ એક કલમ વાંચી શકો.",
+     "literal": "ejemplo · como, · usted · cada día · un · versículo · leído · puede",
+     "natural": "Por ejemplo, usted puede leer un versículo cada día.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Me gustan las frutas, como el mango y el plátano.",
+     "piezas": [
+      "મને",
+      "ફળ",
+      "ગમે",
+      "છે,",
+      "જેમ",
+      "કે",
+      "કેરી",
+      "અને",
+      "કેળાં."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "va-malvu",
+   "bloque": "…વા મળવું",
+   "que": "llegar a, tener la oportunidad de",
+   "cat": "poder",
+   "explica": "Dice que alguien <b>tuvo la oportunidad</b> de hacer algo o <b>llegó a</b> hacerlo: verbo en <b>-વા</b> + <b>મળવું</b>. La persona va en <b>-ને</b>: <b>મને ઘણું શીખવા મળ્યું</b> (aprendí mucho).",
+   "ojo": "<b>જોવા મળે છે</b> sin persona significa «se ve», «se encuentra»: <b>આવું ઘણી જગ્યાએ જોવા મળે છે</b> (esto se ve en muchos lugares).",
+   "marca": "[઀-૿]+વા મળ[઀-૿]*",
+   "cm": null,
+   "lee": "1.3.3",
+   "ejemplos": [
+    {
+     "gu": "સંમેલનમાં મને બહુ શીખવા મળ્યું.",
+     "literal": "asamblea-en · a mí · mucho · aprender · se obtuvo",
+     "natural": "En la asamblea aprendí mucho.",
+     "origen": "○"
+    },
+    {
+     "gu": "તમને ક્યારે ભારત જવા મળ્યું?",
+     "literal": "a usted · cuándo · India · ir · se obtuvo",
+     "natural": "¿Cuándo tuvo la oportunidad de ir a la India?",
+     "origen": "○"
+    },
+    {
+     "gu": "આવા લોકો આજે ઓછા જોવા મળે છે.",
+     "literal": "así · gente · hoy · pocos · ver · se obtiene · es",
+     "natural": "Hoy se ve poca gente así.",
+     "origen": "○"
+    }
+   ],
+   "arma": [
+    {
+     "es": "En la asamblea aprendí mucho.",
+     "piezas": [
+      "સંમેલનમાં",
+      "મને",
+      "બહુ",
+      "શીખવા",
+      "મળ્યું."
      ]
     }
    ]
