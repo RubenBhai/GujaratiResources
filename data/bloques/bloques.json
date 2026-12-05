@@ -75,13 +75,15 @@
      "gu": "ક્યારેક હું નિરાશ થઈ જાઉં છું.",
      "literal": "a veces · yo · desanimado · habiéndome vuelto · voy · estoy",
      "natural": "A veces me desanimo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_thai_javu_3.mp3"
     },
     {
      "gu": "શાંત થઈ જા!",
      "literal": "tranquilo · habiéndote vuelto · ve",
      "natural": "¡Cálmate!",
-     "origen": "● 14268"
+     "origen": "● 14268",
+     "audio": "audios/bloques/blq_thai_javu_4.mp3"
     }
    ],
    "arma": [
@@ -134,7 +136,8 @@
      "gu": "લોકો અત્યારે ક્યાં હશે?",
      "literal": "gente · ahora · dónde · estará",
      "natural": "¿Dónde estará la gente ahora?",
-     "origen": "○ (texto diario)"
+     "origen": "○ (texto diario)",
+     "audio": "audios/bloques/blq_hashe_4.mp3"
     }
    ],
    "arma": [
@@ -186,7 +189,8 @@
      "gu": "દરેક રાજ્યના એક રાજા હોય છે.",
      "literal": "cada · reino-de · un · rey · suele haber",
      "natural": "Todo reino tiene un rey.",
-     "origen": "● 957"
+     "origen": "● 957",
+     "audio": "audios/bloques/blq_hoy_chhe_4.mp3"
     }
    ],
    "arma": [
@@ -225,7 +229,8 @@
      "gu": "ક્યારેક હું નિરાશ થઈ જાઉં છું. એવા સમયે હું કોઈની સાથે વાત કરું છું.",
      "literal": "a veces · me desanimo. · así · tiempo-en · yo · alguien-de · con · conversación · hago",
      "natural": "A veces me desanimo. En esos momentos hablo con alguien.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_eva_samaye_2.mp3"
     }
    ],
    "arma": [
@@ -271,7 +276,8 @@
      "gu": "તમે બીમાર છો? જો એવું હોય તો આરામ કરો.",
      "literal": "¿usted · enfermo · está? · si · así · fuera · entonces · descanso · haga",
      "natural": "¿Está enfermo? Si es así, descanse.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jo_evu_3.mp3"
     },
     {
      "gu": "શક્ય હશે તો આવીશ.",
@@ -322,7 +328,8 @@
      "gu": "તેઓ બીજાઓની મદદથી બાઇબલની વાતો સારી રીતે સમજી શક્યા છે.",
      "literal": "ellos · otros-de · ayuda-con · Biblia-de · cosas · buena · manera · entender · han podido",
      "natural": "Con la ayuda de otros, han podido entender mejor la Biblia.",
-     "origen": "● 8032"
+     "origen": "● 8032",
+     "audio": "audios/bloques/blq_ni_madadthi_3.mp3"
     }
    ],
    "arma": [
@@ -355,19 +362,22 @@
      "gu": "સારું, આવજો!",
      "literal": "bien, · ¡venga después!",
      "natural": "Bueno, ¡adiós!",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_imper_jo_1.mp3"
     },
     {
      "gu": "તમારા પતિને મારા નમસ્તે કહેજો.",
      "literal": "su · esposo-a · mis · saludos · diga (después)",
      "natural": "Salude a su esposo de mi parte.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_imper_jo_2.mp3"
     },
     {
      "gu": "જમીને જ જજો.",
      "literal": "comiendo · mismo · vaya (después)",
      "natural": "Quédese a comer antes de irse.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_imper_jo_3.mp3"
     }
    ],
    "arma": [
@@ -398,19 +408,22 @@
      "gu": "આજે હું નહિ આવું, કેમ કે મને તાવ છે.",
      "literal": "hoy · yo · no · vendré, · por qué · que · a mí · fiebre · hay",
      "natural": "Hoy no voy, porque tengo fiebre.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kem_ke_1.mp3"
     },
     {
      "gu": "તે આજે શાંત છે, કારણ કે તેના પતિ બીમાર છે.",
      "literal": "ella · hoy · callada · está, · razón · que · su · esposo · enfermo · está",
      "natural": "Hoy está callada porque su esposo está enfermo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kem_ke_2.mp3"
     },
     {
      "gu": "તમે કેમ ન આવ્યા? — કેમ કે હું બીમાર હતો.",
      "literal": "¿usted · por qué · no · vino? — por qué · que · yo · enfermo · estaba",
      "natural": "¿Por qué no vino? —Porque estaba enfermo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kem_ke_3.mp3"
     }
    ],
    "arma": [
@@ -445,19 +458,22 @@
      "gu": "હું તમને સરનામું આપું છું, જેથી તમે આવી શકો.",
      "literal": "yo · a usted · dirección · doy · estoy, · para que · usted · venido · pueda",
      "natural": "Le doy la dirección para que pueda venir.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jethi_1.mp3"
     },
     {
      "gu": "હું ત્યાં રહીશ, જેથી તમે એકલા ન રહો.",
      "literal": "yo · allí · me quedaré, · para que · usted · solo · no · quede",
      "natural": "Me quedo allí para que usted no esté solo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jethi_2.mp3"
     },
     {
      "gu": "તેને પાણી આપો, જેથી તે શાંત થાય.",
      "literal": "a él · agua · den, · para que · él · tranquilo · se vuelva",
      "natural": "Dele agua para que se calme.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jethi_3.mp3"
     }
    ],
    "arma": [
@@ -492,19 +508,22 @@
      "gu": "જલદી કરો, નહિ તો બસ જતી રહેશે.",
      "literal": "pronto · hagan, · no · entonces · bus · yendo · quedará",
      "natural": "Apúrese, que si no se va el bus.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_nahi_to_1.mp3"
     },
     {
      "gu": "દવા લઈ લો, નહિ તો તાવ નહિ ઊતરે.",
      "literal": "medicina · tomado · tomen, · no · entonces · fiebre · no · bajará",
      "natural": "Tómese la medicina; si no, no le va a bajar la fiebre.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_nahi_to_2.mp3"
     },
     {
      "gu": "પાણી પીતા રહો, નહીતર થાકી જશો.",
      "literal": "agua · bebiendo · sigan, · si no · cansado · irán",
      "natural": "Siga tomando agua; si no, se va a cansar.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_nahi_to_3.mp3"
     }
    ],
    "arma": [
@@ -537,19 +556,22 @@
      "gu": "તમે પાણી લેશો કે શરબત?",
      "literal": "usted · agua · tomará · o · refresco",
      "natural": "¿Quiere agua o un refresco?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ke_o_1.mp3"
     },
     {
      "gu": "આજે આવશો કે કાલે?",
      "literal": "hoy · vendrá · o · mañana",
      "natural": "¿Viene hoy o mañana?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ke_o_2.mp3"
     },
     {
      "gu": "તમે આવશો કે નહિ?",
      "literal": "usted · vendrá · o · no",
      "natural": "¿Va a venir o no?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ke_o_3.mp3"
     }
    ],
    "arma": [
@@ -579,19 +601,22 @@
      "gu": "વરસાદ હતો, છતાં તેઓ આવ્યા.",
      "literal": "lluvia · había, · aun así · ellos · vinieron",
      "natural": "Llovía, y aun así vinieron.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_chhata_1.mp3"
     },
     {
      "gu": "બીમાર હોવા છતાં તે આવી.",
      "literal": "enferma · ser · a pesar de · ella · vino",
      "natural": "Aunque estaba enferma, vino.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_chhata_2.mp3"
     },
     {
      "gu": "મેં બે વાર સમજાવ્યું, છતાં તે સમજ્યો નહિ.",
      "literal": "yo · dos · veces · expliqué, · aun así · él · entendió · no",
      "natural": "Se lo expliqué dos veces, y aun así no entendió.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_chhata_3.mp3"
     }
    ],
    "arma": [
@@ -622,19 +647,22 @@
      "gu": "હું નાનો હતો ત્યારે સુરતમાં રહેતો હતો.",
      "literal": "yo · pequeño · era · entonces · Surat-en · viviendo · estaba",
      "natural": "Cuando era niño, vivía en Surat.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_tyare_1.mp3"
     },
     {
      "gu": "તમે આવો ત્યારે મને કહેજો.",
      "literal": "usted · venga · entonces · a mí · diga (después)",
      "natural": "Cuando llegue, avíseme.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_tyare_2.mp3"
     },
     {
      "gu": "જ્યારે તમે સુરત આવો, ત્યારે અમારે ત્યાં આવજો.",
      "literal": "cuando · usted · Surat · venga, · entonces · nuestro · allá · venga (después)",
      "natural": "Cuando venga a Surat, venga a nuestra casa.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_tyare_3.mp3"
     }
    ],
    "arma": [
@@ -667,19 +695,22 @@
      "gu": "જમ્યા પછી આપણે વાત કરીશું.",
      "literal": "comido · después · nosotros · conversación · haremos",
      "natural": "Después de comer hablamos.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ya_pachhi_1.mp3"
     },
     {
      "gu": "તેઓ આવ્યા પછી જ આપણે જમીશું.",
      "literal": "ellos · venidos · después · mismo · nosotros · comeremos",
      "natural": "Vamos a comer cuando ellos lleguen, no antes.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ya_pachhi_2.mp3"
     },
     {
      "gu": "કામ પતાવ્યા પછી હું તમારે ત્યાં આવીશ.",
      "literal": "trabajo · terminado · después · yo · suyo · allá · vendré",
      "natural": "Después de terminar el trabajo, iré a su casa.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ya_pachhi_3.mp3"
     }
    ],
    "arma": [
@@ -710,19 +741,22 @@
      "gu": "જતા પહેલાં મને કહેજો.",
      "literal": "yendo · antes · a mí · diga (después)",
      "natural": "Avíseme antes de irse.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ta_pahela_1.mp3"
     },
     {
      "gu": "બોલતા પહેલાં શાંત થઈ જાઓ.",
      "literal": "hablando · antes · tranquilo · habiéndose vuelto · vaya",
      "natural": "Antes de hablar, cálmese.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ta_pahela_2.mp3"
     },
     {
      "gu": "તે આવે એ પહેલાં હું તૈયાર થઈ જઈશ.",
      "literal": "él · venga · eso · antes · yo · listo · habiéndome vuelto · iré",
      "natural": "Antes de que él llegue, voy a estar lista.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_ta_pahela_3.mp3"
     }
    ],
    "arma": [
@@ -752,19 +786,22 @@
      "gu": "કાલે અમે સુરત જવાના છીએ.",
      "literal": "mañana · nosotros · Surat · ir-que-va · estamos",
      "natural": "Mañana vamos a Surat.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vano_chhe_1.mp3"
     },
     {
      "gu": "સંમેલન ક્યારે શરૂ થવાનું છે?",
      "literal": "asamblea · cuándo · comienzo · ser-que-va · es",
      "natural": "¿Cuándo va a empezar la asamblea?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vano_chhe_2.mp3"
     },
     {
      "gu": "હું આજે ત્યાં જવાનો હતો.",
      "literal": "yo · hoy · allá · ir-que-iba · estaba",
      "natural": "Hoy iba a ir allá.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vano_chhe_3.mp3"
     }
    ],
    "arma": [
@@ -795,19 +832,22 @@
      "gu": "મને પાણી જોઈએ છે.",
      "literal": "a mí · agua · se necesita · es",
      "natural": "Necesito agua.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_joie_chhe_1.mp3"
     },
     {
      "gu": "તમને બીજું કંઈ જોઈએ છે?",
      "literal": "a usted · otra · cosa · se necesita · es",
      "natural": "¿Necesita algo más?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_joie_chhe_2.mp3"
     },
     {
      "gu": "ના, મને નથી જોઈતું.",
      "literal": "no, · a mí · no · necesitado",
      "natural": "No, no quiero.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_joie_chhe_3.mp3"
     }
    ],
    "arma": [
@@ -838,19 +878,22 @@
      "gu": "મારે આજે બજારમાં જવાનું છે.",
      "literal": "a mí · hoy · mercado-en · ir-que · es",
      "natural": "Hoy tengo que ir al mercado.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_mare_vanu_1.mp3"
     },
     {
      "gu": "તમારે ક્યાં જવું છે?",
      "literal": "a usted · dónde · ir · es",
      "natural": "¿A dónde quiere ir?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_mare_vanu_2.mp3"
     },
     {
      "gu": "તમારે શું કરવાનું છે?",
      "literal": "a usted · qué · hacer-que · es",
      "natural": "¿Qué tiene que hacer?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_mare_vanu_3.mp3"
     }
    ],
    "arma": [
@@ -881,19 +924,22 @@
      "gu": "તમારે આવવું હોય તો આવો.",
      "literal": "a usted · venir · sea · entonces · venga",
      "natural": "Si quiere venir, venga.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vu_hoy_to_1.mp3"
     },
     {
      "gu": "સારા દોસ્ત બનાવવા હોય તો તમે પણ સારા દોસ્ત બનો.",
      "literal": "buenos · amigos · hacer · sea · entonces · usted · también · buen · amigo · sea",
      "natural": "Si quiere tener buenos amigos, sea usted también un buen amigo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vu_hoy_to_2.mp3"
     },
     {
      "gu": "કંઈ પૂછવું હોય તો મને કહેજો.",
      "literal": "algo · preguntar · sea · entonces · a mí · diga (después)",
      "natural": "Si quiere preguntar algo, dígame.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vu_hoy_to_3.mp3"
     }
    ],
    "arma": [
@@ -924,19 +970,22 @@
      "gu": "શું અહીં બેસી શકાય?",
      "literal": "¿acaso · aquí · sentado · se puede?",
      "natural": "¿Se puede sentar aquí?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_shakay_1.mp3"
     },
     {
      "gu": "યહોવા પર વિશ્વાસ મૂકી શકાય.",
      "literal": "Jehová · en · confianza · puesto · se puede",
      "natural": "Se puede confiar en Jehová.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_shakay_2.mp3"
     },
     {
      "gu": "આ વાત કોઈને ન કહી શકાય.",
      "literal": "esta · cosa · a nadie · no · dicho · se puede",
      "natural": "Esto no se le puede decir a nadie.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_shakay_3.mp3"
     }
    ],
    "arma": [
@@ -966,19 +1015,22 @@
      "gu": "આજે મારાથી નહિ અવાય.",
      "literal": "hoy · mí-por · no · se viene",
      "natural": "Hoy no voy a poder ir.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_marathi_1.mp3"
     },
     {
      "gu": "મારાથી આ નહિ થાય.",
      "literal": "mí-por · esto · no · se hará",
      "natural": "No puedo hacer esto.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_marathi_2.mp3"
     },
     {
      "gu": "તમારાથી બને તો આવજો.",
      "literal": "usted-por · se haga · entonces · venga (después)",
      "natural": "Si puede, venga.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_marathi_3.mp3"
     }
    ],
    "arma": [
@@ -1008,19 +1060,22 @@
      "gu": "મને પણ બોલવા દો.",
      "literal": "a mí · también · hablar · dejen",
      "natural": "Déjeme hablar a mí también.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_devu_1.mp3"
     },
     {
      "gu": "અમને અંદર આવવા દેશો?",
      "literal": "a nosotros · adentro · venir · dejará",
      "natural": "¿Nos deja entrar?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_devu_2.mp3"
     },
     {
      "gu": "તેઓને રમવા દો.",
      "literal": "a ellos · jugar · dejen",
      "natural": "Déjelos jugar.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_devu_3.mp3"
     }
    ],
    "arma": [
@@ -1050,19 +1105,22 @@
      "gu": "મારી બહેન મારા કરતાં નાની છે.",
      "literal": "mi · hermana · mí · que · pequeña · es",
      "natural": "Mi hermana es menor que yo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_karta_1.mp3"
     },
     {
      "gu": "તે મારા કરતાં વહેલો આવ્યો.",
      "literal": "él · mí · que · temprano · vino",
      "natural": "Llegó más temprano que yo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_karta_2.mp3"
     },
     {
      "gu": "આજે તેને કાલ કરતાં સારું છે.",
      "literal": "hoy · a él · ayer · que · bien · es",
      "natural": "Hoy está mejor que ayer.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_karta_3.mp3"
     }
    ],
    "arma": [
@@ -1094,19 +1152,22 @@
      "gu": "યહોવા સૌથી મહાન છે.",
      "literal": "Jehová · que todos · grande · es",
      "natural": "Jehová es el más grande.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_saudhi_1.mp3"
     },
     {
      "gu": "આ શહેરમાં સૌથી સારી દુકાન કઈ છે?",
      "literal": "esta · ciudad-en · que todos · buena · tienda · cuál · es",
      "natural": "¿Cuál es la mejor tienda de esta ciudad?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_saudhi_2.mp3"
     },
     {
      "gu": "આ મારી સૌથી સારી દોસ્ત છે.",
      "literal": "esta · mi · que todos · buena · amiga · es",
      "natural": "Esta es mi mejor amiga.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_saudhi_3.mp3"
     }
    ],
    "arma": [
@@ -1136,19 +1197,22 @@
      "gu": "તમારા જેવા લોકો બહુ ઓછા છે.",
      "literal": "su · como · gente · muy · pocos · son",
      "natural": "Hay muy poca gente como usted.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jevu_1.mp3"
     },
     {
      "gu": "તે તેના પિતા જેવો છે.",
      "literal": "él · su · padre · como · es",
      "natural": "Es como su padre.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jevu_2.mp3"
     },
     {
      "gu": "આ શહેર સુરત જેવું છે.",
      "literal": "esta · ciudad · Surat · como · es",
      "natural": "Esta ciudad es como Surat.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jevu_3.mp3"
     }
    ],
    "arma": [
@@ -1180,19 +1244,22 @@
      "gu": "તમે પાસ થયા? સારું કહેવાય!",
      "literal": "¿usted · aprobado · fue? · ¡bueno · se dice!",
      "natural": "¿Aprobó? ¡Qué bien!",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kahevay_1.mp3"
     },
     {
      "gu": "આને શું કહેવાય?",
      "literal": "esto-a · qué · se dice",
      "natural": "¿Cómo se llama esto?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kahevay_2.mp3"
     },
     {
      "gu": "બીજાને મદદ કરવી, એ જ પ્રેમ કહેવાય.",
      "literal": "otros-a · ayuda · hacer, · eso · mismo · amor · se dice",
      "natural": "Ayudar a los demás: eso es amor.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kahevay_3.mp3"
     }
    ],
    "arma": [
@@ -1225,19 +1292,22 @@
      "gu": "હવે હું શું કરું?",
      "literal": "ahora · yo · qué · haga",
      "natural": "¿Y ahora qué hago?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_shu_karu_1.mp3"
     },
     {
      "gu": "હું તેને કહું કે નહિ?",
      "literal": "yo · a él · diga · o · no",
      "natural": "¿Se lo digo o no?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_shu_karu_2.mp3"
     },
     {
      "gu": "હું તમને મદદ કરું?",
      "literal": "yo · a usted · ayuda · haga",
      "natural": "¿Lo ayudo?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_shu_karu_3.mp3"
     }
    ],
    "arma": [
@@ -1267,19 +1337,22 @@
      "gu": "મને જાણ હોત તો હું આવ્યો હોત.",
      "literal": "a mí · conocimiento · hubiera · entonces · yo · venido · hubiera",
      "natural": "Si lo hubiera sabido, habría venido.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_hot_1.mp3"
     },
     {
      "gu": "તમે વહેલા આવ્યા હોત તો તેમને જોઈ શક્યા હોત.",
      "literal": "usted · temprano · venido · hubiera · entonces · a él · visto · podido · hubiera",
      "natural": "Si hubiera llegado más temprano, lo habría podido ver.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_hot_2.mp3"
     },
     {
      "gu": "કાશ, મેં એ વાત ન કહી હોત!",
      "literal": "ojalá, · yo · esa · cosa · no · dicho · hubiera",
      "natural": "¡Ojalá no lo hubiera dicho!",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_hot_3.mp3"
     }
    ],
    "arma": [
@@ -1312,19 +1385,22 @@
      "gu": "તમારા વગર મજા નહિ આવે.",
      "literal": "usted · sin · diversión · no · vendrá",
      "natural": "Sin usted no va a ser lo mismo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vagar_1.mp3"
     },
     {
      "gu": "તે કંઈ કહ્યા વગર જતો રહ્યો.",
      "literal": "él · algo · dicho · sin · yendo · quedó",
      "natural": "Se fue sin decir nada.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vagar_2.mp3"
     },
     {
      "gu": "પૂછ્યા વગર કોઈની વસ્તુ ન લો.",
      "literal": "preguntado · sin · alguien-de · cosa · no · tomen",
      "natural": "No tome las cosas de nadie sin preguntar.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vagar_3.mp3"
     }
    ],
    "arma": [
@@ -1356,19 +1432,22 @@
      "gu": "રસ્તો પાર કરતી વખતે બંને બાજુ જુઓ.",
      "literal": "calle · cruce · haciendo · momento-en · ambos · lados · miren",
      "natural": "Al cruzar la calle, mire a ambos lados.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vakhate_1.mp3"
     },
     {
      "gu": "પ્રચાર કરતી વખતે અમે બાઇબલ સાથે રાખીએ છીએ.",
      "literal": "predicación · haciendo · momento-en · nosotros · Biblia · con · tenemos · estamos",
      "natural": "Al predicar llevamos la Biblia.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vakhate_2.mp3"
     },
     {
      "gu": "આ વખતે હું સમયસર આવીશ.",
      "literal": "esta · vez-en · yo · a tiempo · vendré",
      "natural": "Esta vez llegaré a tiempo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_vakhate_3.mp3"
     }
    ],
    "arma": [
@@ -1401,19 +1480,22 @@
      "gu": "હું ગુજરાતી શીખવા માંગું છું.",
      "literal": "yo · gujarati · aprender · quiero · estoy",
      "natural": "Quiero aprender gujarati.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_mangvu_1.mp3"
     },
     {
      "gu": "તમે શું કહેવા માંગો છો?",
      "literal": "usted · qué · decir · quiere · está",
      "natural": "¿Qué quiere decir?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_mangvu_2.mp3"
     },
     {
      "gu": "અમે તમને એક સરસ વાત કહેવા માંગીએ છીએ.",
      "literal": "nosotros · a usted · una · bonita · cosa · decir · queremos · estamos",
      "natural": "Queremos contarle algo bonito.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_mangvu_3.mp3"
     }
    ],
    "arma": [
@@ -1444,19 +1526,22 @@
      "gu": "કેમ છો? કેવું ચાલે છે?",
      "literal": "¿cómo · está? · ¿cómo · anda · es?",
      "natural": "¿Cómo está? ¿Qué tal todo?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kevu_chale_1.mp3"
     },
     {
      "gu": "સારું ચાલે છે.",
      "literal": "bien · anda · es",
      "natural": "Todo va bien.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kevu_chale_2.mp3"
     },
     {
      "gu": "તમારું સંમેલન કેવું રહ્યું?",
      "literal": "su · asamblea · cómo · quedó",
      "natural": "¿Cómo le fue en la asamblea?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kevu_chale_3.mp3"
     }
    ],
    "arma": [
@@ -1487,19 +1572,22 @@
      "gu": "આજે ખૂબ ગરમી છે, ખરું ને?",
      "literal": "hoy · mucho · calor · hay, · ¿verdad · no?",
      "natural": "Hoy hace mucho calor, ¿verdad?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kharu_ne_1.mp3"
     },
     {
      "gu": "તમે સુરતમાં રહો છો, ને?",
      "literal": "usted · Surat-en · vive · está, · ¿no?",
      "natural": "Usted vive en Surat, ¿no?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kharu_ne_2.mp3"
     },
     {
      "gu": "યહોવા આપણને પ્રેમ કરે છે, ખરું ને?",
      "literal": "Jehová · a nosotros · amor · hace · es, · ¿verdad · no?",
      "natural": "Jehová nos ama, ¿verdad?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_kharu_ne_3.mp3"
     }
    ],
    "arma": [
@@ -1530,19 +1618,22 @@
      "gu": "ચાલો, હવે જમી લઈએ.",
      "literal": "vamos, · ahora · comido · tomemos",
      "natural": "Vamos a comer ya.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_chalo_1.mp3"
     },
     {
      "gu": "ચાલો, આપણે સાથે વાંચીએ.",
      "literal": "vamos, · nosotros · juntos · leamos",
      "natural": "Vamos a leer juntos.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_chalo_2.mp3"
     },
     {
      "gu": "ચાલો જોઈએ, બાઇબલ શું કહે છે.",
      "literal": "vamos · veamos, · Biblia · qué · dice · es",
      "natural": "Veamos qué dice la Biblia.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_chalo_3.mp3"
     }
    ],
    "arma": [
@@ -1574,25 +1665,29 @@
      "gu": "હું પાણી લેવા જાઉં છું.",
      "literal": "yo · agua · tomar-para · voy · estoy",
      "natural": "Voy a buscar agua.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_mate_1.mp3"
     },
     {
      "gu": "આ પુસ્તક બાઇબલ સમજવા માટે છે.",
      "literal": "este · libro · Biblia · entender · para · es",
      "natural": "Este libro es para entender la Biblia.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_mate_2.mp3"
     },
     {
      "gu": "તમારી સાથે વાત કરવા આવ્યો છું.",
      "literal": "su · con · conversación · hacer-para · venido · estoy",
      "natural": "Vine a hablar con usted.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_mate_3.mp3"
     },
     {
      "gu": "આ તમારા માટે છે.",
      "literal": "esto · su · para · es",
      "natural": "Esto es para usted.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_mate_4.mp3"
     }
    ],
    "arma": [
@@ -1623,19 +1718,22 @@
      "gu": "અમે પરમ દિવસે આવીશું, એટલે કે સોમવારે.",
      "literal": "nosotros · pasado mañana · día-en · vendremos, · eso · que · lunes-en",
      "natural": "Vendremos pasado mañana, o sea, el lunes.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_etle_ke_1.mp3"
     },
     {
      "gu": "ઈશ્વરનું રાજ્ય એટલે શું?",
      "literal": "Dios-de · reino · es decir · qué",
      "natural": "¿Qué es el Reino de Dios?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_etle_ke_2.mp3"
     },
     {
      "gu": "વરસાદ હતો એટલે અમે ન આવ્યા.",
      "literal": "lluvia · había · así que · nosotros · no · vinimos",
      "natural": "Estaba lloviendo, por eso no vinimos.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_etle_ke_3.mp3"
     }
    ],
    "arma": [
@@ -1665,19 +1763,22 @@
      "gu": "વરસાદ પડવા લાગ્યો.",
      "literal": "lluvia · caer · empezó",
      "natural": "Empezó a llover.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_lagvu_1.mp3"
     },
     {
      "gu": "તે રડવા લાગી.",
      "literal": "ella · llorar · empezó",
      "natural": "Se puso a llorar.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_lagvu_2.mp3"
     },
     {
      "gu": "હવે મને ગુજરાતી સમજાવા લાગ્યું છે.",
      "literal": "ahora · a mí · gujarati · entenderse · empezado · es",
      "natural": "Ya empiezo a entender el gujarati.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_lagvu_3.mp3"
     }
    ],
    "arma": [
@@ -1709,19 +1810,22 @@
      "gu": "આ વાત જાણીને તે રડી પડી.",
      "literal": "esta · cosa · sabiendo · ella · llorado · cayó",
      "natural": "Al saber esto, rompió a llorar.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_i_padvu_1.mp3"
     },
     {
      "gu": "તેની વાત પર બધા હસી પડ્યા.",
      "literal": "su · cosa · sobre · todos · reído · cayeron",
      "natural": "Todos se echaron a reír con lo que dijo.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_i_padvu_2.mp3"
     },
     {
      "gu": "મકાન અચાનક તૂટી પડ્યું.",
      "literal": "edificio · de repente · roto · cayó",
      "natural": "El edificio se derrumbó de repente.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_i_padvu_3.mp3"
     }
    ],
    "arma": [
@@ -1753,19 +1857,22 @@
      "gu": "મને ફળ ગમે છે, જેમ કે કેરી અને કેળાં.",
      "literal": "a mí · fruta · gusta · es, · como · que · mango · y · plátanos",
      "natural": "Me gustan las frutas, como el mango y el plátano.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jem_ke_1.mp3"
     },
     {
      "gu": "બહુ લોકો બાઇબલમાંથી શીખે છે, જેમ કે મારા પડોશી.",
      "literal": "muchas · personas · Biblia-de · aprenden · están, · como · que · mi · vecino",
      "natural": "Mucha gente aprende de la Biblia, como mi vecino.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jem_ke_2.mp3"
     },
     {
      "gu": "દાખલા તરીકે, તમે રોજ એક કલમ વાંચી શકો.",
      "literal": "ejemplo · como, · usted · cada día · un · versículo · leído · puede",
      "natural": "Por ejemplo, usted puede leer un versículo cada día.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_jem_ke_3.mp3"
     }
    ],
    "arma": [
@@ -1800,19 +1907,22 @@
      "gu": "સંમેલનમાં મને બહુ શીખવા મળ્યું.",
      "literal": "asamblea-en · a mí · mucho · aprender · se obtuvo",
      "natural": "En la asamblea aprendí mucho.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_malvu_1.mp3"
     },
     {
      "gu": "તમને ક્યારે ભારત જવા મળ્યું?",
      "literal": "a usted · cuándo · India · ir · se obtuvo",
      "natural": "¿Cuándo tuvo la oportunidad de ir a la India?",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_malvu_2.mp3"
     },
     {
      "gu": "આવા લોકો આજે ઓછા જોવા મળે છે.",
      "literal": "así · gente · hoy · pocos · ver · se obtiene · es",
      "natural": "Hoy se ve poca gente así.",
-     "origen": "○"
+     "origen": "○",
+     "audio": "audios/bloques/blq_va_malvu_3.mp3"
     }
    ],
    "arma": [
