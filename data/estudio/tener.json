@@ -43,8 +43,8 @@
    "items": [
     {
      "gu": "મારી પાસે તમારા માટે એક પત્રિકા છે.",
-     "lit": "mi · cerca · su · para · un · folleto · hay",
-     "es": "Tengo un folleto para usted."
+     "lit": "mi · cerca · su · para · un · tratado · hay",
+     "es": "Tengo un tratado para usted."
     },
     {
      "gu": "તમારે કેટલાં બાળકો છે?",
@@ -70,7 +70,7 @@
  "practica": [
   {
    "tipo": "elige",
-   "q": "«Tengo un folleto para usted»:",
+   "q": "«Tengo un tratado para usted»:",
    "ops": [
     "મારી પાસે તમારા માટે એક પત્રિકા છે.",
     "હું તમારા માટે એક પત્રિકા છું."

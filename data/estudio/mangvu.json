@@ -2,17 +2,12 @@
  "id": "mangvu",
  "titulo": "Querer: -વા માંગવું",
  "objetivos": [
-  "Decir lo que uno quiere hacer.",
-  "Pedir una cosa."
+  "Decir lo que uno quiere hacer."
  ],
  "bloques": [
   {
    "tipo": "p",
    "t": "«Querer hacer algo» es el infinitivo en <g>-વા</g> + <g>માંગવું</g>, conjugado como cualquier verbo: <g>હું શીખવા માંગું છું</g>."
-  },
-  {
-   "tipo": "p",
-   "t": "Al conversar es todavía más común <g>મારે … -વું છે</g>: <g>મારે ઘરે જવું છે</g> (quiero irme a casa)."
   },
   {
    "tipo": "ej",
@@ -28,16 +23,19 @@
      "es": "¿Qué quiere saber?"
     },
     {
-     "gu": "મારે એક બાઇબલ જોઈએ છે.",
-     "lit": "a mí · una · Biblia · se necesita · está",
-     "es": "Quiero una Biblia.",
-     "nota": "Para una cosa: <g>મારે … જોઈએ છે</g>."
+     "gu": "અમે તમારી સાથે એક કલમ વાંચવા માંગીએ છીએ.",
+     "lit": "nosotros · usted-de · con · un · versículo · leer-a · queremos · estamos",
+     "es": "Queremos leer un versículo con usted."
     }
    ]
   },
   {
+   "tipo": "ojo",
+   "t": "En las publicaciones verás también <g>-વા ચાહવું</g>, con el mismo sentido: <g>તે વધારે જાણવા ચાહે છે</g> (quiere saber más)."
+  },
+  {
    "tipo": "clave",
-   "t": "Querer hacer: <g>-વા માંગું છું</g> o <g>મારે … -વું છે</g>. Querer una cosa: <g>મારે … જોઈએ છે</g>."
+   "t": "Querer hacer = <g>-વા</g> + <g>માંગું છું, માંગે છે, માંગીએ છીએ, માંગો છો</g>."
   }
  ],
  "practica": [
@@ -47,20 +45,20 @@
    "ops": [
     "માંગું છું",
     "માંગે છે",
-    "જોઈએ છે"
+    "માંગો છો"
    ],
    "ok": 0,
    "exp": ""
   },
   {
    "tipo": "elige",
-   "q": "«Quiero una Biblia»:",
+   "q": "«Queremos leer un versículo con usted»:",
    "ops": [
-    "મારે એક બાઇબલ જોઈએ છે.",
-    "હું એક બાઇબલ માંગું છું."
+    "અમે તમારી સાથે એક કલમ વાંચવા માંગીએ છીએ.",
+    "અમે તમારી સાથે એક કલમ વાંચવું માંગીએ છીએ."
    ],
    "ok": 0,
-   "exp": "Para una cosa, <g>જોઈએ છે</g>. Con <g>માંગવું</g> solo, sería «pedir»."
+   "exp": "Antes de <g>માંગવું</g>, <g>-વું</g> pasa a <g>-વા</g>."
   },
   {
    "tipo": "ordena",
@@ -72,7 +70,7 @@
     "માંગો",
     "છો?"
    ],
-   "exp": ""
+   "exp": "La palabra de pregunta va donde iría la respuesta."
   }
  ]
 }

@@ -7,7 +7,7 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "«Si quiere + verbo» es <g>(તમારે)</g> + infinitivo + <g>હોય તો</g>. Es la condición de <g>મારે … -વું છે</g> (lección 12.4)."
+   "t": "«Si quiere + verbo» es <g>(તમારે)</g> + infinitivo + <g>હોય તો</g>. Es la condición de <g>મારે … -વું છે</g> (lección 12.5)."
   },
   {
    "tipo": "ej",
@@ -50,8 +50,8 @@
    "q": "<g>બેસવું ___ તો અહીં બેસો.</g>",
    "ops": [
     "હોય",
-    "છે",
-    "હતું"
+    "છું",
+    "હતો"
    ],
    "ok": 0,
    "exp": ""

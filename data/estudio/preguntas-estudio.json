@@ -21,8 +21,8 @@
      "una razón: ¿por qué?"
     ],
     [
-     "<g>કેવી રીતે…?</g>",
-     "una manera: ¿cómo?"
+     "<g>કઈ રીતે…?</g>",
+     "una manera: ¿cómo?, ¿de qué manera?"
     ],
     [
      "<g>… શું શીખવા મળે છે?</g>",
@@ -43,13 +43,13 @@
      "es": "¿Por qué tuvo paciencia Jesús?"
     },
     {
-     "gu": "આપણે કેવી રીતે બીજાઓને ઉત્તેજન આપી શકીએ?",
-     "lit": "nosotros · cómo · otros-a · ánimo · dado · podamos",
+     "gu": "આપણે કઈ રીતે બીજાઓને ઉત્તેજન આપી શકીએ?",
+     "lit": "nosotros · de qué · manera · otros-a · ánimo · dado · podamos",
      "es": "¿Cómo podemos animar a otros?"
     },
     {
      "gu": "આ અહેવાલમાંથી આપણને શું શીખવા મળે છે?",
-     "lit": "este · relato-de · a nosotros · qué · aprender-a · se encuentra · está",
+     "lit": "este · relato-de · a nosotros · qué · aprender-a · se recibe · está",
      "es": "¿Qué aprendemos de este relato?"
     }
    ]
@@ -60,7 +60,7 @@
   },
   {
    "tipo": "clave",
-   "t": "<g>શા માટે</g> pide una razón; <g>કેવી રીતે</g>, una manera; <g>શું શીખવા મળે છે</g>, una lección."
+   "t": "<g>શા માટે</g> pide una razón; <g>કઈ રીતે</g>, una manera; <g>શું શીખવા મળે છે</g>, una lección."
   }
  ],
  "practica": [
@@ -77,7 +77,7 @@
   },
   {
    "tipo": "elige",
-   "q": "<g>આપણે કેવી રીતે બીજાઓને ઉત્તેજન આપી શકીએ?</g> pide:",
+   "q": "<g>આપણે કઈ રીતે બીજાઓને ઉત્તેજન આપી શકીએ?</g> pide:",
    "ops": [
     "una manera",
     "una razón",

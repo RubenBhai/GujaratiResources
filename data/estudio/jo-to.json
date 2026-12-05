@@ -7,7 +7,7 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "La condición va primero, con <g>જો</g> (si), y lo que sigue va después, con <g>તો</g> (entonces). El <g>જો</g> se puede omitir; el <g>તો</g>, casi nunca. En la condición, el verbo va en la forma corta."
+   "t": "La condición va primero, con <g>જો</g> (si), y lo que sigue va después, con <g>તો</g> (entonces). El <g>જો</g> se puede omitir; el <g>તો</g>, casi nunca. En la condición, el verbo suele ir en la forma corta."
   },
   {
    "tipo": "ej",
@@ -32,7 +32,7 @@
   },
   {
    "tipo": "clave",
-   "t": "<g>(જો) …, તો …</g> = si…, entonces… El <g>તો</g> no se omite."
+   "t": "<g>(જો) …, તો …</g> = si…, entonces… El <g>તો</g> casi nunca se omite."
   }
  ],
  "practica": [

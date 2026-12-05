@@ -33,21 +33,6 @@
      "no"
     ],
     [
-     "<g>તેથી</g>",
-     "<g>એટલે</g>",
-     "por eso"
-    ],
-    [
-     "<g>પરંતુ</g>",
-     "<g>પણ</g>",
-     "pero"
-    ],
-    [
-     "<g>કારણ કે</g>",
-     "<g>કેમ કે</g>",
-     "porque"
-    ],
-    [
      "<g>બાળકો</g>",
      "<g>છોકરાં</g>",
      "niños"
@@ -67,11 +52,15 @@
   },
   {
    "tipo": "p",
-   "t": "Al leer un párrafo en la reunión, se lee tal como está escrito. Al conversar en la puerta, la forma hablada suena más cercana."
+   "t": "Al leer en la reunión, se lee tal como está escrito. Al conversar en la puerta, la forma hablada suena más cercana."
+  },
+  {
+   "tipo": "p",
+   "t": "Los conectores, en cambio, son los mismos: las publicaciones de hoy usan <g>એટલે</g>, <g>કેમ કે</g> y <g>પણ</g>, igual que al hablar. En textos más formales verás <g>તેથી</g>, <g>કારણ કે</g> y <g>પરંતુ</g>."
   },
   {
    "tipo": "clave",
-   "t": "Escrito: <g>તે, તેથી, કહ્યું</g>. Hablado: <g>એ, એટલે, કીધું</g>."
+   "t": "Escrito: <g>તે, તેઓ, કહ્યું</g>. Hablado: <g>એ, એ લોકો, કીધું</g>."
   }
  ],
  "practica": [
@@ -99,14 +88,13 @@
   },
   {
    "tipo": "elige",
-   "q": "La forma hablada de <g>પરંતુ</g>:",
+   "q": "En las publicaciones de hoy, «por eso» casi siempre es:",
    "ops": [
-    "પણ",
-    "કે",
-    "અને"
+    "એટલે",
+    "તેથી"
    ],
    "ok": 0,
-   "exp": ""
+   "exp": "Igual que al hablar. <g>તેથી</g> queda para textos más formales."
   }
  ]
 }

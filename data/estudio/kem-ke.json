@@ -7,7 +7,7 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "<g>કેમ?</g> es «¿por qué?». La respuesta empieza con <g>કેમ કે</g> o, más formal, <g>કારણ કે</g>. Como en español, la razón va después."
+   "t": "<g>કેમ?</g> es «¿por qué?». La respuesta empieza con <g>કેમ કે</g>. Como en español, la razón va después."
   },
   {
    "tipo": "ej",
@@ -18,15 +18,19 @@
      "es": "—¿Por qué llegó tarde? —Porque no pasaba el bus."
     },
     {
-     "gu": "અમે તમને મળવા આવ્યા છીએ, કારણ કે અમને તમારી ચિંતા છે.",
+     "gu": "અમે તમને મળવા આવ્યા છીએ, કેમ કે અમને તમારી ચિંતા છે.",
      "lit": "nosotros · a usted · encontrar-para · venido · estamos, · porque · a nosotros · su · preocupación · hay",
      "es": "Vinimos a verlo porque nos importa usted."
     }
    ]
   },
   {
+   "tipo": "ojo",
+   "t": "En textos más formales verás también <g>કારણ કે</g>. Significa lo mismo."
+  },
+  {
    "tipo": "clave",
-   "t": "<g>કેમ?</g> = ¿por qué? <g>કેમ કે</g>, <g>કારણ કે</g> = porque."
+   "t": "<g>કેમ?</g> = ¿por qué? <g>કેમ કે</g> = porque."
   }
  ],
  "practica": [

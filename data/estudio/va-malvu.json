@@ -1,0 +1,66 @@
+{
+ "id": "va-malvu",
+ "titulo": "Tener la oportunidad: -વા મળવું",
+ "objetivos": [
+  "Decir «pude…», «me tocó…»."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El infinitivo en <g>-વા</g> + <g>મળવું</g> (recibir) es «tener la oportunidad»: algo bueno que a uno le toca. El que la recibe va con <g>-ને</g>: <g>મને</g>, <g>અમને</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "સંમેલનમાં અમને ઘણું શીખવા મળ્યું.",
+     "lit": "asamblea-en · a nosotros · mucho · aprender-a · se recibió",
+     "es": "En la asamblea aprendimos mucho."
+    },
+    {
+     "gu": "આજે મને પ્રચારમાં જવા ન મળ્યું.",
+     "lit": "hoy · a mí · predicación-a · ir-a · no · se recibió",
+     "es": "Hoy no pude salir a predicar."
+    },
+    {
+     "gu": "આ અહેવાલમાંથી આપણને શું શીખવા મળે છે?",
+     "lit": "este · relato-de · a nosotros · qué · aprender-a · se recibe · está",
+     "es": "¿Qué aprendemos de este relato?",
+     "nota": "Una pregunta típica del estudio."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>મને … -વા મળ્યું</g> = pude…, me tocó…, tuve la oportunidad de…"
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«En la asamblea aprendimos mucho» (nos tocó):",
+   "ops": [
+    "સંમેલનમાં અમને ઘણું શીખવા મળ્યું.",
+    "સંમેલનમાં અમે ઘણું શીખવા મળ્યું."
+   ],
+   "ok": 0,
+   "exp": "El que recibe la oportunidad va con <g>-ને</g>: <g>અમને</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આપણને શું શીખવા ___ છે?</g>",
+   "ops": [
+    "મળે",
+    "દે",
+    "માંગે"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Hoy no pude salir a predicar.",
+   "gu": "આજે મને પ્રચારમાં જવા ન મળ્યું."
+  }
+ ]
+}

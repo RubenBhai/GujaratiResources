@@ -7,7 +7,7 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "«Seguir haciendo» es la forma en <g>-તા</g> + <g>રહેવું</g> conjugado. Se oye mucho en los consejos y en los discursos."
+   "t": "«Seguir haciendo» es la forma en <g>-તો / -તી / -તા</g> + <g>રહેવું</g> conjugado. Las dos partes concuerdan con quien lo hace: <g>કરતો રહ્યો</g>, <g>કરતી રહી</g>, <g>કરતા રહો</g>. Se oye mucho en los consejos y en los discursos."
   },
   {
    "tipo": "ej",
@@ -31,7 +31,7 @@
   },
   {
    "tipo": "clave",
-   "t": "Seguir haciendo = <g>-તા</g> + <g>રહો, રહીએ, રહ્યો</g>… <g>પ્રાર્થના કરતા રહો</g>."
+   "t": "Seguir haciendo = <g>-તો / -તી / -તા</g> + <g>રહેવું</g>: <g>પ્રાર્થના કરતા રહો</g>."
   }
  ],
  "practica": [
@@ -54,6 +54,16 @@
    ],
    "ok": 0,
    "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "Ella «siguió orando»:",
+   "ops": [
+    "તે પ્રાર્થના કરતી રહી.",
+    "તે પ્રાર્થના કરતો રહી."
+   ],
+   "ok": 0,
+   "exp": "Las dos partes concuerdan con ella."
   },
   {
    "tipo": "ordena",

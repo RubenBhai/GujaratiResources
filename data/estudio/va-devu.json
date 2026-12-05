@@ -1,0 +1,68 @@
+{
+ "id": "va-devu",
+ "titulo": "Dejar: -વા દેવું",
+ "objetivos": [
+  "Decir «deje que…»."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "El infinitivo en <g>-વા</g> + <g>દેવું</g> es «dejar que alguien haga algo». Al que se le deja va con <g>-ને</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મને એક મિનિટ બોલવા દો.",
+     "lit": "a mí · un · minuto · hablar-a · dé",
+     "es": "Déjeme hablar un minuto."
+    },
+    {
+     "gu": "બાળકોને રમવા દો.",
+     "lit": "niños-a · jugar-a · dé",
+     "es": "Deje que los niños jueguen."
+    },
+    {
+     "gu": "મને જરા વિચારવા દો.",
+     "lit": "a mí · un poco · pensar-a · dé",
+     "es": "Déjeme pensarlo un momento."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "No es lo mismo que <g>-ી દેવું</g> (lección 11.3): <g>કહી દો</g> es «dígalo de una vez»; <g>કહેવા દો</g> es «déjelo decir»."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>-વા દો</g> = deje que…"
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Déjeme hablar»:",
+   "ops": [
+    "મને બોલવા દો.",
+    "મને બોલી દો."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તેને કહેવા દો</g> significa:",
+   "ops": [
+    "Déjelo decir.",
+    "Dígaselo de una vez."
+   ],
+   "ok": 0,
+   "exp": "«Dígaselo de una vez» sería <g>તેને કહી દો</g>."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Deje que los niños jueguen.",
+   "gu": "બાળકોને રમવા દો."
+  }
+ ]
+}

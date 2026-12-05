@@ -20,8 +20,8 @@
     },
     {
      "gu": "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ.",
-     "lit": "nosotros · su · para · un · folleto · traído · estamos",
-     "es": "Le trajimos un folleto."
+     "lit": "nosotros · su · para · un · tratado · traído · estamos",
+     "es": "Le trajimos un tratado."
     },
     {
      "gu": "ગયા અઠવાડિયે પણ અમે આવ્યા હતા.",
@@ -59,7 +59,7 @@
   },
   {
    "tipo": "traduce",
-   "es": "Le trajimos un folleto.",
+   "es": "Le trajimos un tratado.",
    "gu": "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ."
   }
  ]

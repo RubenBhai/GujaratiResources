@@ -1,0 +1,68 @@
+{
+ "id": "vu-chhe",
+ "titulo": "Querer, al conversar: -વું છે",
+ "objetivos": [
+  "Decir «quiero…» como se dice al conversar."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Al conversar, lo más común para «quiero + verbo» es <g>મારે</g> + infinitivo + <g>છે</g>. El que quiere va con <g>-એ</g>, como con <g>જોઈએ</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મારે ઘરે જવું છે.",
+     "lit": "a mí · casa-a · ir · es",
+     "es": "Quiero irme a casa."
+    },
+    {
+     "gu": "તમારે શું કહેવું છે?",
+     "lit": "a usted · qué · decir · es",
+     "es": "¿Qué quiere decir?"
+    },
+    {
+     "gu": "મારે તમને કંઈક પૂછવું છે.",
+     "lit": "a mí · a usted · algo · preguntar · es",
+     "es": "Le quiero preguntar algo."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "No lo confundas con <g>-વાનું છે</g> (lección 12.3): <g>મારે જવું છે</g> es «quiero ir»; <g>મારે જવાનું છે</g> es «tengo que ir»."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>મારે … -વું છે</g> = quiero… (al conversar)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Quiero irme a casa»:",
+   "ops": [
+    "મારે ઘરે જવું છે.",
+    "હું ઘરે જવું છું."
+   ],
+   "ok": 0,
+   "exp": "El que quiere va con <g>-એ</g>: <g>મારે</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>મારે જવાનું છે</g> significa:",
+   "ops": [
+    "Tengo que ir (es el plan).",
+    "Quiero ir."
+   ],
+   "ok": 0,
+   "exp": "«Quiero ir» es <g>મારે જવું છે</g>."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Le quiero preguntar algo.",
+   "gu": "મારે તમને કંઈક પૂછવું છે."
+  }
+ ]
+}

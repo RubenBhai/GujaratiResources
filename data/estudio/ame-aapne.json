@@ -54,13 +54,13 @@
   },
   {
    "tipo": "elige",
-   "q": "«Le trajimos un folleto»:",
+   "q": "«Le trajimos un tratado»:",
    "ops": [
     "અમે તમારા માટે એક પત્રિકા લાવ્યા છીએ.",
     "આપણે તમારા માટે એક પત્રિકા લાવ્યા છીએ."
    ],
    "ok": 0,
-   "exp": "Los que trajeron el folleto son ustedes, no el amo de casa."
+   "exp": "Los que trajeron el tratado son ustedes, no el amo de casa."
   }
  ]
 }

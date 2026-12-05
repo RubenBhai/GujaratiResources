@@ -7,7 +7,7 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "El futuro de <g>છે</g> (<g>હશે</g>) también sirve para suponer: «debe de…», «seguramente…». Con <g>તમે</g> es <g>હશો</g>."
+   "t": "El futuro de <g>છે</g> (<g>હશે</g>) también sirve para suponer: «debe de…», «seguramente…». Con <g>તમે</g> es <g>હશો</g>. Muchas veces va con <g>કદાચ</g> (quizás)."
   },
   {
    "tipo": "ej",
@@ -23,8 +23,8 @@
      "es": "Ahora debe de estar en casa."
     },
     {
-     "gu": "તમે ક્યારેય વિચાર્યું હશે કે દુનિયામાં આટલું દુઃખ કેમ છે.",
-     "lit": "usted · alguna vez · pensado · habrá · que · mundo-en · tanto · sufrimiento · por qué · hay",
+     "gu": "તમે કદાચ વિચાર્યું હશે કે દુનિયામાં આટલું દુઃખ કેમ છે.",
+     "lit": "usted · quizás · pensado · habrá · que · mundo-en · tanto · sufrimiento · por qué · hay",
      "es": "Tal vez usted se ha preguntado por qué hay tanto sufrimiento en el mundo.",
      "nota": "Una buena manera de empezar una conversación."
     }
@@ -60,7 +60,7 @@
   {
    "tipo": "traduce",
    "es": "Tal vez usted se ha preguntado por qué hay tanto sufrimiento en el mundo.",
-   "gu": "તમે ક્યારેય વિચાર્યું હશે કે દુનિયામાં આટલું દુઃખ કેમ છે."
+   "gu": "તમે કદાચ વિચાર્યું હશે કે દુનિયામાં આટલું દુઃખ કેમ છે."
   }
  ]
 }

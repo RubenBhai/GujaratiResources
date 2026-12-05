@@ -1,0 +1,68 @@
+{
+ "id": "joie-chhe",
+ "titulo": "Querer una cosa: જોઈએ છે",
+ "objetivos": [
+  "Decir que uno quiere o necesita una cosa."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Para querer o pedir una cosa (no una acción) se usa <g>જોઈએ છે</g>, con <g>મારે</g> o <g>મને</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મારે એક બાઇબલ જોઈએ છે.",
+     "lit": "a mí · una · Biblia · se necesita · está",
+     "es": "Quiero una Biblia."
+    },
+    {
+     "gu": "તમારે શું જોઈએ છે?",
+     "lit": "a usted · qué · se necesita · está",
+     "es": "¿Qué desea?"
+    },
+    {
+     "gu": "મને થોડું પાણી જોઈએ છે.",
+     "lit": "a mí · un poco · agua · se necesita · está",
+     "es": "Quiero un poco de agua."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Sin <g>છે</g> y con un verbo es otra cosa: <g>મારે જવું જોઈએ</g> es «debería ir» (lección 12.1)."
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>મારે … જોઈએ છે</g> = quiero (una cosa)."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Quiero una Biblia»:",
+   "ops": [
+    "મારે એક બાઇબલ જોઈએ છે.",
+    "હું એક બાઇબલ માંગું છું."
+   ],
+   "ok": 0,
+   "exp": "Con <g>માંગવું</g> solo, sería «pido una Biblia»."
+  },
+  {
+   "tipo": "elige",
+   "q": "«¿Qué desea?»:",
+   "ops": [
+    "તમારે શું જોઈએ છે?",
+    "તમે શું જોઈએ છો?"
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "traduce",
+   "es": "Quiero un poco de agua.",
+   "gu": "મને થોડું પાણી જોઈએ છે."
+  }
+ ]
+}
