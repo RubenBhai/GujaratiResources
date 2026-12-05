@@ -1,0 +1,336 @@
+{
+ "categoria": "Frases para conversar",
+ "descripcion": "Frases de todos los días para charlar con los hermanos y los vecinos.",
+ "frases": [
+  {
+   "id": "conv-01",
+   "gu": "કેમ છો? કેવું ચાલે છે?",
+   "rom": "…",
+   "es": "¿Cómo está? ¿Qué tal todo?",
+   "audio": "audios/frases/conversar/conv-01.mp3",
+   "leccion_sugerida": "1.3.1",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "કેમ છો?",
+     "rom": "…",
+     "es": "¿Cómo está?",
+     "audio": "audios/frases/conversar/conv-01-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "કેવું ચાલે છે?",
+     "rom": "…",
+     "es": "¿Qué tal todo?",
+     "audio": "audios/frases/conversar/conv-01-b2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-02",
+   "gu": "આજે સભામાં તમને જોઈને બહુ આનંદ થયો.",
+   "rom": "…",
+   "es": "Me alegró mucho verlo hoy en la reunión.",
+   "audio": "audios/frases/conversar/conv-02.mp3",
+   "leccion_sugerida": "1.3.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "3",
+     "gu": "આજે સભામાં",
+     "rom": "…",
+     "es": "hoy en la reunión.",
+     "audio": "audios/frases/conversar/conv-02-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "તમને જોઈને",
+     "rom": "…",
+     "es": "verlo",
+     "audio": "audios/frases/conversar/conv-02-b2.mp3"
+    },
+    {
+     "id": "3",
+     "orden": "1",
+     "gu": "બહુ આનંદ થયો.",
+     "rom": "…",
+     "es": "me alegró mucho",
+     "audio": "audios/frases/conversar/conv-02-b3.mp3"
+    }
+   ],
+   "sustituciones": [
+    {
+     "id": "1",
+     "s_id": "1",
+     "gu": "આજે સંમેલનમાં",
+     "rom": "…",
+     "es": "hoy en la asamblea.",
+     "audio": "audios/frases/conversar/conv-02-b1-s1.mp3"
+    },
+    {
+     "id": "1",
+     "s_id": "2",
+     "gu": "આજે પ્રચારમાં",
+     "rom": "…",
+     "es": "hoy en la predicación.",
+     "audio": "audios/frases/conversar/conv-02-b1-s2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-03",
+   "gu": "તમારી મદદ માટે ખૂબ આભાર.",
+   "rom": "…",
+   "es": "Muchas gracias por su ayuda.",
+   "audio": "audios/frases/conversar/conv-03.mp3",
+   "leccion_sugerida": "1.3.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "2",
+     "gu": "તમારી મદદ માટે",
+     "rom": "…",
+     "es": "por su ayuda.",
+     "audio": "audios/frases/conversar/conv-03-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "1",
+     "gu": "ખૂબ આભાર.",
+     "rom": "…",
+     "es": "muchas gracias",
+     "audio": "audios/frases/conversar/conv-03-b2.mp3"
+    }
+   ],
+   "sustituciones": [
+    {
+     "id": "1",
+     "s_id": "1",
+     "gu": "તમારી સલાહ માટે",
+     "rom": "…",
+     "es": "por su consejo.",
+     "audio": "audios/frases/conversar/conv-03-b1-s1.mp3"
+    },
+    {
+     "id": "1",
+     "s_id": "2",
+     "gu": "તમારા સમય માટે",
+     "rom": "…",
+     "es": "por su tiempo.",
+     "audio": "audios/frases/conversar/conv-03-b1-s2.mp3"
+    },
+    {
+     "id": "1",
+     "s_id": "3",
+     "gu": "આ સુંદર ભેટ માટે",
+     "rom": "…",
+     "es": "por este lindo regalo.",
+     "audio": "audios/frases/conversar/conv-03-b1-s3.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-04",
+   "gu": "મારે આજે બજારમાં જવાનું છે.",
+   "rom": "…",
+   "es": "Hoy tengo que ir al mercado.",
+   "audio": "audios/frases/conversar/conv-04.mp3",
+   "leccion_sugerida": "1.2.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "મારે આજે",
+     "rom": "…",
+     "es": "hoy",
+     "audio": "audios/frases/conversar/conv-04-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "બજારમાં જવાનું છે.",
+     "rom": "…",
+     "es": "tengo que ir al mercado.",
+     "audio": "audios/frases/conversar/conv-04-b2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-05",
+   "gu": "કાલે અમે પ્રચારમાં જવાના છીએ.",
+   "rom": "…",
+   "es": "Mañana vamos a ir a predicar.",
+   "audio": "audios/frases/conversar/conv-05.mp3",
+   "leccion_sugerida": "1.3.1",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "કાલે અમે",
+     "rom": "…",
+     "es": "mañana",
+     "audio": "audios/frases/conversar/conv-05-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "પ્રચારમાં જવાના છીએ.",
+     "rom": "…",
+     "es": "vamos a ir a predicar.",
+     "audio": "audios/frases/conversar/conv-05-b2.mp3"
+    }
+   ],
+   "sustituciones": [
+    {
+     "id": "2",
+     "s_id": "1",
+     "gu": "સભામાં જવાના છીએ.",
+     "rom": "…",
+     "es": "vamos a ir a la reunión.",
+     "audio": "audios/frases/conversar/conv-05-b2-s1.mp3"
+    },
+    {
+     "id": "2",
+     "s_id": "2",
+     "gu": "સુરત જવાના છીએ.",
+     "rom": "…",
+     "es": "vamos a ir a Surat.",
+     "audio": "audios/frases/conversar/conv-05-b2-s2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-06",
+   "gu": "તમે પણ અમારી સાથે આવશો?",
+   "rom": "…",
+   "es": "¿Usted también viene con nosotros?",
+   "audio": "audios/frases/conversar/conv-06.mp3",
+   "leccion_sugerida": "1.2.2",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "તમે પણ",
+     "rom": "…",
+     "es": "¿Usted también",
+     "audio": "audios/frases/conversar/conv-06-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "અમારી સાથે આવશો?",
+     "rom": "…",
+     "es": "viene con nosotros?",
+     "audio": "audios/frases/conversar/conv-06-b2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-07",
+   "gu": "હું પછી તમને ફોન કરીશ.",
+   "rom": "…",
+   "es": "Lo llamaré más tarde.",
+   "audio": "audios/frases/conversar/conv-07.mp3",
+   "leccion_sugerida": "1.3.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "2",
+     "gu": "હું પછી",
+     "rom": "…",
+     "es": "más tarde.",
+     "audio": "audios/frases/conversar/conv-07-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "1",
+     "gu": "તમને ફોન કરીશ.",
+     "rom": "…",
+     "es": "lo llamaré",
+     "audio": "audios/frases/conversar/conv-07-b2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-08",
+   "gu": "ચાલો, આપણે સાથે પ્રાર્થના કરીએ.",
+   "rom": "…",
+   "es": "Vamos a orar juntos.",
+   "audio": "audios/frases/conversar/conv-08.mp3",
+   "leccion_sugerida": "1.4.2",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "ચાલો, આપણે",
+     "rom": "…",
+     "es": "vamos",
+     "audio": "audios/frases/conversar/conv-08-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "સાથે પ્રાર્થના કરીએ.",
+     "rom": "…",
+     "es": "a orar juntos.",
+     "audio": "audios/frases/conversar/conv-08-b2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-09",
+   "gu": "આજે તમને કેવું લાગે છે?",
+   "rom": "…",
+   "es": "¿Cómo se siente hoy?",
+   "audio": "audios/frases/conversar/conv-09.mp3",
+   "leccion_sugerida": "1.3.1",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "2",
+     "gu": "આજે તમને",
+     "rom": "…",
+     "es": "hoy?",
+     "audio": "audios/frases/conversar/conv-09-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "1",
+     "gu": "કેવું લાગે છે?",
+     "rom": "…",
+     "es": "¿Cómo se siente",
+     "audio": "audios/frases/conversar/conv-09-b2.mp3"
+    }
+   ]
+  },
+  {
+   "id": "conv-10",
+   "gu": "જલદી સાજા થઈ જાઓ!",
+   "rom": "…",
+   "es": "¡Que se mejore pronto!",
+   "audio": "audios/frases/conversar/conv-10.mp3",
+   "leccion_sugerida": "1.2.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "2",
+     "gu": "જલદી સાજા",
+     "rom": "…",
+     "es": "pronto!",
+     "audio": "audios/frases/conversar/conv-10-b1.mp3"
+    },
+    {
+     "id": "2",
+     "orden": "1",
+     "gu": "થઈ જાઓ!",
+     "rom": "…",
+     "es": "¡Que se mejore",
+     "audio": "audios/frases/conversar/conv-10-b2.mp3"
+    }
+   ]
+  }
+ ]
+}
