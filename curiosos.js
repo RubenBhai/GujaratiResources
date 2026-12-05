@@ -1,7 +1,8 @@
 /* curiosos.js (Claude, 4-dic-2026): sección «Para curiosos». Cuatro listas de lo que más se repite en los libros
    que usamos para enseñar y en los videos: palabras, verbos compuestos, frases cortas y conectores.
    Datos: data/curiosos.json (lo arma _claude\frecuencias\curiosos\datos_app.py). Rubén aprobó los significados el 4-dic.
-   Por R8 no lleva oraciones de los libros ni de los videos. Vistas por #hash para que «← Atrás» vuelva al menú. */
+   Por R8 no lleva oraciones de los libros ni de los videos. Vistas por #hash para que «← Atrás» vuelva al menú.
+   Versión 66 (4-dic-2026): junta los cambios que Rubén hace en el traductor (/api/curiosos). */
 (function () {
   'use strict';
   var app = document.getElementById('app'), D = null, q = '';
@@ -98,8 +99,41 @@
     window.scrollTo(0, 0);
   }
 
+  // Cambios de Rubén (4-dic-2026): los corrige él mismo en la pestaña «Para curiosos» del traductor (con su clave).
+  // Se guardan en el servidor; aquí se juntan con data/curiosos.json. Sin internet se usan los últimos que se bajaron.
+  var CAMBIOS_URL = 'https://gujaratitraining-production.up.railway.app/api/curiosos';
+  function aplicar(c) {
+    Object.keys(c || {}).forEach(function (k) {
+      var i = k.indexOf('|'), lista = k.slice(0, i), gu = k.slice(i + 1), x = c[k];
+      (D[lista] || []).forEach(function (w) {
+        if (w.gu !== gu) return;
+        if (x.es) w.es = x.es;
+        if (x.ej) { w.ek = x.ek || (w.ek && x.ej.indexOf(w.ek) >= 0 ? w.ek : ''); w.ej = x.ej; }
+        if (x.et) w.et = x.et;
+      });
+    });
+  }
+  var guardados = null;
+  try { guardados = localStorage.getItem('curiosos_cambios'); } catch (e) {}
+  function traerCambios() {
+    var ctl = window.AbortController ? new AbortController() : null, t = setTimeout(function () { if (ctl) ctl.abort(); }, 6000);
+    fetch(CAMBIOS_URL, ctl ? { signal: ctl.signal } : {})
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) {
+        clearTimeout(t);
+        var txt = JSON.stringify(j.cambios || {});
+        if (txt === guardados) return;
+        try { localStorage.setItem('curiosos_cambios', txt); } catch (e) {}
+        aplicar(j.cambios); if (!q) mostrar();
+      })
+      .catch(function () { clearTimeout(t); });
+  }
   fetch('data/curiosos.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (d) { D = d; mostrar(); window.addEventListener('hashchange', mostrar); })
+    .then(function (d) {
+      D = d;
+      try { if (guardados) aplicar(JSON.parse(guardados)); } catch (e) {}
+      mostrar(); window.addEventListener('hashchange', mostrar); traerCambios();
+    })
     .catch(function () { app.innerHTML = '<p class="cargando">No se pudo cargar. Revisa tu conexión y vuelve a intentarlo.</p>'; });
 })();
