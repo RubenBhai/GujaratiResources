@@ -83,8 +83,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1796342259821,
-      "size": 16129
+      "lastModified": 1796433981229,
+      "size": 16262
     },
     {
       "url": "contenido.js",
@@ -105,6 +105,16 @@
       "url": "continuar.js",
       "lastModified": 1795810621199,
       "size": 3678
+    },
+    {
+      "url": "curiosos.html",
+      "lastModified": 1796435162206,
+      "size": 3508
+    },
+    {
+      "url": "curiosos.js",
+      "lastModified": 1796435162472,
+      "size": 7746
     },
     {
       "url": "descarga_offline.js",
@@ -1000,6 +1010,11 @@
       "url": "data/contenido_modulo_1_2.json",
       "lastModified": 1795200544856,
       "size": 3028
+    },
+    {
+      "url": "data/curiosos.json",
+      "lastModified": 1796435162856,
+      "size": 121273
     },
     {
       "url": "data/destello.js",
