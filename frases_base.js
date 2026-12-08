@@ -6,15 +6,37 @@
    ============================================================ */
 var Frases = (function(){
 
+  /* «Llegué hasta la lección…» (hasta_leccion.js, 7-dic-2026). Cada frase trae «lee», la lección desde la
+     que se lee (recursos/frases/nivelar_frases.py). Los modos empiezan por las que ya se leen y nada se
+     esconde. Sin el selector, o sin lección elegida, todo cuenta como legible y el orden no cambia. */
+  var HL = window.HastaLeccion || null;
+  function puede(x){ return !HL || HL.puede(x && x.lee); }
+  /* Orden estable: primero las que ya se leen (en el orden que traen); después las demás,
+     de la lección más cercana a la más lejana. */
+  function porLectura(lista){
+    var c = lista.map(function(x, i){ return { x:x, i:i, ya:puede(x) ? 1 : 0, n:HL ? HL.indice(x && x.lee) : 0 }; });
+    c.sort(function(a, b){ return (b.ya - a.ya) || (a.ya ? 0 : a.n - b.n) || (a.i - b.i); });
+    return c.map(function(o){ return o.x; });
+  }
+  /* «📖 se lee desde la …» para una frase (o sustitución) que pasa de la lección elegida; si ya se lee, nada. */
+  function marca(x){ return (HL && x && x.lee && !HL.puede(x.lee)) ? HL.marca(x.lee) : ''; }
+
   /* Carga la colección de una categoría.
      ?set=predicar  →  data/frases/frases_predicar.json
-     Todos los modos leen la MISMA fuente por categoría. */
+     Todos los modos leen la MISMA fuente por categoría. Las frases llegan ordenadas por lectura. */
   function cargar(){
     var params = new URLSearchParams(location.search);
     var set    = params.get('set') || 'predicar';
     var url    = 'data/frases/frases_' + set + '.json';
-    return fetch(url + '?t=' + Date.now(), { cache:'no-store' })
-      .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); });
+    return Promise.all([
+      fetch(url + '?t=' + Date.now(), { cache:'no-store' })
+        .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); }),
+      HL ? HL.cargar() : null
+    ]).then(function(r){
+      var d = r[0];
+      if(d && d.frases) d.frases = porLectura(d.frases);
+      return d;
+    });
   }
 
   /* Baraja una copia (no muta el original). Fisher-Yates: el
@@ -31,6 +53,10 @@ var Frases = (function(){
   /* Un campo se muestra solo si trae contenido real: ignora los
      placeholders "…" que quedan mientras no hay romanización/audio. */
   function util(v){ return !!v && v !== '…'; }
+
+  /* Baraja un mazo sin perder el orden por lectura: las que ya se leen salen primero (barajadas)
+     y las demás después, de la lección más cercana a la más lejana. */
+  function barajar(a){ return porLectura(shuffle(a)); }
 
   /* Reproductor único: garantiza que suene un solo audio a la vez
      (la frase completa, un bloque o una secuencia). Devuelve el Audio o null. */
@@ -118,6 +144,10 @@ var Frases = (function(){
   return {
     cargar:        cargar,
     shuffle:       shuffle,
+    barajar:       barajar,
+    porLectura:    porLectura,
+    puede:         puede,
+    marca:         marca,
     util:          util,
     audio:         audio,
     secuencia:     secuencia,

@@ -78,7 +78,7 @@
 
   function empezar(){
     var cls = FrasesSRS.clasificar(frases, estado);
-    var aEstudiar = Frases.shuffle(cls.nuevas.concat(cls.pendientes));
+    var aEstudiar = Frases.barajar(cls.nuevas.concat(cls.pendientes));   // primero las que ya se leen
     cola = []; paso = 0; vistas = {}; aciertosSesion = 0;
     aEstudiar.forEach(function(f){
       var st = FrasesSRS.estadoDe(estado, f.id);

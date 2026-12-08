@@ -32,7 +32,7 @@
       bancoGlobal = [];
       (d.frases || []).forEach(function(f){ (f.bloques || []).forEach(function(b){ bancoGlobal.push(b); }); });
       // Solo frases con al menos 2 bloques tienen sentido para ordenar
-      cola = Frases.shuffle((d.frases || []).filter(function(f){ return (f.bloques || []).length >= 2; }));
+      cola = Frases.barajar((d.frases || []).filter(function(f){ return (f.bloques || []).length >= 2; }));   // primero las que ya se leen
       nuevaRonda();
     })
     .catch(function(){

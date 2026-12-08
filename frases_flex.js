@@ -41,10 +41,10 @@
   }
   function tieneSubs(id){ return subsDe(id).length > 0; }
   function opcionesDe(b){
-    var orig = { gu:b.gu, rom:b.rom, es:b.es, audio:b.audio, img:b.img, orden:b.orden, _orig:true };
+    var orig = { gu:b.gu, rom:b.rom, es:b.es, audio:b.audio, img:b.img, orden:b.orden, lee:b.lee, _orig:true };
     var subs = subsDe(b.id).map(function(s){
       return {
-        gu:s.gu, rom:s.rom, es:s.es, audio:s.audio, img:s.img, s_id:s.s_id,
+        gu:s.gu, rom:s.rom, es:s.es, audio:s.audio, img:s.img, s_id:s.s_id, lee:s.lee,
         orden: (s.orden !== undefined && s.orden !== null && s.orden !== '') ? s.orden : b.orden
       };
     });
@@ -106,11 +106,13 @@
     var html = '';
     ops.forEach(function(op, i){
       var sel = (elegido[b.id].gu === op.gu);
-      html += '<button class="flex-op' + (sel ? ' sel' : '') + '" data-i="' + i + '">';
+      var lejos = !Frases.puede(op);   // pieza que pasa de la lección elegida: atenuada, nunca escondida
+      html += '<button class="flex-op' + (sel ? ' sel' : '') + (lejos ? ' hl-lejos' : '') + '" data-i="' + i + '">';
       if(op.img) html += '<img class="flex-op-img" src="' + op.img + '" alt="">';
       html +=   '<span class="flex-op-gu gu" lang="gu">' + (op.gu || '') + '</span>';
       if(op.es)    html += '<span class="flex-op-es">' + op.es + '</span>';
       if(op._orig) html += '<span class="flex-op-tag">original</span>';
+      if(lejos)    html += Frases.marca(op);
       html += '</button>';
     });
     elOps.innerHTML = html;

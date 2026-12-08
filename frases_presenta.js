@@ -37,6 +37,7 @@
     html +=   '<div class="frase-gu" lang="gu">' + (f.gu || '') + '</div>';
     if(U(f.rom)) html += '<div class="frase-rom">' + f.rom + '</div>';
     if(f.es)     html += '<div class="frase-es">' + f.es + '</div>';
+    if(Frases.marca(f)) html += '<div class="frase-lee">' + Frases.marca(f) + '</div>';   // pasa de la lección elegida
     if(f.audio)  html += '<button class="btn-audio" data-audio="' + f.audio + '"><span class="ico">▶</span> Escuchar la frase</button>';
     html += '</div>';
 

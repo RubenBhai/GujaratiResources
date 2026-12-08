@@ -516,3 +516,16 @@ body{
 /* "Empezar" deshabilitado (nada que repasar): que se note que no responde */
 .btn-chip-main[disabled]{ opacity:0.45; cursor:default; box-shadow:none; }
 .btn-chip-main[disabled]:hover{ background:var(--primario); transform:none; }
+
+/* ── «Llegué hasta la lección…» (hasta_leccion.js, 7-dic-2026) en el tema claro del curso de frases ──
+   El selector inyecta sus estilos pensados para el tema oscuro; aquí se ajustan los colores. */
+body .hl-barra{ background:var(--superficie); border-color:var(--linea); box-shadow:var(--sombra); }
+body .hl-sel{ background:var(--superficie-2); color:var(--tinta); border-color:var(--primario); }
+body .hl-pista, body .hl-desde{ color:var(--tinta-suave); }
+body .hl-desde.hl-ya{ color:var(--primario); }
+.cat-cuenta{ font-size:0.85rem; font-weight:600; color:var(--primario); }
+.hub-cuenta{ text-align:center; color:var(--tinta-suave); margin:-4px 0 22px; font-size:0.95rem; }
+.hub-cuenta:empty{ display:none; }
+.frase-lee{ margin-top:8px; }
+.flex-op.hl-lejos{ flex-wrap:wrap; }
+.flex-op .hl-desde{ flex-basis:100%; margin:0; }

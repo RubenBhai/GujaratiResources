@@ -5,6 +5,22 @@
    ============================================================ */
 (function(){
   var set = new URLSearchParams(location.search).get('set') || 'predicar';
+  var HL  = window.HastaLeccion || null;
+  var datos = null;
+
+  /* 7-dic-2026: cuántas frases de este conjunto ya se leen, según «Llegué hasta la lección…». */
+  function contar(){
+    var el = document.getElementById('hub-cuenta');
+    if(!el) return;
+    if(!HL || !datos || HL.valor() === null){ el.textContent = ''; return; }
+    var fs  = datos.frases || [];
+    var ya  = fs.filter(function(f){ return HL.puede(f.lee); }).length;
+    var min = fs.map(function(f){ return f.lee; }).filter(Boolean)
+                .sort(function(a, b){ return HL.indice(a) - HL.indice(b); })[0];
+    el.textContent = ya === fs.length ? 'Ya lees las ' + fs.length + ' frases.'
+                   : ya === 0 ? 'Todavía no lees estas frases: se leen desde la ' + min + '. Igual puedes practicarlas de oído.'
+                   : 'Lees ' + ya + ' de ' + fs.length + ' frases. Los ejercicios empiezan por esas.';
+  }
 
   /* Los 7 modos, agrupados por propósito. */
   var GRUPOS = [
@@ -48,12 +64,15 @@
       var nombre = d.categoria || 'Frases';
       document.getElementById('page-title').textContent = nombre + ' · Piensa en Gujarati';
       document.getElementById('hub-cat').textContent = nombre;
+      datos = d;
       pintarModos();
+      contar();
     })
     .catch(function(){
       // Si el JSON de la categoría falla, igual mostramos los modos
       pintarModos();
     });
 
+  if(HL){ HL.barra('hl'); HL.alCambiar(contar); }
   Frases.checarVersion();
 })();

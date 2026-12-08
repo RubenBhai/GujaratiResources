@@ -183,8 +183,8 @@
     },
     {
       "url": "frases.html",
-      "lastModified": 1795202720369,
-      "size": 1388
+      "lastModified": 1796706598150,
+      "size": 1451
     },
     {
       "url": "frases.js",
@@ -193,8 +193,8 @@
     },
     {
       "url": "frases_backwards.html",
-      "lastModified": 1794605399718,
-      "size": 2028
+      "lastModified": 1796706598151,
+      "size": 2069
     },
     {
       "url": "frases_backwards.js",
@@ -203,8 +203,8 @@
     },
     {
       "url": "frases_base.js",
-      "lastModified": 1794605399721,
-      "size": 5010
+      "lastModified": 1796706598152,
+      "size": 6652
     },
     {
       "url": "frases_chips.js",
@@ -213,33 +213,33 @@
     },
     {
       "url": "frases_compone.html",
-      "lastModified": 1794605399722,
-      "size": 1814
+      "lastModified": 1796706598152,
+      "size": 1855
     },
     {
       "url": "frases_compone.js",
-      "lastModified": 1794605399723,
-      "size": 4203
+      "lastModified": 1796706598153,
+      "size": 4235
     },
     {
       "url": "frases_dictado.html",
-      "lastModified": 1794605399725,
-      "size": 2216
+      "lastModified": 1796706598154,
+      "size": 2257
     },
     {
       "url": "frases_dictado.js",
-      "lastModified": 1794605399725,
-      "size": 4973
+      "lastModified": 1796706598154,
+      "size": 5005
     },
     {
       "url": "frases_flex.html",
-      "lastModified": 1794605399726,
-      "size": 2105
+      "lastModified": 1796706598155,
+      "size": 2146
     },
     {
       "url": "frases_flex.js",
-      "lastModified": 1794605399727,
-      "size": 6328
+      "lastModified": 1796706598156,
+      "size": 6531
     },
     {
       "url": "frases_gemini.js",
@@ -248,18 +248,18 @@
     },
     {
       "url": "frases_hub.html",
-      "lastModified": 1794605399728,
-      "size": 1216
+      "lastModified": 1796706598157,
+      "size": 1324
     },
     {
       "url": "frases_hub.js",
-      "lastModified": 1794605399729,
-      "size": 2840
+      "lastModified": 1796706598157,
+      "size": 3833
     },
     {
       "url": "frases_karaoke.html",
-      "lastModified": 1794605399730,
-      "size": 1911
+      "lastModified": 1796706598158,
+      "size": 1952
     },
     {
       "url": "frases_karaoke.js",
@@ -268,23 +268,23 @@
     },
     {
       "url": "frases_menu.js",
-      "lastModified": 1794605399732,
-      "size": 1782
+      "lastModified": 1796706598159,
+      "size": 3266
     },
     {
       "url": "frases_presenta.html",
-      "lastModified": 1794605399732,
-      "size": 1108
+      "lastModified": 1796706598160,
+      "size": 1149
     },
     {
       "url": "frases_presenta.js",
-      "lastModified": 1794605399733,
-      "size": 4218
+      "lastModified": 1796706598160,
+      "size": 4339
     },
     {
       "url": "frases_pronuncia.html",
-      "lastModified": 1794605399735,
-      "size": 1412
+      "lastModified": 1796706598161,
+      "size": 1453
     },
     {
       "url": "frases_pronuncia.js",
@@ -293,13 +293,13 @@
     },
     {
       "url": "frases_reto.html",
-      "lastModified": 1794605399736,
-      "size": 5055
+      "lastModified": 1796706598162,
+      "size": 5096
     },
     {
       "url": "frases_reto.js",
-      "lastModified": 1794605399737,
-      "size": 10107
+      "lastModified": 1796706598162,
+      "size": 10139
     },
     {
       "url": "frases_srs.js",
@@ -718,8 +718,8 @@
     },
     {
       "url": "tema-frases.css",
-      "lastModified": 1794605400207,
-      "size": 28253
+      "lastModified": 1796706598164,
+      "size": 29100
     },
     {
       "url": "tema-generador.css",
@@ -1103,13 +1103,13 @@
     },
     {
       "url": "data/frases/frases_conversar.json",
-      "lastModified": 1796443838535,
-      "size": 8515
+      "lastModified": 1796706598148,
+      "size": 8973
     },
     {
       "url": "data/frases/frases_predicar.json",
-      "lastModified": 1795114604101,
-      "size": 6688
+      "lastModified": 1796706598149,
+      "size": 5904
     },
     {
       "url": "data/lectura/etapas.json",
