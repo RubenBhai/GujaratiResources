@@ -1,0 +1,365 @@
+{
+ "id": "tr7",
+ "titulo": "Ahora mismo",
+ "badge": "Clase maestra 7",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "<span class=\"gu\">રહ્યો · રહી · રહ્યા</span> cambian según quién. En negativo, <span class=\"gu\">નથી</span> va antes del verbo: <span class=\"gu\">હું વાત નથી કરી રહ્યો</span>. El presente simple también sirve para ahora (<span class=\"gu\">હું જમું છું</span>); <span class=\"gu\">રહ્યો છું</span> solo subraya que pasa en este momento.",
+ "desde": "1.2.3",
+ "inicial": {
+  "persona": "hum",
+  "que": "vaat",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "persona",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "hum",
+     "es": "yo",
+     "sub": "hombre",
+     "gu": "હું"
+    },
+    {
+     "id": "huf",
+     "es": "yo",
+     "sub": "mujer",
+     "gu": "હું"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "sub": "",
+     "gu": "તમે"
+    },
+    {
+     "id": "tem",
+     "es": "él",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "tef",
+     "es": "ella",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "ame",
+     "es": "nosotros",
+     "sub": "",
+     "gu": "અમે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué hace?",
+   "opciones": [
+    {
+     "id": "vaat",
+     "es": "hablando"
+    },
+    {
+     "id": "kaam",
+     "es": "trabajando"
+    },
+    {
+     "id": "jami",
+     "es": "comiendo"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "hum|vaat|af": {
+   "gu": "હું વાત કરી રહ્યો છું.",
+   "es": "Estoy hablando.",
+   "audio": "audios/transforma/tr7_hum_vaat_af.mp3"
+  },
+  "hum|vaat|neg": {
+   "gu": "હું વાત નથી કરી રહ્યો.",
+   "es": "No estoy hablando.",
+   "audio": "audios/transforma/tr7_hum_vaat_neg.mp3"
+  },
+  "hum|vaat|preg": {
+   "gu": "શું હું વાત કરી રહ્યો છું?",
+   "es": "¿Estoy hablando?",
+   "audio": "audios/transforma/tr7_hum_vaat_preg.mp3"
+  },
+  "hum|kaam|af": {
+   "gu": "હું કામ કરી રહ્યો છું.",
+   "es": "Estoy trabajando.",
+   "audio": "audios/transforma/tr7_hum_kaam_af.mp3"
+  },
+  "hum|kaam|neg": {
+   "gu": "હું કામ નથી કરી રહ્યો.",
+   "es": "No estoy trabajando.",
+   "audio": "audios/transforma/tr7_hum_kaam_neg.mp3"
+  },
+  "hum|kaam|preg": {
+   "gu": "શું હું કામ કરી રહ્યો છું?",
+   "es": "¿Estoy trabajando?",
+   "audio": "audios/transforma/tr7_hum_kaam_preg.mp3"
+  },
+  "hum|jami|af": {
+   "gu": "હું જમી રહ્યો છું.",
+   "es": "Estoy comiendo.",
+   "audio": "audios/transforma/tr7_hum_jami_af.mp3"
+  },
+  "hum|jami|neg": {
+   "gu": "હું નથી જમી રહ્યો.",
+   "es": "No estoy comiendo.",
+   "audio": "audios/transforma/tr7_hum_jami_neg.mp3"
+  },
+  "hum|jami|preg": {
+   "gu": "શું હું જમી રહ્યો છું?",
+   "es": "¿Estoy comiendo?",
+   "audio": "audios/transforma/tr7_hum_jami_preg.mp3"
+  },
+  "huf|vaat|af": {
+   "gu": "હું વાત કરી રહી છું.",
+   "es": "Estoy hablando.",
+   "audio": "audios/transforma/tr7_huf_vaat_af.mp3"
+  },
+  "huf|vaat|neg": {
+   "gu": "હું વાત નથી કરી રહી.",
+   "es": "No estoy hablando.",
+   "audio": "audios/transforma/tr7_huf_vaat_neg.mp3"
+  },
+  "huf|vaat|preg": {
+   "gu": "શું હું વાત કરી રહી છું?",
+   "es": "¿Estoy hablando?",
+   "audio": "audios/transforma/tr7_huf_vaat_preg.mp3"
+  },
+  "huf|kaam|af": {
+   "gu": "હું કામ કરી રહી છું.",
+   "es": "Estoy trabajando.",
+   "audio": "audios/transforma/tr7_huf_kaam_af.mp3"
+  },
+  "huf|kaam|neg": {
+   "gu": "હું કામ નથી કરી રહી.",
+   "es": "No estoy trabajando.",
+   "audio": "audios/transforma/tr7_huf_kaam_neg.mp3"
+  },
+  "huf|kaam|preg": {
+   "gu": "શું હું કામ કરી રહી છું?",
+   "es": "¿Estoy trabajando?",
+   "audio": "audios/transforma/tr7_huf_kaam_preg.mp3"
+  },
+  "huf|jami|af": {
+   "gu": "હું જમી રહી છું.",
+   "es": "Estoy comiendo.",
+   "audio": "audios/transforma/tr7_huf_jami_af.mp3"
+  },
+  "huf|jami|neg": {
+   "gu": "હું નથી જમી રહી.",
+   "es": "No estoy comiendo.",
+   "audio": "audios/transforma/tr7_huf_jami_neg.mp3"
+  },
+  "huf|jami|preg": {
+   "gu": "શું હું જમી રહી છું?",
+   "es": "¿Estoy comiendo?",
+   "audio": "audios/transforma/tr7_huf_jami_preg.mp3"
+  },
+  "tame|vaat|af": {
+   "gu": "તમે વાત કરી રહ્યા છો.",
+   "es": "Usted está hablando.",
+   "audio": "audios/transforma/tr7_tame_vaat_af.mp3"
+  },
+  "tame|vaat|neg": {
+   "gu": "તમે વાત નથી કરી રહ્યા.",
+   "es": "Usted no está hablando.",
+   "audio": "audios/transforma/tr7_tame_vaat_neg.mp3"
+  },
+  "tame|vaat|preg": {
+   "gu": "શું તમે વાત કરી રહ્યા છો?",
+   "es": "¿Está usted hablando?",
+   "audio": "audios/transforma/tr7_tame_vaat_preg.mp3"
+  },
+  "tame|kaam|af": {
+   "gu": "તમે કામ કરી રહ્યા છો.",
+   "es": "Usted está trabajando.",
+   "audio": "audios/transforma/tr7_tame_kaam_af.mp3"
+  },
+  "tame|kaam|neg": {
+   "gu": "તમે કામ નથી કરી રહ્યા.",
+   "es": "Usted no está trabajando.",
+   "audio": "audios/transforma/tr7_tame_kaam_neg.mp3"
+  },
+  "tame|kaam|preg": {
+   "gu": "શું તમે કામ કરી રહ્યા છો?",
+   "es": "¿Está usted trabajando?",
+   "audio": "audios/transforma/tr7_tame_kaam_preg.mp3"
+  },
+  "tame|jami|af": {
+   "gu": "તમે જમી રહ્યા છો.",
+   "es": "Usted está comiendo.",
+   "audio": "audios/transforma/tr7_tame_jami_af.mp3"
+  },
+  "tame|jami|neg": {
+   "gu": "તમે નથી જમી રહ્યા.",
+   "es": "Usted no está comiendo.",
+   "audio": "audios/transforma/tr7_tame_jami_neg.mp3"
+  },
+  "tame|jami|preg": {
+   "gu": "શું તમે જમી રહ્યા છો?",
+   "es": "¿Está usted comiendo?",
+   "audio": "audios/transforma/tr7_tame_jami_preg.mp3"
+  },
+  "tem|vaat|af": {
+   "gu": "તે વાત કરી રહ્યો છે.",
+   "es": "Él está hablando.",
+   "audio": "audios/transforma/tr7_tem_vaat_af.mp3"
+  },
+  "tem|vaat|neg": {
+   "gu": "તે વાત નથી કરી રહ્યો.",
+   "es": "Él no está hablando.",
+   "audio": "audios/transforma/tr7_tem_vaat_neg.mp3"
+  },
+  "tem|vaat|preg": {
+   "gu": "શું તે વાત કરી રહ્યો છે?",
+   "es": "¿Está él hablando?",
+   "audio": "audios/transforma/tr7_tem_vaat_preg.mp3"
+  },
+  "tem|kaam|af": {
+   "gu": "તે કામ કરી રહ્યો છે.",
+   "es": "Él está trabajando.",
+   "audio": "audios/transforma/tr7_tem_kaam_af.mp3"
+  },
+  "tem|kaam|neg": {
+   "gu": "તે કામ નથી કરી રહ્યો.",
+   "es": "Él no está trabajando.",
+   "audio": "audios/transforma/tr7_tem_kaam_neg.mp3"
+  },
+  "tem|kaam|preg": {
+   "gu": "શું તે કામ કરી રહ્યો છે?",
+   "es": "¿Está él trabajando?",
+   "audio": "audios/transforma/tr7_tem_kaam_preg.mp3"
+  },
+  "tem|jami|af": {
+   "gu": "તે જમી રહ્યો છે.",
+   "es": "Él está comiendo.",
+   "audio": "audios/transforma/tr7_tem_jami_af.mp3"
+  },
+  "tem|jami|neg": {
+   "gu": "તે નથી જમી રહ્યો.",
+   "es": "Él no está comiendo.",
+   "audio": "audios/transforma/tr7_tem_jami_neg.mp3"
+  },
+  "tem|jami|preg": {
+   "gu": "શું તે જમી રહ્યો છે?",
+   "es": "¿Está él comiendo?",
+   "audio": "audios/transforma/tr7_tem_jami_preg.mp3"
+  },
+  "tef|vaat|af": {
+   "gu": "તે વાત કરી રહી છે.",
+   "es": "Ella está hablando.",
+   "audio": "audios/transforma/tr7_tef_vaat_af.mp3"
+  },
+  "tef|vaat|neg": {
+   "gu": "તે વાત નથી કરી રહી.",
+   "es": "Ella no está hablando.",
+   "audio": "audios/transforma/tr7_tef_vaat_neg.mp3"
+  },
+  "tef|vaat|preg": {
+   "gu": "શું તે વાત કરી રહી છે?",
+   "es": "¿Está ella hablando?",
+   "audio": "audios/transforma/tr7_tef_vaat_preg.mp3"
+  },
+  "tef|kaam|af": {
+   "gu": "તે કામ કરી રહી છે.",
+   "es": "Ella está trabajando.",
+   "audio": "audios/transforma/tr7_tef_kaam_af.mp3"
+  },
+  "tef|kaam|neg": {
+   "gu": "તે કામ નથી કરી રહી.",
+   "es": "Ella no está trabajando.",
+   "audio": "audios/transforma/tr7_tef_kaam_neg.mp3"
+  },
+  "tef|kaam|preg": {
+   "gu": "શું તે કામ કરી રહી છે?",
+   "es": "¿Está ella trabajando?",
+   "audio": "audios/transforma/tr7_tef_kaam_preg.mp3"
+  },
+  "tef|jami|af": {
+   "gu": "તે જમી રહી છે.",
+   "es": "Ella está comiendo.",
+   "audio": "audios/transforma/tr7_tef_jami_af.mp3"
+  },
+  "tef|jami|neg": {
+   "gu": "તે નથી જમી રહી.",
+   "es": "Ella no está comiendo.",
+   "audio": "audios/transforma/tr7_tef_jami_neg.mp3"
+  },
+  "tef|jami|preg": {
+   "gu": "શું તે જમી રહી છે?",
+   "es": "¿Está ella comiendo?",
+   "audio": "audios/transforma/tr7_tef_jami_preg.mp3"
+  },
+  "ame|vaat|af": {
+   "gu": "અમે વાત કરી રહ્યા છીએ.",
+   "es": "Estamos hablando.",
+   "audio": "audios/transforma/tr7_ame_vaat_af.mp3"
+  },
+  "ame|vaat|neg": {
+   "gu": "અમે વાત નથી કરી રહ્યા.",
+   "es": "No estamos hablando.",
+   "audio": "audios/transforma/tr7_ame_vaat_neg.mp3"
+  },
+  "ame|vaat|preg": {
+   "gu": "શું અમે વાત કરી રહ્યા છીએ?",
+   "es": "¿Estamos hablando?",
+   "audio": "audios/transforma/tr7_ame_vaat_preg.mp3"
+  },
+  "ame|kaam|af": {
+   "gu": "અમે કામ કરી રહ્યા છીએ.",
+   "es": "Estamos trabajando.",
+   "audio": "audios/transforma/tr7_ame_kaam_af.mp3"
+  },
+  "ame|kaam|neg": {
+   "gu": "અમે કામ નથી કરી રહ્યા.",
+   "es": "No estamos trabajando.",
+   "audio": "audios/transforma/tr7_ame_kaam_neg.mp3"
+  },
+  "ame|kaam|preg": {
+   "gu": "શું અમે કામ કરી રહ્યા છીએ?",
+   "es": "¿Estamos trabajando?",
+   "audio": "audios/transforma/tr7_ame_kaam_preg.mp3"
+  },
+  "ame|jami|af": {
+   "gu": "અમે જમી રહ્યા છીએ.",
+   "es": "Estamos comiendo.",
+   "audio": "audios/transforma/tr7_ame_jami_af.mp3"
+  },
+  "ame|jami|neg": {
+   "gu": "અમે નથી જમી રહ્યા.",
+   "es": "No estamos comiendo.",
+   "audio": "audios/transforma/tr7_ame_jami_neg.mp3"
+  },
+  "ame|jami|preg": {
+   "gu": "શું અમે જમી રહ્યા છીએ?",
+   "es": "¿Estamos comiendo?",
+   "audio": "audios/transforma/tr7_ame_jami_preg.mp3"
+  }
+ }
+}

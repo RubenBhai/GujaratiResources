@@ -1,0 +1,457 @@
+{
+ "id": "tr5",
+ "titulo": "Quiero, tengo que, debería",
+ "badge": "Clase maestra 5",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "Quien quiere o debe va con <span class=\"gu\">-એ</span>: <span class=\"gu\">મારે · તમારે · આપણે</span>. Con <span class=\"gu\">વાત</span> (ella) el verbo también cambia: <span class=\"gu\">કરવી · કરવાની</span>. <span class=\"gu\">આપણે</span> es «nosotros» contando al que escucha (usted y yo). En «debería», el «no» va justo antes del verbo: <span class=\"gu\">મારે ન જવું જોઈએ</span>; en «voy a tener que», <span class=\"gu\">નહિ</span> y la forma corta: <span class=\"gu\">મારે જવું નહિ પડે</span>.",
+ "desde": "1.2.2",
+ "inicial": {
+  "quien": "mare",
+  "que": "javu",
+  "como": "quiero",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "quien",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "mare",
+     "es": "yo",
+     "gu": "મારે"
+    },
+    {
+     "id": "tamare",
+     "es": "usted",
+     "gu": "તમારે"
+    },
+    {
+     "id": "aapne",
+     "es": "nosotros",
+     "gu": "આપણે",
+     "sub": "usted y yo"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "javu",
+     "es": "ir"
+    },
+    {
+     "id": "vaat",
+     "es": "hablar"
+    }
+   ]
+  },
+  {
+   "id": "como",
+   "label": "¿Cómo?",
+   "opciones": [
+    {
+     "id": "quiero",
+     "es": "quiero"
+    },
+    {
+     "id": "tengo",
+     "es": "tengo que",
+     "sub": "plan"
+    },
+    {
+     "id": "deberia",
+     "es": "debería"
+    },
+    {
+     "id": "tendre",
+     "es": "voy a tener que",
+     "sub": "no queda otra",
+     "desde": "1.3.2"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "mare|javu|quiero|af": {
+   "gu": "મારે જવું છે.",
+   "es": "Quiero ir.",
+   "audio": "audios/transforma/tr5_mare_javu_quiero_af.mp3"
+  },
+  "mare|javu|quiero|neg": {
+   "gu": "મારે જવું નથી.",
+   "es": "No quiero ir.",
+   "audio": "audios/transforma/tr5_mare_javu_quiero_neg.mp3"
+  },
+  "mare|javu|quiero|preg": {
+   "gu": "શું મારે જવું છે?",
+   "es": "¿Quiero ir?",
+   "audio": "audios/transforma/tr5_mare_javu_quiero_preg.mp3"
+  },
+  "mare|javu|tengo|af": {
+   "gu": "મારે જવાનું છે.",
+   "es": "Tengo que ir.",
+   "audio": "audios/transforma/tr5_mare_javu_tengo_af.mp3"
+  },
+  "mare|javu|tengo|neg": {
+   "gu": "મારે જવાનું નથી.",
+   "es": "No tengo que ir.",
+   "audio": "audios/transforma/tr5_mare_javu_tengo_neg.mp3"
+  },
+  "mare|javu|tengo|preg": {
+   "gu": "શું મારે જવાનું છે?",
+   "es": "¿Tengo que ir?",
+   "audio": "audios/transforma/tr5_mare_javu_tengo_preg.mp3"
+  },
+  "mare|javu|deberia|af": {
+   "gu": "મારે જવું જોઈએ.",
+   "es": "Debería ir.",
+   "audio": "audios/transforma/tr5_mare_javu_deberia_af.mp3"
+  },
+  "mare|javu|deberia|neg": {
+   "gu": "મારે ન જવું જોઈએ.",
+   "es": "No debería ir.",
+   "audio": "audios/transforma/tr5_mare_javu_deberia_neg.mp3"
+  },
+  "mare|javu|deberia|preg": {
+   "gu": "શું મારે જવું જોઈએ?",
+   "es": "¿Debería ir?",
+   "audio": "audios/transforma/tr5_mare_javu_deberia_preg.mp3"
+  },
+  "mare|javu|tendre|af": {
+   "gu": "મારે જવું પડશે.",
+   "es": "Voy a tener que ir.",
+   "audio": "audios/transforma/tr5_mare_javu_tendre_af.mp3"
+  },
+  "mare|javu|tendre|neg": {
+   "gu": "મારે જવું નહિ પડે.",
+   "es": "No voy a tener que ir.",
+   "audio": "audios/transforma/tr5_mare_javu_tendre_neg.mp3"
+  },
+  "mare|javu|tendre|preg": {
+   "gu": "શું મારે જવું પડશે?",
+   "es": "¿Voy a tener que ir?",
+   "audio": "audios/transforma/tr5_mare_javu_tendre_preg.mp3"
+  },
+  "mare|vaat|quiero|af": {
+   "gu": "મારે વાત કરવી છે.",
+   "es": "Quiero hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_quiero_af.mp3"
+  },
+  "mare|vaat|quiero|neg": {
+   "gu": "મારે વાત કરવી નથી.",
+   "es": "No quiero hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_quiero_neg.mp3"
+  },
+  "mare|vaat|quiero|preg": {
+   "gu": "શું મારે વાત કરવી છે?",
+   "es": "¿Quiero hablar?",
+   "audio": "audios/transforma/tr5_mare_vaat_quiero_preg.mp3"
+  },
+  "mare|vaat|tengo|af": {
+   "gu": "મારે વાત કરવાની છે.",
+   "es": "Tengo que hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_tengo_af.mp3"
+  },
+  "mare|vaat|tengo|neg": {
+   "gu": "મારે વાત કરવાની નથી.",
+   "es": "No tengo que hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_tengo_neg.mp3"
+  },
+  "mare|vaat|tengo|preg": {
+   "gu": "શું મારે વાત કરવાની છે?",
+   "es": "¿Tengo que hablar?",
+   "audio": "audios/transforma/tr5_mare_vaat_tengo_preg.mp3"
+  },
+  "mare|vaat|deberia|af": {
+   "gu": "મારે વાત કરવી જોઈએ.",
+   "es": "Debería hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_deberia_af.mp3"
+  },
+  "mare|vaat|deberia|neg": {
+   "gu": "મારે વાત ન કરવી જોઈએ.",
+   "es": "No debería hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_deberia_neg.mp3"
+  },
+  "mare|vaat|deberia|preg": {
+   "gu": "શું મારે વાત કરવી જોઈએ?",
+   "es": "¿Debería hablar?",
+   "audio": "audios/transforma/tr5_mare_vaat_deberia_preg.mp3"
+  },
+  "mare|vaat|tendre|af": {
+   "gu": "મારે વાત કરવી પડશે.",
+   "es": "Voy a tener que hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_tendre_af.mp3"
+  },
+  "mare|vaat|tendre|neg": {
+   "gu": "મારે વાત કરવી નહિ પડે.",
+   "es": "No voy a tener que hablar.",
+   "audio": "audios/transforma/tr5_mare_vaat_tendre_neg.mp3"
+  },
+  "mare|vaat|tendre|preg": {
+   "gu": "શું મારે વાત કરવી પડશે?",
+   "es": "¿Voy a tener que hablar?",
+   "audio": "audios/transforma/tr5_mare_vaat_tendre_preg.mp3"
+  },
+  "tamare|javu|quiero|af": {
+   "gu": "તમારે જવું છે.",
+   "es": "Usted quiere ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_quiero_af.mp3"
+  },
+  "tamare|javu|quiero|neg": {
+   "gu": "તમારે જવું નથી.",
+   "es": "Usted no quiere ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_quiero_neg.mp3"
+  },
+  "tamare|javu|quiero|preg": {
+   "gu": "શું તમારે જવું છે?",
+   "es": "¿Quiere usted ir?",
+   "audio": "audios/transforma/tr5_tamare_javu_quiero_preg.mp3"
+  },
+  "tamare|javu|tengo|af": {
+   "gu": "તમારે જવાનું છે.",
+   "es": "Usted tiene que ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_tengo_af.mp3"
+  },
+  "tamare|javu|tengo|neg": {
+   "gu": "તમારે જવાનું નથી.",
+   "es": "Usted no tiene que ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_tengo_neg.mp3"
+  },
+  "tamare|javu|tengo|preg": {
+   "gu": "શું તમારે જવાનું છે?",
+   "es": "¿Tiene usted que ir?",
+   "audio": "audios/transforma/tr5_tamare_javu_tengo_preg.mp3"
+  },
+  "tamare|javu|deberia|af": {
+   "gu": "તમારે જવું જોઈએ.",
+   "es": "Usted debería ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_deberia_af.mp3"
+  },
+  "tamare|javu|deberia|neg": {
+   "gu": "તમારે ન જવું જોઈએ.",
+   "es": "Usted no debería ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_deberia_neg.mp3"
+  },
+  "tamare|javu|deberia|preg": {
+   "gu": "શું તમારે જવું જોઈએ?",
+   "es": "¿Debería usted ir?",
+   "audio": "audios/transforma/tr5_tamare_javu_deberia_preg.mp3"
+  },
+  "tamare|javu|tendre|af": {
+   "gu": "તમારે જવું પડશે.",
+   "es": "Usted va a tener que ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_tendre_af.mp3"
+  },
+  "tamare|javu|tendre|neg": {
+   "gu": "તમારે જવું નહિ પડે.",
+   "es": "Usted no va a tener que ir.",
+   "audio": "audios/transforma/tr5_tamare_javu_tendre_neg.mp3"
+  },
+  "tamare|javu|tendre|preg": {
+   "gu": "શું તમારે જવું પડશે?",
+   "es": "¿Va usted a tener que ir?",
+   "audio": "audios/transforma/tr5_tamare_javu_tendre_preg.mp3"
+  },
+  "tamare|vaat|quiero|af": {
+   "gu": "તમારે વાત કરવી છે.",
+   "es": "Usted quiere hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_quiero_af.mp3"
+  },
+  "tamare|vaat|quiero|neg": {
+   "gu": "તમારે વાત કરવી નથી.",
+   "es": "Usted no quiere hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_quiero_neg.mp3"
+  },
+  "tamare|vaat|quiero|preg": {
+   "gu": "શું તમારે વાત કરવી છે?",
+   "es": "¿Quiere usted hablar?",
+   "audio": "audios/transforma/tr5_tamare_vaat_quiero_preg.mp3"
+  },
+  "tamare|vaat|tengo|af": {
+   "gu": "તમારે વાત કરવાની છે.",
+   "es": "Usted tiene que hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_tengo_af.mp3"
+  },
+  "tamare|vaat|tengo|neg": {
+   "gu": "તમારે વાત કરવાની નથી.",
+   "es": "Usted no tiene que hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_tengo_neg.mp3"
+  },
+  "tamare|vaat|tengo|preg": {
+   "gu": "શું તમારે વાત કરવાની છે?",
+   "es": "¿Tiene usted que hablar?",
+   "audio": "audios/transforma/tr5_tamare_vaat_tengo_preg.mp3"
+  },
+  "tamare|vaat|deberia|af": {
+   "gu": "તમારે વાત કરવી જોઈએ.",
+   "es": "Usted debería hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_deberia_af.mp3"
+  },
+  "tamare|vaat|deberia|neg": {
+   "gu": "તમારે વાત ન કરવી જોઈએ.",
+   "es": "Usted no debería hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_deberia_neg.mp3"
+  },
+  "tamare|vaat|deberia|preg": {
+   "gu": "શું તમારે વાત કરવી જોઈએ?",
+   "es": "¿Debería usted hablar?",
+   "audio": "audios/transforma/tr5_tamare_vaat_deberia_preg.mp3"
+  },
+  "tamare|vaat|tendre|af": {
+   "gu": "તમારે વાત કરવી પડશે.",
+   "es": "Usted va a tener que hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_tendre_af.mp3"
+  },
+  "tamare|vaat|tendre|neg": {
+   "gu": "તમારે વાત કરવી નહિ પડે.",
+   "es": "Usted no va a tener que hablar.",
+   "audio": "audios/transforma/tr5_tamare_vaat_tendre_neg.mp3"
+  },
+  "tamare|vaat|tendre|preg": {
+   "gu": "શું તમારે વાત કરવી પડશે?",
+   "es": "¿Va usted a tener que hablar?",
+   "audio": "audios/transforma/tr5_tamare_vaat_tendre_preg.mp3"
+  },
+  "aapne|javu|quiero|af": {
+   "gu": "આપણે જવું છે.",
+   "es": "Queremos ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_quiero_af.mp3"
+  },
+  "aapne|javu|quiero|neg": {
+   "gu": "આપણે જવું નથી.",
+   "es": "No queremos ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_quiero_neg.mp3"
+  },
+  "aapne|javu|quiero|preg": {
+   "gu": "શું આપણે જવું છે?",
+   "es": "¿Queremos ir?",
+   "audio": "audios/transforma/tr5_aapne_javu_quiero_preg.mp3"
+  },
+  "aapne|javu|tengo|af": {
+   "gu": "આપણે જવાનું છે.",
+   "es": "Tenemos que ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_tengo_af.mp3"
+  },
+  "aapne|javu|tengo|neg": {
+   "gu": "આપણે જવાનું નથી.",
+   "es": "No tenemos que ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_tengo_neg.mp3"
+  },
+  "aapne|javu|tengo|preg": {
+   "gu": "શું આપણે જવાનું છે?",
+   "es": "¿Tenemos que ir?",
+   "audio": "audios/transforma/tr5_aapne_javu_tengo_preg.mp3"
+  },
+  "aapne|javu|deberia|af": {
+   "gu": "આપણે જવું જોઈએ.",
+   "es": "Deberíamos ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_deberia_af.mp3"
+  },
+  "aapne|javu|deberia|neg": {
+   "gu": "આપણે ન જવું જોઈએ.",
+   "es": "No deberíamos ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_deberia_neg.mp3"
+  },
+  "aapne|javu|deberia|preg": {
+   "gu": "શું આપણે જવું જોઈએ?",
+   "es": "¿Deberíamos ir?",
+   "audio": "audios/transforma/tr5_aapne_javu_deberia_preg.mp3"
+  },
+  "aapne|javu|tendre|af": {
+   "gu": "આપણે જવું પડશે.",
+   "es": "Vamos a tener que ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_tendre_af.mp3"
+  },
+  "aapne|javu|tendre|neg": {
+   "gu": "આપણે જવું નહિ પડે.",
+   "es": "No vamos a tener que ir.",
+   "audio": "audios/transforma/tr5_aapne_javu_tendre_neg.mp3"
+  },
+  "aapne|javu|tendre|preg": {
+   "gu": "શું આપણે જવું પડશે?",
+   "es": "¿Vamos a tener que ir?",
+   "audio": "audios/transforma/tr5_aapne_javu_tendre_preg.mp3"
+  },
+  "aapne|vaat|quiero|af": {
+   "gu": "આપણે વાત કરવી છે.",
+   "es": "Queremos hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_quiero_af.mp3"
+  },
+  "aapne|vaat|quiero|neg": {
+   "gu": "આપણે વાત કરવી નથી.",
+   "es": "No queremos hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_quiero_neg.mp3"
+  },
+  "aapne|vaat|quiero|preg": {
+   "gu": "શું આપણે વાત કરવી છે?",
+   "es": "¿Queremos hablar?",
+   "audio": "audios/transforma/tr5_aapne_vaat_quiero_preg.mp3"
+  },
+  "aapne|vaat|tengo|af": {
+   "gu": "આપણે વાત કરવાની છે.",
+   "es": "Tenemos que hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_tengo_af.mp3"
+  },
+  "aapne|vaat|tengo|neg": {
+   "gu": "આપણે વાત કરવાની નથી.",
+   "es": "No tenemos que hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_tengo_neg.mp3"
+  },
+  "aapne|vaat|tengo|preg": {
+   "gu": "શું આપણે વાત કરવાની છે?",
+   "es": "¿Tenemos que hablar?",
+   "audio": "audios/transforma/tr5_aapne_vaat_tengo_preg.mp3"
+  },
+  "aapne|vaat|deberia|af": {
+   "gu": "આપણે વાત કરવી જોઈએ.",
+   "es": "Deberíamos hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_deberia_af.mp3"
+  },
+  "aapne|vaat|deberia|neg": {
+   "gu": "આપણે વાત ન કરવી જોઈએ.",
+   "es": "No deberíamos hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_deberia_neg.mp3"
+  },
+  "aapne|vaat|deberia|preg": {
+   "gu": "શું આપણે વાત કરવી જોઈએ?",
+   "es": "¿Deberíamos hablar?",
+   "audio": "audios/transforma/tr5_aapne_vaat_deberia_preg.mp3"
+  },
+  "aapne|vaat|tendre|af": {
+   "gu": "આપણે વાત કરવી પડશે.",
+   "es": "Vamos a tener que hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_tendre_af.mp3"
+  },
+  "aapne|vaat|tendre|neg": {
+   "gu": "આપણે વાત કરવી નહિ પડે.",
+   "es": "No vamos a tener que hablar.",
+   "audio": "audios/transforma/tr5_aapne_vaat_tendre_neg.mp3"
+  },
+  "aapne|vaat|tendre|preg": {
+   "gu": "શું આપણે વાત કરવી પડશે?",
+   "es": "¿Vamos a tener que hablar?",
+   "audio": "audios/transforma/tr5_aapne_vaat_tendre_preg.mp3"
+  }
+ }
+}

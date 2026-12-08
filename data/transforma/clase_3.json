@@ -1,0 +1,365 @@
+{
+ "id": "tr3",
+ "titulo": "Me desanimo",
+ "badge": "Clase maestra 3",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "En afirmativo va <span class=\"gu\">થઈ જાઉં છું</span>; en negativo el <span class=\"gu\">જવું</span> se cae: <span class=\"gu\">થતો નથી · થતી નથી · થતા નથી</span>, y ahí se nota si es hombre o mujer. <span class=\"gu\">નિરાશ</span> y <span class=\"gu\">શાંત</span> no cambian; <span class=\"gu\">સાજો</span> sí: <span class=\"gu\">સાજો · સાજી · સાજા</span>.",
+ "desde": "1.2.3",
+ "inicial": {
+  "persona": "hum",
+  "adj": "nirash",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "persona",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "hum",
+     "es": "yo",
+     "sub": "hombre",
+     "gu": "હું"
+    },
+    {
+     "id": "huf",
+     "es": "yo",
+     "sub": "mujer",
+     "gu": "હું"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "sub": "",
+     "gu": "તમે"
+    },
+    {
+     "id": "tem",
+     "es": "él",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "tef",
+     "es": "ella",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "ame",
+     "es": "nosotros",
+     "sub": "",
+     "gu": "અમે"
+    }
+   ]
+  },
+  {
+   "id": "adj",
+   "label": "¿Qué le pasa?",
+   "opciones": [
+    {
+     "id": "nirash",
+     "es": "se desanima"
+    },
+    {
+     "id": "shant",
+     "es": "se calma"
+    },
+    {
+     "id": "saajo",
+     "es": "se recupera"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "hum|nirash|af": {
+   "gu": "હું જલદી નિરાશ થઈ જાઉં છું.",
+   "es": "Me desanimo rápido.",
+   "audio": "audios/transforma/tr3_hum_nirash_af.mp3"
+  },
+  "hum|nirash|neg": {
+   "gu": "હું જલદી નિરાશ થતો નથી.",
+   "es": "No me desanimo rápido.",
+   "audio": "audios/transforma/tr3_hum_nirash_neg.mp3"
+  },
+  "hum|nirash|preg": {
+   "gu": "શું હું જલદી નિરાશ થઈ જાઉં છું?",
+   "es": "¿Me desanimo rápido?",
+   "audio": "audios/transforma/tr3_hum_nirash_preg.mp3"
+  },
+  "hum|shant|af": {
+   "gu": "હું જલદી શાંત થઈ જાઉં છું.",
+   "es": "Me calmo rápido.",
+   "audio": "audios/transforma/tr3_hum_shant_af.mp3"
+  },
+  "hum|shant|neg": {
+   "gu": "હું જલદી શાંત થતો નથી.",
+   "es": "No me calmo rápido.",
+   "audio": "audios/transforma/tr3_hum_shant_neg.mp3"
+  },
+  "hum|shant|preg": {
+   "gu": "શું હું જલદી શાંત થઈ જાઉં છું?",
+   "es": "¿Me calmo rápido?",
+   "audio": "audios/transforma/tr3_hum_shant_preg.mp3"
+  },
+  "hum|saajo|af": {
+   "gu": "હું જલદી સાજો થઈ જાઉં છું.",
+   "es": "Me recupero rápido.",
+   "audio": "audios/transforma/tr3_hum_saajo_af.mp3"
+  },
+  "hum|saajo|neg": {
+   "gu": "હું જલદી સાજો થતો નથી.",
+   "es": "No me recupero rápido.",
+   "audio": "audios/transforma/tr3_hum_saajo_neg.mp3"
+  },
+  "hum|saajo|preg": {
+   "gu": "શું હું જલદી સાજો થઈ જાઉં છું?",
+   "es": "¿Me recupero rápido?",
+   "audio": "audios/transforma/tr3_hum_saajo_preg.mp3"
+  },
+  "huf|nirash|af": {
+   "gu": "હું જલદી નિરાશ થઈ જાઉં છું.",
+   "es": "Me desanimo rápido.",
+   "audio": "audios/transforma/tr3_huf_nirash_af.mp3"
+  },
+  "huf|nirash|neg": {
+   "gu": "હું જલદી નિરાશ થતી નથી.",
+   "es": "No me desanimo rápido.",
+   "audio": "audios/transforma/tr3_huf_nirash_neg.mp3"
+  },
+  "huf|nirash|preg": {
+   "gu": "શું હું જલદી નિરાશ થઈ જાઉં છું?",
+   "es": "¿Me desanimo rápido?",
+   "audio": "audios/transforma/tr3_huf_nirash_preg.mp3"
+  },
+  "huf|shant|af": {
+   "gu": "હું જલદી શાંત થઈ જાઉં છું.",
+   "es": "Me calmo rápido.",
+   "audio": "audios/transforma/tr3_huf_shant_af.mp3"
+  },
+  "huf|shant|neg": {
+   "gu": "હું જલદી શાંત થતી નથી.",
+   "es": "No me calmo rápido.",
+   "audio": "audios/transforma/tr3_huf_shant_neg.mp3"
+  },
+  "huf|shant|preg": {
+   "gu": "શું હું જલદી શાંત થઈ જાઉં છું?",
+   "es": "¿Me calmo rápido?",
+   "audio": "audios/transforma/tr3_huf_shant_preg.mp3"
+  },
+  "huf|saajo|af": {
+   "gu": "હું જલદી સાજી થઈ જાઉં છું.",
+   "es": "Me recupero rápido.",
+   "audio": "audios/transforma/tr3_huf_saajo_af.mp3"
+  },
+  "huf|saajo|neg": {
+   "gu": "હું જલદી સાજી થતી નથી.",
+   "es": "No me recupero rápido.",
+   "audio": "audios/transforma/tr3_huf_saajo_neg.mp3"
+  },
+  "huf|saajo|preg": {
+   "gu": "શું હું જલદી સાજી થઈ જાઉં છું?",
+   "es": "¿Me recupero rápido?",
+   "audio": "audios/transforma/tr3_huf_saajo_preg.mp3"
+  },
+  "tame|nirash|af": {
+   "gu": "તમે જલદી નિરાશ થઈ જાઓ છો.",
+   "es": "Usted se desanima rápido.",
+   "audio": "audios/transforma/tr3_tame_nirash_af.mp3"
+  },
+  "tame|nirash|neg": {
+   "gu": "તમે જલદી નિરાશ થતા નથી.",
+   "es": "Usted no se desanima rápido.",
+   "audio": "audios/transforma/tr3_tame_nirash_neg.mp3"
+  },
+  "tame|nirash|preg": {
+   "gu": "શું તમે જલદી નિરાશ થઈ જાઓ છો?",
+   "es": "¿Se desanima usted rápido?",
+   "audio": "audios/transforma/tr3_tame_nirash_preg.mp3"
+  },
+  "tame|shant|af": {
+   "gu": "તમે જલદી શાંત થઈ જાઓ છો.",
+   "es": "Usted se calma rápido.",
+   "audio": "audios/transforma/tr3_tame_shant_af.mp3"
+  },
+  "tame|shant|neg": {
+   "gu": "તમે જલદી શાંત થતા નથી.",
+   "es": "Usted no se calma rápido.",
+   "audio": "audios/transforma/tr3_tame_shant_neg.mp3"
+  },
+  "tame|shant|preg": {
+   "gu": "શું તમે જલદી શાંત થઈ જાઓ છો?",
+   "es": "¿Se calma usted rápido?",
+   "audio": "audios/transforma/tr3_tame_shant_preg.mp3"
+  },
+  "tame|saajo|af": {
+   "gu": "તમે જલદી સાજા થઈ જાઓ છો.",
+   "es": "Usted se recupera rápido.",
+   "audio": "audios/transforma/tr3_tame_saajo_af.mp3"
+  },
+  "tame|saajo|neg": {
+   "gu": "તમે જલદી સાજા થતા નથી.",
+   "es": "Usted no se recupera rápido.",
+   "audio": "audios/transforma/tr3_tame_saajo_neg.mp3"
+  },
+  "tame|saajo|preg": {
+   "gu": "શું તમે જલદી સાજા થઈ જાઓ છો?",
+   "es": "¿Se recupera usted rápido?",
+   "audio": "audios/transforma/tr3_tame_saajo_preg.mp3"
+  },
+  "tem|nirash|af": {
+   "gu": "તે જલદી નિરાશ થઈ જાય છે.",
+   "es": "Él se desanima rápido.",
+   "audio": "audios/transforma/tr3_tem_nirash_af.mp3"
+  },
+  "tem|nirash|neg": {
+   "gu": "તે જલદી નિરાશ થતો નથી.",
+   "es": "Él no se desanima rápido.",
+   "audio": "audios/transforma/tr3_tem_nirash_neg.mp3"
+  },
+  "tem|nirash|preg": {
+   "gu": "શું તે જલદી નિરાશ થઈ જાય છે?",
+   "es": "¿Se desanima él rápido?",
+   "audio": "audios/transforma/tr3_tem_nirash_preg.mp3"
+  },
+  "tem|shant|af": {
+   "gu": "તે જલદી શાંત થઈ જાય છે.",
+   "es": "Él se calma rápido.",
+   "audio": "audios/transforma/tr3_tem_shant_af.mp3"
+  },
+  "tem|shant|neg": {
+   "gu": "તે જલદી શાંત થતો નથી.",
+   "es": "Él no se calma rápido.",
+   "audio": "audios/transforma/tr3_tem_shant_neg.mp3"
+  },
+  "tem|shant|preg": {
+   "gu": "શું તે જલદી શાંત થઈ જાય છે?",
+   "es": "¿Se calma él rápido?",
+   "audio": "audios/transforma/tr3_tem_shant_preg.mp3"
+  },
+  "tem|saajo|af": {
+   "gu": "તે જલદી સાજો થઈ જાય છે.",
+   "es": "Él se recupera rápido.",
+   "audio": "audios/transforma/tr3_tem_saajo_af.mp3"
+  },
+  "tem|saajo|neg": {
+   "gu": "તે જલદી સાજો થતો નથી.",
+   "es": "Él no se recupera rápido.",
+   "audio": "audios/transforma/tr3_tem_saajo_neg.mp3"
+  },
+  "tem|saajo|preg": {
+   "gu": "શું તે જલદી સાજો થઈ જાય છે?",
+   "es": "¿Se recupera él rápido?",
+   "audio": "audios/transforma/tr3_tem_saajo_preg.mp3"
+  },
+  "tef|nirash|af": {
+   "gu": "તે જલદી નિરાશ થઈ જાય છે.",
+   "es": "Ella se desanima rápido.",
+   "audio": "audios/transforma/tr3_tef_nirash_af.mp3"
+  },
+  "tef|nirash|neg": {
+   "gu": "તે જલદી નિરાશ થતી નથી.",
+   "es": "Ella no se desanima rápido.",
+   "audio": "audios/transforma/tr3_tef_nirash_neg.mp3"
+  },
+  "tef|nirash|preg": {
+   "gu": "શું તે જલદી નિરાશ થઈ જાય છે?",
+   "es": "¿Se desanima ella rápido?",
+   "audio": "audios/transforma/tr3_tef_nirash_preg.mp3"
+  },
+  "tef|shant|af": {
+   "gu": "તે જલદી શાંત થઈ જાય છે.",
+   "es": "Ella se calma rápido.",
+   "audio": "audios/transforma/tr3_tef_shant_af.mp3"
+  },
+  "tef|shant|neg": {
+   "gu": "તે જલદી શાંત થતી નથી.",
+   "es": "Ella no se calma rápido.",
+   "audio": "audios/transforma/tr3_tef_shant_neg.mp3"
+  },
+  "tef|shant|preg": {
+   "gu": "શું તે જલદી શાંત થઈ જાય છે?",
+   "es": "¿Se calma ella rápido?",
+   "audio": "audios/transforma/tr3_tef_shant_preg.mp3"
+  },
+  "tef|saajo|af": {
+   "gu": "તે જલદી સાજી થઈ જાય છે.",
+   "es": "Ella se recupera rápido.",
+   "audio": "audios/transforma/tr3_tef_saajo_af.mp3"
+  },
+  "tef|saajo|neg": {
+   "gu": "તે જલદી સાજી થતી નથી.",
+   "es": "Ella no se recupera rápido.",
+   "audio": "audios/transforma/tr3_tef_saajo_neg.mp3"
+  },
+  "tef|saajo|preg": {
+   "gu": "શું તે જલદી સાજી થઈ જાય છે?",
+   "es": "¿Se recupera ella rápido?",
+   "audio": "audios/transforma/tr3_tef_saajo_preg.mp3"
+  },
+  "ame|nirash|af": {
+   "gu": "અમે જલદી નિરાશ થઈ જઈએ છીએ.",
+   "es": "Nos desanimamos rápido.",
+   "audio": "audios/transforma/tr3_ame_nirash_af.mp3"
+  },
+  "ame|nirash|neg": {
+   "gu": "અમે જલદી નિરાશ થતા નથી.",
+   "es": "No nos desanimamos rápido.",
+   "audio": "audios/transforma/tr3_ame_nirash_neg.mp3"
+  },
+  "ame|nirash|preg": {
+   "gu": "શું અમે જલદી નિરાશ થઈ જઈએ છીએ?",
+   "es": "¿Nos desanimamos rápido?",
+   "audio": "audios/transforma/tr3_ame_nirash_preg.mp3"
+  },
+  "ame|shant|af": {
+   "gu": "અમે જલદી શાંત થઈ જઈએ છીએ.",
+   "es": "Nos calmamos rápido.",
+   "audio": "audios/transforma/tr3_ame_shant_af.mp3"
+  },
+  "ame|shant|neg": {
+   "gu": "અમે જલદી શાંત થતા નથી.",
+   "es": "No nos calmamos rápido.",
+   "audio": "audios/transforma/tr3_ame_shant_neg.mp3"
+  },
+  "ame|shant|preg": {
+   "gu": "શું અમે જલદી શાંત થઈ જઈએ છીએ?",
+   "es": "¿Nos calmamos rápido?",
+   "audio": "audios/transforma/tr3_ame_shant_preg.mp3"
+  },
+  "ame|saajo|af": {
+   "gu": "અમે જલદી સાજા થઈ જઈએ છીએ.",
+   "es": "Nos recuperamos rápido.",
+   "audio": "audios/transforma/tr3_ame_saajo_af.mp3"
+  },
+  "ame|saajo|neg": {
+   "gu": "અમે જલદી સાજા થતા નથી.",
+   "es": "No nos recuperamos rápido.",
+   "audio": "audios/transforma/tr3_ame_saajo_neg.mp3"
+  },
+  "ame|saajo|preg": {
+   "gu": "શું અમે જલદી સાજા થઈ જઈએ છીએ?",
+   "es": "¿Nos recuperamos rápido?",
+   "audio": "audios/transforma/tr3_ame_saajo_preg.mp3"
+  }
+ }
+}

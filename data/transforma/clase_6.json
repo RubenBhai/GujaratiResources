@@ -1,0 +1,653 @@
+{
+ "id": "tr6",
+ "titulo": "Voy a…",
+ "badge": "Clase maestra 6",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "<span class=\"gu\">આવવાનો · આવવાની · આવવાના</span> cambian según quién. Con <span class=\"gu\">હતો</span> («iba a») también: <span class=\"gu\">હતો · હતી · હતા</span>. En negativo las publicaciones escriben <span class=\"gu\">ન હતો</span> (también se oye <span class=\"gu\">નહોતો</span>). Es un plan ya decidido; el futuro (<span class=\"gu\">આવીશ</span>) llega más adelante.",
+ "desde": "1.2.2",
+ "inicial": {
+  "persona": "hum",
+  "que": "aavvu",
+  "forma": "af",
+  "tiempo": "pres"
+ },
+ "grupos": [
+  {
+   "id": "persona",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "hum",
+     "es": "yo",
+     "sub": "hombre",
+     "gu": "હું"
+    },
+    {
+     "id": "huf",
+     "es": "yo",
+     "sub": "mujer",
+     "gu": "હું"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "sub": "",
+     "gu": "તમે"
+    },
+    {
+     "id": "tem",
+     "es": "él",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "tef",
+     "es": "ella",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "ame",
+     "es": "nosotros",
+     "sub": "",
+     "gu": "અમે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "aavvu",
+     "es": "venir"
+    },
+    {
+     "id": "javu",
+     "es": "ir"
+    },
+    {
+     "id": "vaat",
+     "es": "hablar"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  },
+  {
+   "id": "tiempo",
+   "label": "¿Cuándo?",
+   "opciones": [
+    {
+     "id": "pres",
+     "es": "voy a",
+     "sub": "ahora"
+    },
+    {
+     "id": "pas",
+     "es": "iba a",
+     "sub": "antes",
+     "desde": "1.3.3"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "hum|aavvu|af|pres": {
+   "gu": "હું આવવાનો છું.",
+   "es": "Voy a venir.",
+   "audio": "audios/transforma/tr6_hum_aavvu_af_pres.mp3"
+  },
+  "hum|aavvu|neg|pres": {
+   "gu": "હું આવવાનો નથી.",
+   "es": "No voy a venir.",
+   "audio": "audios/transforma/tr6_hum_aavvu_neg_pres.mp3"
+  },
+  "hum|aavvu|preg|pres": {
+   "gu": "શું હું આવવાનો છું?",
+   "es": "¿Voy a venir?",
+   "audio": "audios/transforma/tr6_hum_aavvu_preg_pres.mp3"
+  },
+  "hum|aavvu|af|pas": {
+   "gu": "હું આવવાનો હતો.",
+   "es": "Iba a venir.",
+   "audio": "audios/transforma/tr6_hum_aavvu_af_pas.mp3"
+  },
+  "hum|aavvu|neg|pas": {
+   "gu": "હું આવવાનો ન હતો.",
+   "es": "No iba a venir.",
+   "audio": "audios/transforma/tr6_hum_aavvu_neg_pas.mp3"
+  },
+  "hum|aavvu|preg|pas": {
+   "gu": "શું હું આવવાનો હતો?",
+   "es": "¿Iba a venir?",
+   "audio": "audios/transforma/tr6_hum_aavvu_preg_pas.mp3"
+  },
+  "hum|javu|af|pres": {
+   "gu": "હું જવાનો છું.",
+   "es": "Voy a ir.",
+   "audio": "audios/transforma/tr6_hum_javu_af_pres.mp3"
+  },
+  "hum|javu|neg|pres": {
+   "gu": "હું જવાનો નથી.",
+   "es": "No voy a ir.",
+   "audio": "audios/transforma/tr6_hum_javu_neg_pres.mp3"
+  },
+  "hum|javu|preg|pres": {
+   "gu": "શું હું જવાનો છું?",
+   "es": "¿Voy a ir?",
+   "audio": "audios/transforma/tr6_hum_javu_preg_pres.mp3"
+  },
+  "hum|javu|af|pas": {
+   "gu": "હું જવાનો હતો.",
+   "es": "Iba a ir.",
+   "audio": "audios/transforma/tr6_hum_javu_af_pas.mp3"
+  },
+  "hum|javu|neg|pas": {
+   "gu": "હું જવાનો ન હતો.",
+   "es": "No iba a ir.",
+   "audio": "audios/transforma/tr6_hum_javu_neg_pas.mp3"
+  },
+  "hum|javu|preg|pas": {
+   "gu": "શું હું જવાનો હતો?",
+   "es": "¿Iba a ir?",
+   "audio": "audios/transforma/tr6_hum_javu_preg_pas.mp3"
+  },
+  "hum|vaat|af|pres": {
+   "gu": "હું વાત કરવાનો છું.",
+   "es": "Voy a hablar.",
+   "audio": "audios/transforma/tr6_hum_vaat_af_pres.mp3"
+  },
+  "hum|vaat|neg|pres": {
+   "gu": "હું વાત કરવાનો નથી.",
+   "es": "No voy a hablar.",
+   "audio": "audios/transforma/tr6_hum_vaat_neg_pres.mp3"
+  },
+  "hum|vaat|preg|pres": {
+   "gu": "શું હું વાત કરવાનો છું?",
+   "es": "¿Voy a hablar?",
+   "audio": "audios/transforma/tr6_hum_vaat_preg_pres.mp3"
+  },
+  "hum|vaat|af|pas": {
+   "gu": "હું વાત કરવાનો હતો.",
+   "es": "Iba a hablar.",
+   "audio": "audios/transforma/tr6_hum_vaat_af_pas.mp3"
+  },
+  "hum|vaat|neg|pas": {
+   "gu": "હું વાત કરવાનો ન હતો.",
+   "es": "No iba a hablar.",
+   "audio": "audios/transforma/tr6_hum_vaat_neg_pas.mp3"
+  },
+  "hum|vaat|preg|pas": {
+   "gu": "શું હું વાત કરવાનો હતો?",
+   "es": "¿Iba a hablar?",
+   "audio": "audios/transforma/tr6_hum_vaat_preg_pas.mp3"
+  },
+  "huf|aavvu|af|pres": {
+   "gu": "હું આવવાની છું.",
+   "es": "Voy a venir.",
+   "audio": "audios/transforma/tr6_huf_aavvu_af_pres.mp3"
+  },
+  "huf|aavvu|neg|pres": {
+   "gu": "હું આવવાની નથી.",
+   "es": "No voy a venir.",
+   "audio": "audios/transforma/tr6_huf_aavvu_neg_pres.mp3"
+  },
+  "huf|aavvu|preg|pres": {
+   "gu": "શું હું આવવાની છું?",
+   "es": "¿Voy a venir?",
+   "audio": "audios/transforma/tr6_huf_aavvu_preg_pres.mp3"
+  },
+  "huf|aavvu|af|pas": {
+   "gu": "હું આવવાની હતી.",
+   "es": "Iba a venir.",
+   "audio": "audios/transforma/tr6_huf_aavvu_af_pas.mp3"
+  },
+  "huf|aavvu|neg|pas": {
+   "gu": "હું આવવાની ન હતી.",
+   "es": "No iba a venir.",
+   "audio": "audios/transforma/tr6_huf_aavvu_neg_pas.mp3"
+  },
+  "huf|aavvu|preg|pas": {
+   "gu": "શું હું આવવાની હતી?",
+   "es": "¿Iba a venir?",
+   "audio": "audios/transforma/tr6_huf_aavvu_preg_pas.mp3"
+  },
+  "huf|javu|af|pres": {
+   "gu": "હું જવાની છું.",
+   "es": "Voy a ir.",
+   "audio": "audios/transforma/tr6_huf_javu_af_pres.mp3"
+  },
+  "huf|javu|neg|pres": {
+   "gu": "હું જવાની નથી.",
+   "es": "No voy a ir.",
+   "audio": "audios/transforma/tr6_huf_javu_neg_pres.mp3"
+  },
+  "huf|javu|preg|pres": {
+   "gu": "શું હું જવાની છું?",
+   "es": "¿Voy a ir?",
+   "audio": "audios/transforma/tr6_huf_javu_preg_pres.mp3"
+  },
+  "huf|javu|af|pas": {
+   "gu": "હું જવાની હતી.",
+   "es": "Iba a ir.",
+   "audio": "audios/transforma/tr6_huf_javu_af_pas.mp3"
+  },
+  "huf|javu|neg|pas": {
+   "gu": "હું જવાની ન હતી.",
+   "es": "No iba a ir.",
+   "audio": "audios/transforma/tr6_huf_javu_neg_pas.mp3"
+  },
+  "huf|javu|preg|pas": {
+   "gu": "શું હું જવાની હતી?",
+   "es": "¿Iba a ir?",
+   "audio": "audios/transforma/tr6_huf_javu_preg_pas.mp3"
+  },
+  "huf|vaat|af|pres": {
+   "gu": "હું વાત કરવાની છું.",
+   "es": "Voy a hablar.",
+   "audio": "audios/transforma/tr6_huf_vaat_af_pres.mp3"
+  },
+  "huf|vaat|neg|pres": {
+   "gu": "હું વાત કરવાની નથી.",
+   "es": "No voy a hablar.",
+   "audio": "audios/transforma/tr6_huf_vaat_neg_pres.mp3"
+  },
+  "huf|vaat|preg|pres": {
+   "gu": "શું હું વાત કરવાની છું?",
+   "es": "¿Voy a hablar?",
+   "audio": "audios/transforma/tr6_huf_vaat_preg_pres.mp3"
+  },
+  "huf|vaat|af|pas": {
+   "gu": "હું વાત કરવાની હતી.",
+   "es": "Iba a hablar.",
+   "audio": "audios/transforma/tr6_huf_vaat_af_pas.mp3"
+  },
+  "huf|vaat|neg|pas": {
+   "gu": "હું વાત કરવાની ન હતી.",
+   "es": "No iba a hablar.",
+   "audio": "audios/transforma/tr6_huf_vaat_neg_pas.mp3"
+  },
+  "huf|vaat|preg|pas": {
+   "gu": "શું હું વાત કરવાની હતી?",
+   "es": "¿Iba a hablar?",
+   "audio": "audios/transforma/tr6_huf_vaat_preg_pas.mp3"
+  },
+  "tame|aavvu|af|pres": {
+   "gu": "તમે આવવાના છો.",
+   "es": "Usted va a venir.",
+   "audio": "audios/transforma/tr6_tame_aavvu_af_pres.mp3"
+  },
+  "tame|aavvu|neg|pres": {
+   "gu": "તમે આવવાના નથી.",
+   "es": "Usted no va a venir.",
+   "audio": "audios/transforma/tr6_tame_aavvu_neg_pres.mp3"
+  },
+  "tame|aavvu|preg|pres": {
+   "gu": "શું તમે આવવાના છો?",
+   "es": "¿Va usted a venir?",
+   "audio": "audios/transforma/tr6_tame_aavvu_preg_pres.mp3"
+  },
+  "tame|aavvu|af|pas": {
+   "gu": "તમે આવવાના હતા.",
+   "es": "Usted iba a venir.",
+   "audio": "audios/transforma/tr6_tame_aavvu_af_pas.mp3"
+  },
+  "tame|aavvu|neg|pas": {
+   "gu": "તમે આવવાના ન હતા.",
+   "es": "Usted no iba a venir.",
+   "audio": "audios/transforma/tr6_tame_aavvu_neg_pas.mp3"
+  },
+  "tame|aavvu|preg|pas": {
+   "gu": "શું તમે આવવાના હતા?",
+   "es": "¿Iba usted a venir?",
+   "audio": "audios/transforma/tr6_tame_aavvu_preg_pas.mp3"
+  },
+  "tame|javu|af|pres": {
+   "gu": "તમે જવાના છો.",
+   "es": "Usted va a ir.",
+   "audio": "audios/transforma/tr6_tame_javu_af_pres.mp3"
+  },
+  "tame|javu|neg|pres": {
+   "gu": "તમે જવાના નથી.",
+   "es": "Usted no va a ir.",
+   "audio": "audios/transforma/tr6_tame_javu_neg_pres.mp3"
+  },
+  "tame|javu|preg|pres": {
+   "gu": "શું તમે જવાના છો?",
+   "es": "¿Va usted a ir?",
+   "audio": "audios/transforma/tr6_tame_javu_preg_pres.mp3"
+  },
+  "tame|javu|af|pas": {
+   "gu": "તમે જવાના હતા.",
+   "es": "Usted iba a ir.",
+   "audio": "audios/transforma/tr6_tame_javu_af_pas.mp3"
+  },
+  "tame|javu|neg|pas": {
+   "gu": "તમે જવાના ન હતા.",
+   "es": "Usted no iba a ir.",
+   "audio": "audios/transforma/tr6_tame_javu_neg_pas.mp3"
+  },
+  "tame|javu|preg|pas": {
+   "gu": "શું તમે જવાના હતા?",
+   "es": "¿Iba usted a ir?",
+   "audio": "audios/transforma/tr6_tame_javu_preg_pas.mp3"
+  },
+  "tame|vaat|af|pres": {
+   "gu": "તમે વાત કરવાના છો.",
+   "es": "Usted va a hablar.",
+   "audio": "audios/transforma/tr6_tame_vaat_af_pres.mp3"
+  },
+  "tame|vaat|neg|pres": {
+   "gu": "તમે વાત કરવાના નથી.",
+   "es": "Usted no va a hablar.",
+   "audio": "audios/transforma/tr6_tame_vaat_neg_pres.mp3"
+  },
+  "tame|vaat|preg|pres": {
+   "gu": "શું તમે વાત કરવાના છો?",
+   "es": "¿Va usted a hablar?",
+   "audio": "audios/transforma/tr6_tame_vaat_preg_pres.mp3"
+  },
+  "tame|vaat|af|pas": {
+   "gu": "તમે વાત કરવાના હતા.",
+   "es": "Usted iba a hablar.",
+   "audio": "audios/transforma/tr6_tame_vaat_af_pas.mp3"
+  },
+  "tame|vaat|neg|pas": {
+   "gu": "તમે વાત કરવાના ન હતા.",
+   "es": "Usted no iba a hablar.",
+   "audio": "audios/transforma/tr6_tame_vaat_neg_pas.mp3"
+  },
+  "tame|vaat|preg|pas": {
+   "gu": "શું તમે વાત કરવાના હતા?",
+   "es": "¿Iba usted a hablar?",
+   "audio": "audios/transforma/tr6_tame_vaat_preg_pas.mp3"
+  },
+  "tem|aavvu|af|pres": {
+   "gu": "તે આવવાનો છે.",
+   "es": "Él va a venir.",
+   "audio": "audios/transforma/tr6_tem_aavvu_af_pres.mp3"
+  },
+  "tem|aavvu|neg|pres": {
+   "gu": "તે આવવાનો નથી.",
+   "es": "Él no va a venir.",
+   "audio": "audios/transforma/tr6_tem_aavvu_neg_pres.mp3"
+  },
+  "tem|aavvu|preg|pres": {
+   "gu": "શું તે આવવાનો છે?",
+   "es": "¿Va él a venir?",
+   "audio": "audios/transforma/tr6_tem_aavvu_preg_pres.mp3"
+  },
+  "tem|aavvu|af|pas": {
+   "gu": "તે આવવાનો હતો.",
+   "es": "Él iba a venir.",
+   "audio": "audios/transforma/tr6_tem_aavvu_af_pas.mp3"
+  },
+  "tem|aavvu|neg|pas": {
+   "gu": "તે આવવાનો ન હતો.",
+   "es": "Él no iba a venir.",
+   "audio": "audios/transforma/tr6_tem_aavvu_neg_pas.mp3"
+  },
+  "tem|aavvu|preg|pas": {
+   "gu": "શું તે આવવાનો હતો?",
+   "es": "¿Iba él a venir?",
+   "audio": "audios/transforma/tr6_tem_aavvu_preg_pas.mp3"
+  },
+  "tem|javu|af|pres": {
+   "gu": "તે જવાનો છે.",
+   "es": "Él va a ir.",
+   "audio": "audios/transforma/tr6_tem_javu_af_pres.mp3"
+  },
+  "tem|javu|neg|pres": {
+   "gu": "તે જવાનો નથી.",
+   "es": "Él no va a ir.",
+   "audio": "audios/transforma/tr6_tem_javu_neg_pres.mp3"
+  },
+  "tem|javu|preg|pres": {
+   "gu": "શું તે જવાનો છે?",
+   "es": "¿Va él a ir?",
+   "audio": "audios/transforma/tr6_tem_javu_preg_pres.mp3"
+  },
+  "tem|javu|af|pas": {
+   "gu": "તે જવાનો હતો.",
+   "es": "Él iba a ir.",
+   "audio": "audios/transforma/tr6_tem_javu_af_pas.mp3"
+  },
+  "tem|javu|neg|pas": {
+   "gu": "તે જવાનો ન હતો.",
+   "es": "Él no iba a ir.",
+   "audio": "audios/transforma/tr6_tem_javu_neg_pas.mp3"
+  },
+  "tem|javu|preg|pas": {
+   "gu": "શું તે જવાનો હતો?",
+   "es": "¿Iba él a ir?",
+   "audio": "audios/transforma/tr6_tem_javu_preg_pas.mp3"
+  },
+  "tem|vaat|af|pres": {
+   "gu": "તે વાત કરવાનો છે.",
+   "es": "Él va a hablar.",
+   "audio": "audios/transforma/tr6_tem_vaat_af_pres.mp3"
+  },
+  "tem|vaat|neg|pres": {
+   "gu": "તે વાત કરવાનો નથી.",
+   "es": "Él no va a hablar.",
+   "audio": "audios/transforma/tr6_tem_vaat_neg_pres.mp3"
+  },
+  "tem|vaat|preg|pres": {
+   "gu": "શું તે વાત કરવાનો છે?",
+   "es": "¿Va él a hablar?",
+   "audio": "audios/transforma/tr6_tem_vaat_preg_pres.mp3"
+  },
+  "tem|vaat|af|pas": {
+   "gu": "તે વાત કરવાનો હતો.",
+   "es": "Él iba a hablar.",
+   "audio": "audios/transforma/tr6_tem_vaat_af_pas.mp3"
+  },
+  "tem|vaat|neg|pas": {
+   "gu": "તે વાત કરવાનો ન હતો.",
+   "es": "Él no iba a hablar.",
+   "audio": "audios/transforma/tr6_tem_vaat_neg_pas.mp3"
+  },
+  "tem|vaat|preg|pas": {
+   "gu": "શું તે વાત કરવાનો હતો?",
+   "es": "¿Iba él a hablar?",
+   "audio": "audios/transforma/tr6_tem_vaat_preg_pas.mp3"
+  },
+  "tef|aavvu|af|pres": {
+   "gu": "તે આવવાની છે.",
+   "es": "Ella va a venir.",
+   "audio": "audios/transforma/tr6_tef_aavvu_af_pres.mp3"
+  },
+  "tef|aavvu|neg|pres": {
+   "gu": "તે આવવાની નથી.",
+   "es": "Ella no va a venir.",
+   "audio": "audios/transforma/tr6_tef_aavvu_neg_pres.mp3"
+  },
+  "tef|aavvu|preg|pres": {
+   "gu": "શું તે આવવાની છે?",
+   "es": "¿Va ella a venir?",
+   "audio": "audios/transforma/tr6_tef_aavvu_preg_pres.mp3"
+  },
+  "tef|aavvu|af|pas": {
+   "gu": "તે આવવાની હતી.",
+   "es": "Ella iba a venir.",
+   "audio": "audios/transforma/tr6_tef_aavvu_af_pas.mp3"
+  },
+  "tef|aavvu|neg|pas": {
+   "gu": "તે આવવાની ન હતી.",
+   "es": "Ella no iba a venir.",
+   "audio": "audios/transforma/tr6_tef_aavvu_neg_pas.mp3"
+  },
+  "tef|aavvu|preg|pas": {
+   "gu": "શું તે આવવાની હતી?",
+   "es": "¿Iba ella a venir?",
+   "audio": "audios/transforma/tr6_tef_aavvu_preg_pas.mp3"
+  },
+  "tef|javu|af|pres": {
+   "gu": "તે જવાની છે.",
+   "es": "Ella va a ir.",
+   "audio": "audios/transforma/tr6_tef_javu_af_pres.mp3"
+  },
+  "tef|javu|neg|pres": {
+   "gu": "તે જવાની નથી.",
+   "es": "Ella no va a ir.",
+   "audio": "audios/transforma/tr6_tef_javu_neg_pres.mp3"
+  },
+  "tef|javu|preg|pres": {
+   "gu": "શું તે જવાની છે?",
+   "es": "¿Va ella a ir?",
+   "audio": "audios/transforma/tr6_tef_javu_preg_pres.mp3"
+  },
+  "tef|javu|af|pas": {
+   "gu": "તે જવાની હતી.",
+   "es": "Ella iba a ir.",
+   "audio": "audios/transforma/tr6_tef_javu_af_pas.mp3"
+  },
+  "tef|javu|neg|pas": {
+   "gu": "તે જવાની ન હતી.",
+   "es": "Ella no iba a ir.",
+   "audio": "audios/transforma/tr6_tef_javu_neg_pas.mp3"
+  },
+  "tef|javu|preg|pas": {
+   "gu": "શું તે જવાની હતી?",
+   "es": "¿Iba ella a ir?",
+   "audio": "audios/transforma/tr6_tef_javu_preg_pas.mp3"
+  },
+  "tef|vaat|af|pres": {
+   "gu": "તે વાત કરવાની છે.",
+   "es": "Ella va a hablar.",
+   "audio": "audios/transforma/tr6_tef_vaat_af_pres.mp3"
+  },
+  "tef|vaat|neg|pres": {
+   "gu": "તે વાત કરવાની નથી.",
+   "es": "Ella no va a hablar.",
+   "audio": "audios/transforma/tr6_tef_vaat_neg_pres.mp3"
+  },
+  "tef|vaat|preg|pres": {
+   "gu": "શું તે વાત કરવાની છે?",
+   "es": "¿Va ella a hablar?",
+   "audio": "audios/transforma/tr6_tef_vaat_preg_pres.mp3"
+  },
+  "tef|vaat|af|pas": {
+   "gu": "તે વાત કરવાની હતી.",
+   "es": "Ella iba a hablar.",
+   "audio": "audios/transforma/tr6_tef_vaat_af_pas.mp3"
+  },
+  "tef|vaat|neg|pas": {
+   "gu": "તે વાત કરવાની ન હતી.",
+   "es": "Ella no iba a hablar.",
+   "audio": "audios/transforma/tr6_tef_vaat_neg_pas.mp3"
+  },
+  "tef|vaat|preg|pas": {
+   "gu": "શું તે વાત કરવાની હતી?",
+   "es": "¿Iba ella a hablar?",
+   "audio": "audios/transforma/tr6_tef_vaat_preg_pas.mp3"
+  },
+  "ame|aavvu|af|pres": {
+   "gu": "અમે આવવાના છીએ.",
+   "es": "Vamos a venir.",
+   "audio": "audios/transforma/tr6_ame_aavvu_af_pres.mp3"
+  },
+  "ame|aavvu|neg|pres": {
+   "gu": "અમે આવવાના નથી.",
+   "es": "No vamos a venir.",
+   "audio": "audios/transforma/tr6_ame_aavvu_neg_pres.mp3"
+  },
+  "ame|aavvu|preg|pres": {
+   "gu": "શું અમે આવવાના છીએ?",
+   "es": "¿Vamos a venir?",
+   "audio": "audios/transforma/tr6_ame_aavvu_preg_pres.mp3"
+  },
+  "ame|aavvu|af|pas": {
+   "gu": "અમે આવવાના હતા.",
+   "es": "Íbamos a venir.",
+   "audio": "audios/transforma/tr6_ame_aavvu_af_pas.mp3"
+  },
+  "ame|aavvu|neg|pas": {
+   "gu": "અમે આવવાના ન હતા.",
+   "es": "No íbamos a venir.",
+   "audio": "audios/transforma/tr6_ame_aavvu_neg_pas.mp3"
+  },
+  "ame|aavvu|preg|pas": {
+   "gu": "શું અમે આવવાના હતા?",
+   "es": "¿Íbamos a venir?",
+   "audio": "audios/transforma/tr6_ame_aavvu_preg_pas.mp3"
+  },
+  "ame|javu|af|pres": {
+   "gu": "અમે જવાના છીએ.",
+   "es": "Vamos a ir.",
+   "audio": "audios/transforma/tr6_ame_javu_af_pres.mp3"
+  },
+  "ame|javu|neg|pres": {
+   "gu": "અમે જવાના નથી.",
+   "es": "No vamos a ir.",
+   "audio": "audios/transforma/tr6_ame_javu_neg_pres.mp3"
+  },
+  "ame|javu|preg|pres": {
+   "gu": "શું અમે જવાના છીએ?",
+   "es": "¿Vamos a ir?",
+   "audio": "audios/transforma/tr6_ame_javu_preg_pres.mp3"
+  },
+  "ame|javu|af|pas": {
+   "gu": "અમે જવાના હતા.",
+   "es": "Íbamos a ir.",
+   "audio": "audios/transforma/tr6_ame_javu_af_pas.mp3"
+  },
+  "ame|javu|neg|pas": {
+   "gu": "અમે જવાના ન હતા.",
+   "es": "No íbamos a ir.",
+   "audio": "audios/transforma/tr6_ame_javu_neg_pas.mp3"
+  },
+  "ame|javu|preg|pas": {
+   "gu": "શું અમે જવાના હતા?",
+   "es": "¿Íbamos a ir?",
+   "audio": "audios/transforma/tr6_ame_javu_preg_pas.mp3"
+  },
+  "ame|vaat|af|pres": {
+   "gu": "અમે વાત કરવાના છીએ.",
+   "es": "Vamos a hablar.",
+   "audio": "audios/transforma/tr6_ame_vaat_af_pres.mp3"
+  },
+  "ame|vaat|neg|pres": {
+   "gu": "અમે વાત કરવાના નથી.",
+   "es": "No vamos a hablar.",
+   "audio": "audios/transforma/tr6_ame_vaat_neg_pres.mp3"
+  },
+  "ame|vaat|preg|pres": {
+   "gu": "શું અમે વાત કરવાના છીએ?",
+   "es": "¿Vamos a hablar?",
+   "audio": "audios/transforma/tr6_ame_vaat_preg_pres.mp3"
+  },
+  "ame|vaat|af|pas": {
+   "gu": "અમે વાત કરવાના હતા.",
+   "es": "Íbamos a hablar.",
+   "audio": "audios/transforma/tr6_ame_vaat_af_pas.mp3"
+  },
+  "ame|vaat|neg|pas": {
+   "gu": "અમે વાત કરવાના ન હતા.",
+   "es": "No íbamos a hablar.",
+   "audio": "audios/transforma/tr6_ame_vaat_neg_pas.mp3"
+  },
+  "ame|vaat|preg|pas": {
+   "gu": "શું અમે વાત કરવાના હતા?",
+   "es": "¿Íbamos a hablar?",
+   "audio": "audios/transforma/tr6_ame_vaat_preg_pas.mp3"
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "id": "tr4",
+ "titulo": "Puedo",
+ "badge": "Clase maestra 4",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "<span class=\"gu\">શકું · શકો · શકે · શકીએ</span> cambian con la persona; el primer verbo (<span class=\"gu\">આવી, બેસી, મદદ કરી</span>) no cambia nunca. En negativo se nota si es hombre o mujer: <span class=\"gu\">શકતો · શકતી · શકતા નથી</span>. Para pedir permiso se quita <span class=\"gu\">છું</span>: <span class=\"gu\">શું હું આવી શકું?</span>.",
+ "desde": "1.2.3",
+ "inicial": {
+  "persona": "hum",
+  "que": "aavi",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "persona",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "hum",
+     "es": "yo",
+     "sub": "hombre",
+     "gu": "હું"
+    },
+    {
+     "id": "huf",
+     "es": "yo",
+     "sub": "mujer",
+     "gu": "હું"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "sub": "",
+     "gu": "તમે"
+    },
+    {
+     "id": "tem",
+     "es": "él",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "tef",
+     "es": "ella",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "ame",
+     "es": "nosotros",
+     "sub": "",
+     "gu": "અમે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "aavi",
+     "es": "venir"
+    },
+    {
+     "id": "besi",
+     "es": "sentarse"
+    },
+    {
+     "id": "madad",
+     "es": "ayudar"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "hum|aavi|af": {
+   "gu": "હું આવી શકું છું.",
+   "es": "Puedo venir.",
+   "audio": "audios/transforma/tr4_hum_aavi_af.mp3"
+  },
+  "hum|aavi|neg": {
+   "gu": "હું આવી શકતો નથી.",
+   "es": "No puedo venir.",
+   "audio": "audios/transforma/tr4_hum_aavi_neg.mp3"
+  },
+  "hum|aavi|preg": {
+   "gu": "શું હું આવી શકું?",
+   "es": "¿Puedo venir?",
+   "audio": "audios/transforma/tr4_hum_aavi_preg.mp3"
+  },
+  "hum|besi|af": {
+   "gu": "હું બેસી શકું છું.",
+   "es": "Puedo sentarme.",
+   "audio": "audios/transforma/tr4_hum_besi_af.mp3"
+  },
+  "hum|besi|neg": {
+   "gu": "હું બેસી શકતો નથી.",
+   "es": "No puedo sentarme.",
+   "audio": "audios/transforma/tr4_hum_besi_neg.mp3"
+  },
+  "hum|besi|preg": {
+   "gu": "શું હું બેસી શકું?",
+   "es": "¿Puedo sentarme?",
+   "audio": "audios/transforma/tr4_hum_besi_preg.mp3"
+  },
+  "hum|madad|af": {
+   "gu": "હું મદદ કરી શકું છું.",
+   "es": "Puedo ayudar.",
+   "audio": "audios/transforma/tr4_hum_madad_af.mp3"
+  },
+  "hum|madad|neg": {
+   "gu": "હું મદદ કરી શકતો નથી.",
+   "es": "No puedo ayudar.",
+   "audio": "audios/transforma/tr4_hum_madad_neg.mp3"
+  },
+  "hum|madad|preg": {
+   "gu": "શું હું મદદ કરી શકું?",
+   "es": "¿Puedo ayudar?",
+   "audio": "audios/transforma/tr4_hum_madad_preg.mp3"
+  },
+  "huf|aavi|af": {
+   "gu": "હું આવી શકું છું.",
+   "es": "Puedo venir.",
+   "audio": "audios/transforma/tr4_huf_aavi_af.mp3"
+  },
+  "huf|aavi|neg": {
+   "gu": "હું આવી શકતી નથી.",
+   "es": "No puedo venir.",
+   "audio": "audios/transforma/tr4_huf_aavi_neg.mp3"
+  },
+  "huf|aavi|preg": {
+   "gu": "શું હું આવી શકું?",
+   "es": "¿Puedo venir?",
+   "audio": "audios/transforma/tr4_huf_aavi_preg.mp3"
+  },
+  "huf|besi|af": {
+   "gu": "હું બેસી શકું છું.",
+   "es": "Puedo sentarme.",
+   "audio": "audios/transforma/tr4_huf_besi_af.mp3"
+  },
+  "huf|besi|neg": {
+   "gu": "હું બેસી શકતી નથી.",
+   "es": "No puedo sentarme.",
+   "audio": "audios/transforma/tr4_huf_besi_neg.mp3"
+  },
+  "huf|besi|preg": {
+   "gu": "શું હું બેસી શકું?",
+   "es": "¿Puedo sentarme?",
+   "audio": "audios/transforma/tr4_huf_besi_preg.mp3"
+  },
+  "huf|madad|af": {
+   "gu": "હું મદદ કરી શકું છું.",
+   "es": "Puedo ayudar.",
+   "audio": "audios/transforma/tr4_huf_madad_af.mp3"
+  },
+  "huf|madad|neg": {
+   "gu": "હું મદદ કરી શકતી નથી.",
+   "es": "No puedo ayudar.",
+   "audio": "audios/transforma/tr4_huf_madad_neg.mp3"
+  },
+  "huf|madad|preg": {
+   "gu": "શું હું મદદ કરી શકું?",
+   "es": "¿Puedo ayudar?",
+   "audio": "audios/transforma/tr4_huf_madad_preg.mp3"
+  },
+  "tame|aavi|af": {
+   "gu": "તમે આવી શકો છો.",
+   "es": "Usted puede venir.",
+   "audio": "audios/transforma/tr4_tame_aavi_af.mp3"
+  },
+  "tame|aavi|neg": {
+   "gu": "તમે આવી શકતા નથી.",
+   "es": "Usted no puede venir.",
+   "audio": "audios/transforma/tr4_tame_aavi_neg.mp3"
+  },
+  "tame|aavi|preg": {
+   "gu": "શું તમે આવી શકો?",
+   "es": "¿Puede usted venir?",
+   "audio": "audios/transforma/tr4_tame_aavi_preg.mp3"
+  },
+  "tame|besi|af": {
+   "gu": "તમે બેસી શકો છો.",
+   "es": "Usted puede sentarse.",
+   "audio": "audios/transforma/tr4_tame_besi_af.mp3"
+  },
+  "tame|besi|neg": {
+   "gu": "તમે બેસી શકતા નથી.",
+   "es": "Usted no puede sentarse.",
+   "audio": "audios/transforma/tr4_tame_besi_neg.mp3"
+  },
+  "tame|besi|preg": {
+   "gu": "શું તમે બેસી શકો?",
+   "es": "¿Puede usted sentarse?",
+   "audio": "audios/transforma/tr4_tame_besi_preg.mp3"
+  },
+  "tame|madad|af": {
+   "gu": "તમે મદદ કરી શકો છો.",
+   "es": "Usted puede ayudar.",
+   "audio": "audios/transforma/tr4_tame_madad_af.mp3"
+  },
+  "tame|madad|neg": {
+   "gu": "તમે મદદ કરી શકતા નથી.",
+   "es": "Usted no puede ayudar.",
+   "audio": "audios/transforma/tr4_tame_madad_neg.mp3"
+  },
+  "tame|madad|preg": {
+   "gu": "શું તમે મદદ કરી શકો?",
+   "es": "¿Puede usted ayudar?",
+   "audio": "audios/transforma/tr4_tame_madad_preg.mp3"
+  },
+  "tem|aavi|af": {
+   "gu": "તે આવી શકે છે.",
+   "es": "Él puede venir.",
+   "audio": "audios/transforma/tr4_tem_aavi_af.mp3"
+  },
+  "tem|aavi|neg": {
+   "gu": "તે આવી શકતો નથી.",
+   "es": "Él no puede venir.",
+   "audio": "audios/transforma/tr4_tem_aavi_neg.mp3"
+  },
+  "tem|aavi|preg": {
+   "gu": "શું તે આવી શકે?",
+   "es": "¿Puede él venir?",
+   "audio": "audios/transforma/tr4_tem_aavi_preg.mp3"
+  },
+  "tem|besi|af": {
+   "gu": "તે બેસી શકે છે.",
+   "es": "Él puede sentarse.",
+   "audio": "audios/transforma/tr4_tem_besi_af.mp3"
+  },
+  "tem|besi|neg": {
+   "gu": "તે બેસી શકતો નથી.",
+   "es": "Él no puede sentarse.",
+   "audio": "audios/transforma/tr4_tem_besi_neg.mp3"
+  },
+  "tem|besi|preg": {
+   "gu": "શું તે બેસી શકે?",
+   "es": "¿Puede él sentarse?",
+   "audio": "audios/transforma/tr4_tem_besi_preg.mp3"
+  },
+  "tem|madad|af": {
+   "gu": "તે મદદ કરી શકે છે.",
+   "es": "Él puede ayudar.",
+   "audio": "audios/transforma/tr4_tem_madad_af.mp3"
+  },
+  "tem|madad|neg": {
+   "gu": "તે મદદ કરી શકતો નથી.",
+   "es": "Él no puede ayudar.",
+   "audio": "audios/transforma/tr4_tem_madad_neg.mp3"
+  },
+  "tem|madad|preg": {
+   "gu": "શું તે મદદ કરી શકે?",
+   "es": "¿Puede él ayudar?",
+   "audio": "audios/transforma/tr4_tem_madad_preg.mp3"
+  },
+  "tef|aavi|af": {
+   "gu": "તે આવી શકે છે.",
+   "es": "Ella puede venir.",
+   "audio": "audios/transforma/tr4_tef_aavi_af.mp3"
+  },
+  "tef|aavi|neg": {
+   "gu": "તે આવી શકતી નથી.",
+   "es": "Ella no puede venir.",
+   "audio": "audios/transforma/tr4_tef_aavi_neg.mp3"
+  },
+  "tef|aavi|preg": {
+   "gu": "શું તે આવી શકે?",
+   "es": "¿Puede ella venir?",
+   "audio": "audios/transforma/tr4_tef_aavi_preg.mp3"
+  },
+  "tef|besi|af": {
+   "gu": "તે બેસી શકે છે.",
+   "es": "Ella puede sentarse.",
+   "audio": "audios/transforma/tr4_tef_besi_af.mp3"
+  },
+  "tef|besi|neg": {
+   "gu": "તે બેસી શકતી નથી.",
+   "es": "Ella no puede sentarse.",
+   "audio": "audios/transforma/tr4_tef_besi_neg.mp3"
+  },
+  "tef|besi|preg": {
+   "gu": "શું તે બેસી શકે?",
+   "es": "¿Puede ella sentarse?",
+   "audio": "audios/transforma/tr4_tef_besi_preg.mp3"
+  },
+  "tef|madad|af": {
+   "gu": "તે મદદ કરી શકે છે.",
+   "es": "Ella puede ayudar.",
+   "audio": "audios/transforma/tr4_tef_madad_af.mp3"
+  },
+  "tef|madad|neg": {
+   "gu": "તે મદદ કરી શકતી નથી.",
+   "es": "Ella no puede ayudar.",
+   "audio": "audios/transforma/tr4_tef_madad_neg.mp3"
+  },
+  "tef|madad|preg": {
+   "gu": "શું તે મદદ કરી શકે?",
+   "es": "¿Puede ella ayudar?",
+   "audio": "audios/transforma/tr4_tef_madad_preg.mp3"
+  },
+  "ame|aavi|af": {
+   "gu": "અમે આવી શકીએ છીએ.",
+   "es": "Podemos venir.",
+   "audio": "audios/transforma/tr4_ame_aavi_af.mp3"
+  },
+  "ame|aavi|neg": {
+   "gu": "અમે આવી શકતા નથી.",
+   "es": "No podemos venir.",
+   "audio": "audios/transforma/tr4_ame_aavi_neg.mp3"
+  },
+  "ame|aavi|preg": {
+   "gu": "શું અમે આવી શકીએ?",
+   "es": "¿Podemos venir?",
+   "audio": "audios/transforma/tr4_ame_aavi_preg.mp3"
+  },
+  "ame|besi|af": {
+   "gu": "અમે બેસી શકીએ છીએ.",
+   "es": "Podemos sentarnos.",
+   "audio": "audios/transforma/tr4_ame_besi_af.mp3"
+  },
+  "ame|besi|neg": {
+   "gu": "અમે બેસી શકતા નથી.",
+   "es": "No podemos sentarnos.",
+   "audio": "audios/transforma/tr4_ame_besi_neg.mp3"
+  },
+  "ame|besi|preg": {
+   "gu": "શું અમે બેસી શકીએ?",
+   "es": "¿Podemos sentarnos?",
+   "audio": "audios/transforma/tr4_ame_besi_preg.mp3"
+  },
+  "ame|madad|af": {
+   "gu": "અમે મદદ કરી શકીએ છીએ.",
+   "es": "Podemos ayudar.",
+   "audio": "audios/transforma/tr4_ame_madad_af.mp3"
+  },
+  "ame|madad|neg": {
+   "gu": "અમે મદદ કરી શકતા નથી.",
+   "es": "No podemos ayudar.",
+   "audio": "audios/transforma/tr4_ame_madad_neg.mp3"
+  },
+  "ame|madad|preg": {
+   "gu": "શું અમે મદદ કરી શકીએ?",
+   "es": "¿Podemos ayudar?",
+   "audio": "audios/transforma/tr4_ame_madad_preg.mp3"
+  }
+ }
+}
