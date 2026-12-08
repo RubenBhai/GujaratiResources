@@ -41,7 +41,8 @@ const INCLUIR = ['cache_admin.json'];
 // vieja en caché provocaba recargas de más sin conexión).
 const CARPETAS_EXTRA = [
   ['data',        ['.json', '.js']],
-  ['data/frases', ['.json']]
+  ['data/frases', ['.json']],
+  ['data/lectura', ['.json']]    // etapas de lectura del selector «Llegué hasta la lección…» (7-dic-2026)
 ];
 const ARCHIVOS_EXTRA = [];
 

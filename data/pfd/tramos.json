@@ -3,12 +3,15 @@
   {
    "id": "1",
    "nombre": "1.1.1 → 1.2.3",
+   "desde": "1.1.1",
+   "hasta": "1.2.3",
    "listo": true,
    "palabras": [
     {
      "gu": "સંદેશ",
      "es": "mensaje",
      "sit": "puerta",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "આ સંદેશ બાઈબલમાંથી છે. જુઓ, યશાયા ૯:૭.",
       "es": "Este mensaje es de la Biblia. Mire Isaías 9:7.",
@@ -19,6 +22,7 @@
      "gu": "ઈશ્વર",
      "es": "Dios",
      "sit": "puerta",
+     "lee": "1.2.1",
      "ejemplo": {
       "gu": "શું તમે ઈશ્વરમાં માનો છો?",
       "es": "¿Cree usted en Dios?",
@@ -29,6 +33,7 @@
      "gu": "સવાલ",
      "es": "pregunta",
      "sit": "puerta",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "શું હું તમને એક સવાલ પૂછું?",
       "es": "¿Le puedo hacer una pregunta?",
@@ -39,6 +44,7 @@
      "gu": "જવાબ",
      "es": "respuesta",
      "sit": "puerta",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "બાઈબલમાં એનો જવાબ છે.",
       "es": "La Biblia tiene la respuesta.",
@@ -49,6 +55,7 @@
      "gu": "કલમ",
      "es": "versículo",
      "sit": "puerta",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "જુઓ, રોમનો ૧૦:૧૩. આ કલમ શું કહે છે?",
       "es": "Mire Romanos 10:13. ¿Qué dice este versículo?",
@@ -59,6 +66,7 @@
      "gu": "સમય",
      "es": "tiempo",
      "sit": "puerta",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "તમારી પાસે ક્યારે સમય છે?",
       "es": "¿Cuándo tiene tiempo?",
@@ -69,6 +77,7 @@
      "gu": "નંબર",
      "es": "número (de teléfono)",
      "sit": "puerta",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "મારો નંબર ૯૯૨૧૦ ૨૬૭૧૨ છે.",
       "es": "Mi número es 99210 26712.",
@@ -79,6 +88,7 @@
      "gu": "મુલાકાત",
      "es": "visita",
      "sit": "revisita",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "મારી પાછલી મુલાકાતમાં મેં તમારી પાસે એક પુસ્તિકા મૂકી હતી.",
       "es": "En mi visita anterior le dejé un folleto.",
@@ -89,6 +99,7 @@
      "gu": "પુસ્તિકા",
      "es": "folleto",
      "sit": "revisita",
+     "lee": "1.2.2",
      "ejemplo": {
       "gu": "આ પુસ્તિકાનું પ્રકરણ ૨ જુઓ.",
       "es": "Mire el capítulo 2 de este folleto.",
@@ -99,6 +110,7 @@
      "gu": "યાદ",
      "es": "recuerdo (યાદ છે = me acuerdo)",
      "sit": "revisita",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "યાદ છે ને? આપણે રોમનો ૧૦:૧૩ જોઈ હતી.",
       "es": "¿Se acuerda? Vimos Romanos 10:13.",
@@ -109,6 +121,7 @@
      "gu": "નવું",
      "es": "nuevo",
      "sit": "revisita",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "હા, આ નવું સાહિત્ય છે. એમાં સરસ માહિતી આપી છે.",
       "es": "Sí, esta es la nueva publicación. Tiene muy buena información.",
@@ -119,6 +132,7 @@
      "gu": "માહિતી",
      "es": "información",
      "sit": "revisita",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "હા, આ નવું સાહિત્ય છે. એમાં સરસ માહિતી આપી છે.",
       "es": "Sí, esta es la nueva publicación. Tiene muy buena información.",
@@ -129,6 +143,7 @@
      "gu": "નકલ",
      "es": "ejemplar, copia",
      "sit": "revisita",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "તમે એક નકલ લઈ શકો છો.",
       "es": "Puede tomar un ejemplar.",
@@ -139,6 +154,7 @@
      "gu": "રાહ",
      "es": "espera (રાહ જોવી = esperar)",
      "sit": "revisita",
+     "lee": "1.2.2",
      "ejemplo": {
       "gu": "હું રાહ જોઇશ.",
       "es": "Esperaré.",
@@ -149,6 +165,7 @@
      "gu": "પ્રકરણ",
      "es": "capítulo",
      "sit": "estudio",
+     "lee": "1.2.2",
      "ejemplo": {
       "gu": "આજે આપણે પ્રકરણ ૭ જોઈશું.",
       "es": "Hoy veremos el capítulo 7.",
@@ -159,6 +176,7 @@
      "gu": "નામ",
      "es": "nombre",
      "sit": "estudio",
+     "lee": "1.2.2",
      "ejemplo": {
       "gu": "ઈશ્વરનું નામ યહોવા છે. જુઓ, રોમનો ૧૦:૧૩.",
       "es": "El nombre de Dios es Jehová. Mire Romanos 10:13.",
@@ -169,6 +187,7 @@
      "gu": "પ્રેમ",
      "es": "amor",
      "sit": "estudio",
+     "lee": "1.2.2",
      "ejemplo": {
       "gu": "યોહાન ૧૫:૧૩ પ્રેમ વિશે શું કહે છે?",
       "es": "¿Qué dice Juan 15:13 sobre el amor?",
@@ -179,6 +198,7 @@
      "gu": "સમજવું",
      "es": "entender",
      "sit": "estudio",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "એ બહુ જરૂરી છે. હવે હું સમજી શકું છું.",
       "es": "Eso es muy importante. Ahora lo entiendo.",
@@ -189,6 +209,7 @@
      "gu": "જરૂરી",
      "es": "importante, necesario",
      "sit": "estudio",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "એ બહુ જરૂરી છે. હવે હું સમજી શકું છું.",
       "es": "Eso es muy importante. Ahora lo entiendo.",
@@ -199,6 +220,7 @@
      "gu": "દિવસ",
      "es": "día",
      "sit": "estudio",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "કેમ છો સીમાબેન. કેવો રહ્યો દિવસ?",
       "es": "¿Cómo está, Seema? ¿Cómo estuvo su día?",
@@ -209,6 +231,7 @@
      "gu": "તબિયત",
      "es": "salud",
      "sit": "reunion",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "એકલા આવ્યા? આજે તબિયત કેવી છે?",
       "es": "¿Vino sola? ¿Cómo se siente hoy?",
@@ -219,6 +242,7 @@
      "gu": "રસપ્રદ",
      "es": "interesante",
      "sit": "reunion",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "તમારો જવાબ બહુ રસપ્રદ હતો!",
       "es": "¡Su comentario fue muy interesante!",
@@ -229,6 +253,7 @@
      "gu": "કદર",
      "es": "aprecio",
      "sit": "reunion",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "અમે તમારા જવાબોની કદર કરીએ છીએ.",
       "es": "Apreciamos sus comentarios.",
@@ -239,6 +264,7 @@
      "gu": "મદદ",
      "es": "ayuda",
      "sit": "reunion",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "કંઈ પણ મદદની જરૂર હોય તો મને કહેજો.",
       "es": "Si necesita cualquier ayuda, dígame.",
@@ -249,6 +275,7 @@
      "gu": "એકલા",
      "es": "solo(s)",
      "sit": "reunion",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "એકલા આવ્યા? આજે તબિયત કેવી છે?",
       "es": "¿Vino sola? ¿Cómo se siente hoy?",
@@ -259,6 +286,7 @@
      "gu": "જમવું",
      "es": "comer",
      "sit": "casa",
+     "lee": "1.2.2",
      "ejemplo": {
       "gu": "જમવા આવી જાવ!",
       "es": "¡Vengan a comer!",
@@ -269,6 +297,7 @@
      "gu": "પાણી",
      "es": "agua",
      "sit": "casa",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "હા. મહેરબાની કરીને મને પાણી આપશો?",
       "es": "Sí. ¿Me das agua, por favor?",
@@ -279,6 +308,7 @@
      "gu": "કામ",
      "es": "trabajo",
      "sit": "casa",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "કેમ છો? આજે કામ પર કેવું રહ્યું?",
       "es": "¿Cómo estás? ¿Cómo te fue hoy en el trabajo?",
@@ -289,6 +319,7 @@
      "gu": "આરામ",
      "es": "descanso",
      "sit": "casa",
+     "lee": "1.1.3",
      "ejemplo": {
       "gu": "તો આરામ કર.",
       "es": "Entonces descansa.",
@@ -299,6 +330,7 @@
      "gu": "બીમાર",
      "es": "enfermo",
      "sit": "casa",
+     "lee": "1.2.3",
      "ejemplo": {
       "gu": "હું બીમાર છું એવું કોઈ કહેશે નહીં.",
       "es": "Nadie dirá: «Estoy enfermo».",
@@ -311,6 +343,7 @@
      "id": "1-1",
      "sit": "puerta",
      "titulo": "En la puerta",
+     "lee": "1.2.3",
      "lineas": [
       {
        "quien": "વીણા",
@@ -396,6 +429,7 @@
      "id": "1-2",
      "sit": "revisita",
      "titulo": "La revisita",
+     "lee": "1.2.3",
      "lineas": [
       {
        "quien": "વીણા",
@@ -469,6 +503,7 @@
      "id": "1-3",
      "sit": "estudio",
      "titulo": "El estudio bíblico",
+     "lee": "1.2.3",
      "lineas": [
       {
        "quien": "મનિષા",
@@ -536,6 +571,7 @@
      "id": "1-4",
      "sit": "reunion",
      "titulo": "Después de la reunión",
+     "lee": "1.2.3",
      "lineas": [
       {
        "quien": "મનિષા",
@@ -609,6 +645,7 @@
      "id": "1-5",
      "sit": "casa",
      "titulo": "En casa",
+     "lee": "1.2.3",
      "lineas": [
       {
        "quien": "પરેશ",
@@ -723,16 +760,22 @@
   {
    "id": "2",
    "nombre": "1.3.1 → 1.3.3",
+   "desde": "1.3.1",
+   "hasta": "1.3.3",
    "listo": false
   },
   {
    "id": "3",
    "nombre": "1.4.1 → 1.4.3",
+   "desde": "1.4.1",
+   "hasta": "1.4.3",
    "listo": false
   },
   {
    "id": "4",
    "nombre": "2.1.1 → …",
+   "desde": "2.1.1",
+   "hasta": "",
    "listo": false
   }
  ],

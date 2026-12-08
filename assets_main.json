@@ -28,13 +28,13 @@
     },
     {
       "url": "bloques.html",
-      "lastModified": 1795293081652,
-      "size": 1225
+      "lastModified": 1796688507273,
+      "size": 1267
     },
     {
       "url": "bloques.js",
-      "lastModified": 1795291667017,
-      "size": 8905
+      "lastModified": 1796688507273,
+      "size": 9781
     },
     {
       "url": "cache_admin.html",
@@ -63,13 +63,13 @@
     },
     {
       "url": "clases.html",
-      "lastModified": 1795293081652,
-      "size": 1196
+      "lastModified": 1796688507275,
+      "size": 1238
     },
     {
       "url": "clases.js",
-      "lastModified": 1795291667018,
-      "size": 2281
+      "lastModified": 1796688507275,
+      "size": 2566
     },
     {
       "url": "compone.html",
@@ -83,8 +83,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1796468405929,
-      "size": 18079
+      "lastModified": 1796688507276,
+      "size": 18206
     },
     {
       "url": "contenido.js",
@@ -352,6 +352,11 @@
       "size": 7897
     },
     {
+      "url": "hasta_leccion.js",
+      "lastModified": 1796688507272,
+      "size": 7951
+    },
+    {
       "url": "index.html",
       "lastModified": 1794604187582,
       "size": 7625
@@ -508,13 +513,13 @@
     },
     {
       "url": "pfd.html",
-      "lastModified": 1795293081654,
-      "size": 1215
+      "lastModified": 1796688507280,
+      "size": 1257
     },
     {
       "url": "pfd.js",
-      "lastModified": 1795291667022,
-      "size": 18680
+      "lastModified": 1796688507281,
+      "size": 18189
     },
     {
       "url": "pfd_repaso.html",
@@ -958,23 +963,23 @@
     },
     {
       "url": "tip.html",
-      "lastModified": 1795293081657,
-      "size": 1900
+      "lastModified": 1796688507283,
+      "size": 1863
     },
     {
       "url": "tip.js",
-      "lastModified": 1795100854548,
-      "size": 3182
+      "lastModified": 1796688507283,
+      "size": 3089
     },
     {
       "url": "transforma.html",
-      "lastModified": 1795293081658,
-      "size": 1652
+      "lastModified": 1796688507284,
+      "size": 1717
     },
     {
       "url": "transforma.js",
-      "lastModified": 1795150494981,
-      "size": 6239
+      "lastModified": 1796688507285,
+      "size": 7318
     },
     {
       "url": "ultima_posicion.js",
@@ -1105,6 +1110,11 @@
       "url": "data/frases/frases_predicar.json",
       "lastModified": 1795114604101,
       "size": 6688
+    },
+    {
+      "url": "data/lectura/etapas.json",
+      "lastModified": 1796688507270,
+      "size": 2411
     },
     {
       "url": "icon-512.png",

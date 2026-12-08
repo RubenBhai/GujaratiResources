@@ -1,17 +1,17 @@
 /* bloques.js (Claude, 21-nov-2026): «Bloques de construcción» — las piezas que usa el gujarati de verdad para armar frases naturales.
    bloques.html          → la lista, por «para qué sirve»
    bloques.html#<id>     → un bloque: qué hace, ojo, ejemplos (gujarati · literal · natural, audio donde importa) y «Arma la frase»
-   Datos: data/bloques/bloques.json (recursos/bloques/construir_bloques.py). Sin romanización. Estilos: tema-pfd.css. */
+   Datos: data/bloques/bloques.json (recursos/bloques/construir_bloques.py). Sin romanización. Estilos: tema-pfd.css.
+   7-dic-2026: el selector común «Llegué hasta la lección…» (hasta_leccion.js) ordena y atenúa lo que todavía no se lee;
+   la lista de clases maestras sale de data/transforma/clases.json. */
 (function () {
   'use strict';
-  var $app = document.getElementById('app'), D = null, player = new Audio(), sonando = null;
-  var ORD = ['1.1.1', '1.1.2', '1.1.3', '1.2.1', '1.2.2', '1.2.3', '1.3.1', '1.3.2', '1.3.3', '1.4.1', '1.4.2'];
-  var CM_LISTAS = [1, 2];   // clases maestras publicadas
+  var $app = document.getElementById('app'), D = null, CL = {}, player = new Audio(), sonando = null;
+  var HL = window.HastaLeccion;
 
   function leer(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
   function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function completada(cod) { return leer('leccion_' + String(cod).replace(/\./g, '_'), '') === 'completada'; }
   function marcar(gu, re) { var h = E(gu); try { return h.replace(new RegExp(re, 'g'), function (m) { return '<mark>' + m + '</mark>'; }); } catch (e) { return h; } }
   function toast(t) { var el = document.getElementById('toast'); el.textContent = t; el.classList.add('ver'); clearTimeout(toast._t); toast._t = setTimeout(function () { el.classList.remove('ver'); }, 2200); }
   function oir(src, btn) {
@@ -30,19 +30,24 @@
     document.getElementById('nav-atras').href = 'contenido.html';
     var cat = leer('bloques_cat', 'todos'), cats = D.categorias.filter(function (c) { return D.bloques.some(function (b) { return b.cat === c.id; }); });
     if (cat !== 'todos' && !cats.some(function (c) { return c.id === cat; })) cat = 'todos';
+    var vis = D.bloques.filter(function (b) { return cat === 'todos' || b.cat === cat; })
+      .map(function (b, i) { return { b: b, i: i }; })
+      .sort(function (x, y) { return HL.indice(x.b.lee) - HL.indice(y.b.lee) || x.i - y.i; })
+      .map(function (x) { return x.b; });
+    var leo = D.bloques.filter(function (b) { return HL.puede(b.lee); }).length;
     var h = '<span class="badge">Para traducir con naturalidad</span><h1>🧱 Bloques de construcción</h1>' +
       '<p class="sub">El gujarati no se traduce palabra por palabra: se arma con piezas que ya existen. Aquí están esas piezas, con su traducción literal y la natural, para que veas cómo se construye una frase.</p>' +
+      '<div id="hl"></div>' + (HL.valor() !== null ? '<p class="sub bq-cuenta">Lees ' + leo + ' de ' + D.bloques.length + ' bloques.</p>' : '') +
       '<div class="filtro">' + [{ id: 'todos', titulo: 'Todos' }].concat(cats).map(function (c) {
         return '<button class="chip' + (c.id === cat ? ' on' : '') + '" data-c="' + c.id + '">' + E(c.titulo) + '</button>'; }).join('') + '</div>';
-    D.bloques.forEach(function (b) {
-      if (cat !== 'todos' && b.cat !== cat) return;
-      var ya = completada(b.lee);
-      h += '<a class="opcion bq" href="#' + b.id + '"><span class="bq-gu gu">' + E(b.bloque) + '</span><div><div class="t">' + E(b.que) + '</div>' +
+    vis.forEach(function (b) {
+      h += '<a class="opcion bq' + (HL.puede(b.lee) ? '' : ' hl-lejos') + '" href="#' + b.id + '"><span class="bq-gu gu">' + E(b.bloque) + '</span><div><div class="t">' + E(b.que) + '</div>' +
         '<div class="d">' + E((D.categorias.filter(function (c) { return c.id === b.cat; })[0] || {}).titulo || '') + ' · ' + b.ejemplos.length + ' ejemplos</div>' +
-        '<div class="bq-lee' + (ya ? ' ya' : '') + '">📖 ' + (ya ? 'ya lo puedes leer' : 'se lee desde la ' + b.lee) + '</div></div><span class="n">→</span></a>';
+        HL.marca(b.lee) + '</div><span class="n">→</span></a>';
     });
     h += '<p class="sub nota">Se irán sumando bloques a medida que los encontremos en las publicaciones y las reuniones.</p>';
     $app.innerHTML = h;
+    HL.barra('hl');
     $app.querySelectorAll('.chip[data-c]').forEach(function (c) { c.onclick = function () { guardar('bloques_cat', c.dataset.c); lista(); }; });
   }
 
@@ -55,14 +60,15 @@
       '<div class="bq-caja">' + b.explica + '</div>' + (b.ojo ? '<div class="bq-caja ojo">👀 ' + b.ojo + '</div>' : '') +
       '<h2>Ejemplos</h2>';
     b.ejemplos.forEach(function (e) {
-      h += '<div class="item bq-ej"><div class="tx"><div class="gu">' + marcar(e.gu, b.marca) + '</div>' +
+      var lejos = e.lee && !HL.puede(e.lee);   // un ejemplo «de más adelante» trae su propio «lee»
+      h += '<div class="item bq-ej' + (lejos ? ' hl-lejos' : '') + '"><div class="tx"><div class="gu">' + marcar(e.gu, b.marca) + '</div>' +
         '<div class="bq-lit"><span>Literal:</span> ' + E(e.literal) + '</div>' +
-        '<div class="bq-nat"><span>Natural:</span> ' + E(e.natural) + '</div></div>' +
+        '<div class="bq-nat"><span>Natural:</span> ' + E(e.natural) + '</div>' + (lejos ? HL.marca(e.lee) : '') + '</div>' +
         (e.audio ? '<button class="play" data-a="' + E(e.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
     });
     if (b.arma && b.arma.length) h += '<h2>🧩 Arma la frase</h2><div id="arma"></div>';
     if (b.cm) {
-      var ok = CM_LISTAS.indexOf(b.cm) >= 0;
+      var ok = !!(CL[b.cm] && CL[b.cm].listo);
       h += '<a class="opcion" ' + (ok ? 'href="transforma.html?clase=' + b.cm + '"' : 'data-pronto="1" style="opacity:.55"') + '><span class="ico">🎛️</span><div><div class="t">Practícalo tocando fichas</div>' +
         '<div class="d">Clase maestra ' + b.cm + (ok ? '' : ' · muy pronto') + '</div></div><span class="n">' + (ok ? '→' : '') + '</span></a>';
     }
@@ -102,8 +108,14 @@
     var id = location.hash.replace('#', ''), b = D.bloques.filter(function (x) { return x.id === id; })[0];
     if (b) bloque(b); else lista();
   }
-  fetch('data/bloques/bloques.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); })
-    .then(function (d) { D = d; window.addEventListener('hashchange', ruta); ruta(); })
+  Promise.all([
+    fetch('data/bloques/bloques.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }),
+    fetch('data/transforma/clases.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : { clases: [] }; }).catch(function () { return { clases: [] }; }),
+    HL.cargar()])
+    .then(function (x) {
+      D = x[0]; x[1].clases.forEach(function (c) { CL[c.n] = c; });
+      HL.alCambiar(function () { if (!location.hash.replace('#', '')) lista(); });
+      window.addEventListener('hashchange', ruta); ruta();
+    })
     .catch(function () { $app.innerHTML = '<p class="cargando">No pude cargar los bloques. Revisa la conexión e inténtalo otra vez.</p>'; });
 })();

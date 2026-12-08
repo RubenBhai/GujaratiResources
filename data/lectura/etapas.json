@@ -1,0 +1,18 @@
+{
+ "_nota": "Etapas de lectura del curso (Claude, 7-dic-2026; diseño en _claude/recursos_progresivos/DISENO.md). Es la única fuente: de aquí salen recursos/verif_lectura.py y el selector «Llegué hasta la lección…» (hasta_leccion.js). Reglas: «ya» = consonante conocida + ય (menos ર); «ra» = consonante + ર y ર + consonante; «resto» = todo lo demás (después de esa lección se lee todo). «excepciones» = palabras que Rubén aprobó antes de tiempo, con la lección en que se anuncian.",
+ "lecciones": [
+  {"codigo": "1.1.1", "letras": "ક મ છ", "consonantes": "કમછ", "vocales": "અઆએઓ", "signos": "ાેો", "pares": [], "reglas": []},
+  {"codigo": "1.1.2", "letras": "સ ર હ", "consonantes": "સરહ", "vocales": "ઉ", "signos": "ું", "pares": [], "reglas": []},
+  {"codigo": "1.1.3", "letras": "ન ત શ", "consonantes": "નતશ", "vocales": "ઇઈ", "signos": "િી", "pares": ["સ્ત"], "reglas": []},
+  {"codigo": "1.2.1", "letras": "ણ પ વ", "consonantes": "ણપવ", "vocales": "ઊ", "signos": "ૂ", "pares": ["શ્વ"], "reglas": []},
+  {"codigo": "1.2.2", "letras": "જ થ ય", "consonantes": "જથય", "vocales": "ઐ", "signos": "ૈ", "pares": ["પ્ર"], "reglas": []},
+  {"codigo": "1.2.3", "letras": "દ બ લ", "consonantes": "દબલ", "vocales": "ઔ", "signos": "ૌ", "pares": ["હ્ય"], "reglas": ["ya"]},
+  {"codigo": "1.3.1", "letras": "ખ ગ ચ", "consonantes": "ખગચ", "vocales": "ઋ", "signos": "ૃઃ", "pares": [], "reglas": []},
+  {"codigo": "1.3.2", "letras": "ટ ડ ધ", "consonantes": "ટડધ", "vocales": "ઍઑ", "signos": "ૅૉ", "pares": [], "reglas": []},
+  {"codigo": "1.3.3", "letras": "ફ ભ ળ", "consonantes": "ફભળ", "vocales": "", "signos": "", "pares": ["ર્ય"], "reglas": []},
+  {"codigo": "1.4.1", "letras": "ઘ ઝ ઠ ઢ", "consonantes": "ઘઝઠઢ", "vocales": "", "signos": "", "pares": [], "reglas": []},
+  {"codigo": "1.4.2", "letras": "ષ y letras con ર", "consonantes": "ષ", "vocales": "", "signos": "", "pares": [], "reglas": ["ra"]},
+  {"codigo": "1.4.3", "letras": "leo todo", "consonantes": "ઙઞ", "vocales": "", "signos": "ઁ", "pares": [], "reglas": ["resto"]}
+ ],
+ "excepciones": {"મનિષા": "1.1.2", "મનિષાના": "1.1.2", "મનિષાને": "1.1.2", "બધા": "1.2.3"}
+}

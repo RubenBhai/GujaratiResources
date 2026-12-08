@@ -8,20 +8,15 @@
    pfd.html#frases     → las frases de ejemplo, por situación
    pfd.html#dialogos   → los diálogos con audio por línea y «escuchar todo»
    pfd.html#numeros    → los números que ya se leen
-   El repaso de final de lección (con candados) es pfd_repaso.html. */
+   El repaso de final de lección (con candados) es pfd_repaso.html.
+   7-dic-2026: cada palabra y cada diálogo traen «lee»; el selector común «Llegué hasta la lección…» (hasta_leccion.js)
+   elige el tramo por defecto y atenúa lo que todavía no se lee. Las clases maestras viven en clases.html. */
 (function () {
   'use strict';
   var $app = document.getElementById('app');
   var D = null, player = new Audio(), sonando = null, cola = [];
   var DIAS = [0, 1, 3, 7, 14, 30];
-  // Clases maestras de gramática (transforma.html?clase=N). Las que no están listas salen como «Muy pronto».
-  var CLASES = [
-    { n: 1, t: '¿Cómo está?', d: 'yo, usted, él, ella · sí, no, pregunta', ok: true },
-    { n: 2, t: 'Esto es mío', d: 'mío, suyo, nuestro · las terminaciones', ok: true },
-    { n: 3, t: '¿Dónde está?', d: 'la cosa y el lugar' }, { n: 4, t: 'Me gusta', d: 'a mí, a usted · gustar, parecer, saber' },
-    { n: 5, t: 'Mi día', d: 'hoy, mañana, ayer' }, { n: 6, t: 'Lo que pasó', d: 'el pasado' },
-    { n: 7, t: 'Números y tiempo', d: 'días, semanas, meses, años' }, { n: 8, t: 'Puedo, quiero, tengo que', d: '' },
-    { n: 9, t: 'Por favor', d: 'pedir con cortesía' }, { n: 10, t: 'Mi idioma, mi congregación', d: 'frases para el ministerio' }];
+  var HL = window.HastaLeccion;
 
   function leer(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
   function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -30,7 +25,11 @@
 
   /* ── filtros: tramo y situación ── */
   function listos() { return D.tramos.filter(function (t) { return t.listo; }); }
-  function tramoSel() { var f = leer('pfdm_tramo', 'todos'); return (f === 'todos' || listos().some(function (t) { return t.id === f; })) ? f : 'todos'; }
+  function tramoDeNivel() {   // sin tramo guardado: el del nivel elegido, si ya está listo
+    var v = HL.valor(), t = v && listos().filter(function (t) { return HL.indice(t.desde) <= HL.indice(v) && HL.indice(v) <= HL.indice(t.hasta); })[0];
+    return t ? t.id : 'todos';
+  }
+  function tramoSel() { var f = leer('pfdm_tramo', null) || tramoDeNivel(); return (f === 'todos' || listos().some(function (t) { return t.id === f; })) ? f : 'todos'; }
   function sitSel() { var s = leer('pfdm_sit', 'todas'); return (s === 'todas' || D.situaciones[s]) ? s : 'todas'; }
   function tramosVisibles() { var f = tramoSel(); return listos().filter(function (t) { return f === 'todos' || t.id === f; }); }
   function junta(campo, conSit) {
@@ -93,13 +92,14 @@
     document.getElementById('nav-atras').href = 'contenido.html';
     var np = junta('palabras').length, nf = np, nd = junta('dialogos').length, nn = junta('numeros').length;
     $app.innerHTML = '<span class="badge">Practica con lo que ya lees</span><h1>Palabra → Frase → Diálogo</h1>' +
-      '<p class="sub">Palabras útiles para predicar, para las revisitas, el estudio, la reunión y la casa. Todas se leen con las letras que ya aprendiste. Elige hasta dónde llegas:</p>' +
-      filtrosHtml(false) +
+      '<p class="sub">Palabras útiles para predicar, para las revisitas, el estudio, la reunión y la casa, ordenadas por las letras de cada tramo.</p>' +
+      '<div id="hl"></div>' + filtrosHtml(false) +
       '<a class="opcion" href="#palabras"><span class="ico">🔤</span><div><div class="t">Palabras</div><div class="d">Tarjetas que se voltean, con un ejemplo</div></div><span class="n">' + np + '</span></a>' +
       '<a class="opcion" href="#frases"><span class="ico">💬</span><div><div class="t">Frases</div><div class="d">Cada palabra dentro de una frase, por situación</div></div><span class="n">' + nf + '</span></a>' +
       '<a class="opcion" href="#dialogos"><span class="ico">🎭</span><div><div class="t">Diálogos</div><div class="d">Escucha cómo se usan en una conversación</div></div><span class="n">' + nd + '</span></a>' +
       (nn ? '<a class="opcion" href="#numeros"><span class="ico">🔢</span><div><div class="t">Números</div><div class="d">Los que ya sabes leer: para citas y capítulos</div></div><span class="n">' + nn + '</span></a>' : '') +
       '<p class="sub" style="margin-top:22px">¿Ya terminaste una lección? Repasa sus palabras y su diálogo en el <a href="pfd_repaso.html" style="color:var(--saffron)">repaso de lecciones →</a></p>';
+    HL.barra('hl');
     enlazarFiltros(menu);
   }
 
@@ -114,7 +114,8 @@
   function armarMazo() {
     var s = srs(), d = hoy(), lista = junta('palabras', true);
     mazo = todasModo ? lista.slice() : lista.filter(function (p) { var r = s[p.gu]; return !r || r.prox <= d; });
-    mazo.sort(function (a, b) { var ra = s[a.gu], rb = s[b.gu]; return (ra ? ra.caja : -1) - (rb ? rb.caja : -1) || Math.random() - 0.5; });
+    // primero las que ya se leen; dentro de eso, las de caja más baja
+    mazo.sort(function (a, b) { var ra = s[a.gu], rb = s[b.gu]; return (HL.puede(b.lee) - HL.puede(a.lee)) || (ra ? ra.caja : -1) - (rb ? rb.caja : -1) || Math.random() - 0.5; });
     pos = 0;
   }
   function palabras(rehacer) {
@@ -135,7 +136,7 @@
     h += '<div class="mazo-info"><span>' + (pos + 1) + ' de ' + mazo.length + '</span><span>' + E(D.situaciones[p.sit] || '') + '</span></div>' +
       '<div class="tarjeta" id="tarj"><div class="in">' +
       '<div class="cara"><div class="grande gu">' + E(p.gu) + '</div>' +
-      '<div class="pista">¿Qué significa? Toca la tarjeta para voltearla</div></div>' +
+      '<div class="pista">¿Qué significa? Toca la tarjeta para voltearla</div>' + (HL.puede(p.lee) ? '' : HL.marca(p.lee)) + '</div>' +
       '<div class="cara atras"><div class="grande gu" style="font-size:2.2rem">' + E(p.gu) + '</div><div class="es">' + E(p.es) + '</div>' +
       (ej ? '<div class="ejemplo"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="gu">' + marcarGu(ej.gu, p.gu) + '</div><div class="es2">' + E(ej.es) + '</div></div>' +
         (ej.audio ? '<button class="play" data-a="' + E(ej.audio) + '" aria-label="Escuchar la frase">▶</button>' : '') + '</div></div>' : '') +
@@ -168,8 +169,9 @@
       if (!g.length) return;
       h += '<div class="lec-titulo">' + E(D.situaciones[k]) + '</div>';
       g.forEach(function (p) {
-        h += '<div class="item"><div class="tx"><div class="pal"><span class="gu">' + E(p.gu) + '</span> · ' + E(p.es) + '</div>' +
-          '<div class="gu">' + marcarGu(p.ejemplo.gu, p.gu) + '</div><div class="es2">' + E(p.ejemplo.es) + '</div></div>' +
+        var lejos = !HL.puede(p.lee);
+        h += '<div class="item' + (lejos ? ' hl-lejos' : '') + '"><div class="tx"><div class="pal"><span class="gu">' + E(p.gu) + '</span> · ' + E(p.es) + '</div>' +
+          '<div class="gu">' + marcarGu(p.ejemplo.gu, p.gu) + '</div><div class="es2">' + E(p.ejemplo.es) + '</div>' + (lejos ? HL.marca(p.lee) : '') + '</div>' +
           (p.ejemplo.audio ? '<button class="play" data-a="' + E(p.ejemplo.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
       });
     });
@@ -186,8 +188,9 @@
     if (!ds.length) { $app.innerHTML = h + vacio(); enlazarFiltros(dialogos); return; }
     ds.forEach(function (d, n) {
       var quienes = []; d.lineas.forEach(function (l) { if (quienes.indexOf(l.quien) < 0) quienes.push(l.quien); });
-      h += '<div class="dlg" data-d="' + n + '"><div class="cab"><div><div class="quien" style="color:var(--saffron);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">' + E(D.situaciones[d.sit] || '') + '</div>' +
-        '<div class="tit">' + E(d.titulo) + '</div></div></div>' +
+      var lejos = !HL.puede(d.lee);
+      h += '<div class="dlg' + (lejos ? ' hl-lejos' : '') + '" data-d="' + n + '"><div class="cab"><div><div class="quien" style="color:var(--saffron);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">' + E(D.situaciones[d.sit] || '') + '</div>' +
+        '<div class="tit">' + E(d.titulo) + '</div>' + (lejos ? HL.marca(d.lee) : '') + '</div></div>' +
         '<div class="avs">' + quienes.map(avatar).join('') + '<span class="nombres">' + quienes.map(E).join(' · ') + '</span></div>' +
         '<div class="acc"><button class="btn sec todo" data-d="' + n + '">▶ Escuchar todo</button><button class="btn sec ocultar" data-d="' + n + '">🙈 Ocultar español</button></div>' +
         '<details><summary>Ver el diálogo (' + d.lineas.length + ' líneas)</summary>' +
@@ -226,21 +229,6 @@
     });
   }
 
-  /* ── clases maestras ── */
-  function clases() {
-    parar();
-    document.getElementById('nav-atras').href = '#';
-    var h = '<span class="badge">Clases maestras</span><h1>Transforma la frase</h1>' +
-      '<p class="sub">Una frase base y unas fichas: toca una ficha y mira qué cambia. Lo que cambia se pinta de verde, y cada frase tiene su audio.</p>';
-    CLASES.forEach(function (c) {
-      h += '<a class="opcion"' + (c.ok ? ' href="transforma.html?clase=' + c.n + '"' : ' data-pronto="1"') + (c.ok ? '' : ' style="opacity:.5"') + '>' +
-        '<span class="ico">🎛️</span><div><div class="t">' + c.n + '. ' + E(c.t) + '</div><div class="d">' + E(c.d || '') + '</div></div>' +
-        '<span class="n">' + (c.ok ? '→' : 'pronto') + '</span></a>';
-    });
-    $app.innerHTML = h;
-    $app.querySelectorAll('[data-pronto]').forEach(function (a) { a.onclick = function () { toast('Muy pronto: llega con su lección'); }; });
-  }
-
   /* ── números ── */
   function numeros() {
     parar();
@@ -263,8 +251,13 @@
     var off = document.getElementById('offline'); if (off) off.style.display = r ? 'none' : '';
     if (r === 'palabras') palabras(); else if (r === 'frases') frases(); else if (r === 'dialogos') dialogos(); else if (r === 'numeros') numeros(); else if (r === 'clases') { location.replace('clases.html'); return; } else menu();
   }
-  fetch('data/pfd/tramos.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); })
-    .then(function (d) { D = d; window.addEventListener('hashchange', ruta); ruta(); })
+  Promise.all([fetch('data/pfd/tramos.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar()])
+    .then(function (x) {
+      D = x[0];
+      // al cambiar el nivel se repintan el menú y las frases; el mazo y los diálogos siguen como están (no se corta lo que suena)
+      HL.alCambiar(function () { var r = location.hash.replace('#', ''); if (!r) menu(); else if (r === 'frases') frases(); });
+      window.addEventListener('hashchange', ruta); ruta();
+    })
     .catch(function () { $app.innerHTML = '<p class="cargando">No pude cargar el contenido. Revisa la conexión e inténtalo otra vez.</p>'; });
 })();

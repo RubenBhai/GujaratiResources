@@ -3,14 +3,18 @@
    las palabras que cambian se pintan de verde. Cada combinación tiene su frase completa grabada
    (nunca palabras sueltas). Las fichas con "desde" se abren al completar esa lección.
    19-nov: aviso «Ningún cambio en la oración»; la ficha tocada muestra un momento la palabra en gujarati;
-   la clave de cada frase tiene un tramo por fila de fichas (así una fila «estilo» A/B funciona igual). */
+   la clave de cada frase tiene un tramo por fila de fichas (así una fila «estilo» A/B funciona igual).
+   7-dic-2026: las fichas con "desde" se abren según el selector común «Llegué hasta la lección…» (hasta_leccion.js)
+   y no según la lección completada; una ficha que todavía no tiene frases sale como «pronto». */
 var params = new URLSearchParams(location.search);
 var CLASE = (params.get('clase') || '1').replace(/[^0-9a-z_]/gi, '');
-var datos = null, sel = {}, previa = null, player = new Audio();
+var datos = null, sel = {}, previa = null, player = new Audio(), revisores = [];
 
-function desbloqueada(desde) {
-  if (!desde) return true;
-  try { return localStorage.getItem('leccion_' + desde.replace(/\./g, '_')) === 'completada'; } catch (e) { return false; }
+var HL = window.HastaLeccion;
+function desbloqueada(desde) { return !desde || HL.puede(desde); }
+/* ¿Hay alguna frase con esta ficha? (las fichas anunciadas antes de grabar sus frases salen como «pronto») */
+function existe(gi, oid) {
+  return Object.keys(datos.frases).some(function (k) { return k.split('|')[gi] === oid; });
 }
 function toast(t) {
   var el = document.getElementById('toast'); el.textContent = t; el.classList.add('ver');
@@ -63,17 +67,27 @@ function construir() {
   document.getElementById('nota').innerHTML = datos.nota_html || '';
   if (!datos.nota_html) document.getElementById('nota').style.display = 'none';
   sel = Object.assign({}, datos.inicial);
+  window.addEventListener('resize', function () { revisores.forEach(function (f) { f(); }); });
+  HL.barra('hl');
+  HL.alCambiar(function () { previa = null; pintarGrupos(); });
+  pintarGrupos();
+}
+function pintarGrupos() {
   var cont = document.getElementById('grupos');
-  datos.grupos.forEach(function (g) {
+  cont.innerHTML = ''; revisores = [];
+  datos.grupos.forEach(function (g, gi) {
+    var o0 = g.opciones.filter(function (o) { return o.id === sel[g.id]; })[0];   // si la ficha elegida se cerró, vuelve a la inicial
+    if (!o0 || !desbloqueada(o0.desde) || !existe(gi, o0.id)) sel[g.id] = datos.inicial[g.id];
     var box = document.createElement('div'); box.className = 'grupo';
     box.innerHTML = '<div class="grupo-label">' + g.label + '</div>';
     var fichas = document.createElement('div'); fichas.className = 'fichas';
     g.opciones.forEach(function (o) {
-      var b = document.createElement('button'), abierta = desbloqueada(o.desde);
+      var b = document.createElement('button'), hay = existe(gi, o.id), abierta = hay && desbloqueada(o.desde);
       b.className = 'ficha' + (sel[g.id] === o.id ? ' sel' : '') + (abierta ? '' : ' bloqueada');
-      b.innerHTML = (abierta ? '' : '🔒 ') + o.es + (o.sub ? '<span class="sub">' + o.sub + '</span>' : '');
+      b.innerHTML = (abierta ? '' : (hay ? '🔒 ' : '⏳ ')) + o.es + (o.sub ? '<span class="sub">' + o.sub + '</span>' : '');
       b.onclick = function () {
-        if (!abierta) { toast('Se abre al terminar la lección ' + o.desde); return; }
+        if (!hay) { toast('Muy pronto: estas frases llegan con su lección'); return; }
+        if (!abierta) { toast('Se abre en la lección ' + HL.etiqueta(o.desde) + '. Si ya llegaste, cámbiala arriba.'); return; }
         if (sel[g.id] === o.id) { oir(); return; }
         sel[g.id] = o.id;
         fichas.querySelectorAll('.ficha').forEach(function (x) { x.classList.remove('sel', 'flash'); });
@@ -91,12 +105,12 @@ function construir() {
     var revisar = function () { fichas.classList.toggle('al-final', fichas.scrollLeft + fichas.clientWidth >= fichas.scrollWidth - 4); };
     fichas.addEventListener('scroll', revisar);
     box.appendChild(fichas); cont.appendChild(box); revisar();
-    window.addEventListener('resize', revisar);
+    revisores.push(revisar);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(revisar);
   });
   pintar(false);
 }
-fetch('data/transforma/clase_' + CLASE + '.json?t=' + Date.now(), { cache: 'no-store' })
-  .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); })
-  .then(function (d) { datos = d; construir(); })
+Promise.all([fetch('data/transforma/clase_' + CLASE + '.json?t=' + Date.now(), { cache: 'no-store' })
+  .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar()])
+  .then(function (x) { datos = x[0]; construir(); })
   .catch(function () { document.getElementById('titulo').textContent = 'No se encontró esta clase maestra'; });

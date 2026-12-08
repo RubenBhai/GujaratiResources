@@ -1,17 +1,18 @@
 /* tip.js — Tips para las reuniones (Claude, 16-nov-2026; formato único desde el 19-nov-2026)
    tip.html → el tip de esta semana. Hay un solo tip: cada lunes su contenido se reemplaza por el nuevo
    (decisión de Rubén: una semana pasada ya nadie la mira). Datos: data/tips/tip.json.
-   Audio de la conversación: audios/tarjetas/<audio>_<m|h>.mp3 (tarjeta 12 de las Tarjetas rápidas). */
+   Audio de la conversación: audios/tarjetas/<audio>_<m|h>.mp3 (tarjeta 12 de las Tarjetas rápidas).
+   7-dic-2026: el nivel sale del selector común «Llegué hasta la lección…» (hasta_leccion.js); data-n de cada palabra
+   = posición de su lección en data/lectura/etapas.json (recursos/tips/nivelar_tip.py). Ya no usa 'tip_nivel'. */
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   function leer(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
   function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
-  var audio = new Audio(), voz = leer('tarjetas_voz', 'm');
+  var audio = new Audio(), voz = leer('tarjetas_voz', 'm'), HL = window.HastaLeccion;
 
   function nivel(n) {
     document.querySelectorAll('#contenido .w[data-n], #t-titulo-gu .w[data-n]').forEach(function (w) { w.classList.toggle('si', +w.dataset.n <= n); });
-    document.querySelectorAll('#niveles button').forEach(function (b) { b.classList.toggle('on', +b.dataset.n === n); });
   }
   function marcarVoz() {
     document.querySelectorAll('.seg-btn[data-voz]').forEach(function (b) { b.classList.toggle('activo', b.dataset.voz === voz); });
@@ -22,14 +23,11 @@
     $('t-titulo-es').textContent = tip.titulo_es;
     document.title = 'Tip · ' + tip.semana + ' · Piensa en Gujarati';
     $('contenido').innerHTML = tip.html;
-    var porDefecto = (tip.niveles.filter(function (x) { return x.codigo === tip.nivel; })[0] || tip.niveles[0]).n;
-    var elegido = +leer('tip_nivel', porDefecto);
-    if (!tip.niveles.some(function (x) { return x.n === elegido; })) elegido = porDefecto;
-    $('niveles').innerHTML = tip.niveles.map(function (x) { return '<button data-n="' + x.n + '">' + x.codigo + '</button>'; }).join('');
-    document.querySelectorAll('#niveles button').forEach(function (b) {
-      b.onclick = function () { guardar('tip_nivel', b.dataset.n); nivel(+b.dataset.n); };
-    });
-    nivel(elegido);
+    // sin nivel elegido se pinta como la lección del tip (tip.nivel); «todavía no empiezo» = -1, nada en verde
+    function elegido() { var v = HL.valor(); return HL.indice(v === null ? tip.nivel : v); }
+    HL.barra('hl');
+    HL.alCambiar(function () { nivel(elegido()); });
+    nivel(elegido());
     document.querySelectorAll('.seg-btn[data-voz]').forEach(function (b) {
       b.onclick = function () { voz = b.dataset.voz; guardar('tarjetas_voz', voz); marcarVoz(); };
     });
@@ -43,7 +41,8 @@
       };
     });
   }
-  fetch('data/tips/tip.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }).then(function (tip) {
+  Promise.all([fetch('data/tips/tip.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar()]).then(function (x) {
+    var tip = x[0];
     $('cargando').hidden = true; $('vista-tip').hidden = false; preparar(tip);
   }).catch(function () {
     $('cargando').textContent = 'No pude cargar el tip. Revisa la conexión e inténtalo otra vez.';

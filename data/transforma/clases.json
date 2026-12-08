@@ -1,0 +1,19 @@
+{
+ "_nota": "Lista de las clases maestras (Claude, 7-dic-2026; plan en _claude/recursos_progresivos/DISENO.md § 4). La usan clases.js y bloques.js. «listo» = ya tiene su clase_N.json. «desde» = lección desde la que se leen sus frases base (en las listas, lo calcula recursos/nivel/reverificar.py; en las que faltan, es la del plan).",
+ "clases": [
+  {"n": 1, "t": "¿Cómo está?", "d": "yo, usted, él, ella · sí, no, pregunta", "desde": "1.2.3", "listo": true},
+  {"n": 2, "t": "Esto es mío", "d": "mío, suyo, nuestro · las terminaciones", "desde": "1.2.3", "listo": true},
+  {"n": 3, "t": "Me desanimo", "d": "ponerse, volverse", "desde": "1.2.3"},
+  {"n": 4, "t": "Puedo", "d": "poder hacer algo", "desde": "1.2.3"},
+  {"n": 5, "t": "Quiero, tengo que, debería", "d": "querer, tener que, deber", "desde": "1.2.3"},
+  {"n": 6, "t": "Voy a…", "d": "lo que voy a hacer", "desde": "1.2.3"},
+  {"n": 7, "t": "Ahora mismo", "d": "lo que estoy haciendo", "desde": "1.2.3"},
+  {"n": 8, "t": "Me gusta", "d": "a mí, a usted · gustar", "desde": "1.3.1"},
+  {"n": 9, "t": "Creo que…", "d": "creo, sé, estoy seguro", "desde": "1.3.1"},
+  {"n": 10, "t": "Hazlo ya · me lo quedo", "d": "hacerlo de una vez, para otro o para uno", "desde": "1.3.1"},
+  {"n": 11, "t": "Mañana", "d": "el futuro", "desde": "1.3.2"},
+  {"n": 12, "t": "Ya vine", "d": "el pasado: venir, ir, sentarse", "desde": "1.4.1"},
+  {"n": 13, "t": "Se me olvidó", "d": "olvidarse, entender, llegar", "desde": "1.4.1"},
+  {"n": 14, "t": "Lo leí", "d": "el pasado: lo que hice", "desde": "1.4.2"}
+ ]
+}
