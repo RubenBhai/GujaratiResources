@@ -1,0 +1,260 @@
+{
+ "id": "tr8",
+ "titulo": "Me gusta",
+ "badge": "Clase maestra 8",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "Como en español, el que siente va con <span class=\"gu\">-ને</span>: <span class=\"gu\">મને · તમને · તેને · અમને</span>, y el verbo no cambia según quién siente: siempre <span class=\"gu\">ગમે છે</span>. Lo que gusta puede ser una cosa (<span class=\"gu\">આ ગીત</span>) o algo que se hace (<span class=\"gu\">વાંચવાનું</span>). En negativo: <span class=\"gu\">ગમતું નથી</span> (<span class=\"gu\">ગીત</span> y <span class=\"gu\">વાંચવાનું</span> son neutros; con <span class=\"gu\">ચા</span>, <span class=\"gu\">ગમતી નથી</span>).",
+ "desde": "1.3.1",
+ "inicial": {
+  "quien": "mane",
+  "que": "geet",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "quien",
+   "label": "¿A quién?",
+   "opciones": [
+    {
+     "id": "mane",
+     "es": "a mí",
+     "gu": "મને"
+    },
+    {
+     "id": "tamne",
+     "es": "a usted",
+     "gu": "તમને"
+    },
+    {
+     "id": "tene",
+     "es": "a él, a ella",
+     "gu": "તેને"
+    },
+    {
+     "id": "amne",
+     "es": "a nosotros",
+     "gu": "અમને"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "geet",
+     "es": "esta canción"
+    },
+    {
+     "id": "vanchvu",
+     "es": "leer"
+    },
+    {
+     "id": "gavu",
+     "es": "cantar"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "mane|geet|af": {
+   "gu": "મને આ ગીત ગમે છે.",
+   "es": "Me gusta esta canción.",
+   "audio": "audios/transforma/tr8_mane_geet_af.mp3"
+  },
+  "mane|geet|neg": {
+   "gu": "મને આ ગીત ગમતું નથી.",
+   "es": "No me gusta esta canción.",
+   "audio": "audios/transforma/tr8_mane_geet_neg.mp3"
+  },
+  "mane|geet|preg": {
+   "gu": "શું મને આ ગીત ગમે છે?",
+   "es": "¿Me gusta esta canción?",
+   "audio": "audios/transforma/tr8_mane_geet_preg.mp3"
+  },
+  "mane|vanchvu|af": {
+   "gu": "મને વાંચવાનું ગમે છે.",
+   "es": "Me gusta leer.",
+   "audio": "audios/transforma/tr8_mane_vanchvu_af.mp3"
+  },
+  "mane|vanchvu|neg": {
+   "gu": "મને વાંચવાનું ગમતું નથી.",
+   "es": "No me gusta leer.",
+   "audio": "audios/transforma/tr8_mane_vanchvu_neg.mp3"
+  },
+  "mane|vanchvu|preg": {
+   "gu": "શું મને વાંચવાનું ગમે છે?",
+   "es": "¿Me gusta leer?",
+   "audio": "audios/transforma/tr8_mane_vanchvu_preg.mp3"
+  },
+  "mane|gavu|af": {
+   "gu": "મને ગાવાનું ગમે છે.",
+   "es": "Me gusta cantar.",
+   "audio": "audios/transforma/tr8_mane_gavu_af.mp3"
+  },
+  "mane|gavu|neg": {
+   "gu": "મને ગાવાનું ગમતું નથી.",
+   "es": "No me gusta cantar.",
+   "audio": "audios/transforma/tr8_mane_gavu_neg.mp3"
+  },
+  "mane|gavu|preg": {
+   "gu": "શું મને ગાવાનું ગમે છે?",
+   "es": "¿Me gusta cantar?",
+   "audio": "audios/transforma/tr8_mane_gavu_preg.mp3"
+  },
+  "tamne|geet|af": {
+   "gu": "તમને આ ગીત ગમે છે.",
+   "es": "A usted le gusta esta canción.",
+   "audio": "audios/transforma/tr8_tamne_geet_af.mp3"
+  },
+  "tamne|geet|neg": {
+   "gu": "તમને આ ગીત ગમતું નથી.",
+   "es": "A usted no le gusta esta canción.",
+   "audio": "audios/transforma/tr8_tamne_geet_neg.mp3"
+  },
+  "tamne|geet|preg": {
+   "gu": "શું તમને આ ગીત ગમે છે?",
+   "es": "¿A usted le gusta esta canción?",
+   "audio": "audios/transforma/tr8_tamne_geet_preg.mp3"
+  },
+  "tamne|vanchvu|af": {
+   "gu": "તમને વાંચવાનું ગમે છે.",
+   "es": "A usted le gusta leer.",
+   "audio": "audios/transforma/tr8_tamne_vanchvu_af.mp3"
+  },
+  "tamne|vanchvu|neg": {
+   "gu": "તમને વાંચવાનું ગમતું નથી.",
+   "es": "A usted no le gusta leer.",
+   "audio": "audios/transforma/tr8_tamne_vanchvu_neg.mp3"
+  },
+  "tamne|vanchvu|preg": {
+   "gu": "શું તમને વાંચવાનું ગમે છે?",
+   "es": "¿A usted le gusta leer?",
+   "audio": "audios/transforma/tr8_tamne_vanchvu_preg.mp3"
+  },
+  "tamne|gavu|af": {
+   "gu": "તમને ગાવાનું ગમે છે.",
+   "es": "A usted le gusta cantar.",
+   "audio": "audios/transforma/tr8_tamne_gavu_af.mp3"
+  },
+  "tamne|gavu|neg": {
+   "gu": "તમને ગાવાનું ગમતું નથી.",
+   "es": "A usted no le gusta cantar.",
+   "audio": "audios/transforma/tr8_tamne_gavu_neg.mp3"
+  },
+  "tamne|gavu|preg": {
+   "gu": "શું તમને ગાવાનું ગમે છે?",
+   "es": "¿A usted le gusta cantar?",
+   "audio": "audios/transforma/tr8_tamne_gavu_preg.mp3"
+  },
+  "tene|geet|af": {
+   "gu": "તેને આ ગીત ગમે છે.",
+   "es": "Le gusta esta canción.",
+   "audio": "audios/transforma/tr8_tene_geet_af.mp3"
+  },
+  "tene|geet|neg": {
+   "gu": "તેને આ ગીત ગમતું નથી.",
+   "es": "No le gusta esta canción.",
+   "audio": "audios/transforma/tr8_tene_geet_neg.mp3"
+  },
+  "tene|geet|preg": {
+   "gu": "શું તેને આ ગીત ગમે છે?",
+   "es": "¿Le gusta esta canción?",
+   "audio": "audios/transforma/tr8_tene_geet_preg.mp3"
+  },
+  "tene|vanchvu|af": {
+   "gu": "તેને વાંચવાનું ગમે છે.",
+   "es": "Le gusta leer.",
+   "audio": "audios/transforma/tr8_tene_vanchvu_af.mp3"
+  },
+  "tene|vanchvu|neg": {
+   "gu": "તેને વાંચવાનું ગમતું નથી.",
+   "es": "No le gusta leer.",
+   "audio": "audios/transforma/tr8_tene_vanchvu_neg.mp3"
+  },
+  "tene|vanchvu|preg": {
+   "gu": "શું તેને વાંચવાનું ગમે છે?",
+   "es": "¿Le gusta leer?",
+   "audio": "audios/transforma/tr8_tene_vanchvu_preg.mp3"
+  },
+  "tene|gavu|af": {
+   "gu": "તેને ગાવાનું ગમે છે.",
+   "es": "Le gusta cantar.",
+   "audio": "audios/transforma/tr8_tene_gavu_af.mp3"
+  },
+  "tene|gavu|neg": {
+   "gu": "તેને ગાવાનું ગમતું નથી.",
+   "es": "No le gusta cantar.",
+   "audio": "audios/transforma/tr8_tene_gavu_neg.mp3"
+  },
+  "tene|gavu|preg": {
+   "gu": "શું તેને ગાવાનું ગમે છે?",
+   "es": "¿Le gusta cantar?",
+   "audio": "audios/transforma/tr8_tene_gavu_preg.mp3"
+  },
+  "amne|geet|af": {
+   "gu": "અમને આ ગીત ગમે છે.",
+   "es": "Nos gusta esta canción.",
+   "audio": "audios/transforma/tr8_amne_geet_af.mp3"
+  },
+  "amne|geet|neg": {
+   "gu": "અમને આ ગીત ગમતું નથી.",
+   "es": "No nos gusta esta canción.",
+   "audio": "audios/transforma/tr8_amne_geet_neg.mp3"
+  },
+  "amne|geet|preg": {
+   "gu": "શું અમને આ ગીત ગમે છે?",
+   "es": "¿Nos gusta esta canción?",
+   "audio": "audios/transforma/tr8_amne_geet_preg.mp3"
+  },
+  "amne|vanchvu|af": {
+   "gu": "અમને વાંચવાનું ગમે છે.",
+   "es": "Nos gusta leer.",
+   "audio": "audios/transforma/tr8_amne_vanchvu_af.mp3"
+  },
+  "amne|vanchvu|neg": {
+   "gu": "અમને વાંચવાનું ગમતું નથી.",
+   "es": "No nos gusta leer.",
+   "audio": "audios/transforma/tr8_amne_vanchvu_neg.mp3"
+  },
+  "amne|vanchvu|preg": {
+   "gu": "શું અમને વાંચવાનું ગમે છે?",
+   "es": "¿Nos gusta leer?",
+   "audio": "audios/transforma/tr8_amne_vanchvu_preg.mp3"
+  },
+  "amne|gavu|af": {
+   "gu": "અમને ગાવાનું ગમે છે.",
+   "es": "Nos gusta cantar.",
+   "audio": "audios/transforma/tr8_amne_gavu_af.mp3"
+  },
+  "amne|gavu|neg": {
+   "gu": "અમને ગાવાનું ગમતું નથી.",
+   "es": "No nos gusta cantar.",
+   "audio": "audios/transforma/tr8_amne_gavu_neg.mp3"
+  },
+  "amne|gavu|preg": {
+   "gu": "શું અમને ગાવાનું ગમે છે?",
+   "es": "¿Nos gusta cantar?",
+   "audio": "audios/transforma/tr8_amne_gavu_preg.mp3"
+  }
+ },
+ "gramatica": "1.3.1"
+}

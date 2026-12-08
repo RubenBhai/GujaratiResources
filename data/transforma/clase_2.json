@@ -3,7 +3,7 @@
  "titulo": "Esto es mío",
  "badge": "Clase maestra 2",
  "subtitulo": "Toca las fichas y mira cómo cambia el final de મારું, તમારું y અમારું según la cosa.",
- "nota_html": "La regla de la 1.2.R: <span class=\"gu\">મારો</span> con <span class=\"gu\">દીકરો</span> (él), <span class=\"gu\">મારી</span> con <span class=\"gu\">પુસ્તિકા</span> (ella), <span class=\"gu\">મારું</span> con <span class=\"gu\">સરનામું</span> (eso). En plural: <span class=\"gu\">મારા દીકરા</span> · <span class=\"gu\">મારી પુસ્તિકાઓ</span> · <span class=\"gu\">મારાં પુસ્તકો</span>. Fíjate: en <span class=\"gu\">મારી પુસ્તિકાઓ</span> la <span class=\"gu\">મારી</span> no cambia; cambia la cosa.",
+ "nota_html": "La regla de la 1.2.R: <span class=\"gu\">મારો</span> con <span class=\"gu\">દીકરો</span> (él), <span class=\"gu\">મારી</span> con <span class=\"gu\">પુસ્તિકા</span> (ella), <span class=\"gu\">મારું</span> con <span class=\"gu\">સરનામું</span> (eso). En plural: <span class=\"gu\">મારા દીકરા</span> · <span class=\"gu\">મારી પુસ્તિકાઓ</span> · <span class=\"gu\">મારાં પુસ્તકો</span>. Fíjate: en <span class=\"gu\">મારી પુસ્તિકાઓ</span> la <span class=\"gu\">મારી</span> no cambia; cambia la cosa. Con un nombre pasa lo mismo: <span class=\"gu\">રાહુલનો દીકરો · રાહુલની પુસ્તિકા · રાહુલનું સરનામું</span>.",
  "inicial": {
   "quien": "mio",
   "cosa": "diikro",
@@ -29,6 +29,11 @@
      "id": "nuestro",
      "es": "nuestro",
      "gu": "અમારું"
+    },
+    {
+     "id": "rahul",
+     "es": "de Rahul",
+     "gu": "રાહુલનું"
     }
    ]
   },
@@ -356,6 +361,96 @@
    "gu": "શું આ અમારાં પુસ્તકો છે?",
    "es": "¿Estos son nuestros libros?",
    "audio": "audios/transforma/tr2_nuestro_pustak_varios_preg.mp3"
+  },
+  "rahul|diikro|uno|af": {
+   "gu": "આ રાહુલનો દીકરો છે.",
+   "es": "Este es el hijo de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_diikro_uno_af.mp3"
+  },
+  "rahul|diikro|uno|neg": {
+   "gu": "આ રાહુલનો દીકરો નથી.",
+   "es": "Este no es el hijo de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_diikro_uno_neg.mp3"
+  },
+  "rahul|diikro|uno|preg": {
+   "gu": "શું આ રાહુલનો દીકરો છે?",
+   "es": "¿Este es el hijo de Rahul?",
+   "audio": "audios/transforma/tr2_rahul_diikro_uno_preg.mp3"
+  },
+  "rahul|diikro|varios|af": {
+   "gu": "આ રાહુલના દીકરા છે.",
+   "es": "Estos son los hijos de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_diikro_varios_af.mp3"
+  },
+  "rahul|diikro|varios|neg": {
+   "gu": "આ રાહુલના દીકરા નથી.",
+   "es": "Estos no son los hijos de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_diikro_varios_neg.mp3"
+  },
+  "rahul|diikro|varios|preg": {
+   "gu": "શું આ રાહુલના દીકરા છે?",
+   "es": "¿Estos son los hijos de Rahul?",
+   "audio": "audios/transforma/tr2_rahul_diikro_varios_preg.mp3"
+  },
+  "rahul|pustikaa|uno|af": {
+   "gu": "આ રાહુલની પુસ્તિકા છે.",
+   "es": "Este es el folleto de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_pustikaa_uno_af.mp3"
+  },
+  "rahul|pustikaa|uno|neg": {
+   "gu": "આ રાહુલની પુસ્તિકા નથી.",
+   "es": "Este no es el folleto de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_pustikaa_uno_neg.mp3"
+  },
+  "rahul|pustikaa|uno|preg": {
+   "gu": "શું આ રાહુલની પુસ્તિકા છે?",
+   "es": "¿Este es el folleto de Rahul?",
+   "audio": "audios/transforma/tr2_rahul_pustikaa_uno_preg.mp3"
+  },
+  "rahul|pustikaa|varios|af": {
+   "gu": "આ રાહુલની પુસ્તિકાઓ છે.",
+   "es": "Estos son los folletos de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_pustikaa_varios_af.mp3"
+  },
+  "rahul|pustikaa|varios|neg": {
+   "gu": "આ રાહુલની પુસ્તિકાઓ નથી.",
+   "es": "Estos no son los folletos de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_pustikaa_varios_neg.mp3"
+  },
+  "rahul|pustikaa|varios|preg": {
+   "gu": "શું આ રાહુલની પુસ્તિકાઓ છે?",
+   "es": "¿Estos son los folletos de Rahul?",
+   "audio": "audios/transforma/tr2_rahul_pustikaa_varios_preg.mp3"
+  },
+  "rahul|neutro|uno|af": {
+   "gu": "આ રાહુલનું સરનામું છે.",
+   "es": "Esta es la dirección de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_sarnaamu_uno_af.mp3"
+  },
+  "rahul|neutro|uno|neg": {
+   "gu": "આ રાહુલનું સરનામું નથી.",
+   "es": "Esta no es la dirección de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_sarnaamu_uno_neg.mp3"
+  },
+  "rahul|neutro|uno|preg": {
+   "gu": "શું આ રાહુલનું સરનામું છે?",
+   "es": "¿Esta es la dirección de Rahul?",
+   "audio": "audios/transforma/tr2_rahul_sarnaamu_uno_preg.mp3"
+  },
+  "rahul|neutro|varios|af": {
+   "gu": "આ રાહુલનાં પુસ્તકો છે.",
+   "es": "Estos son los libros de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_pustak_varios_af.mp3"
+  },
+  "rahul|neutro|varios|neg": {
+   "gu": "આ રાહુલનાં પુસ્તકો નથી.",
+   "es": "Estos no son los libros de Rahul.",
+   "audio": "audios/transforma/tr2_rahul_pustak_varios_neg.mp3"
+  },
+  "rahul|neutro|varios|preg": {
+   "gu": "શું આ રાહુલનાં પુસ્તકો છે?",
+   "es": "¿Estos son los libros de Rahul?",
+   "audio": "audios/transforma/tr2_rahul_pustak_varios_preg.mp3"
   }
  }
 }

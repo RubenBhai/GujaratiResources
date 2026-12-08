@@ -1,0 +1,324 @@
+{
+ "id": "tr11",
+ "titulo": "Mañana",
+ "badge": "Clase maestra 11",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "El final dice quién: <span class=\"gu\">આવીશ · આવશો · આવશે · આવીશું</span> (con <span class=\"gu\">હું</span> y <span class=\"gu\">અમે</span> lleva <span class=\"gu\">ી</span>). <span class=\"gu\">જવું</span> cambia un poco: <span class=\"gu\">જઈશ · જશો</span>. En negativo, lo normal es <span class=\"gu\">નહિ</span> y la forma corta: <span class=\"gu\">હું કાલે નહિ આવું</span>. Es distinto de <span class=\"gu\">આવવાનો છું</span> (clase 6), que es un plan ya decidido. Con <span class=\"gu\">મદદ કરવી</span>, el <span class=\"gu\">નહિ</span> va justo antes del verbo: <span class=\"gu\">મદદ નહિ કરું</span>.",
+ "desde": "1.3.2",
+ "inicial": {
+  "quien": "hu",
+  "que": "aavvu",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "quien",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "hu",
+     "es": "yo",
+     "gu": "હું"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "gu": "તમે"
+    },
+    {
+     "id": "te",
+     "es": "él, ella",
+     "gu": "તે"
+    },
+    {
+     "id": "ame",
+     "es": "nosotros",
+     "gu": "અમે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "aavvu",
+     "es": "venir"
+    },
+    {
+     "id": "javu",
+     "es": "ir"
+    },
+    {
+     "id": "vanchvu",
+     "es": "leer"
+    },
+    {
+     "id": "madad",
+     "es": "ayudar"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "hu|aavvu|af": {
+   "gu": "હું કાલે આવીશ.",
+   "es": "Vendré mañana.",
+   "audio": "audios/transforma/tr11_hu_aavvu_af.mp3"
+  },
+  "hu|aavvu|neg": {
+   "gu": "હું કાલે નહિ આવું.",
+   "es": "No vendré mañana.",
+   "audio": "audios/transforma/tr11_hu_aavvu_neg.mp3"
+  },
+  "hu|aavvu|preg": {
+   "gu": "શું હું કાલે આવીશ?",
+   "es": "¿Vendré mañana?",
+   "audio": "audios/transforma/tr11_hu_aavvu_preg.mp3"
+  },
+  "hu|javu|af": {
+   "gu": "હું કાલે જઈશ.",
+   "es": "Iré mañana.",
+   "audio": "audios/transforma/tr11_hu_javu_af.mp3"
+  },
+  "hu|javu|neg": {
+   "gu": "હું કાલે નહિ જાઉં.",
+   "es": "No iré mañana.",
+   "audio": "audios/transforma/tr11_hu_javu_neg.mp3"
+  },
+  "hu|javu|preg": {
+   "gu": "શું હું કાલે જઈશ?",
+   "es": "¿Iré mañana?",
+   "audio": "audios/transforma/tr11_hu_javu_preg.mp3"
+  },
+  "hu|vanchvu|af": {
+   "gu": "હું કાલે વાંચીશ.",
+   "es": "Leeré mañana.",
+   "audio": "audios/transforma/tr11_hu_vanchvu_af.mp3"
+  },
+  "hu|vanchvu|neg": {
+   "gu": "હું કાલે નહિ વાંચું.",
+   "es": "No leeré mañana.",
+   "audio": "audios/transforma/tr11_hu_vanchvu_neg.mp3"
+  },
+  "hu|vanchvu|preg": {
+   "gu": "શું હું કાલે વાંચીશ?",
+   "es": "¿Leeré mañana?",
+   "audio": "audios/transforma/tr11_hu_vanchvu_preg.mp3"
+  },
+  "hu|madad|af": {
+   "gu": "હું કાલે મદદ કરીશ.",
+   "es": "Ayudaré mañana.",
+   "audio": "audios/transforma/tr11_hu_madad_af.mp3"
+  },
+  "hu|madad|neg": {
+   "gu": "હું કાલે મદદ નહિ કરું.",
+   "es": "No ayudaré mañana.",
+   "audio": "audios/transforma/tr11_hu_madad_neg.mp3"
+  },
+  "hu|madad|preg": {
+   "gu": "શું હું કાલે મદદ કરીશ?",
+   "es": "¿Ayudaré mañana?",
+   "audio": "audios/transforma/tr11_hu_madad_preg.mp3"
+  },
+  "tame|aavvu|af": {
+   "gu": "તમે કાલે આવશો.",
+   "es": "Usted vendrá mañana.",
+   "audio": "audios/transforma/tr11_tame_aavvu_af.mp3"
+  },
+  "tame|aavvu|neg": {
+   "gu": "તમે કાલે નહિ આવો.",
+   "es": "Usted no vendrá mañana.",
+   "audio": "audios/transforma/tr11_tame_aavvu_neg.mp3"
+  },
+  "tame|aavvu|preg": {
+   "gu": "શું તમે કાલે આવશો?",
+   "es": "¿Vendrá usted mañana?",
+   "audio": "audios/transforma/tr11_tame_aavvu_preg.mp3"
+  },
+  "tame|javu|af": {
+   "gu": "તમે કાલે જશો.",
+   "es": "Usted irá mañana.",
+   "audio": "audios/transforma/tr11_tame_javu_af.mp3"
+  },
+  "tame|javu|neg": {
+   "gu": "તમે કાલે નહિ જાઓ.",
+   "es": "Usted no irá mañana.",
+   "audio": "audios/transforma/tr11_tame_javu_neg.mp3"
+  },
+  "tame|javu|preg": {
+   "gu": "શું તમે કાલે જશો?",
+   "es": "¿Irá usted mañana?",
+   "audio": "audios/transforma/tr11_tame_javu_preg.mp3"
+  },
+  "tame|vanchvu|af": {
+   "gu": "તમે કાલે વાંચશો.",
+   "es": "Usted leerá mañana.",
+   "audio": "audios/transforma/tr11_tame_vanchvu_af.mp3"
+  },
+  "tame|vanchvu|neg": {
+   "gu": "તમે કાલે નહિ વાંચો.",
+   "es": "Usted no leerá mañana.",
+   "audio": "audios/transforma/tr11_tame_vanchvu_neg.mp3"
+  },
+  "tame|vanchvu|preg": {
+   "gu": "શું તમે કાલે વાંચશો?",
+   "es": "¿Leerá usted mañana?",
+   "audio": "audios/transforma/tr11_tame_vanchvu_preg.mp3"
+  },
+  "tame|madad|af": {
+   "gu": "તમે કાલે મદદ કરશો.",
+   "es": "Usted ayudará mañana.",
+   "audio": "audios/transforma/tr11_tame_madad_af.mp3"
+  },
+  "tame|madad|neg": {
+   "gu": "તમે કાલે મદદ નહિ કરો.",
+   "es": "Usted no ayudará mañana.",
+   "audio": "audios/transforma/tr11_tame_madad_neg.mp3"
+  },
+  "tame|madad|preg": {
+   "gu": "શું તમે કાલે મદદ કરશો?",
+   "es": "¿Ayudará usted mañana?",
+   "audio": "audios/transforma/tr11_tame_madad_preg.mp3"
+  },
+  "te|aavvu|af": {
+   "gu": "તે કાલે આવશે.",
+   "es": "Vendrá mañana.",
+   "audio": "audios/transforma/tr11_te_aavvu_af.mp3"
+  },
+  "te|aavvu|neg": {
+   "gu": "તે કાલે નહિ આવે.",
+   "es": "No vendrá mañana.",
+   "audio": "audios/transforma/tr11_te_aavvu_neg.mp3"
+  },
+  "te|aavvu|preg": {
+   "gu": "શું તે કાલે આવશે?",
+   "es": "¿Vendrá mañana?",
+   "audio": "audios/transforma/tr11_te_aavvu_preg.mp3"
+  },
+  "te|javu|af": {
+   "gu": "તે કાલે જશે.",
+   "es": "Irá mañana.",
+   "audio": "audios/transforma/tr11_te_javu_af.mp3"
+  },
+  "te|javu|neg": {
+   "gu": "તે કાલે નહિ જાય.",
+   "es": "No irá mañana.",
+   "audio": "audios/transforma/tr11_te_javu_neg.mp3"
+  },
+  "te|javu|preg": {
+   "gu": "શું તે કાલે જશે?",
+   "es": "¿Irá mañana?",
+   "audio": "audios/transforma/tr11_te_javu_preg.mp3"
+  },
+  "te|vanchvu|af": {
+   "gu": "તે કાલે વાંચશે.",
+   "es": "Leerá mañana.",
+   "audio": "audios/transforma/tr11_te_vanchvu_af.mp3"
+  },
+  "te|vanchvu|neg": {
+   "gu": "તે કાલે નહિ વાંચે.",
+   "es": "No leerá mañana.",
+   "audio": "audios/transforma/tr11_te_vanchvu_neg.mp3"
+  },
+  "te|vanchvu|preg": {
+   "gu": "શું તે કાલે વાંચશે?",
+   "es": "¿Leerá mañana?",
+   "audio": "audios/transforma/tr11_te_vanchvu_preg.mp3"
+  },
+  "te|madad|af": {
+   "gu": "તે કાલે મદદ કરશે.",
+   "es": "Ayudará mañana.",
+   "audio": "audios/transforma/tr11_te_madad_af.mp3"
+  },
+  "te|madad|neg": {
+   "gu": "તે કાલે મદદ નહિ કરે.",
+   "es": "No ayudará mañana.",
+   "audio": "audios/transforma/tr11_te_madad_neg.mp3"
+  },
+  "te|madad|preg": {
+   "gu": "શું તે કાલે મદદ કરશે?",
+   "es": "¿Ayudará mañana?",
+   "audio": "audios/transforma/tr11_te_madad_preg.mp3"
+  },
+  "ame|aavvu|af": {
+   "gu": "અમે કાલે આવીશું.",
+   "es": "Vendremos mañana.",
+   "audio": "audios/transforma/tr11_ame_aavvu_af.mp3"
+  },
+  "ame|aavvu|neg": {
+   "gu": "અમે કાલે નહિ આવીએ.",
+   "es": "No vendremos mañana.",
+   "audio": "audios/transforma/tr11_ame_aavvu_neg.mp3"
+  },
+  "ame|aavvu|preg": {
+   "gu": "શું અમે કાલે આવીશું?",
+   "es": "¿Vendremos mañana?",
+   "audio": "audios/transforma/tr11_ame_aavvu_preg.mp3"
+  },
+  "ame|javu|af": {
+   "gu": "અમે કાલે જઈશું.",
+   "es": "Iremos mañana.",
+   "audio": "audios/transforma/tr11_ame_javu_af.mp3"
+  },
+  "ame|javu|neg": {
+   "gu": "અમે કાલે નહિ જઈએ.",
+   "es": "No iremos mañana.",
+   "audio": "audios/transforma/tr11_ame_javu_neg.mp3"
+  },
+  "ame|javu|preg": {
+   "gu": "શું અમે કાલે જઈશું?",
+   "es": "¿Iremos mañana?",
+   "audio": "audios/transforma/tr11_ame_javu_preg.mp3"
+  },
+  "ame|vanchvu|af": {
+   "gu": "અમે કાલે વાંચીશું.",
+   "es": "Leeremos mañana.",
+   "audio": "audios/transforma/tr11_ame_vanchvu_af.mp3"
+  },
+  "ame|vanchvu|neg": {
+   "gu": "અમે કાલે નહિ વાંચીએ.",
+   "es": "No leeremos mañana.",
+   "audio": "audios/transforma/tr11_ame_vanchvu_neg.mp3"
+  },
+  "ame|vanchvu|preg": {
+   "gu": "શું અમે કાલે વાંચીશું?",
+   "es": "¿Leeremos mañana?",
+   "audio": "audios/transforma/tr11_ame_vanchvu_preg.mp3"
+  },
+  "ame|madad|af": {
+   "gu": "અમે કાલે મદદ કરીશું.",
+   "es": "Ayudaremos mañana.",
+   "audio": "audios/transforma/tr11_ame_madad_af.mp3"
+  },
+  "ame|madad|neg": {
+   "gu": "અમે કાલે મદદ નહિ કરીએ.",
+   "es": "No ayudaremos mañana.",
+   "audio": "audios/transforma/tr11_ame_madad_neg.mp3"
+  },
+  "ame|madad|preg": {
+   "gu": "શું અમે કાલે મદદ કરીશું?",
+   "es": "¿Ayudaremos mañana?",
+   "audio": "audios/transforma/tr11_ame_madad_preg.mp3"
+  }
+ },
+ "gramatica": "1.3.2"
+}

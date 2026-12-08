@@ -3,7 +3,7 @@
  "titulo": "¿Cómo está?",
  "badge": "Clase maestra 1",
  "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
- "nota_html": "Fíjate en <span class=\"gu\">થાકેલો</span>: cambia con quien habla (<span class=\"gu\">થાકેલો · થાકેલી · થાકેલા</span>). <span class=\"gu\">બીમાર</span> y <span class=\"gu\">તૈયાર</span> no cambian nunca.",
+ "nota_html": "Fíjate en <span class=\"gu\">થાકેલો</span>: cambia según quién está cansado (<span class=\"gu\">થાકેલો · થાકેલી · થાકેલા</span>). <span class=\"gu\">બીમાર</span> y <span class=\"gu\">તૈયાર</span> no cambian nunca. Mañana: <span class=\"gu\">હોઈશ · હશો · હશે · હોઈશું</span>; en negativo, <span class=\"gu\">નહિ</span> y la forma corta: <span class=\"gu\">હું તૈયાર નહિ હોઉં</span>. Ayer: <span class=\"gu\">હતો · હતી · હતા</span>, que también cambian según la persona; en negativo, <span class=\"gu\">ન હતો</span>.",
  "inicial": {
   "persona": "hum",
   "adj": "thaak",
@@ -383,6 +383,546 @@
    "gu": "શું અમે તૈયાર છીએ?",
    "es": "¿Estamos listos?",
    "audio": "audios/transforma/tr1_ame_taiyaar_preg.mp3"
+  },
+  "hum|thaak|af|fut": {
+   "gu": "હું થાકેલો હોઈશ.",
+   "es": "Estaré cansado.",
+   "audio": "audios/transforma/tr1_hum_thaak_af_fut.mp3"
+  },
+  "hum|thaak|neg|fut": {
+   "gu": "હું થાકેલો નહિ હોઉં.",
+   "es": "No estaré cansado.",
+   "audio": "audios/transforma/tr1_hum_thaak_neg_fut.mp3"
+  },
+  "hum|thaak|preg|fut": {
+   "gu": "શું હું થાકેલો હોઈશ?",
+   "es": "¿Estaré cansado?",
+   "audio": "audios/transforma/tr1_hum_thaak_preg_fut.mp3"
+  },
+  "hum|biimaar|af|fut": {
+   "gu": "હું બીમાર હોઈશ.",
+   "es": "Estaré enfermo.",
+   "audio": "audios/transforma/tr1_hum_biimaar_af_fut.mp3"
+  },
+  "hum|biimaar|neg|fut": {
+   "gu": "હું બીમાર નહિ હોઉં.",
+   "es": "No estaré enfermo.",
+   "audio": "audios/transforma/tr1_hum_biimaar_neg_fut.mp3"
+  },
+  "hum|biimaar|preg|fut": {
+   "gu": "શું હું બીમાર હોઈશ?",
+   "es": "¿Estaré enfermo?",
+   "audio": "audios/transforma/tr1_hum_biimaar_preg_fut.mp3"
+  },
+  "hum|taiyaar|af|fut": {
+   "gu": "હું તૈયાર હોઈશ.",
+   "es": "Estaré listo.",
+   "audio": "audios/transforma/tr1_hum_taiyaar_af_fut.mp3"
+  },
+  "hum|taiyaar|neg|fut": {
+   "gu": "હું તૈયાર નહિ હોઉં.",
+   "es": "No estaré listo.",
+   "audio": "audios/transforma/tr1_hum_taiyaar_neg_fut.mp3"
+  },
+  "hum|taiyaar|preg|fut": {
+   "gu": "શું હું તૈયાર હોઈશ?",
+   "es": "¿Estaré listo?",
+   "audio": "audios/transforma/tr1_hum_taiyaar_preg_fut.mp3"
+  },
+  "huf|thaak|af|fut": {
+   "gu": "હું થાકેલી હોઈશ.",
+   "es": "Estaré cansada.",
+   "audio": "audios/transforma/tr1_huf_thaak_af_fut.mp3"
+  },
+  "huf|thaak|neg|fut": {
+   "gu": "હું થાકેલી નહિ હોઉં.",
+   "es": "No estaré cansada.",
+   "audio": "audios/transforma/tr1_huf_thaak_neg_fut.mp3"
+  },
+  "huf|thaak|preg|fut": {
+   "gu": "શું હું થાકેલી હોઈશ?",
+   "es": "¿Estaré cansada?",
+   "audio": "audios/transforma/tr1_huf_thaak_preg_fut.mp3"
+  },
+  "huf|biimaar|af|fut": {
+   "gu": "હું બીમાર હોઈશ.",
+   "es": "Estaré enferma.",
+   "audio": "audios/transforma/tr1_huf_biimaar_af_fut.mp3"
+  },
+  "huf|biimaar|neg|fut": {
+   "gu": "હું બીમાર નહિ હોઉં.",
+   "es": "No estaré enferma.",
+   "audio": "audios/transforma/tr1_huf_biimaar_neg_fut.mp3"
+  },
+  "huf|biimaar|preg|fut": {
+   "gu": "શું હું બીમાર હોઈશ?",
+   "es": "¿Estaré enferma?",
+   "audio": "audios/transforma/tr1_huf_biimaar_preg_fut.mp3"
+  },
+  "huf|taiyaar|af|fut": {
+   "gu": "હું તૈયાર હોઈશ.",
+   "es": "Estaré lista.",
+   "audio": "audios/transforma/tr1_huf_taiyaar_af_fut.mp3"
+  },
+  "huf|taiyaar|neg|fut": {
+   "gu": "હું તૈયાર નહિ હોઉં.",
+   "es": "No estaré lista.",
+   "audio": "audios/transforma/tr1_huf_taiyaar_neg_fut.mp3"
+  },
+  "huf|taiyaar|preg|fut": {
+   "gu": "શું હું તૈયાર હોઈશ?",
+   "es": "¿Estaré lista?",
+   "audio": "audios/transforma/tr1_huf_taiyaar_preg_fut.mp3"
+  },
+  "tame|thaak|af|fut": {
+   "gu": "તમે થાકેલા હશો.",
+   "es": "Usted estará cansado.",
+   "audio": "audios/transforma/tr1_tame_thaak_af_fut.mp3"
+  },
+  "tame|thaak|neg|fut": {
+   "gu": "તમે થાકેલા નહિ હો.",
+   "es": "Usted no estará cansado.",
+   "audio": "audios/transforma/tr1_tame_thaak_neg_fut.mp3"
+  },
+  "tame|thaak|preg|fut": {
+   "gu": "શું તમે થાકેલા હશો?",
+   "es": "¿Estará usted cansado?",
+   "audio": "audios/transforma/tr1_tame_thaak_preg_fut.mp3"
+  },
+  "tame|biimaar|af|fut": {
+   "gu": "તમે બીમાર હશો.",
+   "es": "Usted estará enfermo.",
+   "audio": "audios/transforma/tr1_tame_biimaar_af_fut.mp3"
+  },
+  "tame|biimaar|neg|fut": {
+   "gu": "તમે બીમાર નહિ હો.",
+   "es": "Usted no estará enfermo.",
+   "audio": "audios/transforma/tr1_tame_biimaar_neg_fut.mp3"
+  },
+  "tame|biimaar|preg|fut": {
+   "gu": "શું તમે બીમાર હશો?",
+   "es": "¿Estará usted enfermo?",
+   "audio": "audios/transforma/tr1_tame_biimaar_preg_fut.mp3"
+  },
+  "tame|taiyaar|af|fut": {
+   "gu": "તમે તૈયાર હશો.",
+   "es": "Usted estará listo.",
+   "audio": "audios/transforma/tr1_tame_taiyaar_af_fut.mp3"
+  },
+  "tame|taiyaar|neg|fut": {
+   "gu": "તમે તૈયાર નહિ હો.",
+   "es": "Usted no estará listo.",
+   "audio": "audios/transforma/tr1_tame_taiyaar_neg_fut.mp3"
+  },
+  "tame|taiyaar|preg|fut": {
+   "gu": "શું તમે તૈયાર હશો?",
+   "es": "¿Estará usted listo?",
+   "audio": "audios/transforma/tr1_tame_taiyaar_preg_fut.mp3"
+  },
+  "tem|thaak|af|fut": {
+   "gu": "તે થાકેલો હશે.",
+   "es": "Él estará cansado.",
+   "audio": "audios/transforma/tr1_tem_thaak_af_fut.mp3"
+  },
+  "tem|thaak|neg|fut": {
+   "gu": "તે થાકેલો નહિ હોય.",
+   "es": "Él no estará cansado.",
+   "audio": "audios/transforma/tr1_tem_thaak_neg_fut.mp3"
+  },
+  "tem|thaak|preg|fut": {
+   "gu": "શું તે થાકેલો હશે?",
+   "es": "¿Estará él cansado?",
+   "audio": "audios/transforma/tr1_tem_thaak_preg_fut.mp3"
+  },
+  "tem|biimaar|af|fut": {
+   "gu": "તે બીમાર હશે.",
+   "es": "Él estará enfermo.",
+   "audio": "audios/transforma/tr1_tem_biimaar_af_fut.mp3"
+  },
+  "tem|biimaar|neg|fut": {
+   "gu": "તે બીમાર નહિ હોય.",
+   "es": "Él no estará enfermo.",
+   "audio": "audios/transforma/tr1_tem_biimaar_neg_fut.mp3"
+  },
+  "tem|biimaar|preg|fut": {
+   "gu": "શું તે બીમાર હશે?",
+   "es": "¿Estará él enfermo?",
+   "audio": "audios/transforma/tr1_tem_biimaar_preg_fut.mp3"
+  },
+  "tem|taiyaar|af|fut": {
+   "gu": "તે તૈયાર હશે.",
+   "es": "Él estará listo.",
+   "audio": "audios/transforma/tr1_tem_taiyaar_af_fut.mp3"
+  },
+  "tem|taiyaar|neg|fut": {
+   "gu": "તે તૈયાર નહિ હોય.",
+   "es": "Él no estará listo.",
+   "audio": "audios/transforma/tr1_tem_taiyaar_neg_fut.mp3"
+  },
+  "tem|taiyaar|preg|fut": {
+   "gu": "શું તે તૈયાર હશે?",
+   "es": "¿Estará él listo?",
+   "audio": "audios/transforma/tr1_tem_taiyaar_preg_fut.mp3"
+  },
+  "tef|thaak|af|fut": {
+   "gu": "તે થાકેલી હશે.",
+   "es": "Ella estará cansada.",
+   "audio": "audios/transforma/tr1_tef_thaak_af_fut.mp3"
+  },
+  "tef|thaak|neg|fut": {
+   "gu": "તે થાકેલી નહિ હોય.",
+   "es": "Ella no estará cansada.",
+   "audio": "audios/transforma/tr1_tef_thaak_neg_fut.mp3"
+  },
+  "tef|thaak|preg|fut": {
+   "gu": "શું તે થાકેલી હશે?",
+   "es": "¿Estará ella cansada?",
+   "audio": "audios/transforma/tr1_tef_thaak_preg_fut.mp3"
+  },
+  "tef|biimaar|af|fut": {
+   "gu": "તે બીમાર હશે.",
+   "es": "Ella estará enferma.",
+   "audio": "audios/transforma/tr1_tem_biimaar_af_fut.mp3"
+  },
+  "tef|biimaar|neg|fut": {
+   "gu": "તે બીમાર નહિ હોય.",
+   "es": "Ella no estará enferma.",
+   "audio": "audios/transforma/tr1_tem_biimaar_neg_fut.mp3"
+  },
+  "tef|biimaar|preg|fut": {
+   "gu": "શું તે બીમાર હશે?",
+   "es": "¿Estará ella enferma?",
+   "audio": "audios/transforma/tr1_tem_biimaar_preg_fut.mp3"
+  },
+  "tef|taiyaar|af|fut": {
+   "gu": "તે તૈયાર હશે.",
+   "es": "Ella estará lista.",
+   "audio": "audios/transforma/tr1_tem_taiyaar_af_fut.mp3"
+  },
+  "tef|taiyaar|neg|fut": {
+   "gu": "તે તૈયાર નહિ હોય.",
+   "es": "Ella no estará lista.",
+   "audio": "audios/transforma/tr1_tem_taiyaar_neg_fut.mp3"
+  },
+  "tef|taiyaar|preg|fut": {
+   "gu": "શું તે તૈયાર હશે?",
+   "es": "¿Estará ella lista?",
+   "audio": "audios/transforma/tr1_tem_taiyaar_preg_fut.mp3"
+  },
+  "ame|thaak|af|fut": {
+   "gu": "અમે થાકેલા હોઈશું.",
+   "es": "Estaremos cansados.",
+   "audio": "audios/transforma/tr1_ame_thaak_af_fut.mp3"
+  },
+  "ame|thaak|neg|fut": {
+   "gu": "અમે થાકેલા નહિ હોઈએ.",
+   "es": "No estaremos cansados.",
+   "audio": "audios/transforma/tr1_ame_thaak_neg_fut.mp3"
+  },
+  "ame|thaak|preg|fut": {
+   "gu": "શું અમે થાકેલા હોઈશું?",
+   "es": "¿Estaremos cansados?",
+   "audio": "audios/transforma/tr1_ame_thaak_preg_fut.mp3"
+  },
+  "ame|biimaar|af|fut": {
+   "gu": "અમે બીમાર હોઈશું.",
+   "es": "Estaremos enfermos.",
+   "audio": "audios/transforma/tr1_ame_biimaar_af_fut.mp3"
+  },
+  "ame|biimaar|neg|fut": {
+   "gu": "અમે બીમાર નહિ હોઈએ.",
+   "es": "No estaremos enfermos.",
+   "audio": "audios/transforma/tr1_ame_biimaar_neg_fut.mp3"
+  },
+  "ame|biimaar|preg|fut": {
+   "gu": "શું અમે બીમાર હોઈશું?",
+   "es": "¿Estaremos enfermos?",
+   "audio": "audios/transforma/tr1_ame_biimaar_preg_fut.mp3"
+  },
+  "ame|taiyaar|af|fut": {
+   "gu": "અમે તૈયાર હોઈશું.",
+   "es": "Estaremos listos.",
+   "audio": "audios/transforma/tr1_ame_taiyaar_af_fut.mp3"
+  },
+  "ame|taiyaar|neg|fut": {
+   "gu": "અમે તૈયાર નહિ હોઈએ.",
+   "es": "No estaremos listos.",
+   "audio": "audios/transforma/tr1_ame_taiyaar_neg_fut.mp3"
+  },
+  "ame|taiyaar|preg|fut": {
+   "gu": "શું અમે તૈયાર હોઈશું?",
+   "es": "¿Estaremos listos?",
+   "audio": "audios/transforma/tr1_ame_taiyaar_preg_fut.mp3"
+  },
+  "hum|thaak|af|pas": {
+   "gu": "હું થાકેલો હતો.",
+   "es": "Estaba cansado.",
+   "audio": "audios/transforma/tr1_hum_thaak_af_pas.mp3"
+  },
+  "hum|thaak|neg|pas": {
+   "gu": "હું થાકેલો ન હતો.",
+   "es": "No estaba cansado.",
+   "audio": "audios/transforma/tr1_hum_thaak_neg_pas.mp3"
+  },
+  "hum|thaak|preg|pas": {
+   "gu": "શું હું થાકેલો હતો?",
+   "es": "¿Estaba cansado?",
+   "audio": "audios/transforma/tr1_hum_thaak_preg_pas.mp3"
+  },
+  "hum|biimaar|af|pas": {
+   "gu": "હું બીમાર હતો.",
+   "es": "Estaba enfermo.",
+   "audio": "audios/transforma/tr1_hum_biimaar_af_pas.mp3"
+  },
+  "hum|biimaar|neg|pas": {
+   "gu": "હું બીમાર ન હતો.",
+   "es": "No estaba enfermo.",
+   "audio": "audios/transforma/tr1_hum_biimaar_neg_pas.mp3"
+  },
+  "hum|biimaar|preg|pas": {
+   "gu": "શું હું બીમાર હતો?",
+   "es": "¿Estaba enfermo?",
+   "audio": "audios/transforma/tr1_hum_biimaar_preg_pas.mp3"
+  },
+  "hum|taiyaar|af|pas": {
+   "gu": "હું તૈયાર હતો.",
+   "es": "Estaba listo.",
+   "audio": "audios/transforma/tr1_hum_taiyaar_af_pas.mp3"
+  },
+  "hum|taiyaar|neg|pas": {
+   "gu": "હું તૈયાર ન હતો.",
+   "es": "No estaba listo.",
+   "audio": "audios/transforma/tr1_hum_taiyaar_neg_pas.mp3"
+  },
+  "hum|taiyaar|preg|pas": {
+   "gu": "શું હું તૈયાર હતો?",
+   "es": "¿Estaba listo?",
+   "audio": "audios/transforma/tr1_hum_taiyaar_preg_pas.mp3"
+  },
+  "huf|thaak|af|pas": {
+   "gu": "હું થાકેલી હતી.",
+   "es": "Estaba cansada.",
+   "audio": "audios/transforma/tr1_huf_thaak_af_pas.mp3"
+  },
+  "huf|thaak|neg|pas": {
+   "gu": "હું થાકેલી ન હતી.",
+   "es": "No estaba cansada.",
+   "audio": "audios/transforma/tr1_huf_thaak_neg_pas.mp3"
+  },
+  "huf|thaak|preg|pas": {
+   "gu": "શું હું થાકેલી હતી?",
+   "es": "¿Estaba cansada?",
+   "audio": "audios/transforma/tr1_huf_thaak_preg_pas.mp3"
+  },
+  "huf|biimaar|af|pas": {
+   "gu": "હું બીમાર હતી.",
+   "es": "Estaba enferma.",
+   "audio": "audios/transforma/tr1_huf_biimaar_af_pas.mp3"
+  },
+  "huf|biimaar|neg|pas": {
+   "gu": "હું બીમાર ન હતી.",
+   "es": "No estaba enferma.",
+   "audio": "audios/transforma/tr1_huf_biimaar_neg_pas.mp3"
+  },
+  "huf|biimaar|preg|pas": {
+   "gu": "શું હું બીમાર હતી?",
+   "es": "¿Estaba enferma?",
+   "audio": "audios/transforma/tr1_huf_biimaar_preg_pas.mp3"
+  },
+  "huf|taiyaar|af|pas": {
+   "gu": "હું તૈયાર હતી.",
+   "es": "Estaba lista.",
+   "audio": "audios/transforma/tr1_huf_taiyaar_af_pas.mp3"
+  },
+  "huf|taiyaar|neg|pas": {
+   "gu": "હું તૈયાર ન હતી.",
+   "es": "No estaba lista.",
+   "audio": "audios/transforma/tr1_huf_taiyaar_neg_pas.mp3"
+  },
+  "huf|taiyaar|preg|pas": {
+   "gu": "શું હું તૈયાર હતી?",
+   "es": "¿Estaba lista?",
+   "audio": "audios/transforma/tr1_huf_taiyaar_preg_pas.mp3"
+  },
+  "tame|thaak|af|pas": {
+   "gu": "તમે થાકેલા હતા.",
+   "es": "Usted estaba cansado.",
+   "audio": "audios/transforma/tr1_tame_thaak_af_pas.mp3"
+  },
+  "tame|thaak|neg|pas": {
+   "gu": "તમે થાકેલા ન હતા.",
+   "es": "Usted no estaba cansado.",
+   "audio": "audios/transforma/tr1_tame_thaak_neg_pas.mp3"
+  },
+  "tame|thaak|preg|pas": {
+   "gu": "શું તમે થાકેલા હતા?",
+   "es": "¿Estaba usted cansado?",
+   "audio": "audios/transforma/tr1_tame_thaak_preg_pas.mp3"
+  },
+  "tame|biimaar|af|pas": {
+   "gu": "તમે બીમાર હતા.",
+   "es": "Usted estaba enfermo.",
+   "audio": "audios/transforma/tr1_tame_biimaar_af_pas.mp3"
+  },
+  "tame|biimaar|neg|pas": {
+   "gu": "તમે બીમાર ન હતા.",
+   "es": "Usted no estaba enfermo.",
+   "audio": "audios/transforma/tr1_tame_biimaar_neg_pas.mp3"
+  },
+  "tame|biimaar|preg|pas": {
+   "gu": "શું તમે બીમાર હતા?",
+   "es": "¿Estaba usted enfermo?",
+   "audio": "audios/transforma/tr1_tame_biimaar_preg_pas.mp3"
+  },
+  "tame|taiyaar|af|pas": {
+   "gu": "તમે તૈયાર હતા.",
+   "es": "Usted estaba listo.",
+   "audio": "audios/transforma/tr1_tame_taiyaar_af_pas.mp3"
+  },
+  "tame|taiyaar|neg|pas": {
+   "gu": "તમે તૈયાર ન હતા.",
+   "es": "Usted no estaba listo.",
+   "audio": "audios/transforma/tr1_tame_taiyaar_neg_pas.mp3"
+  },
+  "tame|taiyaar|preg|pas": {
+   "gu": "શું તમે તૈયાર હતા?",
+   "es": "¿Estaba usted listo?",
+   "audio": "audios/transforma/tr1_tame_taiyaar_preg_pas.mp3"
+  },
+  "tem|thaak|af|pas": {
+   "gu": "તે થાકેલો હતો.",
+   "es": "Él estaba cansado.",
+   "audio": "audios/transforma/tr1_tem_thaak_af_pas.mp3"
+  },
+  "tem|thaak|neg|pas": {
+   "gu": "તે થાકેલો ન હતો.",
+   "es": "Él no estaba cansado.",
+   "audio": "audios/transforma/tr1_tem_thaak_neg_pas.mp3"
+  },
+  "tem|thaak|preg|pas": {
+   "gu": "શું તે થાકેલો હતો?",
+   "es": "¿Estaba él cansado?",
+   "audio": "audios/transforma/tr1_tem_thaak_preg_pas.mp3"
+  },
+  "tem|biimaar|af|pas": {
+   "gu": "તે બીમાર હતો.",
+   "es": "Él estaba enfermo.",
+   "audio": "audios/transforma/tr1_tem_biimaar_af_pas.mp3"
+  },
+  "tem|biimaar|neg|pas": {
+   "gu": "તે બીમાર ન હતો.",
+   "es": "Él no estaba enfermo.",
+   "audio": "audios/transforma/tr1_tem_biimaar_neg_pas.mp3"
+  },
+  "tem|biimaar|preg|pas": {
+   "gu": "શું તે બીમાર હતો?",
+   "es": "¿Estaba él enfermo?",
+   "audio": "audios/transforma/tr1_tem_biimaar_preg_pas.mp3"
+  },
+  "tem|taiyaar|af|pas": {
+   "gu": "તે તૈયાર હતો.",
+   "es": "Él estaba listo.",
+   "audio": "audios/transforma/tr1_tem_taiyaar_af_pas.mp3"
+  },
+  "tem|taiyaar|neg|pas": {
+   "gu": "તે તૈયાર ન હતો.",
+   "es": "Él no estaba listo.",
+   "audio": "audios/transforma/tr1_tem_taiyaar_neg_pas.mp3"
+  },
+  "tem|taiyaar|preg|pas": {
+   "gu": "શું તે તૈયાર હતો?",
+   "es": "¿Estaba él listo?",
+   "audio": "audios/transforma/tr1_tem_taiyaar_preg_pas.mp3"
+  },
+  "tef|thaak|af|pas": {
+   "gu": "તે થાકેલી હતી.",
+   "es": "Ella estaba cansada.",
+   "audio": "audios/transforma/tr1_tef_thaak_af_pas.mp3"
+  },
+  "tef|thaak|neg|pas": {
+   "gu": "તે થાકેલી ન હતી.",
+   "es": "Ella no estaba cansada.",
+   "audio": "audios/transforma/tr1_tef_thaak_neg_pas.mp3"
+  },
+  "tef|thaak|preg|pas": {
+   "gu": "શું તે થાકેલી હતી?",
+   "es": "¿Estaba ella cansada?",
+   "audio": "audios/transforma/tr1_tef_thaak_preg_pas.mp3"
+  },
+  "tef|biimaar|af|pas": {
+   "gu": "તે બીમાર હતી.",
+   "es": "Ella estaba enferma.",
+   "audio": "audios/transforma/tr1_tef_biimaar_af_pas.mp3"
+  },
+  "tef|biimaar|neg|pas": {
+   "gu": "તે બીમાર ન હતી.",
+   "es": "Ella no estaba enferma.",
+   "audio": "audios/transforma/tr1_tef_biimaar_neg_pas.mp3"
+  },
+  "tef|biimaar|preg|pas": {
+   "gu": "શું તે બીમાર હતી?",
+   "es": "¿Estaba ella enferma?",
+   "audio": "audios/transforma/tr1_tef_biimaar_preg_pas.mp3"
+  },
+  "tef|taiyaar|af|pas": {
+   "gu": "તે તૈયાર હતી.",
+   "es": "Ella estaba lista.",
+   "audio": "audios/transforma/tr1_tef_taiyaar_af_pas.mp3"
+  },
+  "tef|taiyaar|neg|pas": {
+   "gu": "તે તૈયાર ન હતી.",
+   "es": "Ella no estaba lista.",
+   "audio": "audios/transforma/tr1_tef_taiyaar_neg_pas.mp3"
+  },
+  "tef|taiyaar|preg|pas": {
+   "gu": "શું તે તૈયાર હતી?",
+   "es": "¿Estaba ella lista?",
+   "audio": "audios/transforma/tr1_tef_taiyaar_preg_pas.mp3"
+  },
+  "ame|thaak|af|pas": {
+   "gu": "અમે થાકેલા હતા.",
+   "es": "Estábamos cansados.",
+   "audio": "audios/transforma/tr1_ame_thaak_af_pas.mp3"
+  },
+  "ame|thaak|neg|pas": {
+   "gu": "અમે થાકેલા ન હતા.",
+   "es": "No estábamos cansados.",
+   "audio": "audios/transforma/tr1_ame_thaak_neg_pas.mp3"
+  },
+  "ame|thaak|preg|pas": {
+   "gu": "શું અમે થાકેલા હતા?",
+   "es": "¿Estábamos cansados?",
+   "audio": "audios/transforma/tr1_ame_thaak_preg_pas.mp3"
+  },
+  "ame|biimaar|af|pas": {
+   "gu": "અમે બીમાર હતા.",
+   "es": "Estábamos enfermos.",
+   "audio": "audios/transforma/tr1_ame_biimaar_af_pas.mp3"
+  },
+  "ame|biimaar|neg|pas": {
+   "gu": "અમે બીમાર ન હતા.",
+   "es": "No estábamos enfermos.",
+   "audio": "audios/transforma/tr1_ame_biimaar_neg_pas.mp3"
+  },
+  "ame|biimaar|preg|pas": {
+   "gu": "શું અમે બીમાર હતા?",
+   "es": "¿Estábamos enfermos?",
+   "audio": "audios/transforma/tr1_ame_biimaar_preg_pas.mp3"
+  },
+  "ame|taiyaar|af|pas": {
+   "gu": "અમે તૈયાર હતા.",
+   "es": "Estábamos listos.",
+   "audio": "audios/transforma/tr1_ame_taiyaar_af_pas.mp3"
+  },
+  "ame|taiyaar|neg|pas": {
+   "gu": "અમે તૈયાર ન હતા.",
+   "es": "No estábamos listos.",
+   "audio": "audios/transforma/tr1_ame_taiyaar_neg_pas.mp3"
+  },
+  "ame|taiyaar|preg|pas": {
+   "gu": "શું અમે તૈયાર હતા?",
+   "es": "¿Estábamos listos?",
+   "audio": "audios/transforma/tr1_ame_taiyaar_preg_pas.mp3"
   }
  }
 }

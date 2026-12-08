@@ -1,0 +1,211 @@
+{
+ "id": "tr10",
+ "titulo": "Para otro · para uno mismo",
+ "badge": "Clase maestra 10",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "Un segundo verbo cambia el sentido: <span class=\"gu\">…ી દેવું</span> es para otro o de una vez (<span class=\"gu\">લખી દો</span>, escríbame); <span class=\"gu\">…ી લેવું</span> es para uno mismo o para dejarlo hecho (<span class=\"gu\">લખી લો</span>, anóteselo; <span class=\"gu\">કામ કરી લો</span>, termínelo). El primer verbo queda en <span class=\"gu\">-ી</span> y el segundo cambia: <span class=\"gu\">દો · દઈશ · દીધું</span>, <span class=\"gu\">લો · લઈશ · લીધું</span>. En pasado va <span class=\"gu\">મેં</span> y el verbo concuerda con la cosa: <span class=\"gu\">ચા બનાવી લીધી</span>.",
+ "desde": "1.3.1",
+ "inicial": {
+  "que": "lakh",
+  "pareja": "de",
+  "cuando": "mand"
+ },
+ "grupos": [
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "kaam",
+     "es": "hacer"
+    },
+    {
+     "id": "lakh",
+     "es": "escribir"
+    },
+    {
+     "id": "chaa",
+     "es": "preparar"
+    }
+   ]
+  },
+  {
+   "id": "pareja",
+   "label": "¿Con pareja?",
+   "opciones": [
+    {
+     "id": "sola",
+     "es": "sin pareja"
+    },
+    {
+     "id": "de",
+     "es": "…ી દેવું",
+     "sub": "para otro, de una vez"
+    },
+    {
+     "id": "le",
+     "es": "…ી લેવું",
+     "sub": "para uno"
+    }
+   ]
+  },
+  {
+   "id": "cuando",
+   "label": "¿Cuándo?",
+   "opciones": [
+    {
+     "id": "mand",
+     "es": "hágalo"
+    },
+    {
+     "id": "fut",
+     "es": "lo haré",
+     "desde": "1.3.2"
+    },
+    {
+     "id": "pas",
+     "es": "lo hice",
+     "desde": "1.4.2"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "kaam|sola|mand": {
+   "gu": "આ કામ કરો.",
+   "es": "Haga este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_sola_mand.mp3"
+  },
+  "kaam|sola|fut": {
+   "gu": "હું આ કામ કરીશ.",
+   "es": "Haré este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_sola_fut.mp3"
+  },
+  "kaam|sola|pas": {
+   "gu": "મેં આ કામ કર્યું.",
+   "es": "Hice este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_sola_pas.mp3"
+  },
+  "kaam|de|mand": {
+   "gu": "આ કામ કરી દો.",
+   "es": "Hágame este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_de_mand.mp3"
+  },
+  "kaam|de|fut": {
+   "gu": "હું આ કામ કરી દઈશ.",
+   "es": "Le haré este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_de_fut.mp3"
+  },
+  "kaam|de|pas": {
+   "gu": "મેં આ કામ કરી દીધું.",
+   "es": "Le hice este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_de_pas.mp3"
+  },
+  "kaam|le|mand": {
+   "gu": "આ કામ કરી લો.",
+   "es": "Termine este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_le_mand.mp3"
+  },
+  "kaam|le|fut": {
+   "gu": "હું આ કામ કરી લઈશ.",
+   "es": "Terminaré este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_le_fut.mp3"
+  },
+  "kaam|le|pas": {
+   "gu": "મેં આ કામ કરી લીધું.",
+   "es": "Terminé este trabajo.",
+   "audio": "audios/transforma/tr10_kaam_le_pas.mp3"
+  },
+  "lakh|sola|mand": {
+   "gu": "આ સરનામું લખો.",
+   "es": "Escriba esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_sola_mand.mp3"
+  },
+  "lakh|sola|fut": {
+   "gu": "હું આ સરનામું લખીશ.",
+   "es": "Escribiré esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_sola_fut.mp3"
+  },
+  "lakh|sola|pas": {
+   "gu": "મેં આ સરનામું લખ્યું.",
+   "es": "Escribí esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_sola_pas.mp3"
+  },
+  "lakh|de|mand": {
+   "gu": "આ સરનામું લખી દો.",
+   "es": "Escríbame esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_de_mand.mp3"
+  },
+  "lakh|de|fut": {
+   "gu": "હું આ સરનામું લખી દઈશ.",
+   "es": "Le escribiré esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_de_fut.mp3"
+  },
+  "lakh|de|pas": {
+   "gu": "મેં આ સરનામું લખી દીધું.",
+   "es": "Le escribí esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_de_pas.mp3"
+  },
+  "lakh|le|mand": {
+   "gu": "આ સરનામું લખી લો.",
+   "es": "Anótese esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_le_mand.mp3"
+  },
+  "lakh|le|fut": {
+   "gu": "હું આ સરનામું લખી લઈશ.",
+   "es": "Me anotaré esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_le_fut.mp3"
+  },
+  "lakh|le|pas": {
+   "gu": "મેં આ સરનામું લખી લીધું.",
+   "es": "Me anoté esta dirección.",
+   "audio": "audios/transforma/tr10_lakh_le_pas.mp3"
+  },
+  "chaa|sola|mand": {
+   "gu": "ચા બનાવો.",
+   "es": "Prepare un té.",
+   "audio": "audios/transforma/tr10_chaa_sola_mand.mp3"
+  },
+  "chaa|sola|fut": {
+   "gu": "હું ચા બનાવીશ.",
+   "es": "Prepararé un té.",
+   "audio": "audios/transforma/tr10_chaa_sola_fut.mp3"
+  },
+  "chaa|sola|pas": {
+   "gu": "મેં ચા બનાવી.",
+   "es": "Preparé un té.",
+   "audio": "audios/transforma/tr10_chaa_sola_pas.mp3"
+  },
+  "chaa|de|mand": {
+   "gu": "ચા બનાવી દો.",
+   "es": "Prepáreme un té.",
+   "audio": "audios/transforma/tr10_chaa_de_mand.mp3"
+  },
+  "chaa|de|fut": {
+   "gu": "હું ચા બનાવી દઈશ.",
+   "es": "Le prepararé un té.",
+   "audio": "audios/transforma/tr10_chaa_de_fut.mp3"
+  },
+  "chaa|de|pas": {
+   "gu": "મેં ચા બનાવી દીધી.",
+   "es": "Le preparé un té.",
+   "audio": "audios/transforma/tr10_chaa_de_pas.mp3"
+  },
+  "chaa|le|mand": {
+   "gu": "ચા બનાવી લો.",
+   "es": "Prepárese un té.",
+   "audio": "audios/transforma/tr10_chaa_le_mand.mp3"
+  },
+  "chaa|le|fut": {
+   "gu": "હું ચા બનાવી લઈશ.",
+   "es": "Me prepararé un té.",
+   "audio": "audios/transforma/tr10_chaa_le_fut.mp3"
+  },
+  "chaa|le|pas": {
+   "gu": "મેં ચા બનાવી લીધી.",
+   "es": "Me preparé un té.",
+   "audio": "audios/transforma/tr10_chaa_le_pas.mp3"
+  }
+ },
+ "gramatica": "1.3.1"
+}

@@ -1,0 +1,363 @@
+{
+ "id": "tr9",
+ "titulo": "Creo que…",
+ "badge": "Clase maestra 9",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "Tres grados de seguridad con la misma frase detrás de <span class=\"gu\">કે</span>: <span class=\"gu\">લાગે છે</span> (creo), <span class=\"gu\">ખબર છે</span> (sé), <span class=\"gu\">ખાતરી છે</span> (estoy seguro). El que cree va con <span class=\"gu\">-ને</span>, como en <span class=\"gu\">મને ગમે છે</span>. En negativo, «no creo» es <span class=\"gu\">મને નથી લાગતું કે</span>; con <span class=\"gu\">ખબર</span> y <span class=\"gu\">ખાતરી</span> la frase termina en <span class=\"gu\">કે નહિ</span> («o no»; en español, «si…»).",
+ "desde": "1.3.1",
+ "inicial": {
+  "quien": "mane",
+  "grado": "lage",
+  "que": "sachu",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "quien",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "mane",
+     "es": "yo",
+     "gu": "મને"
+    },
+    {
+     "id": "tamne",
+     "es": "usted",
+     "gu": "તમને"
+    },
+    {
+     "id": "amne",
+     "es": "nosotros",
+     "gu": "અમને"
+    }
+   ]
+  },
+  {
+   "id": "grado",
+   "label": "¿Qué tan seguro?",
+   "opciones": [
+    {
+     "id": "lage",
+     "es": "creo que",
+     "gu": "લાગે છે"
+    },
+    {
+     "id": "khabar",
+     "es": "sé que",
+     "gu": "ખબર છે"
+    },
+    {
+     "id": "khatri",
+     "es": "estoy seguro",
+     "gu": "ખાતરી છે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "sachu",
+     "es": "eso es verdad"
+    },
+    {
+     "id": "bimar",
+     "es": "él está enfermo"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "mane|lage|sachu|af": {
+   "gu": "મને લાગે છે કે એ સાચું છે.",
+   "es": "Creo que eso es verdad.",
+   "audio": "audios/transforma/tr9_mane_lage_sachu_af.mp3"
+  },
+  "mane|lage|sachu|neg": {
+   "gu": "મને નથી લાગતું કે એ સાચું છે.",
+   "es": "No creo que eso sea verdad.",
+   "audio": "audios/transforma/tr9_mane_lage_sachu_neg.mp3"
+  },
+  "mane|lage|sachu|preg": {
+   "gu": "શું મને લાગે છે કે એ સાચું છે?",
+   "es": "¿Creo que eso es verdad?",
+   "audio": "audios/transforma/tr9_mane_lage_sachu_preg.mp3"
+  },
+  "mane|lage|bimar|af": {
+   "gu": "મને લાગે છે કે તે બીમાર છે.",
+   "es": "Creo que él está enfermo.",
+   "audio": "audios/transforma/tr9_mane_lage_bimar_af.mp3"
+  },
+  "mane|lage|bimar|neg": {
+   "gu": "મને નથી લાગતું કે તે બીમાર છે.",
+   "es": "No creo que él esté enfermo.",
+   "audio": "audios/transforma/tr9_mane_lage_bimar_neg.mp3"
+  },
+  "mane|lage|bimar|preg": {
+   "gu": "શું મને લાગે છે કે તે બીમાર છે?",
+   "es": "¿Creo que él está enfermo?",
+   "audio": "audios/transforma/tr9_mane_lage_bimar_preg.mp3"
+  },
+  "mane|khabar|sachu|af": {
+   "gu": "મને ખબર છે કે એ સાચું છે.",
+   "es": "Sé que eso es verdad.",
+   "audio": "audios/transforma/tr9_mane_khabar_sachu_af.mp3"
+  },
+  "mane|khabar|sachu|neg": {
+   "gu": "મને ખબર નથી કે એ સાચું છે કે નહિ.",
+   "es": "No sé si eso es verdad.",
+   "audio": "audios/transforma/tr9_mane_khabar_sachu_neg.mp3"
+  },
+  "mane|khabar|sachu|preg": {
+   "gu": "શું મને ખબર છે કે એ સાચું છે?",
+   "es": "¿Sé que eso es verdad?",
+   "audio": "audios/transforma/tr9_mane_khabar_sachu_preg.mp3"
+  },
+  "mane|khabar|bimar|af": {
+   "gu": "મને ખબર છે કે તે બીમાર છે.",
+   "es": "Sé que él está enfermo.",
+   "audio": "audios/transforma/tr9_mane_khabar_bimar_af.mp3"
+  },
+  "mane|khabar|bimar|neg": {
+   "gu": "મને ખબર નથી કે તે બીમાર છે કે નહિ.",
+   "es": "No sé si él está enfermo.",
+   "audio": "audios/transforma/tr9_mane_khabar_bimar_neg.mp3"
+  },
+  "mane|khabar|bimar|preg": {
+   "gu": "શું મને ખબર છે કે તે બીમાર છે?",
+   "es": "¿Sé que él está enfermo?",
+   "audio": "audios/transforma/tr9_mane_khabar_bimar_preg.mp3"
+  },
+  "mane|khatri|sachu|af": {
+   "gu": "મને ખાતરી છે કે એ સાચું છે.",
+   "es": "Estoy seguro de que eso es verdad.",
+   "audio": "audios/transforma/tr9_mane_khatri_sachu_af.mp3"
+  },
+  "mane|khatri|sachu|neg": {
+   "gu": "મને ખાતરી નથી કે એ સાચું છે કે નહિ.",
+   "es": "No estoy seguro de si eso es verdad.",
+   "audio": "audios/transforma/tr9_mane_khatri_sachu_neg.mp3"
+  },
+  "mane|khatri|sachu|preg": {
+   "gu": "શું મને ખાતરી છે કે એ સાચું છે?",
+   "es": "¿Estoy seguro de que eso es verdad?",
+   "audio": "audios/transforma/tr9_mane_khatri_sachu_preg.mp3"
+  },
+  "mane|khatri|bimar|af": {
+   "gu": "મને ખાતરી છે કે તે બીમાર છે.",
+   "es": "Estoy seguro de que él está enfermo.",
+   "audio": "audios/transforma/tr9_mane_khatri_bimar_af.mp3"
+  },
+  "mane|khatri|bimar|neg": {
+   "gu": "મને ખાતરી નથી કે તે બીમાર છે કે નહિ.",
+   "es": "No estoy seguro de si él está enfermo.",
+   "audio": "audios/transforma/tr9_mane_khatri_bimar_neg.mp3"
+  },
+  "mane|khatri|bimar|preg": {
+   "gu": "શું મને ખાતરી છે કે તે બીમાર છે?",
+   "es": "¿Estoy seguro de que él está enfermo?",
+   "audio": "audios/transforma/tr9_mane_khatri_bimar_preg.mp3"
+  },
+  "tamne|lage|sachu|af": {
+   "gu": "તમને લાગે છે કે એ સાચું છે.",
+   "es": "Usted cree que eso es verdad.",
+   "audio": "audios/transforma/tr9_tamne_lage_sachu_af.mp3"
+  },
+  "tamne|lage|sachu|neg": {
+   "gu": "તમને નથી લાગતું કે એ સાચું છે.",
+   "es": "Usted no cree que eso sea verdad.",
+   "audio": "audios/transforma/tr9_tamne_lage_sachu_neg.mp3"
+  },
+  "tamne|lage|sachu|preg": {
+   "gu": "શું તમને લાગે છે કે એ સાચું છે?",
+   "es": "¿Cree usted que eso es verdad?",
+   "audio": "audios/transforma/tr9_tamne_lage_sachu_preg.mp3"
+  },
+  "tamne|lage|bimar|af": {
+   "gu": "તમને લાગે છે કે તે બીમાર છે.",
+   "es": "Usted cree que él está enfermo.",
+   "audio": "audios/transforma/tr9_tamne_lage_bimar_af.mp3"
+  },
+  "tamne|lage|bimar|neg": {
+   "gu": "તમને નથી લાગતું કે તે બીમાર છે.",
+   "es": "Usted no cree que él esté enfermo.",
+   "audio": "audios/transforma/tr9_tamne_lage_bimar_neg.mp3"
+  },
+  "tamne|lage|bimar|preg": {
+   "gu": "શું તમને લાગે છે કે તે બીમાર છે?",
+   "es": "¿Cree usted que él está enfermo?",
+   "audio": "audios/transforma/tr9_tamne_lage_bimar_preg.mp3"
+  },
+  "tamne|khabar|sachu|af": {
+   "gu": "તમને ખબર છે કે એ સાચું છે.",
+   "es": "Usted sabe que eso es verdad.",
+   "audio": "audios/transforma/tr9_tamne_khabar_sachu_af.mp3"
+  },
+  "tamne|khabar|sachu|neg": {
+   "gu": "તમને ખબર નથી કે એ સાચું છે કે નહિ.",
+   "es": "Usted no sabe si eso es verdad.",
+   "audio": "audios/transforma/tr9_tamne_khabar_sachu_neg.mp3"
+  },
+  "tamne|khabar|sachu|preg": {
+   "gu": "શું તમને ખબર છે કે એ સાચું છે?",
+   "es": "¿Sabe usted que eso es verdad?",
+   "audio": "audios/transforma/tr9_tamne_khabar_sachu_preg.mp3"
+  },
+  "tamne|khabar|bimar|af": {
+   "gu": "તમને ખબર છે કે તે બીમાર છે.",
+   "es": "Usted sabe que él está enfermo.",
+   "audio": "audios/transforma/tr9_tamne_khabar_bimar_af.mp3"
+  },
+  "tamne|khabar|bimar|neg": {
+   "gu": "તમને ખબર નથી કે તે બીમાર છે કે નહિ.",
+   "es": "Usted no sabe si él está enfermo.",
+   "audio": "audios/transforma/tr9_tamne_khabar_bimar_neg.mp3"
+  },
+  "tamne|khabar|bimar|preg": {
+   "gu": "શું તમને ખબર છે કે તે બીમાર છે?",
+   "es": "¿Sabe usted que él está enfermo?",
+   "audio": "audios/transforma/tr9_tamne_khabar_bimar_preg.mp3"
+  },
+  "tamne|khatri|sachu|af": {
+   "gu": "તમને ખાતરી છે કે એ સાચું છે.",
+   "es": "Usted está seguro de que eso es verdad.",
+   "audio": "audios/transforma/tr9_tamne_khatri_sachu_af.mp3"
+  },
+  "tamne|khatri|sachu|neg": {
+   "gu": "તમને ખાતરી નથી કે એ સાચું છે કે નહિ.",
+   "es": "Usted no está seguro de si eso es verdad.",
+   "audio": "audios/transforma/tr9_tamne_khatri_sachu_neg.mp3"
+  },
+  "tamne|khatri|sachu|preg": {
+   "gu": "શું તમને ખાતરી છે કે એ સાચું છે?",
+   "es": "¿Está usted seguro de que eso es verdad?",
+   "audio": "audios/transforma/tr9_tamne_khatri_sachu_preg.mp3"
+  },
+  "tamne|khatri|bimar|af": {
+   "gu": "તમને ખાતરી છે કે તે બીમાર છે.",
+   "es": "Usted está seguro de que él está enfermo.",
+   "audio": "audios/transforma/tr9_tamne_khatri_bimar_af.mp3"
+  },
+  "tamne|khatri|bimar|neg": {
+   "gu": "તમને ખાતરી નથી કે તે બીમાર છે કે નહિ.",
+   "es": "Usted no está seguro de si él está enfermo.",
+   "audio": "audios/transforma/tr9_tamne_khatri_bimar_neg.mp3"
+  },
+  "tamne|khatri|bimar|preg": {
+   "gu": "શું તમને ખાતરી છે કે તે બીમાર છે?",
+   "es": "¿Está usted seguro de que él está enfermo?",
+   "audio": "audios/transforma/tr9_tamne_khatri_bimar_preg.mp3"
+  },
+  "amne|lage|sachu|af": {
+   "gu": "અમને લાગે છે કે એ સાચું છે.",
+   "es": "Creemos que eso es verdad.",
+   "audio": "audios/transforma/tr9_amne_lage_sachu_af.mp3"
+  },
+  "amne|lage|sachu|neg": {
+   "gu": "અમને નથી લાગતું કે એ સાચું છે.",
+   "es": "No creemos que eso sea verdad.",
+   "audio": "audios/transforma/tr9_amne_lage_sachu_neg.mp3"
+  },
+  "amne|lage|sachu|preg": {
+   "gu": "શું અમને લાગે છે કે એ સાચું છે?",
+   "es": "¿Creemos que eso es verdad?",
+   "audio": "audios/transforma/tr9_amne_lage_sachu_preg.mp3"
+  },
+  "amne|lage|bimar|af": {
+   "gu": "અમને લાગે છે કે તે બીમાર છે.",
+   "es": "Creemos que él está enfermo.",
+   "audio": "audios/transforma/tr9_amne_lage_bimar_af.mp3"
+  },
+  "amne|lage|bimar|neg": {
+   "gu": "અમને નથી લાગતું કે તે બીમાર છે.",
+   "es": "No creemos que él esté enfermo.",
+   "audio": "audios/transforma/tr9_amne_lage_bimar_neg.mp3"
+  },
+  "amne|lage|bimar|preg": {
+   "gu": "શું અમને લાગે છે કે તે બીમાર છે?",
+   "es": "¿Creemos que él está enfermo?",
+   "audio": "audios/transforma/tr9_amne_lage_bimar_preg.mp3"
+  },
+  "amne|khabar|sachu|af": {
+   "gu": "અમને ખબર છે કે એ સાચું છે.",
+   "es": "Sabemos que eso es verdad.",
+   "audio": "audios/transforma/tr9_amne_khabar_sachu_af.mp3"
+  },
+  "amne|khabar|sachu|neg": {
+   "gu": "અમને ખબર નથી કે એ સાચું છે કે નહિ.",
+   "es": "No sabemos si eso es verdad.",
+   "audio": "audios/transforma/tr9_amne_khabar_sachu_neg.mp3"
+  },
+  "amne|khabar|sachu|preg": {
+   "gu": "શું અમને ખબર છે કે એ સાચું છે?",
+   "es": "¿Sabemos que eso es verdad?",
+   "audio": "audios/transforma/tr9_amne_khabar_sachu_preg.mp3"
+  },
+  "amne|khabar|bimar|af": {
+   "gu": "અમને ખબર છે કે તે બીમાર છે.",
+   "es": "Sabemos que él está enfermo.",
+   "audio": "audios/transforma/tr9_amne_khabar_bimar_af.mp3"
+  },
+  "amne|khabar|bimar|neg": {
+   "gu": "અમને ખબર નથી કે તે બીમાર છે કે નહિ.",
+   "es": "No sabemos si él está enfermo.",
+   "audio": "audios/transforma/tr9_amne_khabar_bimar_neg.mp3"
+  },
+  "amne|khabar|bimar|preg": {
+   "gu": "શું અમને ખબર છે કે તે બીમાર છે?",
+   "es": "¿Sabemos que él está enfermo?",
+   "audio": "audios/transforma/tr9_amne_khabar_bimar_preg.mp3"
+  },
+  "amne|khatri|sachu|af": {
+   "gu": "અમને ખાતરી છે કે એ સાચું છે.",
+   "es": "Estamos seguros de que eso es verdad.",
+   "audio": "audios/transforma/tr9_amne_khatri_sachu_af.mp3"
+  },
+  "amne|khatri|sachu|neg": {
+   "gu": "અમને ખાતરી નથી કે એ સાચું છે કે નહિ.",
+   "es": "No estamos seguros de si eso es verdad.",
+   "audio": "audios/transforma/tr9_amne_khatri_sachu_neg.mp3"
+  },
+  "amne|khatri|sachu|preg": {
+   "gu": "શું અમને ખાતરી છે કે એ સાચું છે?",
+   "es": "¿Estamos seguros de que eso es verdad?",
+   "audio": "audios/transforma/tr9_amne_khatri_sachu_preg.mp3"
+  },
+  "amne|khatri|bimar|af": {
+   "gu": "અમને ખાતરી છે કે તે બીમાર છે.",
+   "es": "Estamos seguros de que él está enfermo.",
+   "audio": "audios/transforma/tr9_amne_khatri_bimar_af.mp3"
+  },
+  "amne|khatri|bimar|neg": {
+   "gu": "અમને ખાતરી નથી કે તે બીમાર છે કે નહિ.",
+   "es": "No estamos seguros de si él está enfermo.",
+   "audio": "audios/transforma/tr9_amne_khatri_bimar_neg.mp3"
+  },
+  "amne|khatri|bimar|preg": {
+   "gu": "શું અમને ખાતરી છે કે તે બીમાર છે?",
+   "es": "¿Estamos seguros de que él está enfermo?",
+   "audio": "audios/transforma/tr9_amne_khatri_bimar_preg.mp3"
+  }
+ },
+ "gramatica": "1.3.1"
+}
