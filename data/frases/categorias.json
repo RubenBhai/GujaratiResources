@@ -13,6 +13,12 @@
       "nombre": "Frases para conversar",
       "descripcion": "Para charlar con los hermanos y los vecinos.",
       "icono": "💬"
+    },
+    {
+      "set": "comentar",
+      "nombre": "Frases para comentar",
+      "descripcion": "Para dar un comentario en la reunión.",
+      "icono": "🙋"
     }
   ]
 }

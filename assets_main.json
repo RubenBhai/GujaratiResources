@@ -1088,28 +1088,33 @@
     },
     {
       "url": "data/frases/assets_frases.json",
-      "lastModified": 1796444095820,
-      "size": 2855
+      "lastModified": 1796732736262,
+      "size": 9209
     },
     {
       "url": "data/frases/assets_frases_versionado.json",
-      "lastModified": 1796444230087,
+      "lastModified": 1796706696116,
       "size": 8108
     },
     {
       "url": "data/frases/categorias.json",
-      "lastModified": 1796444095820,
-      "size": 502
+      "lastModified": 1796732736264,
+      "size": 665
+    },
+    {
+      "url": "data/frases/frases_comentar.json",
+      "lastModified": 1796732736261,
+      "size": 8331
     },
     {
       "url": "data/frases/frases_conversar.json",
-      "lastModified": 1796706598148,
-      "size": 8973
+      "lastModified": 1796732736264,
+      "size": 23539
     },
     {
       "url": "data/frases/frases_predicar.json",
-      "lastModified": 1796706598149,
-      "size": 5904
+      "lastModified": 1796732736265,
+      "size": 14893
     },
     {
       "url": "data/lectura/etapas.json",

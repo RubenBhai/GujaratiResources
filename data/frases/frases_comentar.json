@@ -1,0 +1,334 @@
+{
+ "categoria": "Frases para comentar",
+ "descripcion": "Frases sencillas para dar un comentario en la reunión.",
+ "frases": [
+  {
+   "id": "com-01",
+   "gu": "ઈસુ હંમેશાં મહેનત કરતા.",
+   "rom": "…",
+   "es": "Jesús siempre trabajaba duro.",
+   "audio": "audios/frases/comentar/com-01.mp3",
+   "lee": "1.1.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "ઈસુ હંમેશાં",
+     "rom": "…",
+     "es": "Jesús siempre",
+     "audio": "audios/frases/comentar/com-01-b1.mp3",
+     "lee": "1.1.3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "મહેનત કરતા.",
+     "rom": "…",
+     "es": "trabajaba duro.",
+     "audio": "audios/frases/comentar/com-01-b2.mp3",
+     "lee": "1.1.3"
+    }
+   ]
+  },
+  {
+   "id": "com-02",
+   "gu": "હું પણ એમ માનું છું.",
+   "rom": "…",
+   "es": "Yo también lo creo.",
+   "audio": "audios/frases/comentar/com-02.mp3",
+   "lee": "1.2.1",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "હું પણ",
+     "rom": "…",
+     "es": "Yo también",
+     "audio": "audios/frases/comentar/com-02-b1.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "એમ માનું છું.",
+     "rom": "…",
+     "es": "lo creo.",
+     "audio": "audios/frases/comentar/com-02-b2.mp3",
+     "lee": "1.1.3"
+    }
+   ]
+  },
+  {
+   "id": "com-03",
+   "gu": "આપણે પણ એમ કરી શકીએ.",
+   "rom": "…",
+   "es": "Nosotros también podemos hacerlo.",
+   "audio": "audios/frases/comentar/com-03.mp3",
+   "lee": "1.2.1",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "આપણે પણ",
+     "rom": "…",
+     "es": "Nosotros también",
+     "audio": "audios/frases/comentar/com-03-b1.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "એમ કરી શકીએ.",
+     "rom": "…",
+     "es": "podemos hacerlo.",
+     "audio": "audios/frases/comentar/com-03-b2.mp3",
+     "lee": "1.1.3"
+    }
+   ]
+  },
+  {
+   "id": "com-04",
+   "gu": "ઈસુ હંમેશાં પિતાની વાત માનતા.",
+   "rom": "…",
+   "es": "Jesús siempre obedecía a su Padre.",
+   "audio": "audios/frases/comentar/com-04.mp3",
+   "lee": "1.2.1",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "ઈસુ હંમેશાં",
+     "rom": "…",
+     "es": "Jesús siempre",
+     "audio": "audios/frases/comentar/com-04-b1.mp3",
+     "lee": "1.1.3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "પિતાની વાત માનતા.",
+     "rom": "…",
+     "es": "obedecía a su Padre.",
+     "audio": "audios/frases/comentar/com-04-b2.mp3",
+     "lee": "1.2.1"
+    }
+   ]
+  },
+  {
+   "id": "com-05",
+   "gu": "યહોવા હંમેશાં આપણી સાથે છે.",
+   "rom": "…",
+   "es": "Jehová siempre está con nosotros.",
+   "audio": "audios/frases/comentar/com-05.mp3",
+   "lee": "1.2.2",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "યહોવા હંમેશાં",
+     "rom": "…",
+     "es": "Jehová siempre",
+     "audio": "audios/frases/comentar/com-05-b1.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "આપણી સાથે છે.",
+     "rom": "…",
+     "es": "está con nosotros.",
+     "audio": "audios/frases/comentar/com-05-b2.mp3",
+     "lee": "1.2.2"
+    }
+   ]
+  },
+  {
+   "id": "com-06",
+   "gu": "યહોવા આપણને હિંમત આપે છે.",
+   "rom": "…",
+   "es": "Jehová nos da valor.",
+   "audio": "audios/frases/comentar/com-06.mp3",
+   "lee": "1.2.2",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "યહોવા આપણને",
+     "rom": "…",
+     "es": "Jehová nos",
+     "audio": "audios/frases/comentar/com-06-b1.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "હિંમત આપે છે.",
+     "rom": "…",
+     "es": "da valor.",
+     "audio": "audios/frases/comentar/com-06-b2.mp3",
+     "lee": "1.2.1"
+    }
+   ]
+  },
+  {
+   "id": "com-07",
+   "gu": "આ કલમમાં જોઈ શકાય છે કે યહોવા આપણને સમજે છે.",
+   "rom": "…",
+   "es": "En este versículo se ve que Jehová nos entiende.",
+   "audio": "audios/frases/comentar/com-07.mp3",
+   "lee": "1.2.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "આ કલમમાં",
+     "rom": "…",
+     "es": "En este versículo",
+     "audio": "audios/frases/comentar/com-07-b1.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "જોઈ શકાય છે કે",
+     "rom": "…",
+     "es": "se ve que",
+     "audio": "audios/frases/comentar/com-07-b2.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "id": "3",
+     "orden": "3",
+     "gu": "યહોવા આપણને સમજે છે.",
+     "rom": "…",
+     "es": "Jehová nos entiende.",
+     "audio": "audios/frases/comentar/com-07-b3.mp3",
+     "lee": "1.2.2"
+    }
+   ]
+  },
+  {
+   "id": "com-08",
+   "gu": "હું પણ બીજાઓને મદદ કરી શકું.",
+   "rom": "…",
+   "es": "Yo también puedo ayudar a otros.",
+   "audio": "audios/frases/comentar/com-08.mp3",
+   "lee": "1.2.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "હું પણ",
+     "rom": "…",
+     "es": "Yo también",
+     "audio": "audios/frases/comentar/com-08-b1.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "બીજાઓને મદદ કરી શકું.",
+     "rom": "…",
+     "es": "puedo ayudar a otros.",
+     "audio": "audios/frases/comentar/com-08-b2.mp3",
+     "lee": "1.2.3"
+    }
+   ]
+  },
+  {
+   "id": "com-09",
+   "gu": "આપણે ઈસુ જેવા બની શકીએ.",
+   "rom": "…",
+   "es": "Podemos ser como Jesús.",
+   "audio": "audios/frases/comentar/com-09.mp3",
+   "lee": "1.2.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "2",
+     "gu": "આપણે ઈસુ જેવા",
+     "rom": "…",
+     "es": "como Jesús.",
+     "audio": "audios/frases/comentar/com-09-b1.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "id": "2",
+     "orden": "1",
+     "gu": "બની શકીએ.",
+     "rom": "…",
+     "es": "Podemos ser",
+     "audio": "audios/frases/comentar/com-09-b2.mp3",
+     "lee": "1.2.3"
+    }
+   ]
+  },
+  {
+   "id": "com-10",
+   "gu": "આ સવાલનો જવાબ બીજી કલમમાં છે.",
+   "rom": "…",
+   "es": "La respuesta a esta pregunta está en el versículo 2.",
+   "audio": "audios/frases/comentar/com-10.mp3",
+   "lee": "1.2.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "આ સવાલનો જવાબ",
+     "rom": "…",
+     "es": "La respuesta a esta pregunta",
+     "audio": "audios/frases/comentar/com-10-b1.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "બીજી કલમમાં છે.",
+     "rom": "…",
+     "es": "está en el versículo 2.",
+     "audio": "audios/frases/comentar/com-10-b2.mp3",
+     "lee": "1.2.3"
+    }
+   ],
+   "sustituciones": [
+    {
+     "id": "2",
+     "s_id": "1",
+     "gu": "પહેલી કલમમાં છે.",
+     "rom": "…",
+     "es": "está en el versículo 1.",
+     "audio": "audios/frases/comentar/com-10-b2-s1.mp3",
+     "lee": "1.2.3"
+    }
+   ]
+  },
+  {
+   "id": "com-11",
+   "gu": "ઈસુ હંમેશાં બીજાઓને મદદ કરતા.",
+   "rom": "…",
+   "es": "Jesús siempre ayudaba a otros.",
+   "audio": "audios/frases/comentar/com-11.mp3",
+   "lee": "1.2.3",
+   "bloques": [
+    {
+     "id": "1",
+     "orden": "1",
+     "gu": "ઈસુ હંમેશાં",
+     "rom": "…",
+     "es": "Jesús siempre",
+     "audio": "audios/frases/comentar/com-11-b1.mp3",
+     "lee": "1.1.3"
+    },
+    {
+     "id": "2",
+     "orden": "2",
+     "gu": "બીજાઓને મદદ કરતા.",
+     "rom": "…",
+     "es": "ayudaba a otros.",
+     "audio": "audios/frases/comentar/com-11-b2.mp3",
+     "lee": "1.2.3"
+    }
+   ]
+  }
+ ]
+}
