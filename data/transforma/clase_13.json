@@ -1,0 +1,366 @@
+{
+ "id": "tr13",
+ "titulo": "Se me olvidó",
+ "badge": "Clase maestra 13",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "Con <span class=\"gu\">જવું</span> detrás, la acción queda hecha: <span class=\"gu\">ભૂલી ગયો</span> (se me olvidó), <span class=\"gu\">સમજી ગયો</span> (entendí), <span class=\"gu\">આવી ગયો</span> (ya llegué). Aunque en español se dice «se me olvidó», en gujarati va <span class=\"gu\">હું</span>, no <span class=\"gu\">મને</span>. El primer verbo queda en <span class=\"gu\">-ી</span> y no cambia; <span class=\"gu\">ગયો · ગઈ · ગયા</span> cambian según quién. En negativo se quita <span class=\"gu\">ગયો</span> y queda el pasado de la clase 12: <span class=\"gu\">હું ભૂલ્યો નહિ · હું ભૂલી નહિ · તમે ભૂલ્યા નહિ</span> (ahí <span class=\"gu\">ભૂલી</span> es el pasado de mujer). «Todavía no llego» es otra cosa: <span class=\"gu\">હજુ આવ્યો નથી</span>.",
+ "desde": "1.4.1",
+ "inicial": {
+  "persona": "hum",
+  "que": "bhuli",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "persona",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "hum",
+     "es": "yo",
+     "sub": "hombre",
+     "gu": "હું"
+    },
+    {
+     "id": "huf",
+     "es": "yo",
+     "sub": "mujer",
+     "gu": "હું"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "sub": "",
+     "gu": "તમે"
+    },
+    {
+     "id": "tem",
+     "es": "él",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "tef",
+     "es": "ella",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "ame",
+     "es": "nosotros",
+     "sub": "",
+     "gu": "અમે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "bhuli",
+     "es": "olvidarse"
+    },
+    {
+     "id": "samji",
+     "es": "entender"
+    },
+    {
+     "id": "aavi",
+     "es": "llegar"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "hum|bhuli|af": {
+   "gu": "હું ભૂલી ગયો.",
+   "es": "Se me olvidó.",
+   "audio": "audios/transforma/tr13_hum_bhuli_af.mp3"
+  },
+  "hum|bhuli|neg": {
+   "gu": "હું ભૂલ્યો નહિ.",
+   "es": "No se me olvidó.",
+   "audio": "audios/transforma/tr13_hum_bhuli_neg.mp3"
+  },
+  "hum|bhuli|preg": {
+   "gu": "શું હું ભૂલી ગયો?",
+   "es": "¿Se me olvidó?",
+   "audio": "audios/transforma/tr13_hum_bhuli_preg.mp3"
+  },
+  "hum|samji|af": {
+   "gu": "હું સમજી ગયો.",
+   "es": "Entendí.",
+   "audio": "audios/transforma/tr13_hum_samji_af.mp3"
+  },
+  "hum|samji|neg": {
+   "gu": "હું સમજ્યો નહિ.",
+   "es": "No entendí.",
+   "audio": "audios/transforma/tr13_hum_samji_neg.mp3"
+  },
+  "hum|samji|preg": {
+   "gu": "શું હું સમજી ગયો?",
+   "es": "¿Entendí?",
+   "audio": "audios/transforma/tr13_hum_samji_preg.mp3"
+  },
+  "hum|aavi|af": {
+   "gu": "હું આવી ગયો.",
+   "es": "Ya llegué.",
+   "audio": "audios/transforma/tr13_hum_aavi_af.mp3"
+  },
+  "hum|aavi|neg": {
+   "gu": "હું આવ્યો નહિ.",
+   "es": "No llegué.",
+   "audio": "audios/transforma/tr13_hum_aavi_neg.mp3"
+  },
+  "hum|aavi|preg": {
+   "gu": "શું હું આવી ગયો?",
+   "es": "¿Ya llegué?",
+   "audio": "audios/transforma/tr13_hum_aavi_preg.mp3"
+  },
+  "huf|bhuli|af": {
+   "gu": "હું ભૂલી ગઈ.",
+   "es": "Se me olvidó.",
+   "audio": "audios/transforma/tr13_huf_bhuli_af.mp3"
+  },
+  "huf|bhuli|neg": {
+   "gu": "હું ભૂલી નહિ.",
+   "es": "No se me olvidó.",
+   "audio": "audios/transforma/tr13_huf_bhuli_neg.mp3"
+  },
+  "huf|bhuli|preg": {
+   "gu": "શું હું ભૂલી ગઈ?",
+   "es": "¿Se me olvidó?",
+   "audio": "audios/transforma/tr13_huf_bhuli_preg.mp3"
+  },
+  "huf|samji|af": {
+   "gu": "હું સમજી ગઈ.",
+   "es": "Entendí.",
+   "audio": "audios/transforma/tr13_huf_samji_af.mp3"
+  },
+  "huf|samji|neg": {
+   "gu": "હું સમજી નહિ.",
+   "es": "No entendí.",
+   "audio": "audios/transforma/tr13_huf_samji_neg.mp3"
+  },
+  "huf|samji|preg": {
+   "gu": "શું હું સમજી ગઈ?",
+   "es": "¿Entendí?",
+   "audio": "audios/transforma/tr13_huf_samji_preg.mp3"
+  },
+  "huf|aavi|af": {
+   "gu": "હું આવી ગઈ.",
+   "es": "Ya llegué.",
+   "audio": "audios/transforma/tr13_huf_aavi_af.mp3"
+  },
+  "huf|aavi|neg": {
+   "gu": "હું આવી નહિ.",
+   "es": "No llegué.",
+   "audio": "audios/transforma/tr13_huf_aavi_neg.mp3"
+  },
+  "huf|aavi|preg": {
+   "gu": "શું હું આવી ગઈ?",
+   "es": "¿Ya llegué?",
+   "audio": "audios/transforma/tr13_huf_aavi_preg.mp3"
+  },
+  "tame|bhuli|af": {
+   "gu": "તમે ભૂલી ગયા.",
+   "es": "A usted se le olvidó.",
+   "audio": "audios/transforma/tr13_tame_bhuli_af.mp3"
+  },
+  "tame|bhuli|neg": {
+   "gu": "તમે ભૂલ્યા નહિ.",
+   "es": "A usted no se le olvidó.",
+   "audio": "audios/transforma/tr13_tame_bhuli_neg.mp3"
+  },
+  "tame|bhuli|preg": {
+   "gu": "શું તમે ભૂલી ગયા?",
+   "es": "¿Se le olvidó a usted?",
+   "audio": "audios/transforma/tr13_tame_bhuli_preg.mp3"
+  },
+  "tame|samji|af": {
+   "gu": "તમે સમજી ગયા.",
+   "es": "Usted entendió.",
+   "audio": "audios/transforma/tr13_tame_samji_af.mp3"
+  },
+  "tame|samji|neg": {
+   "gu": "તમે સમજ્યા નહિ.",
+   "es": "Usted no entendió.",
+   "audio": "audios/transforma/tr13_tame_samji_neg.mp3"
+  },
+  "tame|samji|preg": {
+   "gu": "શું તમે સમજી ગયા?",
+   "es": "¿Entendió usted?",
+   "audio": "audios/transforma/tr13_tame_samji_preg.mp3"
+  },
+  "tame|aavi|af": {
+   "gu": "તમે આવી ગયા.",
+   "es": "Usted ya llegó.",
+   "audio": "audios/transforma/tr13_tame_aavi_af.mp3"
+  },
+  "tame|aavi|neg": {
+   "gu": "તમે આવ્યા નહિ.",
+   "es": "Usted no llegó.",
+   "audio": "audios/transforma/tr13_tame_aavi_neg.mp3"
+  },
+  "tame|aavi|preg": {
+   "gu": "શું તમે આવી ગયા?",
+   "es": "¿Ya llegó usted?",
+   "audio": "audios/transforma/tr13_tame_aavi_preg.mp3"
+  },
+  "tem|bhuli|af": {
+   "gu": "તે ભૂલી ગયો.",
+   "es": "A él se le olvidó.",
+   "audio": "audios/transforma/tr13_tem_bhuli_af.mp3"
+  },
+  "tem|bhuli|neg": {
+   "gu": "તે ભૂલ્યો નહિ.",
+   "es": "A él no se le olvidó.",
+   "audio": "audios/transforma/tr13_tem_bhuli_neg.mp3"
+  },
+  "tem|bhuli|preg": {
+   "gu": "શું તે ભૂલી ગયો?",
+   "es": "¿Se le olvidó a él?",
+   "audio": "audios/transforma/tr13_tem_bhuli_preg.mp3"
+  },
+  "tem|samji|af": {
+   "gu": "તે સમજી ગયો.",
+   "es": "Él entendió.",
+   "audio": "audios/transforma/tr13_tem_samji_af.mp3"
+  },
+  "tem|samji|neg": {
+   "gu": "તે સમજ્યો નહિ.",
+   "es": "Él no entendió.",
+   "audio": "audios/transforma/tr13_tem_samji_neg.mp3"
+  },
+  "tem|samji|preg": {
+   "gu": "શું તે સમજી ગયો?",
+   "es": "¿Entendió él?",
+   "audio": "audios/transforma/tr13_tem_samji_preg.mp3"
+  },
+  "tem|aavi|af": {
+   "gu": "તે આવી ગયો.",
+   "es": "Él ya llegó.",
+   "audio": "audios/transforma/tr13_tem_aavi_af.mp3"
+  },
+  "tem|aavi|neg": {
+   "gu": "તે આવ્યો નહિ.",
+   "es": "Él no llegó.",
+   "audio": "audios/transforma/tr13_tem_aavi_neg.mp3"
+  },
+  "tem|aavi|preg": {
+   "gu": "શું તે આવી ગયો?",
+   "es": "¿Ya llegó él?",
+   "audio": "audios/transforma/tr13_tem_aavi_preg.mp3"
+  },
+  "tef|bhuli|af": {
+   "gu": "તે ભૂલી ગઈ.",
+   "es": "A ella se le olvidó.",
+   "audio": "audios/transforma/tr13_tef_bhuli_af.mp3"
+  },
+  "tef|bhuli|neg": {
+   "gu": "તે ભૂલી નહિ.",
+   "es": "A ella no se le olvidó.",
+   "audio": "audios/transforma/tr13_tef_bhuli_neg.mp3"
+  },
+  "tef|bhuli|preg": {
+   "gu": "શું તે ભૂલી ગઈ?",
+   "es": "¿Se le olvidó a ella?",
+   "audio": "audios/transforma/tr13_tef_bhuli_preg.mp3"
+  },
+  "tef|samji|af": {
+   "gu": "તે સમજી ગઈ.",
+   "es": "Ella entendió.",
+   "audio": "audios/transforma/tr13_tef_samji_af.mp3"
+  },
+  "tef|samji|neg": {
+   "gu": "તે સમજી નહિ.",
+   "es": "Ella no entendió.",
+   "audio": "audios/transforma/tr13_tef_samji_neg.mp3"
+  },
+  "tef|samji|preg": {
+   "gu": "શું તે સમજી ગઈ?",
+   "es": "¿Entendió ella?",
+   "audio": "audios/transforma/tr13_tef_samji_preg.mp3"
+  },
+  "tef|aavi|af": {
+   "gu": "તે આવી ગઈ.",
+   "es": "Ella ya llegó.",
+   "audio": "audios/transforma/tr13_tef_aavi_af.mp3"
+  },
+  "tef|aavi|neg": {
+   "gu": "તે આવી નહિ.",
+   "es": "Ella no llegó.",
+   "audio": "audios/transforma/tr13_tef_aavi_neg.mp3"
+  },
+  "tef|aavi|preg": {
+   "gu": "શું તે આવી ગઈ?",
+   "es": "¿Ya llegó ella?",
+   "audio": "audios/transforma/tr13_tef_aavi_preg.mp3"
+  },
+  "ame|bhuli|af": {
+   "gu": "અમે ભૂલી ગયા.",
+   "es": "Se nos olvidó.",
+   "audio": "audios/transforma/tr13_ame_bhuli_af.mp3"
+  },
+  "ame|bhuli|neg": {
+   "gu": "અમે ભૂલ્યા નહિ.",
+   "es": "No se nos olvidó.",
+   "audio": "audios/transforma/tr13_ame_bhuli_neg.mp3"
+  },
+  "ame|bhuli|preg": {
+   "gu": "શું અમે ભૂલી ગયા?",
+   "es": "¿Se nos olvidó?",
+   "audio": "audios/transforma/tr13_ame_bhuli_preg.mp3"
+  },
+  "ame|samji|af": {
+   "gu": "અમે સમજી ગયા.",
+   "es": "Entendimos.",
+   "audio": "audios/transforma/tr13_ame_samji_af.mp3"
+  },
+  "ame|samji|neg": {
+   "gu": "અમે સમજ્યા નહિ.",
+   "es": "No entendimos.",
+   "audio": "audios/transforma/tr13_ame_samji_neg.mp3"
+  },
+  "ame|samji|preg": {
+   "gu": "શું અમે સમજી ગયા?",
+   "es": "¿Entendimos?",
+   "audio": "audios/transforma/tr13_ame_samji_preg.mp3"
+  },
+  "ame|aavi|af": {
+   "gu": "અમે આવી ગયા.",
+   "es": "Ya llegamos.",
+   "audio": "audios/transforma/tr13_ame_aavi_af.mp3"
+  },
+  "ame|aavi|neg": {
+   "gu": "અમે આવ્યા નહિ.",
+   "es": "No llegamos.",
+   "audio": "audios/transforma/tr13_ame_aavi_neg.mp3"
+  },
+  "ame|aavi|preg": {
+   "gu": "શું અમે આવી ગયા?",
+   "es": "¿Ya llegamos?",
+   "audio": "audios/transforma/tr13_ame_aavi_preg.mp3"
+  }
+ },
+ "gramatica": "1.4.1"
+}

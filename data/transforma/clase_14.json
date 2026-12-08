@@ -1,0 +1,363 @@
+{
+ "id": "tr14",
+ "titulo": "Lo leí",
+ "badge": "Clase maestra 14",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "En pasado, con casi todos los verbos que llevan cosa (leer, hacer, escribir), quien lo hace cambia: <span class=\"gu\">હું → મેં</span>, <span class=\"gu\">તે → તેણે</span> (<span class=\"gu\">તમે</span> queda igual; <span class=\"gu\">ભૂલવું</span> y <span class=\"gu\">સમજવું</span>, de la clase 13, siguen con <span class=\"gu\">હું</span>). Y el verbo concuerda con la cosa, no con la persona: <span class=\"gu\">પુસ્તક</span> (neutro) → <span class=\"gu\">વાંચ્યું</span>, <span class=\"gu\">કલમ</span> (femenino) → <span class=\"gu\">વાંચી</span>, <span class=\"gu\">લેખ</span> (masculino) → <span class=\"gu\">વાંચ્યો</span>. En plural: <span class=\"gu\">વાંચ્યાં · વાંચી · વાંચ્યા</span> (libros · versículos · artículos). Por eso, con la misma cosa, el verbo es igual para <span class=\"gu\">મેં</span>, <span class=\"gu\">તમે</span> y <span class=\"gu\">તેણે</span>. En negativo, <span class=\"gu\">નહિ</span> al final, como en la clase 12.",
+ "desde": "1.4.2",
+ "inicial": {
+  "quien": "me",
+  "que": "pustak",
+  "cuantos": "uno",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "quien",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "me",
+     "es": "yo",
+     "gu": "મેં"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "gu": "તમે"
+    },
+    {
+     "id": "tene",
+     "es": "él, ella",
+     "gu": "તેણે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "pustak",
+     "es": "libro",
+     "sub": "neutro"
+    },
+    {
+     "id": "kalam",
+     "es": "versículo",
+     "sub": "femenino"
+    },
+    {
+     "id": "lekh",
+     "es": "artículo",
+     "sub": "masculino"
+    }
+   ]
+  },
+  {
+   "id": "cuantos",
+   "label": "¿Cuántos?",
+   "opciones": [
+    {
+     "id": "uno",
+     "es": "uno"
+    },
+    {
+     "id": "varios",
+     "es": "varios"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "me|pustak|uno|af": {
+   "gu": "મેં આ પુસ્તક વાંચ્યું.",
+   "es": "Leí este libro.",
+   "audio": "audios/transforma/tr14_me_pustak_uno_af.mp3"
+  },
+  "me|pustak|uno|neg": {
+   "gu": "મેં આ પુસ્તક વાંચ્યું નહિ.",
+   "es": "No leí este libro.",
+   "audio": "audios/transforma/tr14_me_pustak_uno_neg.mp3"
+  },
+  "me|pustak|uno|preg": {
+   "gu": "શું મેં આ પુસ્તક વાંચ્યું?",
+   "es": "¿Leí este libro?",
+   "audio": "audios/transforma/tr14_me_pustak_uno_preg.mp3"
+  },
+  "me|pustak|varios|af": {
+   "gu": "મેં આ પુસ્તકો વાંચ્યાં.",
+   "es": "Leí estos libros.",
+   "audio": "audios/transforma/tr14_me_pustak_varios_af.mp3"
+  },
+  "me|pustak|varios|neg": {
+   "gu": "મેં આ પુસ્તકો વાંચ્યાં નહિ.",
+   "es": "No leí estos libros.",
+   "audio": "audios/transforma/tr14_me_pustak_varios_neg.mp3"
+  },
+  "me|pustak|varios|preg": {
+   "gu": "શું મેં આ પુસ્તકો વાંચ્યાં?",
+   "es": "¿Leí estos libros?",
+   "audio": "audios/transforma/tr14_me_pustak_varios_preg.mp3"
+  },
+  "me|kalam|uno|af": {
+   "gu": "મેં આ કલમ વાંચી.",
+   "es": "Leí este versículo.",
+   "audio": "audios/transforma/tr14_me_kalam_uno_af.mp3"
+  },
+  "me|kalam|uno|neg": {
+   "gu": "મેં આ કલમ વાંચી નહિ.",
+   "es": "No leí este versículo.",
+   "audio": "audios/transforma/tr14_me_kalam_uno_neg.mp3"
+  },
+  "me|kalam|uno|preg": {
+   "gu": "શું મેં આ કલમ વાંચી?",
+   "es": "¿Leí este versículo?",
+   "audio": "audios/transforma/tr14_me_kalam_uno_preg.mp3"
+  },
+  "me|kalam|varios|af": {
+   "gu": "મેં આ કલમો વાંચી.",
+   "es": "Leí estos versículos.",
+   "audio": "audios/transforma/tr14_me_kalam_varios_af.mp3"
+  },
+  "me|kalam|varios|neg": {
+   "gu": "મેં આ કલમો વાંચી નહિ.",
+   "es": "No leí estos versículos.",
+   "audio": "audios/transforma/tr14_me_kalam_varios_neg.mp3"
+  },
+  "me|kalam|varios|preg": {
+   "gu": "શું મેં આ કલમો વાંચી?",
+   "es": "¿Leí estos versículos?",
+   "audio": "audios/transforma/tr14_me_kalam_varios_preg.mp3"
+  },
+  "me|lekh|uno|af": {
+   "gu": "મેં આ લેખ વાંચ્યો.",
+   "es": "Leí este artículo.",
+   "audio": "audios/transforma/tr14_me_lekh_uno_af.mp3"
+  },
+  "me|lekh|uno|neg": {
+   "gu": "મેં આ લેખ વાંચ્યો નહિ.",
+   "es": "No leí este artículo.",
+   "audio": "audios/transforma/tr14_me_lekh_uno_neg.mp3"
+  },
+  "me|lekh|uno|preg": {
+   "gu": "શું મેં આ લેખ વાંચ્યો?",
+   "es": "¿Leí este artículo?",
+   "audio": "audios/transforma/tr14_me_lekh_uno_preg.mp3"
+  },
+  "me|lekh|varios|af": {
+   "gu": "મેં આ લેખો વાંચ્યા.",
+   "es": "Leí estos artículos.",
+   "audio": "audios/transforma/tr14_me_lekh_varios_af.mp3"
+  },
+  "me|lekh|varios|neg": {
+   "gu": "મેં આ લેખો વાંચ્યા નહિ.",
+   "es": "No leí estos artículos.",
+   "audio": "audios/transforma/tr14_me_lekh_varios_neg.mp3"
+  },
+  "me|lekh|varios|preg": {
+   "gu": "શું મેં આ લેખો વાંચ્યા?",
+   "es": "¿Leí estos artículos?",
+   "audio": "audios/transforma/tr14_me_lekh_varios_preg.mp3"
+  },
+  "tame|pustak|uno|af": {
+   "gu": "તમે આ પુસ્તક વાંચ્યું.",
+   "es": "Usted leyó este libro.",
+   "audio": "audios/transforma/tr14_tame_pustak_uno_af.mp3"
+  },
+  "tame|pustak|uno|neg": {
+   "gu": "તમે આ પુસ્તક વાંચ્યું નહિ.",
+   "es": "Usted no leyó este libro.",
+   "audio": "audios/transforma/tr14_tame_pustak_uno_neg.mp3"
+  },
+  "tame|pustak|uno|preg": {
+   "gu": "શું તમે આ પુસ્તક વાંચ્યું?",
+   "es": "¿Leyó usted este libro?",
+   "audio": "audios/transforma/tr14_tame_pustak_uno_preg.mp3"
+  },
+  "tame|pustak|varios|af": {
+   "gu": "તમે આ પુસ્તકો વાંચ્યાં.",
+   "es": "Usted leyó estos libros.",
+   "audio": "audios/transforma/tr14_tame_pustak_varios_af.mp3"
+  },
+  "tame|pustak|varios|neg": {
+   "gu": "તમે આ પુસ્તકો વાંચ્યાં નહિ.",
+   "es": "Usted no leyó estos libros.",
+   "audio": "audios/transforma/tr14_tame_pustak_varios_neg.mp3"
+  },
+  "tame|pustak|varios|preg": {
+   "gu": "શું તમે આ પુસ્તકો વાંચ્યાં?",
+   "es": "¿Leyó usted estos libros?",
+   "audio": "audios/transforma/tr14_tame_pustak_varios_preg.mp3"
+  },
+  "tame|kalam|uno|af": {
+   "gu": "તમે આ કલમ વાંચી.",
+   "es": "Usted leyó este versículo.",
+   "audio": "audios/transforma/tr14_tame_kalam_uno_af.mp3"
+  },
+  "tame|kalam|uno|neg": {
+   "gu": "તમે આ કલમ વાંચી નહિ.",
+   "es": "Usted no leyó este versículo.",
+   "audio": "audios/transforma/tr14_tame_kalam_uno_neg.mp3"
+  },
+  "tame|kalam|uno|preg": {
+   "gu": "શું તમે આ કલમ વાંચી?",
+   "es": "¿Leyó usted este versículo?",
+   "audio": "audios/transforma/tr14_tame_kalam_uno_preg.mp3"
+  },
+  "tame|kalam|varios|af": {
+   "gu": "તમે આ કલમો વાંચી.",
+   "es": "Usted leyó estos versículos.",
+   "audio": "audios/transforma/tr14_tame_kalam_varios_af.mp3"
+  },
+  "tame|kalam|varios|neg": {
+   "gu": "તમે આ કલમો વાંચી નહિ.",
+   "es": "Usted no leyó estos versículos.",
+   "audio": "audios/transforma/tr14_tame_kalam_varios_neg.mp3"
+  },
+  "tame|kalam|varios|preg": {
+   "gu": "શું તમે આ કલમો વાંચી?",
+   "es": "¿Leyó usted estos versículos?",
+   "audio": "audios/transforma/tr14_tame_kalam_varios_preg.mp3"
+  },
+  "tame|lekh|uno|af": {
+   "gu": "તમે આ લેખ વાંચ્યો.",
+   "es": "Usted leyó este artículo.",
+   "audio": "audios/transforma/tr14_tame_lekh_uno_af.mp3"
+  },
+  "tame|lekh|uno|neg": {
+   "gu": "તમે આ લેખ વાંચ્યો નહિ.",
+   "es": "Usted no leyó este artículo.",
+   "audio": "audios/transforma/tr14_tame_lekh_uno_neg.mp3"
+  },
+  "tame|lekh|uno|preg": {
+   "gu": "શું તમે આ લેખ વાંચ્યો?",
+   "es": "¿Leyó usted este artículo?",
+   "audio": "audios/transforma/tr14_tame_lekh_uno_preg.mp3"
+  },
+  "tame|lekh|varios|af": {
+   "gu": "તમે આ લેખો વાંચ્યા.",
+   "es": "Usted leyó estos artículos.",
+   "audio": "audios/transforma/tr14_tame_lekh_varios_af.mp3"
+  },
+  "tame|lekh|varios|neg": {
+   "gu": "તમે આ લેખો વાંચ્યા નહિ.",
+   "es": "Usted no leyó estos artículos.",
+   "audio": "audios/transforma/tr14_tame_lekh_varios_neg.mp3"
+  },
+  "tame|lekh|varios|preg": {
+   "gu": "શું તમે આ લેખો વાંચ્યા?",
+   "es": "¿Leyó usted estos artículos?",
+   "audio": "audios/transforma/tr14_tame_lekh_varios_preg.mp3"
+  },
+  "tene|pustak|uno|af": {
+   "gu": "તેણે આ પુસ્તક વાંચ્યું.",
+   "es": "Leyó este libro.",
+   "audio": "audios/transforma/tr14_tene_pustak_uno_af.mp3"
+  },
+  "tene|pustak|uno|neg": {
+   "gu": "તેણે આ પુસ્તક વાંચ્યું નહિ.",
+   "es": "No leyó este libro.",
+   "audio": "audios/transforma/tr14_tene_pustak_uno_neg.mp3"
+  },
+  "tene|pustak|uno|preg": {
+   "gu": "શું તેણે આ પુસ્તક વાંચ્યું?",
+   "es": "¿Leyó este libro?",
+   "audio": "audios/transforma/tr14_tene_pustak_uno_preg.mp3"
+  },
+  "tene|pustak|varios|af": {
+   "gu": "તેણે આ પુસ્તકો વાંચ્યાં.",
+   "es": "Leyó estos libros.",
+   "audio": "audios/transforma/tr14_tene_pustak_varios_af.mp3"
+  },
+  "tene|pustak|varios|neg": {
+   "gu": "તેણે આ પુસ્તકો વાંચ્યાં નહિ.",
+   "es": "No leyó estos libros.",
+   "audio": "audios/transforma/tr14_tene_pustak_varios_neg.mp3"
+  },
+  "tene|pustak|varios|preg": {
+   "gu": "શું તેણે આ પુસ્તકો વાંચ્યાં?",
+   "es": "¿Leyó estos libros?",
+   "audio": "audios/transforma/tr14_tene_pustak_varios_preg.mp3"
+  },
+  "tene|kalam|uno|af": {
+   "gu": "તેણે આ કલમ વાંચી.",
+   "es": "Leyó este versículo.",
+   "audio": "audios/transforma/tr14_tene_kalam_uno_af.mp3"
+  },
+  "tene|kalam|uno|neg": {
+   "gu": "તેણે આ કલમ વાંચી નહિ.",
+   "es": "No leyó este versículo.",
+   "audio": "audios/transforma/tr14_tene_kalam_uno_neg.mp3"
+  },
+  "tene|kalam|uno|preg": {
+   "gu": "શું તેણે આ કલમ વાંચી?",
+   "es": "¿Leyó este versículo?",
+   "audio": "audios/transforma/tr14_tene_kalam_uno_preg.mp3"
+  },
+  "tene|kalam|varios|af": {
+   "gu": "તેણે આ કલમો વાંચી.",
+   "es": "Leyó estos versículos.",
+   "audio": "audios/transforma/tr14_tene_kalam_varios_af.mp3"
+  },
+  "tene|kalam|varios|neg": {
+   "gu": "તેણે આ કલમો વાંચી નહિ.",
+   "es": "No leyó estos versículos.",
+   "audio": "audios/transforma/tr14_tene_kalam_varios_neg.mp3"
+  },
+  "tene|kalam|varios|preg": {
+   "gu": "શું તેણે આ કલમો વાંચી?",
+   "es": "¿Leyó estos versículos?",
+   "audio": "audios/transforma/tr14_tene_kalam_varios_preg.mp3"
+  },
+  "tene|lekh|uno|af": {
+   "gu": "તેણે આ લેખ વાંચ્યો.",
+   "es": "Leyó este artículo.",
+   "audio": "audios/transforma/tr14_tene_lekh_uno_af.mp3"
+  },
+  "tene|lekh|uno|neg": {
+   "gu": "તેણે આ લેખ વાંચ્યો નહિ.",
+   "es": "No leyó este artículo.",
+   "audio": "audios/transforma/tr14_tene_lekh_uno_neg.mp3"
+  },
+  "tene|lekh|uno|preg": {
+   "gu": "શું તેણે આ લેખ વાંચ્યો?",
+   "es": "¿Leyó este artículo?",
+   "audio": "audios/transforma/tr14_tene_lekh_uno_preg.mp3"
+  },
+  "tene|lekh|varios|af": {
+   "gu": "તેણે આ લેખો વાંચ્યા.",
+   "es": "Leyó estos artículos.",
+   "audio": "audios/transforma/tr14_tene_lekh_varios_af.mp3"
+  },
+  "tene|lekh|varios|neg": {
+   "gu": "તેણે આ લેખો વાંચ્યા નહિ.",
+   "es": "No leyó estos artículos.",
+   "audio": "audios/transforma/tr14_tene_lekh_varios_neg.mp3"
+  },
+  "tene|lekh|varios|preg": {
+   "gu": "શું તેણે આ લેખો વાંચ્યા?",
+   "es": "¿Leyó estos artículos?",
+   "audio": "audios/transforma/tr14_tene_lekh_varios_preg.mp3"
+  }
+ },
+ "gramatica": "1.4.2"
+}

@@ -1,0 +1,369 @@
+{
+ "id": "tr12",
+ "titulo": "Vine",
+ "badge": "Clase maestra 12",
+ "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
+ "nota_html": "El verbo concuerda con quien lo hace: <span class=\"gu\">આવ્યો · આવી · આવ્યા</span> (hombre · mujer · usted o nosotros). <span class=\"gu\">જવું</span> y <span class=\"gu\">બેસવું</span> cambian más: <span class=\"gu\">ગયો · ગઈ · ગયા</span>, <span class=\"gu\">બેઠો · બેઠી · બેઠા</span>. En negativo, <span class=\"gu\">નહિ</span> va después del verbo: <span class=\"gu\">હું સભામાં આવ્યો નહિ</span> (también se dice <span class=\"gu\">હું સભામાં ન આવ્યો</span>, con <span class=\"gu\">ન</span> antes del verbo). Ojo: <span class=\"gu\">આવ્યો નથી</span> es otra cosa: «no ha venido» (hasta ahora); con <span class=\"gu\">હજુ</span>, «todavía no ha venido».",
+ "desde": "1.4.1",
+ "inicial": {
+  "persona": "hum",
+  "que": "aavvu",
+  "forma": "af"
+ },
+ "grupos": [
+  {
+   "id": "persona",
+   "label": "¿Quién?",
+   "opciones": [
+    {
+     "id": "hum",
+     "es": "yo",
+     "sub": "hombre",
+     "gu": "હું"
+    },
+    {
+     "id": "huf",
+     "es": "yo",
+     "sub": "mujer",
+     "gu": "હું"
+    },
+    {
+     "id": "tame",
+     "es": "usted",
+     "sub": "",
+     "gu": "તમે"
+    },
+    {
+     "id": "tem",
+     "es": "él",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "tef",
+     "es": "ella",
+     "sub": "",
+     "gu": "તે"
+    },
+    {
+     "id": "ame",
+     "es": "nosotros",
+     "sub": "",
+     "gu": "અમે"
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "label": "¿Qué?",
+   "opciones": [
+    {
+     "id": "aavvu",
+     "es": "venir",
+     "sub": "a la reunión"
+    },
+    {
+     "id": "javu",
+     "es": "ir",
+     "sub": "a casa"
+    },
+    {
+     "id": "besvu",
+     "es": "sentarse",
+     "sub": "adelante"
+    }
+   ]
+  },
+  {
+   "id": "forma",
+   "label": "Forma",
+   "opciones": [
+    {
+     "id": "af",
+     "es": "afirmativo"
+    },
+    {
+     "id": "neg",
+     "es": "negativo"
+    },
+    {
+     "id": "preg",
+     "es": "pregunta"
+    }
+   ]
+  }
+ ],
+ "frases": {
+  "hum|aavvu|af": {
+   "gu": "હું સભામાં આવ્યો.",
+   "es": "Vine a la reunión.",
+   "audio": "audios/transforma/tr12_hum_aavvu_af.mp3"
+  },
+  "hum|aavvu|neg": {
+   "gu": "હું સભામાં આવ્યો નહિ.",
+   "es": "No vine a la reunión.",
+   "audio": "audios/transforma/tr12_hum_aavvu_neg.mp3"
+  },
+  "hum|aavvu|preg": {
+   "gu": "શું હું સભામાં આવ્યો?",
+   "es": "¿Vine a la reunión?",
+   "audio": "audios/transforma/tr12_hum_aavvu_preg.mp3"
+  },
+  "hum|javu|af": {
+   "gu": "હું ઘરે ગયો.",
+   "es": "Fui a casa.",
+   "audio": "audios/transforma/tr12_hum_javu_af.mp3"
+  },
+  "hum|javu|neg": {
+   "gu": "હું ઘરે ગયો નહિ.",
+   "es": "No fui a casa.",
+   "audio": "audios/transforma/tr12_hum_javu_neg.mp3"
+  },
+  "hum|javu|preg": {
+   "gu": "શું હું ઘરે ગયો?",
+   "es": "¿Fui a casa?",
+   "audio": "audios/transforma/tr12_hum_javu_preg.mp3"
+  },
+  "hum|besvu|af": {
+   "gu": "હું આગળ બેઠો.",
+   "es": "Me senté adelante.",
+   "audio": "audios/transforma/tr12_hum_besvu_af.mp3"
+  },
+  "hum|besvu|neg": {
+   "gu": "હું આગળ બેઠો નહિ.",
+   "es": "No me senté adelante.",
+   "audio": "audios/transforma/tr12_hum_besvu_neg.mp3"
+  },
+  "hum|besvu|preg": {
+   "gu": "શું હું આગળ બેઠો?",
+   "es": "¿Me senté adelante?",
+   "audio": "audios/transforma/tr12_hum_besvu_preg.mp3"
+  },
+  "huf|aavvu|af": {
+   "gu": "હું સભામાં આવી.",
+   "es": "Vine a la reunión.",
+   "audio": "audios/transforma/tr12_huf_aavvu_af.mp3"
+  },
+  "huf|aavvu|neg": {
+   "gu": "હું સભામાં આવી નહિ.",
+   "es": "No vine a la reunión.",
+   "audio": "audios/transforma/tr12_huf_aavvu_neg.mp3"
+  },
+  "huf|aavvu|preg": {
+   "gu": "શું હું સભામાં આવી?",
+   "es": "¿Vine a la reunión?",
+   "audio": "audios/transforma/tr12_huf_aavvu_preg.mp3"
+  },
+  "huf|javu|af": {
+   "gu": "હું ઘરે ગઈ.",
+   "es": "Fui a casa.",
+   "audio": "audios/transforma/tr12_huf_javu_af.mp3"
+  },
+  "huf|javu|neg": {
+   "gu": "હું ઘરે ગઈ નહિ.",
+   "es": "No fui a casa.",
+   "audio": "audios/transforma/tr12_huf_javu_neg.mp3"
+  },
+  "huf|javu|preg": {
+   "gu": "શું હું ઘરે ગઈ?",
+   "es": "¿Fui a casa?",
+   "audio": "audios/transforma/tr12_huf_javu_preg.mp3"
+  },
+  "huf|besvu|af": {
+   "gu": "હું આગળ બેઠી.",
+   "es": "Me senté adelante.",
+   "audio": "audios/transforma/tr12_huf_besvu_af.mp3"
+  },
+  "huf|besvu|neg": {
+   "gu": "હું આગળ બેઠી નહિ.",
+   "es": "No me senté adelante.",
+   "audio": "audios/transforma/tr12_huf_besvu_neg.mp3"
+  },
+  "huf|besvu|preg": {
+   "gu": "શું હું આગળ બેઠી?",
+   "es": "¿Me senté adelante?",
+   "audio": "audios/transforma/tr12_huf_besvu_preg.mp3"
+  },
+  "tame|aavvu|af": {
+   "gu": "તમે સભામાં આવ્યા.",
+   "es": "Usted vino a la reunión.",
+   "audio": "audios/transforma/tr12_tame_aavvu_af.mp3"
+  },
+  "tame|aavvu|neg": {
+   "gu": "તમે સભામાં આવ્યા નહિ.",
+   "es": "Usted no vino a la reunión.",
+   "audio": "audios/transforma/tr12_tame_aavvu_neg.mp3"
+  },
+  "tame|aavvu|preg": {
+   "gu": "શું તમે સભામાં આવ્યા?",
+   "es": "¿Vino usted a la reunión?",
+   "audio": "audios/transforma/tr12_tame_aavvu_preg.mp3"
+  },
+  "tame|javu|af": {
+   "gu": "તમે ઘરે ગયા.",
+   "es": "Usted fue a casa.",
+   "audio": "audios/transforma/tr12_tame_javu_af.mp3"
+  },
+  "tame|javu|neg": {
+   "gu": "તમે ઘરે ગયા નહિ.",
+   "es": "Usted no fue a casa.",
+   "audio": "audios/transforma/tr12_tame_javu_neg.mp3"
+  },
+  "tame|javu|preg": {
+   "gu": "શું તમે ઘરે ગયા?",
+   "es": "¿Fue usted a casa?",
+   "audio": "audios/transforma/tr12_tame_javu_preg.mp3"
+  },
+  "tame|besvu|af": {
+   "gu": "તમે આગળ બેઠા.",
+   "es": "Usted se sentó adelante.",
+   "audio": "audios/transforma/tr12_tame_besvu_af.mp3"
+  },
+  "tame|besvu|neg": {
+   "gu": "તમે આગળ બેઠા નહિ.",
+   "es": "Usted no se sentó adelante.",
+   "audio": "audios/transforma/tr12_tame_besvu_neg.mp3"
+  },
+  "tame|besvu|preg": {
+   "gu": "શું તમે આગળ બેઠા?",
+   "es": "¿Se sentó usted adelante?",
+   "audio": "audios/transforma/tr12_tame_besvu_preg.mp3"
+  },
+  "tem|aavvu|af": {
+   "gu": "તે સભામાં આવ્યો.",
+   "es": "Él vino a la reunión.",
+   "audio": "audios/transforma/tr12_tem_aavvu_af.mp3"
+  },
+  "tem|aavvu|neg": {
+   "gu": "તે સભામાં આવ્યો નહિ.",
+   "es": "Él no vino a la reunión.",
+   "audio": "audios/transforma/tr12_tem_aavvu_neg.mp3"
+  },
+  "tem|aavvu|preg": {
+   "gu": "શું તે સભામાં આવ્યો?",
+   "es": "¿Vino él a la reunión?",
+   "audio": "audios/transforma/tr12_tem_aavvu_preg.mp3"
+  },
+  "tem|javu|af": {
+   "gu": "તે ઘરે ગયો.",
+   "es": "Él fue a casa.",
+   "audio": "audios/transforma/tr12_tem_javu_af.mp3"
+  },
+  "tem|javu|neg": {
+   "gu": "તે ઘરે ગયો નહિ.",
+   "es": "Él no fue a casa.",
+   "audio": "audios/transforma/tr12_tem_javu_neg.mp3"
+  },
+  "tem|javu|preg": {
+   "gu": "શું તે ઘરે ગયો?",
+   "es": "¿Fue él a casa?",
+   "audio": "audios/transforma/tr12_tem_javu_preg.mp3"
+  },
+  "tem|besvu|af": {
+   "gu": "તે આગળ બેઠો.",
+   "es": "Él se sentó adelante.",
+   "audio": "audios/transforma/tr12_tem_besvu_af.mp3"
+  },
+  "tem|besvu|neg": {
+   "gu": "તે આગળ બેઠો નહિ.",
+   "es": "Él no se sentó adelante.",
+   "audio": "audios/transforma/tr12_tem_besvu_neg.mp3"
+  },
+  "tem|besvu|preg": {
+   "gu": "શું તે આગળ બેઠો?",
+   "es": "¿Se sentó él adelante?",
+   "audio": "audios/transforma/tr12_tem_besvu_preg.mp3"
+  },
+  "tef|aavvu|af": {
+   "gu": "તે સભામાં આવી.",
+   "es": "Ella vino a la reunión.",
+   "audio": "audios/transforma/tr12_tef_aavvu_af.mp3"
+  },
+  "tef|aavvu|neg": {
+   "gu": "તે સભામાં આવી નહિ.",
+   "es": "Ella no vino a la reunión.",
+   "audio": "audios/transforma/tr12_tef_aavvu_neg.mp3"
+  },
+  "tef|aavvu|preg": {
+   "gu": "શું તે સભામાં આવી?",
+   "es": "¿Vino ella a la reunión?",
+   "audio": "audios/transforma/tr12_tef_aavvu_preg.mp3"
+  },
+  "tef|javu|af": {
+   "gu": "તે ઘરે ગઈ.",
+   "es": "Ella fue a casa.",
+   "audio": "audios/transforma/tr12_tef_javu_af.mp3"
+  },
+  "tef|javu|neg": {
+   "gu": "તે ઘરે ગઈ નહિ.",
+   "es": "Ella no fue a casa.",
+   "audio": "audios/transforma/tr12_tef_javu_neg.mp3"
+  },
+  "tef|javu|preg": {
+   "gu": "શું તે ઘરે ગઈ?",
+   "es": "¿Fue ella a casa?",
+   "audio": "audios/transforma/tr12_tef_javu_preg.mp3"
+  },
+  "tef|besvu|af": {
+   "gu": "તે આગળ બેઠી.",
+   "es": "Ella se sentó adelante.",
+   "audio": "audios/transforma/tr12_tef_besvu_af.mp3"
+  },
+  "tef|besvu|neg": {
+   "gu": "તે આગળ બેઠી નહિ.",
+   "es": "Ella no se sentó adelante.",
+   "audio": "audios/transforma/tr12_tef_besvu_neg.mp3"
+  },
+  "tef|besvu|preg": {
+   "gu": "શું તે આગળ બેઠી?",
+   "es": "¿Se sentó ella adelante?",
+   "audio": "audios/transforma/tr12_tef_besvu_preg.mp3"
+  },
+  "ame|aavvu|af": {
+   "gu": "અમે સભામાં આવ્યા.",
+   "es": "Vinimos a la reunión.",
+   "audio": "audios/transforma/tr12_ame_aavvu_af.mp3"
+  },
+  "ame|aavvu|neg": {
+   "gu": "અમે સભામાં આવ્યા નહિ.",
+   "es": "No vinimos a la reunión.",
+   "audio": "audios/transforma/tr12_ame_aavvu_neg.mp3"
+  },
+  "ame|aavvu|preg": {
+   "gu": "શું અમે સભામાં આવ્યા?",
+   "es": "¿Vinimos a la reunión?",
+   "audio": "audios/transforma/tr12_ame_aavvu_preg.mp3"
+  },
+  "ame|javu|af": {
+   "gu": "અમે ઘરે ગયા.",
+   "es": "Fuimos a casa.",
+   "audio": "audios/transforma/tr12_ame_javu_af.mp3"
+  },
+  "ame|javu|neg": {
+   "gu": "અમે ઘરે ગયા નહિ.",
+   "es": "No fuimos a casa.",
+   "audio": "audios/transforma/tr12_ame_javu_neg.mp3"
+  },
+  "ame|javu|preg": {
+   "gu": "શું અમે ઘરે ગયા?",
+   "es": "¿Fuimos a casa?",
+   "audio": "audios/transforma/tr12_ame_javu_preg.mp3"
+  },
+  "ame|besvu|af": {
+   "gu": "અમે આગળ બેઠા.",
+   "es": "Nos sentamos adelante.",
+   "audio": "audios/transforma/tr12_ame_besvu_af.mp3"
+  },
+  "ame|besvu|neg": {
+   "gu": "અમે આગળ બેઠા નહિ.",
+   "es": "No nos sentamos adelante.",
+   "audio": "audios/transforma/tr12_ame_besvu_neg.mp3"
+  },
+  "ame|besvu|preg": {
+   "gu": "શું અમે આગળ બેઠા?",
+   "es": "¿Nos sentamos adelante?",
+   "audio": "audios/transforma/tr12_ame_besvu_preg.mp3"
+  }
+ },
+ "gramatica": "1.4.1"
+}

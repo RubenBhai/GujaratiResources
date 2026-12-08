@@ -80,21 +80,24 @@
   },
   {
    "n": 12,
-   "t": "Ya vine",
+   "t": "Vine",
    "d": "el pasado: venir, ir, sentarse",
-   "desde": "1.4.1"
+   "desde": "1.4.1",
+   "listo": true
   },
   {
    "n": 13,
    "t": "Se me olvidó",
    "d": "olvidarse, entender, llegar",
-   "desde": "1.4.1"
+   "desde": "1.4.1",
+   "listo": true
   },
   {
    "n": 14,
    "t": "Lo leí",
    "d": "el pasado: lo que hice",
-   "desde": "1.4.2"
+   "desde": "1.4.2",
+   "listo": true
   }
  ]
 }
