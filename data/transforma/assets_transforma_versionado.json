@@ -3,2238 +3,3673 @@
   "assets": [
     {
       "url": "audios/transforma/tr1_ame_biimaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr1_ame_biimaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr1_ame_biimaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr1_ame_taiyaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr1_ame_taiyaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr1_ame_taiyaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr1_ame_thaak_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr1_ame_thaak_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr1_ame_thaak_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr1_huf_biimaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr1_huf_biimaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr1_huf_biimaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr1_huf_taiyaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr1_huf_taiyaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr1_huf_taiyaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr1_huf_thaak_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10101
     },
     {
       "url": "audios/transforma/tr1_huf_thaak_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr1_huf_thaak_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr1_hum_biimaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 5869
     },
     {
       "url": "audios/transforma/tr1_hum_biimaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr1_hum_biimaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr1_hum_taiyaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 5869
     },
     {
       "url": "audios/transforma/tr1_hum_taiyaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr1_hum_taiyaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr1_hum_thaak_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6339
     },
     {
       "url": "audios/transforma/tr1_hum_thaak_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr1_hum_thaak_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr1_tame_biimaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr1_tame_biimaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr1_tame_biimaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr1_tame_taiyaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr1_tame_taiyaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr1_tame_taiyaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr1_tame_thaak_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr1_tame_thaak_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr1_tame_thaak_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr1_tef_thaak_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr1_tef_thaak_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr1_tef_thaak_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr1_tem_biimaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6339
     },
     {
       "url": "audios/transforma/tr1_tem_biimaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr1_tem_biimaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr1_tem_taiyaar_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6339
     },
     {
       "url": "audios/transforma/tr1_tem_taiyaar_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr1_tem_taiyaar_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr1_tem_thaak_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr1_tem_thaak_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr1_tem_thaak_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr2_mio_diikro_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr2_mio_diikro_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr2_mio_diikro_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr2_mio_diikro_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr2_mio_diikro_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr2_mio_diikro_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr2_mio_pustikaa_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr2_mio_pustikaa_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr2_mio_pustikaa_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr2_mio_pustikaa_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr2_mio_pustikaa_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr2_mio_pustikaa_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr2_mio_sarnaamu_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr2_mio_sarnaamu_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr2_mio_sarnaamu_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr2_mio_pustak_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_mio_pustak_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_mio_pustak_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr2_suyo_diikro_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr2_suyo_diikro_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr2_suyo_diikro_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr2_suyo_diikro_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr2_suyo_diikro_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr2_suyo_diikro_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_suyo_pustikaa_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr2_suyo_pustikaa_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr2_suyo_pustikaa_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_suyo_pustikaa_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr2_suyo_pustikaa_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr2_suyo_pustikaa_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr2_suyo_sarnaamu_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_suyo_sarnaamu_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr2_suyo_sarnaamu_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr2_suyo_pustak_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr2_suyo_pustak_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_suyo_pustak_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr2_nuestro_diikro_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_nuestro_diikro_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr2_nuestro_diikro_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_nuestro_diikro_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_nuestro_diikro_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_nuestro_diikro_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustikaa_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustikaa_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustikaa_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustikaa_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustikaa_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustikaa_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr2_nuestro_sarnaamu_uno_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr2_nuestro_sarnaamu_uno_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_nuestro_sarnaamu_uno_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 15900
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustak_varios_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustak_varios_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr2_nuestro_pustak_varios_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14960
     },
     {
       "url": "audios/transforma/tr3_hum_nirash_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr3_hum_nirash_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_hum_nirash_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr3_hum_shant_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 17938
     },
     {
       "url": "audios/transforma/tr3_hum_shant_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr3_hum_shant_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_hum_saajo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr3_hum_saajo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr3_hum_saajo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_huf_nirash_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr3_huf_nirash_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr3_huf_nirash_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr3_huf_shant_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr3_huf_shant_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr3_huf_shant_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr3_huf_saajo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr3_huf_saajo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr3_huf_saajo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_tame_nirash_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 15430
     },
     {
       "url": "audios/transforma/tr3_tame_nirash_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 19348
     },
     {
       "url": "audios/transforma/tr3_tame_nirash_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14960
     },
     {
       "url": "audios/transforma/tr3_tame_shant_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr3_tame_shant_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr3_tame_shant_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 16997
     },
     {
       "url": "audios/transforma/tr3_tame_saajo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14960
     },
     {
       "url": "audios/transforma/tr3_tame_saajo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 16527
     },
     {
       "url": "audios/transforma/tr3_tame_saajo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 15900
     },
     {
       "url": "audios/transforma/tr3_tem_nirash_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr3_tem_nirash_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_tem_nirash_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_tem_shant_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_tem_shant_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr3_tem_shant_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14960
     },
     {
       "url": "audios/transforma/tr3_tem_saajo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr3_tem_saajo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr3_tem_saajo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr3_tef_nirash_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr3_tef_nirash_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr3_tef_nirash_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr3_tef_shant_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr3_tef_shant_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr3_tef_shant_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr3_tef_saajo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr3_tef_saajo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr3_tef_saajo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 16527
     },
     {
       "url": "audios/transforma/tr3_ame_nirash_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 19348
     },
     {
       "url": "audios/transforma/tr3_ame_nirash_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr3_ame_nirash_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 19348
     },
     {
       "url": "audios/transforma/tr3_ame_shant_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr3_ame_shant_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr3_ame_shant_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 15900
     },
     {
       "url": "audios/transforma/tr3_ame_saajo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr3_ame_saajo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 15430
     },
     {
       "url": "audios/transforma/tr3_ame_saajo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 15430
     },
     {
       "url": "audios/transforma/tr4_hum_aavi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr4_hum_aavi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr4_hum_aavi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr4_hum_besi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr4_hum_besi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr4_hum_besi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_hum_madad_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_hum_madad_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr4_hum_madad_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_huf_aavi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr4_huf_aavi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr4_huf_aavi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr4_huf_besi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr4_huf_besi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_huf_besi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr4_huf_madad_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr4_huf_madad_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr4_huf_madad_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr4_tame_aavi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr4_tame_aavi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr4_tame_aavi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_tame_besi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr4_tame_besi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr4_tame_besi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr4_tame_madad_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr4_tame_madad_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr4_tame_madad_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr4_tem_aavi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr4_tem_aavi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr4_tem_aavi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr4_tem_besi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr4_tem_besi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr4_tem_besi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr4_tem_madad_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr4_tem_madad_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr4_tem_madad_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr4_tef_aavi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr4_tef_aavi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr4_tef_aavi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr4_tef_besi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr4_tef_besi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr4_tef_besi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_tef_madad_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_tef_madad_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr4_tef_madad_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr4_ame_aavi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr4_ame_aavi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr4_ame_aavi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr4_ame_besi_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_ame_besi_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr4_ame_besi_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr4_ame_madad_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr4_ame_madad_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr4_ame_madad_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr5_mare_javu_quiero_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr5_mare_javu_quiero_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_mare_javu_quiero_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_mare_javu_tengo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_mare_javu_tengo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_mare_javu_tengo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_mare_javu_deberia_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr5_mare_javu_deberia_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_mare_javu_deberia_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_mare_javu_tendre_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_mare_javu_tendre_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_mare_javu_tendre_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_quiero_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_quiero_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_quiero_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_tengo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_tengo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_tengo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_deberia_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_deberia_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_deberia_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_tendre_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_tendre_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr5_mare_vaat_tendre_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_quiero_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_quiero_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_quiero_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_tengo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_tengo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_tengo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_deberia_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_deberia_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_deberia_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_tendre_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_tendre_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_tamare_javu_tendre_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_quiero_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_quiero_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_quiero_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_tengo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_tengo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_tengo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_deberia_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_deberia_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_deberia_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_tendre_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_tendre_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr5_tamare_vaat_tendre_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_quiero_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_quiero_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_quiero_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_tengo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_tengo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_tengo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_deberia_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_deberia_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_deberia_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_tendre_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_tendre_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_aapne_javu_tendre_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_quiero_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_quiero_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_quiero_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_tengo_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_tengo_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_tengo_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_deberia_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_deberia_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_deberia_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_tendre_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_tendre_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr5_aapne_vaat_tendre_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr6_hum_aavvu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6339
     },
     {
       "url": "audios/transforma/tr6_hum_aavvu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr6_hum_aavvu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr6_hum_aavvu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_hum_aavvu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_hum_aavvu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr6_hum_javu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_hum_javu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr6_hum_javu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_hum_javu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr6_hum_javu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_hum_javu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr6_hum_vaat_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_hum_vaat_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14960
     },
     {
       "url": "audios/transforma/tr6_hum_vaat_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr6_hum_vaat_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr6_hum_vaat_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr6_hum_vaat_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr6_huf_aavvu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr6_huf_aavvu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr6_huf_aavvu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr6_huf_aavvu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr6_huf_aavvu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_huf_aavvu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_huf_javu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr6_huf_javu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr6_huf_javu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_huf_javu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr6_huf_javu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_huf_javu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr6_huf_vaat_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_huf_vaat_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr6_huf_vaat_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_huf_vaat_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_huf_vaat_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_huf_vaat_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_tame_aavvu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr6_tame_aavvu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_tame_aavvu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_tame_aavvu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr6_tame_aavvu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_tame_aavvu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_tame_javu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_tame_javu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_tame_javu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tame_javu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_tame_javu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_tame_javu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tame_vaat_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tame_vaat_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr6_tame_vaat_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr6_tame_vaat_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_tame_vaat_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr6_tame_vaat_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_tem_aavvu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_tem_aavvu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr6_tem_aavvu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_tem_aavvu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_tem_aavvu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr6_tem_aavvu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr6_tem_javu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 6810
     },
     {
       "url": "audios/transforma/tr6_tem_javu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_tem_javu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_tem_javu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tem_javu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_tem_javu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_tem_vaat_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tem_vaat_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr6_tem_vaat_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr6_tem_vaat_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_tem_vaat_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr6_tem_vaat_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr6_tef_aavvu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_tef_aavvu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_tef_aavvu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_tef_aavvu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr6_tef_aavvu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tef_aavvu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_tef_javu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_tef_javu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_tef_javu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tef_javu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tef_javu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_tef_javu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_tef_vaat_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_tef_vaat_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_tef_vaat_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr6_tef_vaat_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_tef_vaat_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14490
     },
     {
       "url": "audios/transforma/tr6_tef_vaat_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_ame_aavvu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr6_ame_aavvu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_ame_aavvu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr6_ame_aavvu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_ame_aavvu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr6_ame_aavvu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_ame_javu_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr6_ame_javu_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr6_ame_javu_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr6_ame_javu_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr6_ame_javu_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr6_ame_javu_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr6_ame_vaat_af_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr6_ame_vaat_neg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr6_ame_vaat_preg_pres.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14960
     },
     {
       "url": "audios/transforma/tr6_ame_vaat_af_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr6_ame_vaat_neg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr6_ame_vaat_preg_pas.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14960
     },
     {
       "url": "audios/transforma/tr7_hum_vaat_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr7_hum_vaat_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr7_hum_vaat_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr7_hum_kaam_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr7_hum_kaam_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_hum_kaam_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr7_hum_jami_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8220
     },
     {
       "url": "audios/transforma/tr7_hum_jami_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_hum_jami_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr7_huf_vaat_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_huf_vaat_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr7_huf_vaat_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr7_huf_kaam_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr7_huf_kaam_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr7_huf_kaam_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr7_huf_jami_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr7_huf_jami_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7280
     },
     {
       "url": "audios/transforma/tr7_huf_jami_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr7_tame_vaat_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr7_tame_vaat_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr7_tame_vaat_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr7_tame_kaam_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr7_tame_kaam_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr7_tame_kaam_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr7_tame_jami_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr7_tame_jami_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr7_tame_jami_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr7_tem_vaat_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_tem_vaat_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12139
     },
     {
       "url": "audios/transforma/tr7_tem_vaat_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr7_tem_kaam_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9788
     },
     {
       "url": "audios/transforma/tr7_tem_kaam_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr7_tem_kaam_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 12609
     },
     {
       "url": "audios/transforma/tr7_tem_jami_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_tem_jami_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_tem_jami_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr7_tef_vaat_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_tef_vaat_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 9317
     },
     {
       "url": "audios/transforma/tr7_tef_vaat_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr7_tef_kaam_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_tef_kaam_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr7_tef_kaam_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr7_tef_jami_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10728
     },
     {
       "url": "audios/transforma/tr7_tef_jami_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 7750
     },
     {
       "url": "audios/transforma/tr7_tef_jami_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr7_ame_vaat_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr7_ame_vaat_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
       "url": "audios/transforma/tr7_ame_vaat_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 14019
     },
     {
       "url": "audios/transforma/tr7_ame_kaam_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13079
     },
     {
       "url": "audios/transforma/tr7_ame_kaam_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 13549
     },
     {
       "url": "audios/transforma/tr7_ame_kaam_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11668
     },
     {
       "url": "audios/transforma/tr7_ame_jami_af.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 10258
     },
     {
       "url": "audios/transforma/tr7_ame_jami_neg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 8847
     },
     {
       "url": "audios/transforma/tr7_ame_jami_preg.mp3",
-      "lastModified": 1796704650000,
+      "lastModified": 1796747438000,
       "size": 11198
     },
     {
+      "url": "audios/transforma/tr1_hum_thaak_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_hum_thaak_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_hum_thaak_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_hum_biimaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_hum_biimaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_hum_biimaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_hum_taiyaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr1_hum_taiyaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_hum_taiyaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_huf_thaak_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_huf_thaak_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_huf_thaak_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr1_huf_biimaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_huf_biimaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_huf_biimaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_huf_taiyaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr1_huf_taiyaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_huf_taiyaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_tame_thaak_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_tame_thaak_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_tame_thaak_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_biimaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_tame_biimaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_tame_biimaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_taiyaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_tame_taiyaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_taiyaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tem_thaak_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_tem_thaak_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tem_thaak_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr1_tem_biimaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_tem_biimaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tem_biimaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tem_taiyaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr1_tem_taiyaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_tem_taiyaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_tef_thaak_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_tef_thaak_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tef_thaak_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_ame_thaak_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_ame_thaak_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_ame_thaak_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr1_ame_biimaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_ame_biimaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_ame_biimaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_ame_taiyaar_af_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_ame_taiyaar_neg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr1_ame_taiyaar_preg_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr1_hum_thaak_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_hum_thaak_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_hum_thaak_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_hum_biimaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr1_hum_biimaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_hum_biimaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_hum_taiyaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_hum_taiyaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_hum_taiyaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_huf_thaak_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_huf_thaak_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_huf_thaak_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_huf_biimaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_huf_biimaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_huf_biimaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr1_huf_taiyaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr1_huf_taiyaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_huf_taiyaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_thaak_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_thaak_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr1_tame_thaak_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr1_tame_biimaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_biimaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_biimaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tame_taiyaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_tame_taiyaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_tame_taiyaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_tem_thaak_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr1_tem_thaak_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tem_thaak_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr1_tem_biimaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr1_tem_biimaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_tem_biimaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_tem_taiyaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_tem_taiyaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_tem_taiyaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_tef_thaak_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr1_tef_thaak_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr1_tef_thaak_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr1_tef_biimaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_tef_biimaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr1_tef_biimaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr1_tef_taiyaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_tef_taiyaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr1_tef_taiyaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_ame_thaak_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr1_ame_thaak_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr1_ame_thaak_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr1_ame_biimaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr1_ame_biimaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_ame_biimaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr1_ame_taiyaar_af_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr1_ame_taiyaar_neg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr1_ame_taiyaar_preg_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_diikro_uno_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_diikro_uno_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_diikro_uno_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_diikro_varios_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_diikro_varios_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_diikro_varios_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 15430
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustikaa_uno_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 12139
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustikaa_uno_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustikaa_uno_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14019
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustikaa_varios_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustikaa_varios_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustikaa_varios_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 15430
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_sarnaamu_uno_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_sarnaamu_uno_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_sarnaamu_uno_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustak_varios_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustak_varios_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr2_rahul_pustak_varios_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14019
+    },
+    {
+      "url": "audios/transforma/tr8_mane_geet_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr8_mane_geet_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr8_mane_geet_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr8_mane_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr8_mane_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr8_mane_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr8_mane_gavu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 14019
+    },
+    {
+      "url": "audios/transforma/tr8_mane_gavu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14960
+    },
+    {
+      "url": "audios/transforma/tr8_mane_gavu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_geet_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 12139
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_geet_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_geet_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12139
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_gavu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 12139
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_gavu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr8_tamne_gavu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 17938
+    },
+    {
+      "url": "audios/transforma/tr8_tene_geet_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr8_tene_geet_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr8_tene_geet_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr8_tene_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr8_tene_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr8_tene_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr8_tene_gavu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr8_tene_gavu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr8_tene_gavu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr8_amne_geet_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr8_amne_geet_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr8_amne_geet_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr8_amne_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr8_amne_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr8_amne_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr8_amne_gavu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr8_amne_gavu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr8_amne_gavu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12139
+    },
+    {
+      "url": "audios/transforma/tr9_mane_lage_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr9_mane_lage_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr9_mane_lage_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 20759
+    },
+    {
+      "url": "audios/transforma/tr9_mane_lage_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr9_mane_lage_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr9_mane_lage_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 17468
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khabar_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khabar_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14960
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khabar_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16527
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khabar_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khabar_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 17938
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khabar_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 15430
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khatri_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khatri_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16527
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khatri_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16997
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khatri_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khatri_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 17938
+    },
+    {
+      "url": "audios/transforma/tr9_mane_khatri_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 15900
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_lage_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_lage_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14019
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_lage_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_lage_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 17468
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_lage_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 18878
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_lage_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16527
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khabar_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 14019
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khabar_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 18408
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khabar_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16997
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khabar_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 17938
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khabar_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16997
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khabar_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16527
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khatri_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khatri_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 20759
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khatri_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16997
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khatri_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khatri_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 18408
+    },
+    {
+      "url": "audios/transforma/tr9_tamne_khatri_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16527
+    },
+    {
+      "url": "audios/transforma/tr9_amne_lage_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr9_amne_lage_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr9_amne_lage_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 16527
+    },
+    {
+      "url": "audios/transforma/tr9_amne_lage_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr9_amne_lage_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14019
+    },
+    {
+      "url": "audios/transforma/tr9_amne_lage_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 17468
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khabar_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 17468
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khabar_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 21699
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khabar_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khabar_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 16997
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khabar_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 20289
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khabar_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 14960
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khatri_sachu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khatri_sachu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 20759
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khatri_sachu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 17938
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khatri_bimar_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khatri_bimar_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 18408
+    },
+    {
+      "url": "audios/transforma/tr9_amne_khatri_bimar_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 17468
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_sola_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_sola_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_sola_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_de_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_de_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_de_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_le_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_le_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr10_kaam_le_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_sola_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_sola_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_sola_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_de_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_de_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_de_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 14490
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_le_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_le_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr10_lakh_le_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_sola_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 6339
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_sola_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_sola_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_de_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 6339
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_de_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_de_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_le_mand.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_le_fut.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr10_chaa_le_pas.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr11_hu_aavvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr11_hu_aavvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr11_hu_aavvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr11_hu_javu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr11_hu_javu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr11_hu_javu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr11_hu_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr11_hu_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr11_hu_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 15430
+    },
+    {
+      "url": "audios/transforma/tr11_hu_madad_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr11_hu_madad_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr11_hu_madad_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 15900
+    },
+    {
+      "url": "audios/transforma/tr11_tame_aavvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr11_tame_aavvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr11_tame_aavvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr11_tame_javu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr11_tame_javu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr11_tame_javu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr11_tame_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr11_tame_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 11668
+    },
+    {
+      "url": "audios/transforma/tr11_tame_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr11_tame_madad_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr11_tame_madad_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12139
+    },
+    {
+      "url": "audios/transforma/tr11_tame_madad_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr11_te_aavvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 7280
+    },
+    {
+      "url": "audios/transforma/tr11_te_aavvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr11_te_aavvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr11_te_javu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 8220
+    },
+    {
+      "url": "audios/transforma/tr11_te_javu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr11_te_javu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr11_te_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 6810
+    },
+    {
+      "url": "audios/transforma/tr11_te_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr11_te_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr11_te_madad_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 10258
+    },
+    {
+      "url": "audios/transforma/tr11_te_madad_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr11_te_madad_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr11_ame_aavvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 7750
+    },
+    {
+      "url": "audios/transforma/tr11_ame_aavvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr11_ame_aavvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9317
+    },
+    {
+      "url": "audios/transforma/tr11_ame_javu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr11_ame_javu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 8847
+    },
+    {
+      "url": "audios/transforma/tr11_ame_javu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 9788
+    },
+    {
+      "url": "audios/transforma/tr11_ame_vanchvu_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 11198
+    },
+    {
+      "url": "audios/transforma/tr11_ame_vanchvu_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 13079
+    },
+    {
+      "url": "audios/transforma/tr11_ame_vanchvu_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 10728
+    },
+    {
+      "url": "audios/transforma/tr11_ame_madad_af.mp3",
+      "lastModified": 1796747438000,
+      "size": 13549
+    },
+    {
+      "url": "audios/transforma/tr11_ame_madad_neg.mp3",
+      "lastModified": 1796747438000,
+      "size": 12609
+    },
+    {
+      "url": "audios/transforma/tr11_ame_madad_preg.mp3",
+      "lastModified": 1796747438000,
+      "size": 15430
+    },
+    {
       "url": "data/transforma/clases.json",
-      "lastModified": 1796704562161,
-      "size": 1901
+      "lastModified": 1796747338697,
+      "size": 1977
     },
     {
       "url": "data/transforma/clase_1.json",
-      "lastModified": 1795150494979,
-      "size": 11214
+      "lastModified": 1796747338696,
+      "size": 30997
+    },
+    {
+      "url": "data/transforma/clase_10.json",
+      "lastModified": 1796747338692,
+      "size": 6493
+    },
+    {
+      "url": "data/transforma/clase_11.json",
+      "lastModified": 1796747338692,
+      "size": 10225
     },
     {
       "url": "data/transforma/clase_2.json",
-      "lastModified": 1795215387016,
-      "size": 13246
+      "lastModified": 1796747338697,
+      "size": 17048
     },
     {
       "url": "data/transforma/clase_3.json",
@@ -2260,6 +3695,16 @@
       "url": "data/transforma/clase_7.json",
       "lastModified": 1796704562157,
       "size": 11370
+    },
+    {
+      "url": "data/transforma/clase_8.json",
+      "lastModified": 1796747338693,
+      "size": 8587
+    },
+    {
+      "url": "data/transforma/clase_9.json",
+      "lastModified": 1796747338694,
+      "size": 14546
     }
   ]
 }
