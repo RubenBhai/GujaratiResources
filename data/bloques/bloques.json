@@ -47,6 +47,18 @@
   {
    "id": "pareja",
    "titulo": "Verbos en pareja"
+  },
+  {
+   "id": "precisar",
+   "titulo": "Para precisar"
+  },
+  {
+   "id": "describir",
+   "titulo": "Para describir"
+  },
+  {
+   "id": "juntas",
+   "titulo": "Palabras que van juntas"
   }
  ],
  "bloques": [
@@ -3530,6 +3542,1145 @@
       "આરામ",
       "પણ",
       "કરો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saath-aapvo",
+   "bloque": "X ને સાથ આપવો",
+   "que": "apoyar, acompañar a X",
+   "cat": "juntas",
+   "explica": "A quien se apoya va con <b>-ને</b>: <b>તમને સાથ આપે છે</b> (lo apoya). <b>સાથ</b> es estar al lado de alguien: apoyar, acompañar.",
+   "ojo": "<b>સાથે</b> (con) / <b>સાથ</b> (el apoyo): <b>મારી સાથે આવો</b> (venga conmigo) / <b>મને સાથ આપો</b> (apóyeme).",
+   "marca": "સાથ આપ[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.2",
+   "ejemplos": [
+    {
+     "gu": "તમારો પરિવાર તમને સાથ આપે છે?",
+     "literal": "su · familia · a usted · apoyo · da · está",
+     "natural": "¿Su familia lo apoya?",
+     "origen": "○",
+     "audio": "audios/bloques/blq_saath_aapvo_1.mp3"
+    },
+    {
+     "gu": "આપણે નવા પ્રકાશકોને સાથ આપીએ.",
+     "literal": "nosotros · nuevos · a los publicadores · apoyo · demos",
+     "natural": "Apoyemos a los publicadores nuevos.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_saath_aapvo_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Apoyemos a los publicadores nuevos.",
+     "piezas": [
+      "આપણે",
+      "નવા",
+      "પ્રકાશકોને",
+      "સાથ",
+      "આપીએ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puru-karvu",
+   "bloque": "X પૂરું કરવું",
+   "que": "terminar X; cumplir (un propósito)",
+   "cat": "juntas",
+   "explica": "Lo que se termina va sin marca y <b>પૂરું</b> se acomoda a él: <b>કામ પૂરું કરવું</b> (terminar el trabajo), <b>વાત પૂરી કરવી</b> (terminar de hablar), <b>હેતુ પૂરો કરવો</b> (cumplir un propósito).",
+   "ojo": "<b>પૂરું થવું</b> es «terminarse, cumplirse», sin decir quién: <b>કામ પૂરું થશે</b> (el trabajo se terminará).",
+   "marca": "પૂર(?:ું|ો|ી|ા) કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.2",
+   "ejemplos": [
+    {
+     "gu": "મારે આજે આ કામ પૂરું કરવું છે.",
+     "literal": "a mí · hoy · este · trabajo · completo · hacer · es",
+     "natural": "Hoy quiero terminar este trabajo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_puru_karvu_1.mp3"
+    },
+    {
+     "gu": "યહોવા પોતાનો હેતુ પૂરો કરશે.",
+     "literal": "Jehová · su propio · propósito · completo · hará",
+     "natural": "Jehová cumplirá su propósito.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_puru_karvu_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Jehová cumplirá su propósito.",
+     "piezas": [
+      "યહોવા",
+      "પોતાનો",
+      "હેતુ",
+      "પૂરો",
+      "કરશે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vishe",
+   "bloque": "X વિશે",
+   "que": "acerca de X, sobre X",
+   "cat": "precisar",
+   "explica": "<b>વિશે</b> va después de la cosa y quiere decir «acerca de, sobre»: <b>યહોવાના નામ વિશે</b> (sobre el nombre de Jehová). Con un pronombre va en <b>-ના</b>: <b>મારા વિશે, તેના વિશે</b>.",
+   "ojo": "No es lo mismo que <b>સાથે</b>: <b>યહોવા વિશે વાત કરવી</b> (hablar de Jehová) / <b>યહોવા સાથે વાત કરવી</b> (hablar con Jehová).",
+   "marca": "(?<![઀-૿])વિશે(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તે પોતાના દીકરા વિશે બહુ વાતો કરે છે.",
+     "literal": "él · su propio · hijo · acerca de · muchas · conversaciones · hace · está",
+     "natural": "Habla mucho de su hijo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_vishe_1.mp3"
+    },
+    {
+     "gu": "આજે આપણે યહોવાના નામ વિશે વાત કરીશું.",
+     "literal": "hoy · nosotros · de Jehová · nombre · acerca de · conversación · haremos",
+     "natural": "Hoy vamos a hablar del nombre de Jehová.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_vishe_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Habla mucho de su hijo.",
+     "piezas": [
+      "તે",
+      "પોતાના",
+      "દીકરા",
+      "વિશે",
+      "બહુ",
+      "વાતો",
+      "કરે",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pramane",
+   "bloque": "X પ્રમાણે",
+   "que": "según X, como dice X",
+   "cat": "precisar",
+   "explica": "<b>પ્રમાણે</b> va después de algo que se sigue: «según, conforme a»: <b>બાઇબલ પ્રમાણે</b> (según la Biblia). <b>એ પ્રમાણે</b> es «así, de esa manera».",
+   "ojo": "No es lo mismo que <b>જેવું</b>: <b>તમે કહો એ પ્રમાણે</b> (como usted diga, siguiendo lo que dice) / <b>તમારા જેવું</b> (parecido a usted).",
+   "marca": "(?<![઀-૿])પ્રમાણે(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમે કહો એ પ્રમાણે કરીશું.",
+     "literal": "usted · diga · eso · según · haremos",
+     "natural": "Lo haremos como usted diga.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pramane_1.mp3"
+    },
+    {
+     "gu": "આપણે બાઇબલ પ્રમાણે જીવીએ છીએ.",
+     "literal": "nosotros · Biblia · según · vivimos · estamos",
+     "natural": "Vivimos según la Biblia.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pramane_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Lo haremos como usted diga.",
+     "piezas": [
+      "તમે",
+      "કહો",
+      "એ",
+      "પ્રમાણે",
+      "કરીશું."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarike",
+   "bloque": "X તરીકે",
+   "que": "como X (en calidad de X)",
+   "cat": "precisar",
+   "explica": "<b>તરીકે</b> dice el papel que alguien tiene: <b>દોસ્ત તરીકે</b> (como amigo, en calidad de amigo), <b>પાયોનિયર તરીકે</b> (como precursor).",
+   "ojo": "Para comparar se usa <b>જેવું</b>: <b>દોસ્ત તરીકે સલાહ આપી</b> (le aconsejé como amigo) / <b>તે દોસ્ત જેવા છે</b> (es como un amigo).",
+   "marca": "(?<![઀-૿])તરીકે(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મેં એને દોસ્ત તરીકે સલાહ આપી.",
+     "literal": "yo · a él · amigo · como · consejo · di",
+     "natural": "Le di un consejo como amigo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_tarike_1.mp3"
+    },
+    {
+     "gu": "તે પાયોનિયર તરીકે બહુ મહેનત કરે છે.",
+     "literal": "él · precursor · como · mucho · esfuerzo · hace · está",
+     "natural": "Se esfuerza mucho como precursor.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_tarike_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Le di un consejo como amigo.",
+     "piezas": [
+      "મેં",
+      "એને",
+      "દોસ્ત",
+      "તરીકે",
+      "સલાહ",
+      "આપી."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sivay",
+   "bloque": "X સિવાય",
+   "que": "excepto X, menos X, aparte de X",
+   "cat": "precisar",
+   "explica": "<b>સિવાય</b> deja algo afuera: «excepto, menos». Va después de la cosa; con un pronombre, en <b>-ના</b>: <b>મારા સિવાય</b> (menos yo).",
+   "ojo": "Muchas veces sigue <b>બીજું</b> o <b>બીજા</b>: <b>આ સિવાય બીજું કંઈ નથી</b> (aparte de esto no hay nada más).",
+   "marca": "(?<![઀-૿])સિવાય(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મારા સિવાય બધા આવ્યા.",
+     "literal": "de mí · excepto · todos · vinieron",
+     "natural": "Vinieron todos menos yo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sivay_1.mp3"
+    },
+    {
+     "gu": "રવિવાર સિવાય હું રોજ કામ પર જાઉં છું.",
+     "literal": "domingo · excepto · yo · diario · trabajo · sobre · voy · estoy",
+     "natural": "Voy a trabajar todos los días menos el domingo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sivay_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Vinieron todos menos yo.",
+     "piezas": [
+      "મારા",
+      "સિવાય",
+      "બધા",
+      "આવ્યા."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manthi",
+   "bloque": "X માંથી",
+   "que": "de entre X; de (sacado de) X",
+   "cat": "precisar",
+   "explica": "<b>-માંથી</b> pegado a un grupo es «de entre»: <b>તમારામાંથી કોણ…?</b> (¿quién de ustedes…?), <b>આ બેમાંથી</b> (de estos dos). Con una cosa es «de, desde adentro de»: <b>બાઇબલમાંથી</b> (de la Biblia).",
+   "ojo": "<b>-માં</b> es «en»; <b>-માંથી</b>, «de, desde»: <b>બાઇબલમાં</b> (en la Biblia) / <b>બાઇબલમાંથી</b> (de la Biblia).",
+   "marca": "[઀-૿]+માંથી",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "આ બેમાંથી કયું સારું છે?",
+     "literal": "estos · dos-de entre · cuál · bueno · es",
+     "natural": "¿Cuál de estos dos es mejor?",
+     "origen": "○",
+     "audio": "audios/bloques/blq_manthi_1.mp3"
+    },
+    {
+     "gu": "તમારામાંથી કોણ જવાબ આપશે?",
+     "literal": "ustedes-de entre · quién · respuesta · dará",
+     "natural": "¿Quién de ustedes va a comentar?",
+     "origen": "○",
+     "audio": "audios/bloques/blq_manthi_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "¿Quién de ustedes va a comentar?",
+     "piezas": [
+      "તમારામાંથી",
+      "કોણ",
+      "જવાબ",
+      "આપશે?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nar",
+   "bloque": "…નાર",
+   "que": "el que…, quien…",
+   "cat": "describir",
+   "explica": "<b>-નાર</b> convierte un verbo en «el que lo hace»: <b>આવનાર</b> (el que viene), <b>મદદ કરનાર</b> (el que ayuda). Va antes de la persona o solo: <b>આવનાર લોકો</b> (la gente que viene).",
+   "ojo": "<b>-નાર</b> dice quién es; <b>-તું</b>, qué está haciendo: <b>મદદ કરનાર બહેન</b> (la hermana que ayuda) / <b>મદદ કરતી બહેન</b> (la hermana que está ayudando).",
+   "marca": "[઀-૿]+નાર(?:ા|ી|ો)?(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મને મદદ કરનાર કોઈ નથી.",
+     "literal": "a mí · ayuda · el que hace · nadie · no hay",
+     "natural": "No tengo a nadie que me ayude.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_nar_1.mp3"
+    },
+    {
+     "gu": "મારી સાથે કામ કરનાર બહેન બીમાર છે.",
+     "literal": "mí · con · trabajo · la que hace · hermana · enferma · está",
+     "natural": "La hermana que trabaja conmigo está enferma.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_nar_2.mp3"
+    },
+    {
+     "gu": "પહેલી વાર આવનાર લોકોને મદદ કરીએ.",
+     "literal": "primera · vez · los que vienen · a la gente · ayuda · hagamos",
+     "natural": "Ayudemos a los que vienen por primera vez.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_nar_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "No tengo a nadie que me ayude.",
+     "piezas": [
+      "મને",
+      "મદદ",
+      "કરનાર",
+      "કોઈ",
+      "નથી."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "namnu",
+   "bloque": "X નામનું",
+   "que": "llamado X",
+   "cat": "describir",
+   "explica": "<b>નામનું</b> va entre el nombre y la persona o cosa: <b>સીમા નામની બહેન</b> (una señora llamada Seema). Cambia con ella: <b>નામનો</b> (él), <b>નામની</b> (ella), <b>નામનું</b> (eso), y <b>નામના</b> antes de <b>-એ</b> o <b>-ને</b>, o con respeto o en plural: <b>નુહ નામના એક માણસે</b>.",
+   "ojo": "<b>નામનું</b> presenta a alguien que no se conoce; para decir cómo se llama uno se dice <b>મારું નામ … છે</b>.",
+   "marca": "(?<![઀-૿])નામન(?:ું|ો|ી|ા|ાં)(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "અહીં નજીકમાં સીમા નામની એક બહેન રહે છે.",
+     "literal": "aquí · cerca-en · Seema · llamada · una · señora · vive · está",
+     "natural": "Aquí cerca vive una señora llamada Seema.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_namnu_1.mp3"
+    },
+    {
+     "gu": "પરેશનો રાહુલ નામનો એક દોસ્ત છે.",
+     "literal": "de Paresh · Rahul · llamado · un · amigo · es",
+     "natural": "Paresh tiene un amigo llamado Rahul.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_namnu_2.mp3"
+    },
+    {
+     "gu": "નુહ નામના એક માણસે વહાણ બનાવ્યું.",
+     "literal": "Noé · llamado · un · hombre · arca · hizo",
+     "natural": "Un hombre llamado Noé construyó un arca.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_namnu_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Paresh tiene un amigo llamado Rahul.",
+     "piezas": [
+      "પરેશનો",
+      "રાહુલ",
+      "નામનો",
+      "એક",
+      "દોસ્ત",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sathenu",
+   "bloque": "X સાથેનું",
+   "que": "(la amistad, la charla) con X",
+   "cat": "describir",
+   "explica": "<b>સાથેનું</b> junta «con X» a una cosa: <b>યહોવા સાથેની દોસ્તી</b> (la amistad con Jehová). Termina como la cosa: <b>-નો</b> (él), <b>-ની</b> (ella: <b>દોસ્તી, વાત</b>), <b>-નું</b> (eso).",
+   "ojo": "<b>X સાથે</b> solo es «con X» y va con un verbo: <b>યહોવા સાથે વાત કરવી</b> (hablar con Jehová) / <b>યહોવા સાથેની વાત</b> (la conversación con Jehová).",
+   "marca": "(?<![઀-૿])સાથેન(?:ું|ો|ી|ા)(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "દાદી સાથેની વાત મને યાદ છે.",
+     "literal": "abuela · con-la · conversación · a mí · recuerdo · es",
+     "natural": "Me acuerdo de la conversación con la abuela.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sathenu_1.mp3"
+    },
+    {
+     "gu": "એ બહેન સાથેની દોસ્તી પાકી થઈ.",
+     "literal": "esa · hermana · con-la · amistad · firme · se volvió",
+     "natural": "La amistad con esa hermana se hizo fuerte.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sathenu_2.mp3"
+    },
+    {
+     "gu": "યહોવા સાથેની દોસ્તી સૌથી કીમતી છે.",
+     "literal": "Jehová · con-la · amistad · lo más · valiosa · es",
+     "natural": "La amistad con Jehová es lo más valioso.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sathenu_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "La amistad con esa hermana se hizo fuerte.",
+     "piezas": [
+      "એ",
+      "બહેન",
+      "સાથેની",
+      "દોસ્તી",
+      "પાકી",
+      "થઈ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elu",
+   "bloque": "…એલું",
+   "que": "…ado, …ido (lo que quedó hecho)",
+   "cat": "describir",
+   "explica": "<b>-એલું</b> hace del verbo un «…ado» que va antes de la cosa: <b>આપેલું પુસ્તક</b> (el libro dado). Quien lo hizo va antes, en la forma del pasado (<b>મેં, તમે, યહોવાએ</b>): <b>તમે આપેલું પુસ્તક</b> (el libro que usted dio). Cambia con la cosa: <b>-એલો, -એલી, -એલું</b>.",
+   "ojo": "<b>-એલું</b> mira algo ya hecho; <b>-તું</b>, algo que pasa: <b>આવેલા લોકો</b> (la gente que vino) / <b>આવતા લોકો</b> (la gente que viene).",
+   "marca": "[઀-૿]+(?:ેલું|ેલો|ેલી|ેલા|ેલાં)(?![઀-૿])",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમે આપેલું પુસ્તક બહુ સરસ છે.",
+     "literal": "usted · dado · libro · muy · lindo · es",
+     "natural": "El libro que usted me dio es muy bueno.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_elu_1.mp3"
+    },
+    {
+     "gu": "આ મેં બનાવેલું જમવાનું છે.",
+     "literal": "esto · yo · hecha · comida · es",
+     "natural": "Esta es la comida que hice.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_elu_2.mp3"
+    },
+    {
+     "gu": "આ યહોવાએ આપેલી આશા છે.",
+     "literal": "esta · Jehová · dada · esperanza · es",
+     "natural": "Esta es la esperanza que nos dio Jehová.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_elu_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Esta es la comida que hice.",
+     "piezas": [
+      "આ",
+      "મેં",
+      "બનાવેલું",
+      "જમવાનું",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tu-adj",
+   "bloque": "…તું + persona o cosa",
+   "que": "que + verbo (la gente que habla…)",
+   "cat": "describir",
+   "explica": "El verbo en <b>-તું</b> va antes de la persona o cosa y dice qué hace: <b>હિંદી બોલતા લોકો</b> (gente que habla hindi). Cambia como un adjetivo: <b>-તો, -તી, -તું, -તા</b>.",
+   "ojo": "No es <b>-તા રહેવું</b> (seguir …ando): <b>બોલતા લોકો</b> (gente que habla) / <b>બોલતા રહો</b> (sigan hablando).",
+   "marca": "[઀-૿]+(?:તો|તી|તું|તા) (?:લોકો|લોકોને)",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "અહીં હિંદી બોલતા લોકો રહે છે.",
+     "literal": "aquí · hindi · hablando · gente · vive · está",
+     "natural": "Aquí vive gente que habla hindi.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_tu_adj_1.mp3"
+    },
+    {
+     "gu": "બસમાં જતા લોકોને આ પુસ્તિકા આપીએ.",
+     "literal": "bus-en · yendo · a la gente · este · folleto · demos",
+     "natural": "Démosle este folleto a la gente que va en el bus.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_tu_adj_2.mp3"
+    },
+    {
+     "gu": "યહોવાને પ્રેમ કરતા લોકો બીજાઓને મદદ કરે છે.",
+     "literal": "a Jehová · amor · haciendo · gente · a los demás · ayuda · hace · está",
+     "natural": "La gente que ama a Jehová ayuda a los demás.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_tu_adj_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Aquí vive gente que habla hindi.",
+     "piezas": [
+      "અહીં",
+      "હિંદી",
+      "બોલતા",
+      "લોકો",
+      "રહે",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madad-karvi",
+   "bloque": "X ને મદદ કરવી · …વા મદદ કરવી",
+   "que": "ayudar a X · ayudar a + verbo",
+   "cat": "juntas",
+   "explica": "Quien recibe la ayuda va con <b>-ને</b>: <b>તમને મદદ કરીશ</b> (lo voy a ayudar). En qué, con <b>-માં</b> (<b>આ કામમાં</b>) o con un verbo en <b>-વા</b> (<b>તૈયાર કરવા</b>). <b>મદદ</b> es «ella»: <b>મદદ કરી</b> (ayudó).",
+   "ojo": "El bloque <b>…ની મદદથી</b> es otra cosa: «con la ayuda de».",
+   "marca": "મદદ કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું તમને આ કામમાં મદદ કરીશ.",
+     "literal": "yo · a usted · este · trabajo-en · ayuda · haré",
+     "natural": "Lo voy a ayudar con este trabajo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_madad_karvi_1.mp3"
+    },
+    {
+     "gu": "બહેને મને જવાબ તૈયાર કરવા મદદ કરી.",
+     "literal": "la hermana · a mí · respuesta · lista · hacer-para · ayuda · hizo",
+     "natural": "La hermana me ayudó a preparar el comentario.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_madad_karvi_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Lo voy a ayudar con este trabajo.",
+     "piezas": [
+      "હું",
+      "તમને",
+      "આ",
+      "કામમાં",
+      "મદદ",
+      "કરીશ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vaat-karvi",
+   "bloque": "X સાથે વાત કરવી",
+   "que": "hablar con X",
+   "cat": "juntas",
+   "explica": "Con quién se habla va con <b>સાથે</b>; con un pronombre, en <b>-ની</b>: <b>તમારી સાથે, મારી સાથે</b>. <b>વાત</b> es «ella»: <b>વાત કરી</b> (habló).",
+   "ojo": "<b>X વિશે વાત કરવી</b> es «hablar de X»: <b>યહોવા સાથે વાત કરવી</b> (hablar con Jehová) / <b>યહોવા વિશે વાત કરવી</b> (hablar de Jehová).",
+   "marca": "સાથે વાત કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું કાલે તમારી સાથે વાત કરીશ.",
+     "literal": "yo · mañana · su · con · conversación · haré",
+     "natural": "Mañana hablo con usted.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_vaat_karvi_1.mp3"
+    },
+    {
+     "gu": "આપણે નવા લોકો સાથે વાત કરીએ.",
+     "literal": "nosotros · nueva · gente · con · conversación · hagamos",
+     "natural": "Hablemos con la gente nueva.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_vaat_karvi_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Mañana hablo con usted.",
+     "piezas": [
+      "હું",
+      "કાલે",
+      "તમારી",
+      "સાથે",
+      "વાત",
+      "કરીશ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raah-jovi",
+   "bloque": "X ની રાહ જોવી",
+   "que": "esperar a X",
+   "cat": "juntas",
+   "explica": "Lo que se espera va con <b>-ની</b>: <b>તમારી રાહ જોઉં છું</b> (lo espero). <b>જોવું</b> cambia con la persona y el tiempo: <b>જોઈશ</b> (esperaré), <b>જોઈએ છીએ</b> (esperamos).",
+   "ojo": "Palabra por palabra es «ver el camino de»: <b>રાહ</b> sola no basta, siempre va con <b>જોવી</b>.",
+   "marca": "રાહ જો[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું દુકાન પાસે તમારી રાહ જોઈશ.",
+     "literal": "yo · tienda · junto a · su · camino · veré",
+     "natural": "Lo espero junto a la tienda.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_raah_jovi_1.mp3"
+    },
+    {
+     "gu": "આપણે નવી દુનિયાની રાહ જોઈએ છીએ.",
+     "literal": "nosotros · nuevo · mundo-del · camino · vemos · estamos",
+     "natural": "Esperamos el nuevo mundo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_raah_jovi_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Lo espero junto a la tienda.",
+     "piezas": [
+      "હું",
+      "દુકાન",
+      "પાસે",
+      "તમારી",
+      "રાહ",
+      "જોઈશ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kadar",
+   "bloque": "X ની કદર કરવી",
+   "que": "valorar, apreciar X",
+   "cat": "juntas",
+   "explica": "Lo que se valora va con <b>-ની</b>: <b>તમારી મહેનતની કદર કરું છું</b> (valoro su esfuerzo). Es apreciar de corazón lo que algo vale.",
+   "ojo": "<b>કદર કરવી</b> (valorar) no es <b>પ્રેમ કરવો</b> (amar): se valora un esfuerzo, un regalo, un consejo.",
+   "marca": "કદર કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું તમારી મહેનતની કદર કરું છું.",
+     "literal": "yo · su · esfuerzo-del · aprecio · hago · estoy",
+     "natural": "Valoro su esfuerzo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_kadar_1.mp3"
+    },
+    {
+     "gu": "યહોવા આપણી સેવાની કદર કરે છે.",
+     "literal": "Jehová · nuestro · servicio-del · aprecio · hace · está",
+     "natural": "Jehová valora nuestro servicio.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_kadar_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Jehová valora nuestro servicio.",
+     "piezas": [
+      "યહોવા",
+      "આપણી",
+      "સેવાની",
+      "કદર",
+      "કરે",
+      "છે."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yaad-karvu",
+   "bloque": "X ને યાદ કરવું",
+   "que": "acordarse de X, recordar X",
+   "cat": "juntas",
+   "explica": "A quien se recuerda va con <b>-ને</b>: <b>તમને યાદ કરું છું</b> (me acuerdo de usted). Con una cosa puede ir sin <b>-ને</b>: <b>આ કલમ યાદ કરો</b> (apréndase este versículo).",
+   "ojo": "<b>મને યાદ છે</b> es «me acuerdo» (lo tengo en la memoria); <b>યાદ કરવું</b> es traerlo a la memoria.",
+   "marca": "યાદ કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું તમને રોજ યાદ કરું છું.",
+     "literal": "yo · a usted · diario · memoria · hago · estoy",
+     "natural": "Me acuerdo de usted todos los días.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_yaad_karvu_1.mp3"
+    },
+    {
+     "gu": "આપણે ઈસુના બલિદાનને યાદ કરીએ.",
+     "literal": "nosotros · de Jesús · al sacrificio · memoria · hagamos",
+     "natural": "Recordemos el sacrificio de Jesús.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_yaad_karvu_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Me acuerdo de usted todos los días.",
+     "piezas": [
+      "હું",
+      "તમને",
+      "રોજ",
+      "યાદ",
+      "કરું",
+      "છું."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yaad-apavvu",
+   "bloque": "X ને Y યાદ અપાવવું",
+   "que": "recordarle Y a X",
+   "cat": "juntas",
+   "explica": "A quien se le recuerda va con <b>-ને</b>; lo que se recuerda, sin marca: <b>આ કલમ આપણને યહોવાનો પ્રેમ યાદ અપાવે છે</b>. <b>અપાવવું</b> es «hacer que alguien tenga».",
+   "ojo": "<b>યાદ કરવું</b> lo hace uno mismo; <b>યાદ અપાવવું</b>, otra persona: <b>હું યાદ કરીશ</b> (me acordaré) / <b>મને યાદ અપાવજો</b> (recuérdemelo).",
+   "marca": "યાદ અપાવ[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "મને કાલે યાદ અપાવજો.",
+     "literal": "a mí · mañana · memoria · haga tener (después)",
+     "natural": "Recuérdemelo mañana.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_yaad_apavvu_1.mp3"
+    },
+    {
+     "gu": "આ કલમ આપણને યહોવાનો પ્રેમ યાદ અપાવે છે.",
+     "literal": "este · versículo · a nosotros · de Jehová · amor · memoria · hace tener · está",
+     "natural": "Este versículo nos recuerda el amor de Jehová.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_yaad_apavvu_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Recuérdemelo mañana.",
+     "piezas": [
+      "મને",
+      "કાલે",
+      "યાદ",
+      "અપાવજો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seva-karvi",
+   "bloque": "X ની સેવા કરવી",
+   "que": "servir a X; cuidar a X",
+   "cat": "juntas",
+   "explica": "A quien se sirve va con <b>-ની</b>: <b>યહોવાની સેવા કરીએ</b> (sirvamos a Jehová). Con los padres o un enfermo, <b>સેવા કરવી</b> es «cuidar, atender».",
+   "ojo": "<b>સેવા આપવી</b> es «servir como, prestar un servicio»: <b>સહાયક સેવક તરીકે સેવા આપે છે</b>.",
+   "marca": "સેવા કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તે પોતાની માતાની સેવા કરે છે.",
+     "literal": "él/ella · su propia · madre-de la · servicio · hace · está",
+     "natural": "Cuida a su mamá.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_seva_karvi_1.mp3"
+    },
+    {
+     "gu": "આપણે આનંદથી યહોવાની સેવા કરીએ.",
+     "literal": "nosotros · alegría-con · de Jehová · servicio · hagamos",
+     "natural": "Sirvamos a Jehová con alegría.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_seva_karvi_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Sirvamos a Jehová con alegría.",
+     "piezas": [
+      "આપણે",
+      "આનંદથી",
+      "યહોવાની",
+      "સેવા",
+      "કરીએ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "javab-aapvo",
+   "bloque": "જવાબ આપવો",
+   "que": "responder; comentar (en la reunión)",
+   "cat": "juntas",
+   "explica": "A qué se responde va con <b>-નો</b>: <b>સવાલનો જવાબ</b>. A quién, con <b>-ને</b>: <b>મને જવાબ આપ્યો</b>. En la reunión, <b>જવાબ આપવો</b> es «comentar». <b>જવાબ</b> es «él»: <b>આપ્યો</b>.",
+   "ojo": "Con <b>-નો</b>, no con <b>-ને</b>: <b>મારા સવાલનો જવાબ</b> (la respuesta a mi pregunta).",
+   "marca": "જવાબ આપ[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "આજે મેં પહેલી વાર જવાબ આપ્યો.",
+     "literal": "hoy · yo · primera · vez · respuesta · di",
+     "natural": "Hoy comenté por primera vez.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_javab_aapvo_1.mp3"
+    },
+    {
+     "gu": "તેણે મારા સવાલનો જવાબ આપ્યો નહિ.",
+     "literal": "él · mi · pregunta-de la · respuesta · dio · no",
+     "natural": "No contestó mi pregunta.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_javab_aapvo_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Hoy comenté por primera vez.",
+     "piezas": [
+      "આજે",
+      "મેં",
+      "પહેલી",
+      "વાર",
+      "જવાબ",
+      "આપ્યો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manan",
+   "bloque": "X પર મનન કરવું",
+   "que": "meditar en X",
+   "cat": "juntas",
+   "explica": "En qué se medita va con <b>પર</b>: <b>આ કલમ પર મનન કરો</b> (medite en este versículo). <b>મનન</b> es pensar con calma en algo para aprender de él.",
+   "ojo": "Con <b>પર</b> (también se oye <b>વિશે</b>), no con <b>-માં</b>: <b>કલમ પર મનન</b>, no <b>કલમમાં મનન</b>.",
+   "marca": "મનન કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "આ કલમ પર મનન કરો.",
+     "literal": "este · versículo · sobre · meditación · haga",
+     "natural": "Medite en este versículo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_manan_1.mp3"
+    },
+    {
+     "gu": "રાતે હું યહોવાનાં કામો પર મનન કરું છું.",
+     "literal": "noche-en · yo · de Jehová · obras · sobre · meditación · hago · estoy",
+     "natural": "En la noche medito en las obras de Jehová.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_manan_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Medite en este versículo.",
+     "piezas": [
+      "આ",
+      "કલમ",
+      "પર",
+      "મનન",
+      "કરો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "koshish",
+   "bloque": "કોશિશ કરવી · મહેનત કરવી",
+   "que": "intentar · esforzarse",
+   "cat": "juntas",
+   "explica": "<b>કોશિશ કરવી</b> es intentar; lo que se intenta va en <b>-વાની</b>: <b>આવવાની કોશિશ</b>. <b>મહેનત કરવી</b> es esforzarse, trabajar duro. Las dos son «ella»: <b>કોશિશ કરી, મહેનત કરી</b>.",
+   "ojo": "<b>કોશિશ</b> es probar a ver si sale; <b>મહેનત</b>, el esfuerzo que se pone.",
+   "marca": "(?:કોશિશ|મહેનત) કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું વહેલા આવવાની કોશિશ કરીશ.",
+     "literal": "yo · temprano · venir-de · intento · haré",
+     "natural": "Voy a tratar de llegar temprano.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_koshish_1.mp3"
+    },
+    {
+     "gu": "તે નોકરીમાં બહુ મહેનત કરે છે.",
+     "literal": "él · trabajo-en · mucho · esfuerzo · hace · está",
+     "natural": "Se esfuerza mucho en su trabajo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_koshish_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Voy a tratar de llegar temprano.",
+     "piezas": [
+      "હું",
+      "વહેલા",
+      "આવવાની",
+      "કોશિશ",
+      "કરીશ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prem-karvo",
+   "bloque": "X ને પ્રેમ કરવો · પ્રેમ બતાવવો",
+   "que": "amar a X · mostrarle amor",
+   "cat": "juntas",
+   "explica": "A quien se ama va con <b>-ને</b>: <b>છોકરાંને પ્રેમ કરું છું</b> (quiero a mis hijos). <b>પ્રેમ</b> es «él». <b>પ્રેમ બતાવવો</b> es mostrarlo con hechos.",
+   "ojo": "<b>પ્રેમ કરવો</b> (amar) / <b>પ્રેમ બતાવવો</b> (demostrar amor).",
+   "marca": "પ્રેમ (?:કર|બતાવ)[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "હું મારાં છોકરાંને બહુ પ્રેમ કરું છું.",
+     "literal": "yo · mis · a los hijos · mucho · amor · hago · estoy",
+     "natural": "Quiero mucho a mis hijos.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_prem_karvo_1.mp3"
+    },
+    {
+     "gu": "આપણે નવા લોકોને પ્રેમ બતાવીએ.",
+     "literal": "nosotros · nueva · a la gente · amor · mostremos",
+     "natural": "Mostrémosles amor a los nuevos.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_prem_karvo_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Mostrémosles amor a los nuevos.",
+     "piezas": [
+      "આપણે",
+      "નવા",
+      "લોકોને",
+      "પ્રેમ",
+      "બતાવીએ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dilaso",
+   "bloque": "X ને દિલાસો આપવો",
+   "que": "consolar a X",
+   "cat": "juntas",
+   "explica": "A quien se consuela va con <b>-ને</b>: <b>બીમાર લોકોને દિલાસો આપીએ</b>. <b>દિલાસો</b> es «él»: <b>દિલાસો આપ્યો</b> (consoló).",
+   "ojo": "<b>હિંમત આપવી</b> es dar ánimo para seguir; <b>દિલાસો આપવો</b>, consolar en la tristeza.",
+   "marca": "દિલાસો આપ[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "આપણે બીમાર લોકોને દિલાસો આપીએ.",
+     "literal": "nosotros · enferma · a la gente · consuelo · demos",
+     "natural": "Consolemos a los enfermos.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_dilaso_1.mp3"
+    },
+    {
+     "gu": "આ કલમે મને બહુ દિલાસો આપ્યો.",
+     "literal": "este · versículo · a mí · mucho · consuelo · dio",
+     "natural": "Este versículo me consoló mucho.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_dilaso_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Consolemos a los enfermos.",
+     "piezas": [
+      "આપણે",
+      "બીમાર",
+      "લોકોને",
+      "દિલાસો",
+      "આપીએ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiyari",
+   "bloque": "X ની તૈયારી કરવી",
+   "que": "prepararse para X, preparar X",
+   "cat": "juntas",
+   "explica": "Para qué se prepara va con <b>-ની</b>: <b>જવાબની તૈયારી</b> (prepararse para comentar). <b>તૈયારી</b> es «ella»: <b>તૈયારી કરી</b>.",
+   "ojo": "<b>તૈયાર</b> (listo) / <b>તૈયારી</b> (la preparación): <b>હું તૈયાર છું</b> / <b>હું તૈયારી કરું છું</b>.",
+   "marca": "તૈયારી કર[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમે કાલની તૈયારી કરી?",
+     "literal": "usted · mañana-de · preparación · hizo",
+     "natural": "¿Ya se preparó para mañana?",
+     "origen": "○",
+     "audio": "audios/bloques/blq_taiyari_1.mp3"
+    },
+    {
+     "gu": "હું જવાબની તૈયારી કરું છું.",
+     "literal": "yo · respuesta-de la · preparación · hago · estoy",
+     "natural": "Estoy preparando mi comentario.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_taiyari_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Estoy preparando mi comentario.",
+     "piezas": [
+      "હું",
+      "જવાબની",
+      "તૈયારી",
+      "કરું",
+      "છું."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dost-banvu",
+   "bloque": "X ના દોસ્ત બનવું",
+   "que": "hacerse amigo de X",
+   "cat": "juntas",
+   "explica": "De quién se hace amigo va con <b>-નો · -ની · -ના</b>, que cambia con quien se hace amigo: <b>નો</b> (él: <b>દીકરાનો દોસ્ત બન્યો</b>), <b>ની</b> (ella), <b>ના</b> (usted, ustedes: <b>યહોવાના દોસ્ત બનો</b>). <b>બનવું</b> es «llegar a ser».",
+   "ojo": "<b>દોસ્ત હોવું</b> es ser amigos; <b>દોસ્ત બનવું</b>, hacerse amigos.",
+   "marca": "દોસ્ત બન[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તે મારા દીકરાનો દોસ્ત બન્યો.",
+     "literal": "él · mi · hijo-del · amigo · se volvió",
+     "natural": "Se hizo amigo de mi hijo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_dost_banvu_1.mp3"
+    },
+    {
+     "gu": "તમે પણ યહોવાના દોસ્ત બનો.",
+     "literal": "usted · también · de Jehová · amigo · vuélvase",
+     "natural": "Hágase usted también amigo de Jehová.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_dost_banvu_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Se hizo amigo de mi hijo.",
+     "piezas": [
+      "તે",
+      "મારા",
+      "દીકરાનો",
+      "દોસ્ત",
+      "બન્યો."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kahyu-tem",
+   "bloque": "X એ કહ્યું તેમ",
+   "que": "tal como dijo X",
+   "cat": "precisar",
+   "explica": "Repite lo que alguien dijo: «tal como dijo X». Quien habla va en la forma del pasado: <b>ઈસુએ, તેણે, મેં</b> (de <b>હું</b>); <b>તમે</b> y <b>આપણે</b> quedan igual: <b>તમે કહ્યું તેમ</b>.",
+   "ojo": "<b>તેમ</b> también aparece en <b>જેમ જેમ …, તેમ તેમ</b> (a medida que).",
+   "marca": "કહ્યું તેમ",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "તમે કહ્યું તેમ, હું કાલે આવીશ.",
+     "literal": "usted · dijo · así, · yo · mañana · vendré",
+     "natural": "Como usted dijo, vengo mañana.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_kahyu_tem_1.mp3"
+    },
+    {
+     "gu": "ઈસુએ કહ્યું તેમ, એકબીજાને પ્રેમ કરીએ.",
+     "literal": "Jesús · dijo · así, · unos a otros · amor · hagamos",
+     "natural": "Como dijo Jesús, amémonos unos a otros.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_kahyu_tem_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Como usted dijo, vengo mañana.",
+     "piezas": [
+      "તમે",
+      "કહ્યું",
+      "તેમ,",
+      "હું",
+      "કાલે",
+      "આવીશ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saval-puchhvo",
+   "bloque": "સવાલ પૂછવો",
+   "que": "hacer una pregunta",
+   "cat": "juntas",
+   "explica": "A quién se pregunta va con <b>-ને</b>: <b>તમને સવાલ પૂછું</b>. <b>સવાલ</b> es «él», por eso <b>મારે સવાલ પૂછવો છે</b>.",
+   "ojo": "<b>પૂછવું</b> solo también sirve: <b>હું તમને એક વાત પૂછું?</b>; <b>સવાલ પૂછવો</b> es «hacer una pregunta».",
+   "marca": "સવાલ પૂછ[઀-૿]*",
+   "cm": null,
+   "lee": "1.2.3",
+   "ejemplos": [
+    {
+     "gu": "છોકરાં બહુ સવાલ પૂછે છે.",
+     "literal": "niños · muchas · preguntas · preguntan · están",
+     "natural": "Los niños hacen muchas preguntas.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_saval_puchhvo_1.mp3"
+    },
+    {
+     "gu": "મારે તમને એક સવાલ પૂછવો છે.",
+     "literal": "a mí · a usted · una · pregunta · preguntar · es",
+     "natural": "Quiero hacerle una pregunta.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_saval_puchhvo_2.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Quiero hacerle una pregunta.",
+     "piezas": [
+      "મારે",
+      "તમને",
+      "એક",
+      "સવાલ",
+      "પૂછવો",
+      "છે."
      ]
     }
    ]
