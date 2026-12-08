@@ -3,7 +3,7 @@
  "titulo": "Me gusta",
  "badge": "Clase maestra 8",
  "subtitulo": "Toca las fichas y mira qué cambia en la frase: lo que cambia se pinta de verde.",
- "nota_html": "Como en español, el que siente va con <span class=\"gu\">-ને</span>: <span class=\"gu\">મને · તમને · તેને · અમને</span>, y el verbo no cambia según quién siente: siempre <span class=\"gu\">ગમે છે</span>. Lo que gusta puede ser una cosa (<span class=\"gu\">આ ગીત</span>) o algo que se hace (<span class=\"gu\">વાંચવાનું</span>). En negativo: <span class=\"gu\">ગમતું નથી</span> (<span class=\"gu\">ગીત</span> y <span class=\"gu\">વાંચવાનું</span> son neutros; con <span class=\"gu\">ચા</span>, <span class=\"gu\">ગમતી નથી</span>).",
+ "nota_html": "Como en español, el que siente va con <span class=\"gu\">-ને</span>: <span class=\"gu\">મને · તમને · તેને · અમને</span>, y el verbo no cambia según quién siente: siempre <span class=\"gu\">ગમે છે</span>. Lo que gusta puede ser una cosa (<span class=\"gu\">આ ગીત</span>) o algo que se hace (<span class=\"gu\">વાંચવાનું</span>). En negativo: <span class=\"gu\">ગમતું નથી</span> (<span class=\"gu\">ગીત</span> y <span class=\"gu\">વાંચવાનું</span> son neutros; con <span class=\"gu\">ચા</span>, <span class=\"gu\">ગમતી નથી</span>). Con la comida, los gujaratis usan otro verbo, que verás en la 1.3.3; con <span class=\"gu\">ગમે છે</span> igual se entiende.",
  "desde": "1.3.1",
  "inicial": {
   "quien": "mane",
