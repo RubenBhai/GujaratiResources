@@ -3,328 +3,1048 @@
   "assets": [
     {
       "url": "audios/frases/predicar/pred-01.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 29379
     },
     {
       "url": "audios/frases/predicar/pred-01-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 8220
     },
     {
       "url": "audios/frases/predicar/pred-01-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 5869
     },
     {
       "url": "audios/frases/predicar/pred-01-b3.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 6339
     },
     {
       "url": "audios/frases/predicar/pred-01-b4.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 7750
     },
     {
       "url": "audios/frases/predicar/pred-01-b5.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 9474
     },
     {
       "url": "audios/frases/predicar/pred-01-b2-s1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 5869
     },
     {
       "url": "audios/frases/predicar/pred-01-b2-s2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 7280
     },
     {
       "url": "audios/frases/predicar/pred-01-b2-s3.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 8220
     },
     {
       "url": "audios/frases/predicar/pred-01-b4-s1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 6810
     },
     {
       "url": "audios/frases/predicar/pred-01-b4-s2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 6339
     },
     {
       "url": "audios/frases/predicar/pred-02.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9317
     },
     {
       "url": "audios/frases/predicar/pred-02-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 5399
     },
     {
       "url": "audios/frases/predicar/pred-02-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 5399
     },
     {
       "url": "audios/frases/predicar/pred-03.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 8847
     },
     {
       "url": "audios/frases/predicar/pred-03-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 5399
     },
     {
       "url": "audios/frases/predicar/pred-03-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 4459
     },
     {
       "url": "audios/frases/predicar/pred-04.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9788
     },
     {
       "url": "audios/frases/predicar/pred-04-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 7750
     },
     {
       "url": "audios/frases/predicar/pred-04-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 5399
     },
     {
       "url": "audios/frases/predicar/pred-04-b1-s1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 7280
     },
     {
       "url": "audios/frases/predicar/pred-04-b1-s2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9317
     },
     {
       "url": "audios/frases/predicar/pred-04-b1-s3.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9317
     },
     {
       "url": "audios/frases/predicar/pred-04-b2-s1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 4929
     },
     {
       "url": "audios/frases/conversar/conv-01.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 11198
     },
     {
       "url": "audios/frases/conversar/conv-01-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 5399
     },
     {
       "url": "audios/frases/conversar/conv-01-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 6810
     },
     {
       "url": "audios/frases/conversar/conv-02.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 19348
     },
     {
       "url": "audios/frases/conversar/conv-02-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 8847
     },
     {
       "url": "audios/frases/conversar/conv-02-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 10258
     },
     {
       "url": "audios/frases/conversar/conv-02-b3.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 7750
     },
     {
       "url": "audios/frases/conversar/conv-02-b1-s1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 10258
     },
     {
       "url": "audios/frases/conversar/conv-02-b1-s2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 8220
     },
     {
       "url": "audios/frases/conversar/conv-03.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 12139
     },
     {
       "url": "audios/frases/conversar/conv-03-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 8847
     },
     {
       "url": "audios/frases/conversar/conv-03-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 5399
     },
     {
       "url": "audios/frases/conversar/conv-03-b1-s1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 9317
     },
     {
       "url": "audios/frases/conversar/conv-03-b1-s2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 8847
     },
     {
       "url": "audios/frases/conversar/conv-03-b1-s3.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9317
     },
     {
       "url": "audios/frases/conversar/conv-04.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 12139
     },
     {
       "url": "audios/frases/conversar/conv-04-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 8847
     },
     {
       "url": "audios/frases/conversar/conv-04-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9788
     },
     {
       "url": "audios/frases/conversar/conv-05.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 12609
     },
     {
       "url": "audios/frases/conversar/conv-05-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 8220
     },
     {
       "url": "audios/frases/conversar/conv-05-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 10728
     },
     {
       "url": "audios/frases/conversar/conv-05-b2-s1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 8847
     },
     {
       "url": "audios/frases/conversar/conv-05-b2-s2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 9317
     },
     {
       "url": "audios/frases/conversar/conv-06.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 11668
     },
     {
       "url": "audios/frases/conversar/conv-06-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 4929
     },
     {
       "url": "audios/frases/conversar/conv-06-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9317
     },
     {
       "url": "audios/frases/conversar/conv-07.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 11668
     },
     {
       "url": "audios/frases/conversar/conv-07-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 6810
     },
     {
       "url": "audios/frases/conversar/conv-07-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 7750
     },
     {
       "url": "audios/frases/conversar/conv-08.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 16527
     },
     {
       "url": "audios/frases/conversar/conv-08-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 10258
     },
     {
       "url": "audios/frases/conversar/conv-08-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 10258
     },
     {
       "url": "audios/frases/conversar/conv-09.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 11198
     },
     {
       "url": "audios/frases/conversar/conv-09-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 10258
     },
     {
       "url": "audios/frases/conversar/conv-09-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 7280
     },
     {
       "url": "audios/frases/conversar/conv-10.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 9788
     },
     {
       "url": "audios/frases/conversar/conv-10-b1.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732816000,
       "size": 6810
     },
     {
       "url": "audios/frases/conversar/conv-10-b2.mp3",
-      "lastModified": 1796706669000,
+      "lastModified": 1796732817000,
       "size": 4459
     },
     {
+      "url": "audios/frases/predicar/pred-05.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/predicar/pred-05-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/predicar/pred-05-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 4929
+    },
+    {
+      "url": "audios/frases/predicar/pred-06.mp3",
+      "lastModified": 1796732816000,
+      "size": 9317
+    },
+    {
+      "url": "audios/frases/predicar/pred-06-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/predicar/pred-06-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/predicar/pred-07.mp3",
+      "lastModified": 1796732817000,
+      "size": 11668
+    },
+    {
+      "url": "audios/frases/predicar/pred-07-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/predicar/pred-07-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/predicar/pred-07-b2-s1.mp3",
+      "lastModified": 1796732816000,
+      "size": 10258
+    },
+    {
+      "url": "audios/frases/predicar/pred-08.mp3",
+      "lastModified": 1796732817000,
+      "size": 12609
+    },
+    {
+      "url": "audios/frases/predicar/pred-08-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/predicar/pred-08-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 7750
+    },
+    {
+      "url": "audios/frases/predicar/pred-09.mp3",
+      "lastModified": 1796732816000,
+      "size": 12609
+    },
+    {
+      "url": "audios/frases/predicar/pred-09-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/predicar/pred-09-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 9317
+    },
+    {
+      "url": "audios/frases/predicar/pred-10.mp3",
+      "lastModified": 1796732816000,
+      "size": 14019
+    },
+    {
+      "url": "audios/frases/predicar/pred-10-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/predicar/pred-10-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 11668
+    },
+    {
+      "url": "audios/frases/predicar/pred-11.mp3",
+      "lastModified": 1796732817000,
+      "size": 13549
+    },
+    {
+      "url": "audios/frases/predicar/pred-11-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/predicar/pred-11-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/predicar/pred-12.mp3",
+      "lastModified": 1796732816000,
+      "size": 13079
+    },
+    {
+      "url": "audios/frases/predicar/pred-12-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/predicar/pred-12-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/predicar/pred-13.mp3",
+      "lastModified": 1796732817000,
+      "size": 11668
+    },
+    {
+      "url": "audios/frases/predicar/pred-13-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 4929
+    },
+    {
+      "url": "audios/frases/predicar/pred-13-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 9317
+    },
+    {
+      "url": "audios/frases/predicar/pred-14.mp3",
+      "lastModified": 1796732816000,
+      "size": 10728
+    },
+    {
+      "url": "audios/frases/predicar/pred-14-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/predicar/pred-14-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/predicar/pred-15.mp3",
+      "lastModified": 1796732817000,
+      "size": 13549
+    },
+    {
+      "url": "audios/frases/predicar/pred-15-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/predicar/pred-15-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 11668
+    },
+    {
+      "url": "audios/frases/predicar/pred-16.mp3",
+      "lastModified": 1796732816000,
+      "size": 12609
+    },
+    {
+      "url": "audios/frases/predicar/pred-16-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/predicar/pred-16-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/predicar/pred-17.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/predicar/pred-17-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/predicar/pred-17-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-11.mp3",
+      "lastModified": 1796732817000,
+      "size": 12139
+    },
+    {
+      "url": "audios/frases/conversar/conv-11-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-11-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/conversar/conv-11-b2-s1.mp3",
+      "lastModified": 1796732817000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/conversar/conv-12.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/conversar/conv-12-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 7750
+    },
+    {
+      "url": "audios/frases/conversar/conv-12-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-13.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-13-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/conversar/conv-13-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-14.mp3",
+      "lastModified": 1796732817000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-14-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 5399
+    },
+    {
+      "url": "audios/frases/conversar/conv-14-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 4929
+    },
+    {
+      "url": "audios/frases/conversar/conv-15.mp3",
+      "lastModified": 1796732816000,
+      "size": 9788
+    },
+    {
+      "url": "audios/frases/conversar/conv-15-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-15-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-16.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-16-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-16-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-17.mp3",
+      "lastModified": 1796732817000,
+      "size": 13079
+    },
+    {
+      "url": "audios/frases/conversar/conv-17-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-17-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/conversar/conv-18.mp3",
+      "lastModified": 1796732817000,
+      "size": 12139
+    },
+    {
+      "url": "audios/frases/conversar/conv-18-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-18-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/conversar/conv-18-b2-s1.mp3",
+      "lastModified": 1796732817000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/conversar/conv-19.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-19-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-19-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-19-b1-s1.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-20.mp3",
+      "lastModified": 1796732816000,
+      "size": 7750
+    },
+    {
+      "url": "audios/frases/conversar/conv-20-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-20-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-21.mp3",
+      "lastModified": 1796732816000,
+      "size": 9317
+    },
+    {
+      "url": "audios/frases/conversar/conv-21-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-21-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5399
+    },
+    {
+      "url": "audios/frases/conversar/conv-21-b1-s1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-22.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/conversar/conv-22-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/conversar/conv-22-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-23.mp3",
+      "lastModified": 1796732817000,
+      "size": 9788
+    },
+    {
+      "url": "audios/frases/conversar/conv-23-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-23-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-24.mp3",
+      "lastModified": 1796732817000,
+      "size": 9788
+    },
+    {
+      "url": "audios/frases/conversar/conv-24-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/conversar/conv-24-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/conversar/conv-25.mp3",
+      "lastModified": 1796732816000,
+      "size": 11198
+    },
+    {
+      "url": "audios/frases/conversar/conv-25-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/conversar/conv-25-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/conversar/conv-25-b1-s1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-26.mp3",
+      "lastModified": 1796732817000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-26-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 4929
+    },
+    {
+      "url": "audios/frases/conversar/conv-26-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/conversar/conv-27.mp3",
+      "lastModified": 1796732816000,
+      "size": 7750
+    },
+    {
+      "url": "audios/frases/conversar/conv-27-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/conversar/conv-27-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 4929
+    },
+    {
+      "url": "audios/frases/conversar/conv-28.mp3",
+      "lastModified": 1796732816000,
+      "size": 10258
+    },
+    {
+      "url": "audios/frases/conversar/conv-28-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 7750
+    },
+    {
+      "url": "audios/frases/conversar/conv-28-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 4459
+    },
+    {
+      "url": "audios/frases/conversar/conv-29.mp3",
+      "lastModified": 1796732816000,
+      "size": 12139
+    },
+    {
+      "url": "audios/frases/conversar/conv-29-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/conversar/conv-29-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-30.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/conversar/conv-30-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 5399
+    },
+    {
+      "url": "audios/frases/conversar/conv-30-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/conversar/conv-31.mp3",
+      "lastModified": 1796732816000,
+      "size": 12609
+    },
+    {
+      "url": "audios/frases/conversar/conv-31-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/conversar/conv-31-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/comentar/com-01.mp3",
+      "lastModified": 1796732816000,
+      "size": 14019
+    },
+    {
+      "url": "audios/frases/comentar/com-01-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/comentar/com-01-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/comentar/com-02.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/comentar/com-02-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 4929
+    },
+    {
+      "url": "audios/frases/comentar/com-02-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/comentar/com-03.mp3",
+      "lastModified": 1796732816000,
+      "size": 11198
+    },
+    {
+      "url": "audios/frases/comentar/com-03-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 6339
+    },
+    {
+      "url": "audios/frases/comentar/com-03-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/comentar/com-04.mp3",
+      "lastModified": 1796732816000,
+      "size": 14960
+    },
+    {
+      "url": "audios/frases/comentar/com-04-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8220
+    },
+    {
+      "url": "audios/frases/comentar/com-04-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 9317
+    },
+    {
+      "url": "audios/frases/comentar/com-05.mp3",
+      "lastModified": 1796732816000,
+      "size": 16997
+    },
+    {
+      "url": "audios/frases/comentar/com-05-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 10728
+    },
+    {
+      "url": "audios/frases/comentar/com-05-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 7750
+    },
+    {
+      "url": "audios/frases/comentar/com-06.mp3",
+      "lastModified": 1796732816000,
+      "size": 14019
+    },
+    {
+      "url": "audios/frases/comentar/com-06-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 10728
+    },
+    {
+      "url": "audios/frases/comentar/com-06-b2.mp3",
+      "lastModified": 1796732817000,
+      "size": 6810
+    },
+    {
+      "url": "audios/frases/comentar/com-07.mp3",
+      "lastModified": 1796732816000,
+      "size": 26088
+    },
+    {
+      "url": "audios/frases/comentar/com-07-b1.mp3",
+      "lastModified": 1796732817000,
+      "size": 7280
+    },
+    {
+      "url": "audios/frases/comentar/com-07-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/comentar/com-07-b3.mp3",
+      "lastModified": 1796732816000,
+      "size": 11668
+    },
+    {
+      "url": "audios/frases/comentar/com-08.mp3",
+      "lastModified": 1796732817000,
+      "size": 13079
+    },
+    {
+      "url": "audios/frases/comentar/com-08-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 3988
+    },
+    {
+      "url": "audios/frases/comentar/com-08-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 11198
+    },
+    {
+      "url": "audios/frases/comentar/com-09.mp3",
+      "lastModified": 1796732816000,
+      "size": 14019
+    },
+    {
+      "url": "audios/frases/comentar/com-09-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 9317
+    },
+    {
+      "url": "audios/frases/comentar/com-09-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 5869
+    },
+    {
+      "url": "audios/frases/comentar/com-10.mp3",
+      "lastModified": 1796732817000,
+      "size": 15900
+    },
+    {
+      "url": "audios/frases/comentar/com-10-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/comentar/com-10-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/comentar/com-10-b2-s1.mp3",
+      "lastModified": 1796732816000,
+      "size": 9317
+    },
+    {
+      "url": "audios/frases/comentar/com-11.mp3",
+      "lastModified": 1796732816000,
+      "size": 15900
+    },
+    {
+      "url": "audios/frases/comentar/com-11-b1.mp3",
+      "lastModified": 1796732816000,
+      "size": 8847
+    },
+    {
+      "url": "audios/frases/comentar/com-11-b2.mp3",
+      "lastModified": 1796732816000,
+      "size": 10258
+    },
+    {
       "url": "data/frases/categorias.json",
-      "lastModified": 1796444095820,
-      "size": 502
+      "lastModified": 1796732736264,
+      "size": 665
+    },
+    {
+      "url": "data/frases/frases_comentar.json",
+      "lastModified": 1796732736261,
+      "size": 8331
     },
     {
       "url": "data/frases/frases_conversar.json",
-      "lastModified": 1796706598148,
-      "size": 8973
+      "lastModified": 1796732736264,
+      "size": 23539
     },
     {
       "url": "data/frases/frases_predicar.json",
-      "lastModified": 1796706598149,
-      "size": 5904
+      "lastModified": 1796732736265,
+      "size": 14893
     }
   ]
 }
