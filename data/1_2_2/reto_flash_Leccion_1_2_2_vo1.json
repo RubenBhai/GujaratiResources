@@ -45,19 +45,19 @@
     },
     {
       "letter": "પૈસા",
-      "answer": "paisaa",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_paisaa.mp3",
       "significado": "dinero"
     },
     {
       "letter": "હૈયું",
-      "answer": "haiyuⁿ",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_haiyu(m).mp3",
       "significado": "corazón"
     },
     {
       "letter": "ઐતિહાસિક",
-      "answer": "aitihaasik",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_aitihaasik.mp3",
       "significado": "histórico"
     }

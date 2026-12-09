@@ -38,13 +38,13 @@
     },
     {
       "letter": "મારું",
-      "answer": "maaruⁿ",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_maaru(m).mp3",
       "significado": "mío"
     },
     {
       "letter": "અમારું",
-      "answer": "amaaruⁿ",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_amaaru(m).mp3",
       "significado": "nuestro"
     }

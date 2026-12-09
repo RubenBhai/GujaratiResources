@@ -10,56 +10,56 @@
   "letters": [
     {
       "letter": "કેમ છો?",
-      "answer": "kem chho",
+      "answer": "",
       "significado": "¿cómo estás?",
       "audio": "audios/clase_1_1/audio_m_kem_chho.mp3",
       "audio_h": "audios/clase_1_1/audio_h_kem_chho.mp3"
     },
     {
       "letter": "કેમ કે...",
-      "answer": "kem ke",
+      "answer": "",
       "significado": "porque...",
       "audio": "audios/clase_1_1/audio_m_kem_ke.mp3",
       "audio_h": "audios/clase_1_1/audio_h_kem_ke.mp3"
     },
     {
       "letter": "કેમ?",
-      "answer": "kem",
+      "answer": "",
       "significado": "¿cómo? / ¿por qué?",
       "audio": "audios/clase_1_1/audio_m_kem.mp3",
       "audio_h": "audios/clase_1_1/audio_h_kem.mp3"
     },
     {
       "letter": "કામ",
-      "answer": "kaam",
+      "answer": "",
       "significado": "trabajo",
       "audio": "audios/clase_1_1/audio_m_kaam.mp3",
       "audio_h": "audios/clase_1_1/audio_h_kaam.mp3"
     },
     {
       "letter": "મોકો",
-      "answer": "moko",
+      "answer": "",
       "significado": "oportunidad",
       "audio": "audios/clase_1_1/audio_m_moko.mp3",
       "audio_h": "audios/clase_1_1/audio_h_moko.mp3"
     },
     {
       "letter": "મામા",
-      "answer": "maamaa",
+      "answer": "",
       "significado": "tío materno",
       "audio": "audios/clase_1_1/audio_m_maamaa.mp3",
       "audio_h": "audios/clase_1_1/audio_h_maamaa.mp3"
     },
     {
       "letter": "કાકા",
-      "answer": "kaakaa",
+      "answer": "",
       "significado": "tío paterno",
       "audio": "audios/clase_1_1/audio_m_kaakaa.mp3",
       "audio_h": "audios/clase_1_1/audio_h_kaakaa.mp3"
     },
     {
       "letter": "ઓછો",
-      "answer": "ochho",
+      "answer": "",
       "significado": "poco",
       "audio": "audios/clase_1_1/audio_m_ochho.mp3",
       "audio_h": "audios/clase_1_1/audio_h_ochho.mp3"

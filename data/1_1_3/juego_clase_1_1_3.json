@@ -120,7 +120,7 @@
     },
     {
       "letter": "નમસ્તે",
-      "answer": "namaste",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_namaste.mp3",
       "significado": "hola (saludo)"
     },
@@ -132,85 +132,85 @@
     },
     {
       "letter": "નામ",
-      "answer": "naam",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_naam.mp3",
       "significado": "nombre"
     },
     {
       "letter": "રસ્તો",
-      "answer": "rasto",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_rasto.mp3",
       "significado": "camino"
     },
     {
       "letter": "શહેર",
-      "answer": "shaher",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shaher.mp3",
       "significado": "ciudad"
     },
     {
       "letter": "મશીન",
-      "answer": "mashiin",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_mashiin.mp3",
       "significado": "máquina"
     },
     {
       "letter": "નાક",
-      "answer": "naak",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_naak.mp3",
       "significado": "nariz"
     },
     {
       "letter": "કાન",
-      "answer": "kaan",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_kaan.mp3",
       "significado": "oreja"
     },
     {
       "letter": "રાત",
-      "answer": "raat",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_raat.mp3",
       "significado": "noche"
     },
     {
       "letter": "સોનું",
-      "answer": "sonuⁿ",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_sonu(m).mp3",
       "significado": "oro"
     },
     {
       "letter": "માતા",
-      "answer": "maataa",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_maataa.mp3",
       "significado": "madre"
     },
     {
       "letter": "છોકરી",
-      "answer": "chokrii",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_chokrii.mp3",
       "significado": "niña / hija"
     },
     {
       "letter": "નોકરી",
-      "answer": "nokrii",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_nokrii.mp3",
       "significado": "empleo, trabajo"
     },
     {
       "letter": "શરીર",
-      "answer": "shariir",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shariir.mp3",
       "significado": "cuerpo"
     },
     {
       "letter": "શાંતિ",
-      "answer": "shaaⁿti",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shaa(m)ti.mp3",
       "significado": "paz"
     },
     {
       "letter": "મન",
-      "answer": "man",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_man.mp3",
       "significado": "mente"
     }

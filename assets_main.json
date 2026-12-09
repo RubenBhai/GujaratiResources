@@ -373,18 +373,18 @@
     },
     {
       "url": "juego.js",
-      "lastModified": 1794605400266,
-      "size": 10916
+      "lastModified": 1796787266029,
+      "size": 11058
     },
     {
       "url": "leccion_fin.html",
-      "lastModified": 1795810621221,
-      "size": 2949
+      "lastModified": 1796787266030,
+      "size": 2894
     },
     {
       "url": "leccion_fin.js",
-      "lastModified": 1795200544858,
-      "size": 7189
+      "lastModified": 1796787266031,
+      "size": 7048
     },
     {
       "url": "leccion_intro.html",
@@ -448,13 +448,13 @@
     },
     {
       "url": "leccion_palabra_intro.html",
-      "lastModified": 1795810621225,
-      "size": 1811
+      "lastModified": 1796787266031,
+      "size": 1793
     },
     {
       "url": "leccion_palabra_intro.js",
-      "lastModified": 1794605400275,
-      "size": 2489
+      "lastModified": 1796787266032,
+      "size": 2430
     },
     {
       "url": "leccion_pensarEnGUJ.html",
@@ -583,8 +583,8 @@
     },
     {
       "url": "reto_flash.js",
-      "lastModified": 1794744810774,
-      "size": 19537
+      "lastModified": 1796787266033,
+      "size": 19726
     },
     {
       "url": "server.js",
@@ -1023,13 +1023,13 @@
     },
     {
       "url": "data/contenido_modulo_1_1.json",
-      "lastModified": 1795086073305,
-      "size": 2494
+      "lastModified": 1796787266024,
+      "size": 2447
     },
     {
       "url": "data/contenido_modulo_1_2.json",
-      "lastModified": 1795200544856,
-      "size": 3028
+      "lastModified": 1796787266026,
+      "size": 2969
     },
     {
       "url": "data/curiosos.json",
@@ -1083,7 +1083,7 @@
     },
     {
       "url": "data/test_nivel.json",
-      "lastModified": 1795810621209,
+      "lastModified": 1796787266028,
       "size": 5339
     },
     {

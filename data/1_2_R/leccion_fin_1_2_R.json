@@ -19,77 +19,62 @@
  "palabras_aprendidas": [
   {
    "gujarati": "નામ",
-   "se_dice": "naam",
    "significa": "nombre"
   },
   {
    "gujarati": "યહોવા",
-   "se_dice": "ya-ho-vaa",
    "significa": "Jehová"
   },
   {
    "gujarati": "પ્રેમ",
-   "se_dice": "prem",
    "significa": "amor"
   },
   {
-   "gujarati": "બાઈબલ",
-   "se_dice": "baa-i-bal",
+   "gujarati": "બાઇબલ",
    "significa": "Biblia"
   },
   {
    "gujarati": "પુસ્તક",
-   "se_dice": "pus-tak",
    "significa": "libro"
   },
   {
    "gujarati": "જવાબ",
-   "se_dice": "ja-vaab",
    "significa": "respuesta"
   },
   {
    "gujarati": "જીવન",
-   "se_dice": "jii-van",
    "significa": "vida"
   },
   {
    "gujarati": "શાંતિ",
-   "se_dice": "shaaⁿ-ti",
    "significa": "paz"
   },
   {
    "gujarati": "દુનિયા",
-   "se_dice": "du-ni-yaa",
    "significa": "mundo"
   },
   {
    "gujarati": "લોકો",
-   "se_dice": "lo-ko",
    "significa": "gente, personas"
   },
   {
    "gujarati": "સમય",
-   "se_dice": "sa-may",
    "significa": "tiempo, hora"
   },
   {
    "gujarati": "વાત",
-   "se_dice": "vaat",
    "significa": "conversación, asunto"
   },
   {
    "gujarati": "કામ",
-   "se_dice": "kaam",
    "significa": "trabajo"
   },
   {
    "gujarati": "પરિવાર",
-   "se_dice": "pa-ri-vaar",
    "significa": "familia"
   },
   {
    "gujarati": "પતિ",
-   "se_dice": "pa-ti",
    "significa": "esposo"
   }
  ],
@@ -101,7 +86,6 @@
  "kahevat": {
   "numero": 5,
   "gujarati": "સંપ ત્યાં જંપ",
-  "se_dice": "samp tyaaⁿ jamp",
   "literal": "Donde hay unidad, hay calma",
   "significa": "Una familia o un grupo unido vive en paz",
   "equivalente": "La unión hace la fuerza",

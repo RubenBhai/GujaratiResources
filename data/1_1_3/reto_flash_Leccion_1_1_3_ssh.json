@@ -45,73 +45,73 @@
   "extras": [
     {
       "letter": "નસો",
-      "answer": "naso",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_naso.mp3",
       "significado": "venas"
     },
     {
       "letter": "નશો",
-      "answer": "nasho",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_nasho.mp3",
       "significado": "embriaguez"
     },
     {
       "letter": "સરસ",
-      "answer": "saras",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_saras.mp3",
       "significado": "excelente"
     },
     {
       "letter": "શરમ",
-      "answer": "sharam",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_sharam.mp3",
       "significado": "vergüenza"
     },
     {
       "letter": "સહારો",
-      "answer": "sahaaro",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_sahaaro.mp3",
       "significado": "apoyo"
     },
     {
       "letter": "શહેર",
-      "answer": "shaher",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shaher.mp3",
       "significado": "ciudad"
     },
     {
       "letter": "સરકાર",
-      "answer": "sarkaar",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_sarkaar.mp3",
       "significado": "gobierno"
     },
     {
       "letter": "શરીર",
-      "answer": "shariir",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shariir.mp3",
       "significado": "cuerpo"
     },
     {
       "letter": "સોનું",
-      "answer": "sonuⁿ",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_sonu(m).mp3",
       "significado": "oro"
     },
     {
       "letter": "શોક",
-      "answer": "shok",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shok.mp3",
       "significado": "duelo"
     },
     {
       "letter": "શાસન",
-      "answer": "shaasan",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shaasan.mp3",
       "significado": "gobierno"
     },
     {
       "letter": "શાસક",
-      "answer": "shaasak",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shaasak.mp3",
       "significado": "gobernante"
     }

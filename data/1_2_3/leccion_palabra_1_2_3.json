@@ -11,7 +11,7 @@
       "dictado": "મુલાકાત",
       "significado": "visita",
       "imagen": "imagenes/Clase_1_1/img_mulaakaat.jpg",
-      "pronunciacion": "મ-ુ-લ-ા-ક-ા-ત → mu-laa-<strong>kaat</strong><br>Lleva la nueva લ",
+      "pronunciacion": "મુ-લા-કાત<br>Lleva la nueva લ",
       "audioH": "audios/clase_1_1/audio_h_mulaakaat.mp3",
       "audioM": "audios/clase_1_1/audio_m_mulaakaat.mp3"
     },
@@ -20,7 +20,7 @@
       "dictado": "લોકો",
       "significado": "gente, personas",
       "imagen": "imagenes/Clase_1_1/img_loko.jpg",
-      "pronunciacion": "લ-ો-ક-ો → <strong>lo</strong>-ko",
+      "pronunciacion": "લો-કો",
       "audioH": "audios/clase_1_1/audio_h_loko.mp3",
       "audioM": "audios/clase_1_1/audio_m_loko.mp3"
     },
@@ -29,7 +29,7 @@
       "dictado": "કલમ",
       "significado": "versículo, texto bíblico",
       "imagen": "imagenes/Clase_1_1/img_kalam.jpg",
-      "pronunciacion": "ક-લ-મ → ka-<strong>lam</strong>",
+      "pronunciacion": "ક-લમ",
       "audioH": "audios/clase_1_1/audio_h_kalam.mp3",
       "audioM": "audios/clase_1_1/audio_m_kalam.mp3"
     },
@@ -38,16 +38,16 @@
       "dictado": "મદદ",
       "significado": "ayuda",
       "imagen": "imagenes/Clase_1_1/img_madad.jpg",
-      "pronunciacion": "મ-દ-દ → ma-<strong>dad</strong><br>Como en el diálogo: હું શું મદદ કરું?",
+      "pronunciacion": "મ-દદ<br>Como en el diálogo: હું શું મદદ કરું?",
       "audioH": "audios/clase_1_1/audio_h_madad.mp3",
       "audioM": "audios/clase_1_1/audio_m_madad.mp3"
     },
     {
-      "gujarati": "બાઈબલ",
-      "dictado": "બાઈબલ",
+      "gujarati": "બાઇબલ",
+      "dictado": "બાઇબલ",
       "significado": "Biblia",
       "imagen": "imagenes/Clase_1_1/img_baaibal.jpg",
-      "pronunciacion": "બ-ા-ઇ-બ-લ → <strong>baa</strong>-i-bal<br>Lleva બ dos veces y la લ",
+      "pronunciacion": "બા-ઇ-બલ<br>Lleva બ dos veces y la લ",
       "audioH": "audios/clase_1_1/audio_h_baaibal.mp3",
       "audioM": "audios/clase_1_1/audio_m_baaibal.mp3"
     },
@@ -56,7 +56,7 @@
       "dictado": "જવાબ",
       "significado": "respuesta",
       "imagen": "imagenes/Clase_1_1/img_javaab.jpg",
-      "pronunciacion": "જ-વ-ા-બ → ja-<strong>vaab</strong><br>સવાલ y જવાબ: pregunta y respuesta",
+      "pronunciacion": "જ-વાબ<br>સવાલ y જવાબ: pregunta y respuesta",
       "audioH": "audios/clase_1_1/audio_h_javaab.mp3",
       "audioM": "audios/clase_1_1/audio_m_javaab.mp3"
     },
@@ -65,7 +65,7 @@
       "dictado": "યાદ",
       "significado": "recuerdo",
       "imagen": "imagenes/Clase_1_1/img_yaad.jpg",
-      "pronunciacion": "ય-ા-દ → <strong>yaad</strong><br>મને યાદ છે = me acuerdo",
+      "pronunciacion": "યાદ<br>મને યાદ છે = me acuerdo",
       "audioH": "audios/clase_1_1/audio_h_yaad.mp3",
       "audioM": "audios/clase_1_1/audio_m_yaad.mp3"
     },
@@ -74,7 +74,7 @@
       "dictado": "સવાલ",
       "significado": "pregunta",
       "imagen": "imagenes/Clase_1_1/img_savaal.jpg",
-      "pronunciacion": "સ-વ-ા-લ → sa-<strong>vaal</strong>",
+      "pronunciacion": "સ-વાલ",
       "audioH": "audios/clase_1_1/audio_h_savaal.mp3",
       "audioM": "audios/clase_1_1/audio_m_savaal.mp3"
     },
@@ -83,7 +83,7 @@
       "dictado": "સુંદર",
       "significado": "hermoso",
       "imagen": "imagenes/Clase_1_1/img_sundar.jpg",
-      "pronunciacion": "સ-ું-દ-ર → <strong>sun</strong>-dar",
+      "pronunciacion": "સું-દર",
       "audioH": "audios/clase_1_1/audio_h_sundar.mp3",
       "audioM": "audios/clase_1_1/audio_m_sundar.mp3"
     },
@@ -92,7 +92,7 @@
       "dictado": "દુનિયા",
       "significado": "mundo",
       "imagen": "imagenes/Clase_1_1/img_duniyaa.jpg",
-      "pronunciacion": "દ-ુ-ન-િ-ય-ા → du-ni-<strong>yaa</strong><br>Como વિશ્વ (1.2.1), pero de todos los días",
+      "pronunciacion": "દુ-નિ-યા<br>Como વિશ્વ (1.2.1), pero de todos los días",
       "audioH": "audios/clase_1_1/audio_h_duniyaa.mp3",
       "audioM": "audios/clase_1_1/audio_m_duniyaa.mp3"
     },
@@ -101,7 +101,7 @@
       "dictado": "દિવસ",
       "significado": "día",
       "imagen": "imagenes/Clase_1_1/img_divas.jpg",
-      "pronunciacion": "દ-િ-વ-સ → di-<strong>vas</strong><br>Como en el diálogo: દિવસ કેવો રહ્યો?",
+      "pronunciacion": "દિ-વસ<br>Como en el diálogo: દિવસ કેવો રહ્યો?",
       "audioH": "audios/clase_1_1/audio_h_divas.mp3",
       "audioM": "audios/clase_1_1/audio_m_divas.mp3"
     },
@@ -110,7 +110,7 @@
       "dictado": "નંબર",
       "significado": "número (de teléfono)",
       "imagen": "imagenes/Clase_1_1/img_nambar.jpg",
-      "pronunciacion": "ન-ં-બ-ર → <strong>nam</strong>-bar<br>Viene del inglés <em>number</em>",
+      "pronunciacion": "નં-બર<br>Viene del inglés <em>number</em>",
       "audioH": "audios/clase_1_1/audio_h_nambar.mp3",
       "audioM": "audios/clase_1_1/audio_m_nambar.mp3"
     },
@@ -119,7 +119,7 @@
       "dictado": "બલિદાન",
       "significado": "sacrificio",
       "imagen": "imagenes/Clase_1_1/img_balidaan.jpg",
-      "pronunciacion": "બ-લ-િ-દ-ા-ન → ba-li-<strong>daan</strong><br>Lleva las tres letras nuevas: બ, લ y દ",
+      "pronunciacion": "બ-લિ-દાન<br>Lleva las tres letras nuevas: બ, લ y દ",
       "audioH": "audios/clase_1_1/audio_h_balidaan.mp3",
       "audioM": "audios/clase_1_1/audio_m_balidaan.mp3"
     },
@@ -128,7 +128,7 @@
       "dictado": "દરવાજો",
       "significado": "puerta",
       "imagen": "imagenes/Clase_1_1/img_darvaajo.jpg",
-      "pronunciacion": "દ-ર-વ-ા-જ-ો → dar-<strong>vaa</strong>-jo",
+      "pronunciacion": "દર-વા-જો",
       "audioH": "audios/clase_1_1/audio_h_darvaajo.mp3",
       "audioM": "audios/clase_1_1/audio_m_darvaajo.mp3"
     },
@@ -137,7 +137,7 @@
       "dictado": "સૌથી",
       "significado": "el que más",
       "imagen": "imagenes/Clase_1_1/img_sauthii.jpg",
-      "pronunciacion": "સ-ૌ-થ-ી → <strong>sau</strong>-thii<br>Lleva la matra ૌ · સૌથી સારું = lo mejor",
+      "pronunciacion": "સૌ-થી<br>Lleva la matra ૌ · સૌથી સારું = lo mejor",
       "audioH": "audios/clase_1_1/audio_h_sauthii.mp3",
       "audioM": "audios/clase_1_1/audio_m_sauthii.mp3"
     }

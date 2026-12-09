@@ -146,7 +146,7 @@ function bShowCard(){
 function bReveal(item){
   document.getElementById('b-card').classList.add('reveal');
   var ans = document.getElementById('b-answer');
-  ans.textContent=item.answer; ans.classList.add('visible');
+  ans.textContent=item.answer || ''; if(item.answer) ans.classList.add('visible');   /* lectura solo en letras y sílabas (sin romanización en palabras, 8-dic-2026) */
   player.src=audiosB[bIdx]; player.playbackRate=1.0; player.play().catch(function(){});
 }
 
@@ -223,7 +223,7 @@ function matchTap(btnIdx){
     btn.classList.add('correct');
     if(!cFallo) cScore++;   /* solo cuenta si acertó a la primera */
     document.getElementById('c-score').textContent = cScore;
-    document.getElementById('c-prompt').innerHTML  = '✔ ¡Correcto! — <strong>'+cCurrentItem.answer+'</strong>';
+    document.getElementById('c-prompt').innerHTML  = '✔ ¡Correcto!' + (cCurrentItem.answer ? ' — <strong>'+cCurrentItem.answer+'</strong>' : '');
     sfx.src=SND_OK; sfx.play().catch(function(){});
     cIdx++;
     cTimer = setTimeout(function(){ cTimer=null; cShowRound(); }, 1200);
@@ -331,7 +331,7 @@ function rSiguiente(){
     if(rDetenido || miToken !== rToken) return;
     celda.classList.add('sonando');
 
-    /* Romanizado: aparece con el audio y dura exactamente R_ANSWER_MS */
+    /* Lectura de la letra o sílaba (las palabras no la llevan): aparece con el audio y dura exactamente R_ANSWER_MS */
     var tInicioAudio = Date.now();
     ansEl.textContent = LetrasYFrases[i].answer || '';
     ansEl.classList.add('visible');

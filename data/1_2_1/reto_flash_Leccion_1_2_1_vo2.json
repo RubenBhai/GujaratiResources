@@ -20,19 +20,19 @@
     },
     {
       "letter": "વિશ્વ",
-      "answer": "vishva",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_vishva.mp3",
       "significado": "mundo"
     },
     {
       "letter": "શ્વાસ",
-      "answer": "shvaas",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shvaas.mp3",
       "significado": "respiración"
     },
     {
       "letter": "વિશ્વાસ",
-      "answer": "vishvaas",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_vishvaas.mp3",
       "significado": "confianza, fe"
     }

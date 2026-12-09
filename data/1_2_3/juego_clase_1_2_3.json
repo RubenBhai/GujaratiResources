@@ -115,91 +115,91 @@
     },
     {
       "letter": "મુલાકાત",
-      "answer": "mulaakaat",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_mulaakaat.mp3",
       "significado": "visita"
     },
     {
       "letter": "લોકો",
-      "answer": "loko",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_loko.mp3",
       "significado": "gente, personas"
     },
     {
       "letter": "કલમ",
-      "answer": "kalam",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_kalam.mp3",
       "significado": "versículo, texto bíblico"
     },
     {
       "letter": "મદદ",
-      "answer": "madad",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_madad.mp3",
       "significado": "ayuda"
     },
     {
-      "letter": "બાઈબલ",
-      "answer": "baaibal",
+      "letter": "બાઇબલ",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_baaibal.mp3",
       "significado": "Biblia"
     },
     {
       "letter": "જવાબ",
-      "answer": "javaab",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_javaab.mp3",
       "significado": "respuesta"
     },
     {
       "letter": "યાદ",
-      "answer": "yaad",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_yaad.mp3",
       "significado": "recuerdo"
     },
     {
       "letter": "સવાલ",
-      "answer": "savaal",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_savaal.mp3",
       "significado": "pregunta"
     },
     {
       "letter": "સુંદર",
-      "answer": "sundar",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_sundar.mp3",
       "significado": "hermoso"
     },
     {
       "letter": "દુનિયા",
-      "answer": "duniyaa",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_duniyaa.mp3",
       "significado": "mundo"
     },
     {
       "letter": "દિવસ",
-      "answer": "divas",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_divas.mp3",
       "significado": "día"
     },
     {
       "letter": "નંબર",
-      "answer": "nambar",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_nambar.mp3",
       "significado": "número (de teléfono)"
     },
     {
       "letter": "બલિદાન",
-      "answer": "balidaan",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_balidaan.mp3",
       "significado": "sacrificio"
     },
     {
       "letter": "દરવાજો",
-      "answer": "darvaajo",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_darvaajo.mp3",
       "significado": "puerta"
     },
     {
       "letter": "સૌથી",
-      "answer": "sauthii",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_sauthii.mp3",
       "significado": "el que más"
     }

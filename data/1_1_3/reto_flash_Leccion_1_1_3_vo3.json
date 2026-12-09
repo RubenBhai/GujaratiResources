@@ -20,37 +20,37 @@
     },
     {
       "letter": "નમસ્તે",
-      "answer": "namaste",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_namaste.mp3",
       "significado": "hola"
     },
     {
       "letter": "રસ્તો",
-      "answer": "rasto",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_rasto.mp3",
       "significado": "camino"
     },
     {
       "letter": "રસ્તા",
-      "answer": "rastaa",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_rastaa.mp3",
       "significado": "caminos"
     },
     {
       "letter": "મસ્ત",
-      "answer": "mast",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_mast.mp3",
       "significado": "genial"
     },
     {
       "letter": "શિસ્ત",
-      "answer": "shist",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_shist.mp3",
       "significado": "disciplina"
     },
     {
       "letter": "સ્તુતિ",
-      "answer": "stuti",
+      "answer": "",
       "audio": "audios/clase_1_1/audio_m_stuti.mp3",
       "significado": "alabanza"
     }

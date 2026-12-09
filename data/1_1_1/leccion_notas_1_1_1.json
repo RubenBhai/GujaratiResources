@@ -24,7 +24,7 @@
         {
           "tipo": "texto",
           "gu": "એ",
-          "html": "La vocal <span class=\"gu\">એ</span> (\"e\") significa <strong>\"eso\"</strong> o <strong>\"esa\"</strong>.<br>Se usa para señalar algo que está <strong>un poco lejos</strong> de la persona."
+          "html": "La vocal <span class=\"gu\">એ</span> significa <strong>\"eso\"</strong> o <strong>\"esa\"</strong>.<br>Se usa para señalar algo que está <strong>un poco lejos</strong> de la persona."
         }
       ]
     },
@@ -34,7 +34,7 @@
         {
           "tipo": "texto",
           "gu": "આ",
-          "html": "La vocal <span class=\"gu\">આ</span> (\"aa\") significa <strong>\"esto\"</strong> o <strong>\"esta\"</strong>.<br>Se usa para señalar algo que está <strong>cerca</strong> de la persona."
+          "html": "La vocal <span class=\"gu\">આ</span> significa <strong>\"esto\"</strong> o <strong>\"esta\"</strong>.<br>Se usa para señalar algo que está <strong>cerca</strong> de la persona."
         }
       ]
     },

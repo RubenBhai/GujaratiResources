@@ -26,7 +26,6 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       var tr = document.createElement('tr');
       tr.innerHTML =
         '<td class="gu-cell">'   + p.gujarati  + '</td>' +
-        '<td class="pron-cell">' + p.se_dice   + '</td>' +
         '<td class="mean-cell">' + p.significa + '</td>';
       tabla.appendChild(tr);
     });

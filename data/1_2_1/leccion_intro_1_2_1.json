@@ -11,7 +11,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">આ મારા પતિ છે.</span><br><span style=\"color:var(--rojo-ladrillo);font-size:1.2rem;font-weight:600\">aa maa-raa pa-ti chhe</span> - <span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">este es mi esposo</span></p>"
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">આ મારા પતિ છે.</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">este es mi esposo</span></p>"
         },
         {
           "tipo": "info-box",

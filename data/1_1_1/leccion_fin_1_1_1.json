@@ -19,42 +19,34 @@
   "palabras_aprendidas": [
     {
       "gujarati": "કેમ છો?",
-      "se_dice": "kem chho?",
       "significa": "¿cómo estás?"
     },
     {
       "gujarati": "કેમ કે",
-      "se_dice": "kem ke",
       "significa": "porque"
     },
     {
       "gujarati": "કેમ",
-      "se_dice": "kem",
       "significa": "¿cómo? / ¿por qué?"
     },
     {
       "gujarati": "કામ",
-      "se_dice": "kaam",
       "significa": "trabajo"
     },
     {
       "gujarati": "મોકો",
-      "se_dice": "mo-ko",
       "significa": "oportunidad"
     },
     {
       "gujarati": "મામા",
-      "se_dice": "maa-maa",
       "significa": "tío materno"
     },
     {
       "gujarati": "કાકા",
-      "se_dice": "kaa-kaa",
       "significa": "tío paterno"
     },
     {
       "gujarati": "ઓછો",
-      "se_dice": "o-chho",
       "significa": "poco"
     }
   ],
@@ -73,7 +65,6 @@
   "kahevat": {
     "numero": 73,
     "gujarati": "હસે તેનું ઘર વસે",
-    "se_dice": "ha-se te-nuⁿ ghar va-se",
     "literal": "El que ríe, su hogar prospera",
     "significa": "La alegría atrae la abundancia y el bienestar",
     "equivalente": "Casa donde se ríe, casa que progresa",

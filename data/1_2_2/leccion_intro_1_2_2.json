@@ -11,7 +11,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">આજે તો સમય નથી.</span><br><span style=\"color:var(--rojo-ladrillo);font-size:1.2rem;font-weight:600\">aa-je to sa-may na-thii</span> - <span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">hoy no hay tiempo</span></p>"
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">આજે તો સમય નથી.</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">hoy no hay tiempo</span></p>"
         },
         {
           "tipo": "info-box",

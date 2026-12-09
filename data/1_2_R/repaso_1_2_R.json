@@ -46,14 +46,14 @@
    }
   },
   {
-   "gu": "બાઈબલ",
+   "gu": "બાઇબલ",
    "es": "Biblia",
    "img": "imagenes/Clase_1_1/img_baaibal.jpg",
    "audioM": "audios/clase_1_1/audio_m_baaibal.mp3",
    "audioH": "audios/clase_1_1/audio_h_baaibal.mp3",
    "leccion": "1.2.3",
    "frase": {
-    "gu": "બાઈબલ વિશે જાણકારી જોઈએ છે.",
+    "gu": "બાઇબલ વિશે જાણકારી જોઈએ છે.",
     "es": "Quiero información sobre la Biblia.",
     "audio": "audios/clase_1_1/frase_1_2_R_04.mp3"
    }
@@ -254,7 +254,7 @@
    },
    {
     "quien": "vina",
-    "gu": "અમે સાથે બાઈબલની વાત કરીએ છીએ.",
+    "gu": "અમે સાથે બાઇબલની વાત કરીએ છીએ.",
     "es": "Hablamos juntas de la Biblia.",
     "audio": "audios/clase_1_1/dialogo_1_2_R_05.mp3"
    },

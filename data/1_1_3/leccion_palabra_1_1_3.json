@@ -11,7 +11,7 @@
       "dictado": "નમસ્તે",
       "significado": "hola (saludo)",
       "imagen": "imagenes/Clase_1_1/img_namaste.jpg",
-      "pronunciacion": "ન-મ-સ્ત-ે → na-mas-<strong>te</strong>",
+      "pronunciacion": "ન-મ-સ્તે",
       "audioH": "audios/clase_1_1/audio_h_namaste.mp3",
       "audioM": "audios/clase_1_1/audio_m_namaste.mp3"
     },
@@ -20,7 +20,7 @@
       "dictado": "શું",
       "significado": "¿qué?",
       "imagen": "imagenes/Clase_1_1/img_shu(m).jpg",
-      "pronunciacion": "શ-ું → <strong>shu<sup class=\"nas\">n</sup></strong><br>La palabra para preguntar «qué»",
+      "pronunciacion": "શું<br>La palabra para preguntar «qué»",
       "audioH": "audios/clase_1_1/audio_h_shu(m).mp3",
       "audioM": "audios/clase_1_1/audio_m_shu(m).mp3"
     },
@@ -29,7 +29,7 @@
       "dictado": "નામ",
       "significado": "nombre",
       "imagen": "imagenes/Clase_1_1/img_naam.jpg",
-      "pronunciacion": "ન-ા-મ → <strong>naam</strong>",
+      "pronunciacion": "નામ",
       "audioH": "audios/clase_1_1/audio_h_naam.mp3",
       "audioM": "audios/clase_1_1/audio_m_naam.mp3"
     },
@@ -38,7 +38,7 @@
       "dictado": "રસ્તો",
       "significado": "camino",
       "imagen": "imagenes/Clase_1_1/img_rasto.jpg",
-      "pronunciacion": "ર-સ્ત-ો → ras-<strong>to</strong><br>Lleva la conjuntiva સ્ત",
+      "pronunciacion": "ર-સ્તો<br>Lleva la conjuntiva સ્ત",
       "audioH": "audios/clase_1_1/audio_h_rasto.mp3",
       "audioM": "audios/clase_1_1/audio_m_rasto.mp3"
     },
@@ -47,7 +47,7 @@
       "dictado": "શહેર",
       "significado": "ciudad",
       "imagen": "imagenes/Clase_1_1/img_shaher.jpg",
-      "pronunciacion": "શ-હ-ે-ર → sha-<strong>her</strong>",
+      "pronunciacion": "શ-હેર",
       "audioH": "audios/clase_1_1/audio_h_shaher.mp3",
       "audioM": "audios/clase_1_1/audio_m_shaher.mp3"
     },
@@ -56,7 +56,7 @@
       "dictado": "મશીન",
       "significado": "máquina",
       "imagen": "imagenes/Clase_1_1/img_mashiin.jpg",
-      "pronunciacion": "મ-શ-ી-ન → ma-<strong>shiin</strong>",
+      "pronunciacion": "મ-શીન",
       "audioH": "audios/clase_1_1/audio_h_mashiin.mp3",
       "audioM": "audios/clase_1_1/audio_m_mashiin.mp3"
     },
@@ -65,7 +65,7 @@
       "dictado": "નાક",
       "significado": "nariz",
       "imagen": "imagenes/Clase_1_1/img_naak.jpg",
-      "pronunciacion": "ન-ા-ક → <strong>naak</strong>",
+      "pronunciacion": "નાક",
       "audioH": "audios/clase_1_1/audio_h_naak.mp3",
       "audioM": "audios/clase_1_1/audio_m_naak.mp3"
     },
@@ -74,7 +74,7 @@
       "dictado": "કાન",
       "significado": "oreja",
       "imagen": "imagenes/Clase_1_1/img_kaan.jpg",
-      "pronunciacion": "ક-ા-ન → <strong>kaan</strong><br>No la confundas con કામ (trabajo)",
+      "pronunciacion": "કાન<br>No la confundas con કામ (trabajo)",
       "audioH": "audios/clase_1_1/audio_h_kaan.mp3",
       "audioM": "audios/clase_1_1/audio_m_kaan.mp3"
     },
@@ -83,7 +83,7 @@
       "dictado": "રાત",
       "significado": "noche",
       "imagen": "imagenes/Clase_1_1/img_raat.jpg",
-      "pronunciacion": "ર-ા-ત → <strong>raat</strong>",
+      "pronunciacion": "રાત",
       "audioH": "audios/clase_1_1/audio_h_raat.mp3",
       "audioM": "audios/clase_1_1/audio_m_raat.mp3"
     },
@@ -92,7 +92,7 @@
       "dictado": "સોનું",
       "significado": "oro",
       "imagen": "imagenes/Clase_1_1/img_sonu(m).jpg",
-      "pronunciacion": "સ-ો-ન-ું → so-<strong>nu<sup class=\"nas\">n</sup></strong>",
+      "pronunciacion": "સો-નું",
       "audioH": "audios/clase_1_1/audio_h_sonu(m).mp3",
       "audioM": "audios/clase_1_1/audio_m_sonu(m).mp3"
     },
@@ -101,7 +101,7 @@
       "dictado": "માતા",
       "significado": "madre",
       "imagen": "imagenes/Clase_1_1/img_maataa.jpg",
-      "pronunciacion": "મ-ા-ત-ા → maa-<strong>taa</strong>",
+      "pronunciacion": "મા-તા",
       "audioH": "audios/clase_1_1/audio_h_maataa.mp3",
       "audioM": "audios/clase_1_1/audio_m_maataa.mp3"
     },
@@ -110,7 +110,7 @@
       "dictado": "છોકરી",
       "significado": "niña / hija",
       "imagen": "imagenes/Clase_1_1/img_chokrii.jpg",
-      "pronunciacion": "છ-ો-ક-ર-ી → cho-<strong>krii</strong><br>Femenino de છોકરો",
+      "pronunciacion": "છોક-રી<br>Femenino de છોકરો",
       "audioH": "audios/clase_1_1/audio_h_chokrii.mp3",
       "audioM": "audios/clase_1_1/audio_m_chokrii.mp3"
     },
@@ -119,7 +119,7 @@
       "dictado": "નોકરી",
       "significado": "empleo, trabajo",
       "imagen": "imagenes/Clase_1_1/img_nokrii.jpg",
-      "pronunciacion": "ન-ો-ક-ર-ી → no-<strong>krii</strong>",
+      "pronunciacion": "નોક-રી",
       "audioH": "audios/clase_1_1/audio_h_nokrii.mp3",
       "audioM": "audios/clase_1_1/audio_m_nokrii.mp3"
     },
@@ -128,7 +128,7 @@
       "dictado": "શરીર",
       "significado": "cuerpo",
       "imagen": "imagenes/Clase_1_1/img_shariir.jpg",
-      "pronunciacion": "શ-ર-ી-ર → sha-<strong>riir</strong>",
+      "pronunciacion": "શ-રીર",
       "audioH": "audios/clase_1_1/audio_h_shariir.mp3",
       "audioM": "audios/clase_1_1/audio_m_shariir.mp3"
     },
@@ -137,7 +137,7 @@
       "dictado": "શાંતિ",
       "significado": "paz",
       "imagen": "imagenes/Clase_1_1/img_shaa(m)ti.jpg",
-      "pronunciacion": "શ-ા-ં-ત-િ → <strong>shaa<sup class=\"nas\">n</sup></strong>-ti",
+      "pronunciacion": "શાં-તિ",
       "audioH": "audios/clase_1_1/audio_h_shaa(m)ti.mp3",
       "audioM": "audios/clase_1_1/audio_m_shaa(m)ti.mp3"
     },
@@ -146,7 +146,7 @@
       "dictado": "મન",
       "significado": "mente",
       "imagen": "imagenes/Clase_1_1/img_man.jpg",
-      "pronunciacion": "મ-ન → <strong>man</strong>",
+      "pronunciacion": "મન",
       "audioH": "audios/clase_1_1/audio_h_man.mp3",
       "audioM": "audios/clase_1_1/audio_m_man.mp3"
     }

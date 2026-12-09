@@ -11,7 +11,7 @@
       "dictado": "આરામ",
       "significado": "descanso",
       "imagen": "imagenes/Clase_1_1/img_aaraam.jpg",
-      "pronunciacion": "આ-ર-ા-મ → aa-<strong>raam</strong>",
+      "pronunciacion": "આ-રામ",
       "audioH": "audios/clase_1_1/audio_h_aaram.mp3",
       "audioM": "audios/clase_1_1/audio_m_aaram.mp3"
     },
@@ -20,7 +20,7 @@
       "dictado": "અહેસાસ",
       "significado": "sensación / sentimiento",
       "imagen": "imagenes/Clase_1_1/img_ahesaas.jpg",
-      "pronunciacion": "અ-હ-ે-સ-ા-સ → a-he-<strong>saas</strong>",
+      "pronunciacion": "અ-હે-સાસ",
       "audioH": "audios/clase_1_1/audio_h_ahesaas.mp3",
       "audioM": "audios/clase_1_1/audio_m_ahesaas.mp3"
     },
@@ -29,7 +29,7 @@
       "dictado": "અમારું",
       "significado": "nuestro",
       "imagen": "imagenes/Clase_1_1/img_amaaru(m)_chhe.jpg",
-      "pronunciacion": "અ-મ-ા-ર-ું → a-maa-<strong>ruⁿ</strong><br>Posesivo neutro",
+      "pronunciacion": "અ-મા-રું<br>Posesivo neutro",
       "audioH": "audios/clase_1_1/audio_h_amaaru(m).mp3",
       "audioM": "audios/clase_1_1/audio_m_amaaru(m).mp3"
     },
@@ -38,7 +38,7 @@
       "dictado": "છોકરો",
       "significado": "niño",
       "imagen": "imagenes/Clase_1_1/img_chokro.jpg",
-      "pronunciacion": "છ-ો-ક-ર-ો → cho-<strong>kro</strong>",
+      "pronunciacion": "છોક-રો",
       "audioH": "audios/clase_1_1/audio_h_chokro.mp3",
       "audioM": "audios/clase_1_1/audio_m_chokro.mp3"
     },
@@ -47,7 +47,7 @@
       "dictado": "હુકમ",
       "significado": "mandato",
       "imagen": "imagenes/Clase_1_1/img_hukam.jpg",
-      "pronunciacion": "હ-ુ-ક-મ → hu-<strong>kam</strong>",
+      "pronunciacion": "હુ-કમ",
       "audioH": "audios/clase_1_1/audio_h_hukam.mp3",
       "audioM": "audios/clase_1_1/audio_m_hukam.mp3"
     },
@@ -56,7 +56,7 @@
       "dictado": "મારું",
       "significado": "mío",
       "imagen": "imagenes/Clase_1_1/img_maaru(m).jpg",
-      "pronunciacion": "મ-ા-ર-ું → maa-<strong>ruⁿ</strong><br>Posesivo neutro",
+      "pronunciacion": "મા-રું<br>Posesivo neutro",
       "audioH": "audios/clase_1_1/audio_h_maaru(m).mp3",
       "audioM": "audios/clase_1_1/audio_m_maaru(m).mp3"
     },
@@ -64,7 +64,7 @@
       "gujarati": "મહાન",
       "significado": "grande / majestuoso",
       "imagen": "imagenes/Clase_1_1/img_mahaan.jpg",
-      "pronunciacion": "મ-હ-ા-ન → ma-<strong>haan</strong>",
+      "pronunciacion": "મ-હાન",
       "audioH": "audios/clase_1_1/audio_h_mahaan.mp3",
       "audioM": "audios/clase_1_1/audio_m_mahaan.mp3"
     },
@@ -73,7 +73,7 @@
       "dictado": "સારું છે",
       "significado": "está bien",
       "imagen": "imagenes/Clase_1_1/img_saaru(m)_chhe.jpg",
-      "pronunciacion": "સ-ા-ર-ું   છે→ saa-<strong>ruⁿ</strong> chhe",
+      "pronunciacion": "સા-રું + છે",
       "audioH": "audios/clase_1_1/audio_h_saaru(m)_chhe.mp3",
       "audioM": "audios/clase_1_1/audio_m_saaru(m)_chhe.mp3"
     },
@@ -82,7 +82,7 @@
       "dictado": "સહારો",
       "significado": "apoyo",
       "imagen": "imagenes/Clase_1_1/img_sahaaro.jpg",
-      "pronunciacion": "સ-હ-ા-ર-ો → sa-haa-<strong>ro</strong>",
+      "pronunciacion": "સ-હા-રો",
       "audioH": "audios/clase_1_1/audio_h_sahaaro.mp3",
       "audioM": "audios/clase_1_1/audio_m_sahaaro.mp3"
     },
@@ -90,7 +90,7 @@
       "gujarati": "સરસ",
       "significado": "excelente",
       "imagen": "imagenes/Clase_1_1/img_saras.jpg",
-      "pronunciacion": "સ-ર-સ → <strong>saras</strong>",
+      "pronunciacion": "સ-રસ",
       "audioH": "audios/clase_1_1/audio_h_saras.mp3",
       "audioM": "audios/clase_1_1/audio_m_saras.mp3"
     },
@@ -99,7 +99,7 @@
       "dictado": "સરકાર",
       "significado": "gobierno",
       "imagen": "imagenes/Clase_1_1/img_sarkaar.jpg",
-      "pronunciacion": "સ-ર-ક-ા-ર → sar-<strong>kaar</strong>",
+      "pronunciacion": "સર-કાર",
       "audioH": "audios/clase_1_1/audio_h_sarkaar.mp3",
       "audioM": "audios/clase_1_1/audio_m_sarkaar.mp3"
     },
@@ -108,7 +108,7 @@
       "dictado": "ઉંમર",
       "significado": "edad",
       "imagen": "imagenes/Clase_1_1/img_u(m)mar.jpg",
-      "pronunciacion": "ઉં-મ-ર → <strong>u<sup class=\"nas\">n</sup>mar</strong>",
+      "pronunciacion": "ઉં-મર",
       "audioH": "audios/clase_1_1/audio_h_u(m)mar.mp3",
       "audioM": "audios/clase_1_1/audio_m_u(m)mar.mp3"
     },
@@ -116,7 +116,7 @@
       "gujarati": "હું",
       "significado": "yo",
       "imagen": "imagenes/Clase_1_1/img_hu(m).jpg",
-      "pronunciacion": "હ-ું → <strong>huⁿ</strong><br>Pronombre 'yo'",
+      "pronunciacion": "હું<br>Pronombre 'yo'",
       "audioH": "audios/clase_1_1/audio_h_hu(m).mp3",
       "audioM": "audios/clase_1_1/audio_m_hu(m).mp3"
     },
@@ -124,7 +124,7 @@
       "gujarati": "છું",
       "significado": "soy / estoy",
       "imagen": "imagenes/Clase_1_1/img_chhu(m).jpg",
-      "pronunciacion": "છ-ું → <strong>chhuⁿ</strong><br>Forma del verbo 'ser/estar' para 'yo'",
+      "pronunciacion": "છું<br>Forma del verbo 'ser/estar' para 'yo'",
       "audioH": "audios/clase_1_1/audio_h_chhu(m).mp3",
       "audioM": "audios/clase_1_1/audio_m_chhu(m).mp3"
     }

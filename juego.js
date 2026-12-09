@@ -133,7 +133,7 @@ function bShowCard(){
 function bReveal(item){
   document.getElementById('b-card').classList.add('reveal');
   var ans = document.getElementById('b-answer');
-  ans.textContent = item.answer; ans.classList.add('visible');
+  ans.textContent = item.answer || ''; if(item.answer) ans.classList.add('visible');   /* lectura solo en letras y sílabas (sin romanización en palabras, 8-dic-2026) */
   player.src = audiosB[bIdx]; player.playbackRate = 1.0; player.play().catch(function(){});   /* sin gesto previo el navegador puede bloquearlo */
 }
 
@@ -202,7 +202,7 @@ function matchTap(btnIdx){
     btn.classList.add('correct');
     if(!cFallo) cScore++;   /* solo cuenta si acertó a la primera */
     document.getElementById('c-score').textContent = cScore;
-    document.getElementById('c-prompt').innerHTML  = '\u2714 \u00a1Correcto! &mdash; <strong>' + cCurrentItem.answer + '</strong>';
+    document.getElementById('c-prompt').innerHTML  = '\u2714 \u00a1Correcto!' + (cCurrentItem.answer ? ' &mdash; <strong>' + cCurrentItem.answer + '</strong>' : '');
     sfx.src = SND_OK; sfx.play().catch(function(){});
     cIdx++;
     cTimer = setTimeout(function(){ cTimer = null; cShowRound(); }, 1200);

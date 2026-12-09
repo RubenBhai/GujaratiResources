@@ -5,7 +5,7 @@
   "nivel1": {
     "instruccion": "Lee el texto y toca cada etiqueta cada vez que encuentres ese elemento.",
     "maxSesiones": 2,
-    "texto": "રવિવારે વીણા મનિષાને ત્યાં આવે છે. મનિષા પૂછે છે: તમે ક્યાં રહો છો? રોશની પૂછે છે: આ કોણ છે? આજે સૌથી સુંદર દિવસ છે. મનિષા બાઈબલ લાવે છે.",
+    "texto": "રવિવારે વીણા મનિષાને ત્યાં આવે છે. મનિષા પૂછે છે: તમે ક્યાં રહો છો? રોશની પૂછે છે: આ કોણ છે? આજે સૌથી સુંદર દિવસ છે. મનિષા બાઇબલ લાવે છે.",
     "elementos": [
       "દ",
       "બ",
@@ -34,7 +34,7 @@
       },
       {
         "audio": "audios/clase_1_1/reto_leccion_1_2_3_audio_4.mp3",
-        "elemento": "બાઈબલ",
+        "elemento": "બાઇબલ",
         "respuesta": 2
       },
       {

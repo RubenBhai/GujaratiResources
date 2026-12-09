@@ -8,7 +8,7 @@ const JSON_URL    = 'data/' + _leccion + '/leccion_fin_' + _leccion + '.json';
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
 
 /* ── Kahevat (refrán) de la lección ──
-   data.kahevat = { gujarati, se_dice, literal, significa, equivalente, cuando,
+   data.kahevat = { gujarati, literal, significa, equivalente, cuando,
                     audio_m, audio_h, conocidas }   ("conocidas": letras vistas hasta esta lección) */
 function separarGrafemas(texto){
   if(window.Intl && Intl.Segmenter){
@@ -38,7 +38,6 @@ function mostrarKahevat(k){
     }
     cont.appendChild(span);
   });
-  document.getElementById('kahevat-dice').textContent = k.se_dice || '';
   document.getElementById('kahevat-gu-simple').textContent = k.gujarati;   // misma frase en letra de imprenta, por si la serif confunde
   var filas = [['Literalmente', k.literal], ['Significa', k.significa], ['En español decimos', k.equivalente], ['Cuándo usarlo', k.cuando]];
   var dl = document.getElementById('kahevat-sig');
@@ -109,7 +108,6 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       var tr = document.createElement('tr');
       tr.innerHTML =
         '<td class="gu-cell">'   + p.gujarati  + '</td>' +
-        '<td class="pron-cell">' + p.se_dice   + '</td>' +
         '<td class="mean-cell">' + p.significa + '</td>';
       tabla.appendChild(tr);
     });

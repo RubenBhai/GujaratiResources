@@ -11,7 +11,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">સારું છે</span> - <span style=\"color:var(--rojo-ladrillo);font-size:1.5rem;font-weight:600\">saaruⁿ chhe</span> - <span style=\"color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">está bien</span></p>"
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">સારું છે</span> - <span style=\"color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">está bien</span></p>"
         },
         {
           "tipo": "info-box",

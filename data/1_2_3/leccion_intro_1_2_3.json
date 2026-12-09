@@ -11,11 +11,11 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">તમે ક્યાં રહો છો?</span><br><span style=\"color:var(--rojo-ladrillo);font-size:1.2rem;font-weight:600\">ta-me kyaaⁿ ra-ho chho</span> - <span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">¿dónde vive usted?</span></p>"
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">તમે ક્યાં રહો છો?</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">¿dónde vive usted?</span></p>"
         },
         {
           "tipo": "info-box",
-          "html": "<p>En esta lección aprenderás <strong>3 consonantes</strong>, la vocal <strong>ઔ</strong> con su matra y cómo se junta una consonante con <strong>ય</strong>.</p><br><p>Con ellas podrás <strong>hacer preguntas</strong>: <span class=\"gu\">કોણ</span> (¿quién?), <span class=\"gu\">ક્યાં</span> (¿dónde?), <span class=\"gu\">ક્યારે</span> (¿cuándo?). Y leer palabras de la predicación como <span class=\"gu\">બાઈબલ</span>, <span class=\"gu\">મુલાકાત</span> y <span class=\"gu\">કલમ</span>.</p>"
+          "html": "<p>En esta lección aprenderás <strong>3 consonantes</strong>, la vocal <strong>ઔ</strong> con su matra y cómo se junta una consonante con <strong>ય</strong>.</p><br><p>Con ellas podrás <strong>hacer preguntas</strong>: <span class=\"gu\">કોણ</span> (¿quién?), <span class=\"gu\">ક્યાં</span> (¿dónde?), <span class=\"gu\">ક્યારે</span> (¿cuándo?). Y leer palabras de la predicación como <span class=\"gu\">બાઇબલ</span>, <span class=\"gu\">મુલાકાત</span> y <span class=\"gu\">કલમ</span>.</p>"
         },
         {
           "tipo": "tabla",
@@ -50,7 +50,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>b</strong> de <em>barco</em>: <span class=\"gu\">બાઈબલ</span>"
+                "valor": "<strong>b</strong> de <em>barco</em>: <span class=\"gu\">બાઇબલ</span>"
               }
             ],
             [
