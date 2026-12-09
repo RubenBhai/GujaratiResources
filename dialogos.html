@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Diálogos maestros · Piensa en Gujarati</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Serif+Gujarati:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tema-pfd.css">
+<style>
+/* dialogos.html (Claude, 9-dic-2026): lo propio de «Diálogos maestros»; lo demás viene de tema-pfd.css */
+.dm-num { flex:0 0 46px; height:46px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:var(--surface-light); color:var(--saffron); font-family:'Fraunces',serif; font-weight:700; font-size:1.2rem; }
+.opcion .dm-gu { font-family:'Noto Serif Gujarati',serif; font-size:1.05rem; color:var(--ink-soft); margin-top:2px; }
+.dm-sec-nota { color:var(--ink-soft); line-height:1.5; margin:-6px 0 16px; font-size:.98rem; }
+.dm-sec-nota .gu { color:var(--paper); }
+.dm-tit-gu { font-family:'Noto Serif Gujarati',serif; font-size:1.35rem; color:var(--saffron); margin:-2px 0 10px; line-height:1.4; }
+.dm-esc { font-style:italic; color:var(--ink-soft); line-height:1.5; margin-bottom:10px; }
+.dm-art { display:inline-block; color:var(--saffron); font-weight:600; text-decoration:none; margin-bottom:18px; }
+.dm-art:hover { text-decoration:underline; }
+.dm-quien { font-family:'Noto Serif Gujarati',serif; font-size:.95rem; font-weight:700; margin-bottom:1px; }
+.dlg .item { background:transparent; border:0; border-top:1px dashed var(--border); border-radius:0; margin:0; padding:12px 2px; }
+.dlg .item:first-of-type { border-top:0; }
+.dlg .item .gu { font-size:1.25rem; line-height:1.5; }
+.dm-lista { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); gap:0 14px; }
+.dm-lista .item .gu { font-size:1.2rem; }
+.dm-acc { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 4px; } .dm-acc .btn { flex:1 1 40%; padding:11px 8px; font-size:.98rem; }
+.bq-nav .btn { font-family:'Source Sans 3',sans-serif; }
+</style>
+</head>
+<body>
+<nav class="nav-bar">
+  <a class="nav-btn" id="nav-atras" href="contenido.html" data-atras>← Atrás</a>
+  <a class="nav-btn home" href="contenido.html" aria-label="Inicio">🏠 Menú</a>
+</nav>
+<div class="wrap" id="app"><p class="cargando">Cargando…</p></div>
+<div class="offline" id="offline" data-manifiesto="data/dialogos/assets_dialogos_versionado.json" data-clave="manifest_dialogos"></div>
+<div class="toast" id="toast"></div>
+<script src="dialogos.js"></script>
+<script src="descarga_offline.js"></script>
+<script src="nav_atras.js"></script>
+</body>
+</html>

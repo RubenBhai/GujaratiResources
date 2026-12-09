@@ -83,8 +83,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1796823644096,
-      "size": 18259
+      "lastModified": 1796844096343,
+      "size": 18400
     },
     {
       "url": "contenido.js",
@@ -120,6 +120,16 @@
       "url": "descarga_offline.js",
       "lastModified": 1795202720367,
       "size": 4736
+    },
+    {
+      "url": "dialogos.html",
+      "lastModified": 1796844096341,
+      "size": 2928
+    },
+    {
+      "url": "dialogos.js",
+      "lastModified": 1796844096342,
+      "size": 8122
     },
     {
       "url": "dictado.html",

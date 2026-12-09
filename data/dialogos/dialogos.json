@@ -1,0 +1,4858 @@
+{
+ "version": "2026-12-09",
+ "colores": {
+  "વીણા": "#E0A458",
+  "પરેશ": "#8FB3E0",
+  "રોહન": "#A3C945",
+  "મનિષા": "#E58FB0",
+  "નીતા": "#F0C75E",
+  "બા": "#C9A0DC",
+  "મહેશ": "#7EC8C0",
+  "જય": "#9ED08A",
+  "સલમા": "#F0A58F",
+  "યુસુફ": "#8AB4F8",
+  "ઝોયા": "#F2A6C8"
+ },
+ "secciones": [
+  {
+   "id": "hindues",
+   "titulo": "Con personas hindúes",
+   "revista": "¡Despertad! 2021, n.º 1 · «Guía sabia para ser feliz en la vida»",
+   "nota": "Vina visita a su vecina Nita y a su familia. Cada lección toma el tema de un artículo de la revista y usa su vocabulario: ઈશ્વર, ભગવાન, શાસ્ત્ર.",
+   "lecciones": [
+    {
+     "id": "h1",
+     "sec": "hindues",
+     "n": 1,
+     "titulo": "Guía sabia para ser feliz",
+     "titulo_gu": "ઈશ્વરનું માર્ગદર્શન જીવનમાં લાવે ખુશી",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021004",
+     "escenario": "Vina toca a la puerta de Nita, una vecina hindú, por primera vez.",
+     "dialogo": [
+      {
+       "q": "વીણા",
+       "gu": "નમસ્તે બેન! કેમ છો?",
+       "es": "¡Hola, señora! ¿Cómo está?",
+       "a": "dm_h1_01.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "નમસ્તે. ભગવાનની દયાથી મજામાં છું.",
+       "es": "Hola. Gracias a Dios, estoy bien.",
+       "a": "dm_h1_02.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "મારું નામ વીણા. અમે પડોશમાં બધાને એક સવાલ પૂછીએ છીએ.",
+       "es": "Me llamo Vina. Les estamos haciendo una pregunta a todos los vecinos.",
+       "a": "dm_h1_03.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "હા, બોલો.",
+       "es": "Sí, dígame.",
+       "a": "dm_h1_04.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "આજે દુનિયાની હાલત જોઈને તમને શું લાગે છે?",
+       "es": "Al ver cómo está el mundo hoy, ¿usted qué piensa?",
+       "a": "dm_h1_05.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "સાચું કહું તો, બહુ દુઃખ થાય છે. ઘણા લોકો ગરીબીમાં જીવે છે, ઘણા બીમારીથી પીડાય છે, ને ક્યાંક ને ક્યાંક યુદ્ધ ચાલતું જ હોય છે.",
+       "es": "A decir verdad, me da mucha tristeza. Mucha gente vive en la pobreza, muchos sufren enfermedades y siempre hay alguna guerra en algún lugar.",
+       "a": "dm_h1_06.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "મને પણ એવું જ લાગે છે. તમને લાગે છે કે આ હાલત ક્યારેય સુધરશે?",
+       "es": "Yo pienso lo mismo. ¿Cree usted que esta situación va a mejorar algún día?",
+       "a": "dm_h1_07.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ખબર નથી. ભગવાન જાણે.",
+       "es": "No sé. Solo Dios sabe.",
+       "a": "dm_h1_08.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "આ મૅગેઝિન બતાવે છે કે ઈશ્વરની સલાહથી કુટુંબમાં ખુશી આવે છે.",
+       "es": "Esta revista muestra que los consejos de Dios traen felicidad a la familia.",
+       "a": "dm_h1_09.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "કુટુંબમાં ખુશી? એ તો બધાને જોઈએ છે.",
+       "es": "¿Felicidad en la familia? Eso lo quiere todo el mundo.",
+       "a": "dm_h1_10.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "તમે આ મૅગેઝિન રાખી શકો. હું આવતા અઠવાડિયે ફરી આવું?",
+       "es": "Puede quedarse con esta revista. ¿Puedo volver la próxima semana?",
+       "a": "dm_h1_11.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "હા, જરૂર આવજો.",
+       "es": "Sí, claro, venga.",
+       "a": "dm_h1_12.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "દુનિયા",
+       "es": "el mundo",
+       "a": "dm_h1_p01.mp3"
+      },
+      {
+       "gu": "હાલત",
+       "es": "la situación, el estado",
+       "a": "dm_h1_p02.mp3"
+      },
+      {
+       "gu": "બીમારી",
+       "es": "la enfermedad",
+       "a": "dm_h1_p03.mp3"
+      },
+      {
+       "gu": "ગરીબી",
+       "es": "la pobreza",
+       "a": "dm_h1_p04.mp3"
+      },
+      {
+       "gu": "યુદ્ધ",
+       "es": "la guerra",
+       "a": "dm_h1_p05.mp3"
+      },
+      {
+       "gu": "દુઃખ",
+       "es": "la tristeza, el sufrimiento",
+       "a": "dm_h1_p06.mp3"
+      },
+      {
+       "gu": "ભગવાન",
+       "es": "Dios (así lo dicen los hindúes)",
+       "a": "dm_h1_p07.mp3"
+      },
+      {
+       "gu": "ઈશ્વર",
+       "es": "Dios",
+       "a": "dm_h1_p08.mp3"
+      },
+      {
+       "gu": "માર્ગદર્શન",
+       "es": "la guía, la orientación",
+       "a": "dm_h1_p09.mp3"
+      },
+      {
+       "gu": "સલાહ",
+       "es": "el consejo",
+       "a": "dm_h1_p10.mp3"
+      },
+      {
+       "gu": "ખુશી",
+       "es": "la alegría, la felicidad",
+       "a": "dm_h1_p11.mp3"
+      },
+      {
+       "gu": "ખુશહાલ",
+       "es": "feliz y próspero (una vida, una familia)",
+       "a": "dm_h1_p12.mp3"
+      },
+      {
+       "gu": "કુટુંબ",
+       "es": "la familia",
+       "a": "dm_h1_p13.mp3"
+      },
+      {
+       "gu": "સંતોષ",
+       "es": "el contentamiento, estar conforme",
+       "a": "dm_h1_p14.mp3"
+      },
+      {
+       "gu": "ભરોસો",
+       "es": "la confianza",
+       "a": "dm_h1_p15.mp3"
+      },
+      {
+       "gu": "દોસ્તી",
+       "es": "la amistad",
+       "a": "dm_h1_p16.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "દિવસે ને દિવસે",
+       "es": "cada día más, día tras día",
+       "a": "dm_h1_f01.mp3"
+      },
+      {
+       "gu": "દુનિયાની હાલત બગડી ગઈ છે",
+       "es": "la situación del mundo ha empeorado",
+       "a": "dm_h1_f02.mp3"
+      },
+      {
+       "gu": "મને બહુ દુઃખ થાય છે",
+       "es": "me da mucha tristeza",
+       "a": "dm_h1_f03.mp3"
+      },
+      {
+       "gu": "ભગવાનની દયાથી",
+       "es": "gracias a Dios (por la bondad de Dios)",
+       "a": "dm_h1_f04.mp3"
+      },
+      {
+       "gu": "ભગવાન જાણે",
+       "es": "solo Dios sabe",
+       "a": "dm_h1_f05.mp3"
+      },
+      {
+       "gu": "સાચું કહું તો",
+       "es": "a decir verdad",
+       "a": "dm_h1_f06.mp3"
+      },
+      {
+       "gu": "સંતોષ માનવો",
+       "es": "estar contento con lo que se tiene",
+       "a": "dm_h1_f07.mp3"
+      },
+      {
+       "gu": "ભરોસો રાખવો",
+       "es": "confiar",
+       "a": "dm_h1_f08.mp3"
+      },
+      {
+       "gu": "વિશ્વના માલિક",
+       "es": "el Soberano del universo (así llama la revista al Creador)",
+       "a": "dm_h1_f09.mp3"
+      },
+      {
+       "gu": "સુખનો સૂરજ ઊગશે",
+       "es": "vendrán tiempos felices (saldrá el sol de la felicidad)",
+       "a": "dm_h1_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "sec": "hindues",
+     "n": 2,
+     "titulo": "Una familia feliz",
+     "titulo_gu": "ઈશ્વરનું માર્ગદર્શન કુટુંબમાં લાવે ખુશી",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021005",
+     "escenario": "Sábado por la tarde: Vina y Paresh toman té en casa de Nita y Mahesh.",
+     "dialogo": [
+      {
+       "q": "નીતા",
+       "gu": "આવો, આવો! બેસો. હું ચા બનાવું છું.",
+       "es": "¡Pasen, pasen! Siéntense. Voy a hacer té.",
+       "a": "dm_h2_01.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "આભાર, નીતાબેન. આ મારા પતિ, પરેશ.",
+       "es": "Gracias, Nita. Él es mi esposo, Paresh.",
+       "a": "dm_h2_02.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "નમસ્તે, પરેશભાઈ. માફ કરજો, આજે હું બહુ થાકેલો છું. સવારથી કારખાનામાં હતો.",
+       "es": "Mucho gusto, Paresh. Disculpe, hoy estoy muy cansado. Estuve en la fábrica desde temprano.",
+       "a": "dm_h2_03.mp3"
+      },
+      {
+       "q": "પરેશ",
+       "gu": "હું સમજું છું. હીરાનું કામ ખૂબ મહેનતનું છે.",
+       "es": "Lo entiendo. El trabajo con diamantes es muy duro.",
+       "a": "dm_h2_04.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "જય, ટીવી બંધ કર અને લેસન કર!",
+       "es": "¡Jay, apaga la tele y haz la tarea!",
+       "a": "dm_h2_05.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "મમ્મી, પાંચ મિનિટ!",
+       "es": "¡Mamá, cinco minutos!",
+       "a": "dm_h2_06.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "જય! મમ્મીનું કહેવું માન.",
+       "es": "¡Jay! Hazle caso a tu mamá.",
+       "a": "dm_h2_07.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "હા, પપ્પા. જાઉં છું.",
+       "es": "Sí, papá. Ya voy.",
+       "a": "dm_h2_08.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "રોજનું આવું જ છે. ઘરમાં શાંતિ ક્યાંથી રહે?",
+       "es": "Todos los días es igual. ¿Cómo va a haber paz en la casa?",
+       "a": "dm_h2_09.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "અમારા ઘરમાં પણ એવું થતું. પણ શાસ્ત્રના માર્ગદર્શનથી અમને ઘણી મદદ મળી.",
+       "es": "En nuestra casa también pasaba. Pero la guía de las Escrituras nos ayudó mucho.",
+       "a": "dm_h2_10.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "કેવી સલાહ?",
+       "es": "¿Qué consejos?",
+       "a": "dm_h2_11.mp3"
+      },
+      {
+       "q": "પરેશ",
+       "gu": "થોડાં વર્ષ પહેલાં હું નાની નાની વાતમાં ગુસ્સે થઈ જતો. શાસ્ત્રમાંથી શીખ્યો કે પતિએ પત્નીને પ્રેમથી સાચવવી જોઈએ અને તેની વાત સાંભળવી જોઈએ.",
+       "es": "Hace unos años me enojaba por cualquier cosa. En las Escrituras aprendí que el esposo debe cuidar a su esposa con cariño y escucharla.",
+       "a": "dm_h2_12.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "અને હું પરેશની ભૂલ હોય તોય તેમને માન આપતાં શીખી.",
+       "es": "Y yo aprendí a respetar a Paresh, aunque él se equivoque.",
+       "a": "dm_h2_13.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "અને બાળકોના ઉછેર વિશે શું સલાહ છે?",
+       "es": "¿Y qué consejos hay para criar a los hijos?",
+       "a": "dm_h2_14.mp3"
+      },
+      {
+       "q": "પરેશ",
+       "gu": "માતા-પિતા પોતે સારો દાખલો બેસાડે. ગુસ્સે થયા વગર, પ્રેમથી શીખવે.",
+       "es": "Que los padres mismos den buen ejemplo. Que enseñen con amor, sin enojarse.",
+       "a": "dm_h2_15.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "વાત તો સાચી છે. પરેશભાઈ, ચા પીતાં પીતાં હજી વાત કરીએ.",
+       "es": "Eso es verdad. Paresh, sigamos conversando mientras tomamos el té.",
+       "a": "dm_h2_16.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "લગ્ન",
+       "es": "el matrimonio",
+       "a": "dm_h2_p01.mp3"
+      },
+      {
+       "gu": "પતિ",
+       "es": "el esposo",
+       "a": "dm_h2_p02.mp3"
+      },
+      {
+       "gu": "પત્ની",
+       "es": "la esposa",
+       "a": "dm_h2_p03.mp3"
+      },
+      {
+       "gu": "માતા-પિતા",
+       "es": "los padres",
+       "a": "dm_h2_p04.mp3"
+      },
+      {
+       "gu": "બાળકો",
+       "es": "los hijos, los niños",
+       "a": "dm_h2_p05.mp3"
+      },
+      {
+       "gu": "માન",
+       "es": "el respeto",
+       "a": "dm_h2_p06.mp3"
+      },
+      {
+       "gu": "પ્રેમ",
+       "es": "el amor",
+       "a": "dm_h2_p07.mp3"
+      },
+      {
+       "gu": "વફાદાર",
+       "es": "fiel",
+       "a": "dm_h2_p08.mp3"
+      },
+      {
+       "gu": "જવાબદારી",
+       "es": "la responsabilidad",
+       "a": "dm_h2_p09.mp3"
+      },
+      {
+       "gu": "દાખલો",
+       "es": "el ejemplo",
+       "a": "dm_h2_p10.mp3"
+      },
+      {
+       "gu": "ભૂલ",
+       "es": "el error",
+       "a": "dm_h2_p11.mp3"
+      },
+      {
+       "gu": "નિર્ણય",
+       "es": "la decisión",
+       "a": "dm_h2_p12.mp3"
+      },
+      {
+       "gu": "લાગણી",
+       "es": "el sentimiento",
+       "a": "dm_h2_p13.mp3"
+      },
+      {
+       "gu": "ગુસ્સો",
+       "es": "el enojo",
+       "a": "dm_h2_p14.mp3"
+      },
+      {
+       "gu": "કારખાનું",
+       "es": "la fábrica",
+       "a": "dm_h2_p15.mp3"
+      },
+      {
+       "gu": "લેસન",
+       "es": "la tarea (de la escuela)",
+       "a": "dm_h2_p16.mp3"
+      },
+      {
+       "gu": "ઉછેર",
+       "es": "la crianza",
+       "a": "dm_h2_p17.mp3"
+      },
+      {
+       "gu": "માર્ગદર્શન",
+       "es": "la guía",
+       "a": "dm_h2_p18.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "કહેવું માનવું",
+       "es": "obedecer, hacer caso",
+       "a": "dm_h2_f01.mp3"
+      },
+      {
+       "gu": "માન આપવું",
+       "es": "respetar",
+       "a": "dm_h2_f02.mp3"
+      },
+      {
+       "gu": "સારો દાખલો બેસાડવો",
+       "es": "dar buen ejemplo",
+       "a": "dm_h2_f03.mp3"
+      },
+      {
+       "gu": "દિલ ખોલીને વાત કરવી",
+       "es": "hablar con franqueza, de corazón",
+       "a": "dm_h2_f04.mp3"
+      },
+      {
+       "gu": "ધ્યાનથી સાંભળવું",
+       "es": "escuchar con atención",
+       "a": "dm_h2_f05.mp3"
+      },
+      {
+       "gu": "હાથ ઉપાડવો",
+       "es": "levantar la mano, pegar",
+       "a": "dm_h2_f06.mp3"
+      },
+      {
+       "gu": "ઉતારી પાડવું",
+       "es": "humillar, rebajar",
+       "a": "dm_h2_f07.mp3"
+      },
+      {
+       "gu": "પોતાનું જ ચલાવવું",
+       "es": "imponer siempre lo suyo",
+       "a": "dm_h2_f08.mp3"
+      },
+      {
+       "gu": "પ્રેમથી સાચવવું",
+       "es": "cuidar con cariño",
+       "a": "dm_h2_f09.mp3"
+      },
+      {
+       "gu": "વાત તો સાચી છે",
+       "es": "eso es verdad",
+       "a": "dm_h2_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "sec": "hindues",
+     "n": 3,
+     "titulo": "Vivir en paz con los demás",
+     "titulo_gu": "બધા સાથે સારો સંબંધ કેળવીએ",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021006",
+     "escenario": "En el mercado de verduras: Nita está molesta con sus vecinos de arriba.",
+     "dialogo": [
+      {
+       "q": "વીણા",
+       "gu": "નીતાબેન! તમે પણ શાક લેવા આવ્યાં?",
+       "es": "¡Nita! ¿Usted también vino a comprar verduras?",
+       "a": "dm_h3_01.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "હા. પણ આજે મારો મૂડ જ નથી.",
+       "es": "Sí. Pero hoy no estoy de humor.",
+       "a": "dm_h3_02.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "કેમ, શું થયું?",
+       "es": "¿Por qué? ¿Qué pasó?",
+       "a": "dm_h3_03.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ઉપરના માળે રહેતાં પડોશી રોજ અમારા દરવાજા આગળ સ્કૂટર મૂકી દે છે. આજે મેં કહ્યું, તો મારી સાથે ઝઘડી પડ્યાં.",
+       "es": "Los vecinos del piso de arriba todos los días dejan la moto frente a nuestra puerta. Hoy les dije algo y se pusieron a pelear conmigo.",
+       "a": "dm_h3_04.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "અરે! એ તો ખોટું લાગે એવી વાત છે.",
+       "es": "¡Ay! Eso sí que ofende.",
+       "a": "dm_h3_05.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "હવે હું પણ તેમને બરાબરનો જવાબ આપીશ.",
+       "es": "Ahora yo también les voy a contestar como se merecen.",
+       "a": "dm_h3_06.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હું તમારી લાગણી સમજું છું. પણ નીતિવચનો ૧૫:૧માં લખ્યું છે કે નમ્ર જવાબથી ગુસ્સો ઠંડો પડી જાય છે.",
+       "es": "Entiendo cómo se siente. Pero en Proverbios 15:1 dice que una respuesta amable calma el enojo.",
+       "a": "dm_h3_07.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "પણ ભૂલ તો તેમની છે!",
+       "es": "¡Pero la culpa es de ellos!",
+       "a": "dm_h3_08.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "સાચી વાત. પણ જીતવા કરતાં પડોશી સાથે મીઠો સંબંધ રાખવો વધારે સારું, ખરું ને?",
+       "es": "Es verdad. Pero es mejor llevarse bien con los vecinos que ganar la pelea, ¿no cree?",
+       "a": "dm_h3_09.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "હં. તો હું શું કરું?",
+       "es": "Mmm. ¿Entonces qué hago?",
+       "a": "dm_h3_10.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "કોઈ શાંત સમયે તેમને મળીને પ્રેમથી વાત કરો. કદાચ આજે તેઓનો પણ મૂડ નહિ હોય.",
+       "es": "Búsquelos en un momento tranquilo y hábleles con cariño. Quizás hoy ellos tampoco estaban de humor.",
+       "a": "dm_h3_11.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ઠીક છે, હું પ્રયત્ન કરીશ. અને માફ પણ કરી દઈશ.",
+       "es": "Está bien, lo voy a intentar. Y también los voy a perdonar.",
+       "a": "dm_h3_12.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "વાહ! એનાથી તમારા મનને પણ શાંતિ મળશે.",
+       "es": "¡Qué bien! Eso también le dará paz a usted.",
+       "a": "dm_h3_13.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ચાલો, હવે શાક લઈએ. આજે ભીંડા સરસ છે!",
+       "es": "Bueno, ahora compremos las verduras. ¡Hoy el ñajú está bueno!",
+       "a": "dm_h3_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "સંબંધ",
+       "es": "la relación",
+       "a": "dm_h3_p01.mp3"
+      },
+      {
+       "gu": "પડોશી",
+       "es": "el vecino",
+       "a": "dm_h3_p02.mp3"
+      },
+      {
+       "gu": "માફી",
+       "es": "el perdón",
+       "a": "dm_h3_p03.mp3"
+      },
+      {
+       "gu": "નમ્ર",
+       "es": "humilde, amable",
+       "a": "dm_h3_p04.mp3"
+      },
+      {
+       "gu": "ઘમંડ",
+       "es": "el orgullo",
+       "a": "dm_h3_p05.mp3"
+      },
+      {
+       "gu": "પક્ષપાત",
+       "es": "el favoritismo",
+       "a": "dm_h3_p06.mp3"
+      },
+      {
+       "gu": "કોમળ",
+       "es": "suave, apacible",
+       "a": "dm_h3_p07.mp3"
+      },
+      {
+       "gu": "ઉદાર",
+       "es": "generoso",
+       "a": "dm_h3_p08.mp3"
+      },
+      {
+       "gu": "સ્વાર્થી",
+       "es": "egoísta",
+       "a": "dm_h3_p09.mp3"
+      },
+      {
+       "gu": "કંજૂસ",
+       "es": "tacaño",
+       "a": "dm_h3_p10.mp3"
+      },
+      {
+       "gu": "ઝઘડો",
+       "es": "la pelea",
+       "a": "dm_h3_p11.mp3"
+      },
+      {
+       "gu": "સ્કૂટર",
+       "es": "la moto, el scooter",
+       "a": "dm_h3_p12.mp3"
+      },
+      {
+       "gu": "શાક",
+       "es": "las verduras",
+       "a": "dm_h3_p13.mp3"
+      },
+      {
+       "gu": "માળ",
+       "es": "el piso (de un edificio)",
+       "a": "dm_h3_p14.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ખોટું લાગવું",
+       "es": "ofenderse, sentirse herido",
+       "a": "dm_h3_f01.mp3"
+      },
+      {
+       "gu": "માફ કરી દેવું",
+       "es": "perdonar",
+       "a": "dm_h3_f02.mp3"
+      },
+      {
+       "gu": "બરાબરનો જવાબ આપવો",
+       "es": "contestar como se merece",
+       "a": "dm_h3_f03.mp3"
+      },
+      {
+       "gu": "ગુસ્સો ઠંડો પડવો",
+       "es": "calmarse el enojo",
+       "a": "dm_h3_f04.mp3"
+      },
+      {
+       "gu": "મીઠો સંબંધ રાખવો",
+       "es": "llevarse bien",
+       "a": "dm_h3_f05.mp3"
+      },
+      {
+       "gu": "અહેસાન માનવો",
+       "es": "estar agradecido",
+       "a": "dm_h3_f06.mp3"
+      },
+      {
+       "gu": "બીજાઓને નીચા ગણવા",
+       "es": "menospreciar a los demás",
+       "a": "dm_h3_f07.mp3"
+      },
+      {
+       "gu": "ઝઘડી પડવું",
+       "es": "ponerse a pelear",
+       "a": "dm_h3_f08.mp3"
+      },
+      {
+       "gu": "મૂડ ન હોવો",
+       "es": "no estar de humor",
+       "a": "dm_h3_f09.mp3"
+      },
+      {
+       "gu": "પ્રયત્ન કરવો",
+       "es": "intentar",
+       "a": "dm_h3_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h4",
+     "sec": "hindues",
+     "n": 4,
+     "titulo": "Contentos con lo que tenemos",
+     "titulo_gu": "સંતોષ માનીએ",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021007",
+     "escenario": "Antes de Diwali, en una tienda de dulces: Jay quiere un teléfono nuevo.",
+     "dialogo": [
+      {
+       "q": "જય",
+       "gu": "મમ્મી, દિવાળીમાં મને નવો ફોન જોઈએ છે. મારા બધા દોસ્તો પાસે છે!",
+       "es": "Mamá, para Diwali quiero un teléfono nuevo. ¡Todos mis amigos tienen uno!",
+       "a": "dm_h4_01.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "જય, તારો ફોન તો હજી સરસ ચાલે છે.",
+       "es": "Jay, tu teléfono todavía funciona bien.",
+       "a": "dm_h4_02.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "પણ એ જૂનો છે!",
+       "es": "¡Pero está viejo!",
+       "a": "dm_h4_03.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "જય, તને ખબર છે? નવી વસ્તુની ખુશી બહુ જલદી જતી રહે છે.",
+       "es": "Jay, ¿sabes? La alegría de una cosa nueva se va muy rápido.",
+       "a": "dm_h4_04.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "સાચી વાત. તારા પપ્પા આખો દિવસ મહેનત કરે છે. આપણી પાસે જે છે એનાથી ખુશ રહેતાં શીખવું જોઈએ.",
+       "es": "Es verdad. Tu papá trabaja duro todo el día. Tenemos que aprender a ser felices con lo que hay.",
+       "a": "dm_h4_05.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "નીતાબેન, છૂટા પૈસા ગણી લેજો.",
+       "es": "Nita, cuente el cambio.",
+       "a": "dm_h4_06.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "અરે! દુકાનવાળાએ મને સો રૂપિયા વધારે પાછા આપ્યા.",
+       "es": "¡Ay! El de la tienda me dio cien rupias de más en el cambio.",
+       "a": "dm_h4_07.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "મમ્મી, રાખી લે ને! એને ખબર પણ નહિ પડે.",
+       "es": "Mamá, ¡quédatelas! Ni se va a dar cuenta.",
+       "a": "dm_h4_08.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ના, જય. એ પૈસા આપણા નથી. હું હમણાં પાછા આપીને આવું છું.",
+       "es": "No, Jay. Esa plata no es nuestra. Ya mismo voy a devolverla.",
+       "a": "dm_h4_09.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "નીતાબેન, તમે ખરેખર ઈમાનદાર છો. શાસ્ત્રમાં પણ ઈમાનદારીને બહુ મહત્ત્વ આપ્યું છે.",
+       "es": "Nita, usted es muy honrada. Las Escrituras también le dan mucha importancia a la honradez.",
+       "a": "dm_h4_10.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ઈમાનદાર રહીએ તો રાતે ઊંઘ પણ સારી આવે!",
+       "es": "¡Si uno es honrado, hasta duerme bien de noche!",
+       "a": "dm_h4_11.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "હા, પણ મારા ફોનનું શું?",
+       "es": "Sí, ¿pero qué pasa con mi teléfono?",
+       "a": "dm_h4_12.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "જય, પૈસાથી ઘણું મળે છે, પણ સાચા દોસ્ત અને મનની શાંતિ બજારમાં નથી મળતાં.",
+       "es": "Jay, con dinero se consiguen muchas cosas, pero los amigos de verdad y la paz interior no se venden en el mercado.",
+       "a": "dm_h4_13.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "ઠીક છે, માસી. આ વર્ષે જૂના ફોનથી જ ચલાવી લઈશ. પણ આવતા વર્ષે તો પાકું, હોં!",
+       "es": "Está bien, tía. Este año me arreglo con el teléfono viejo. ¡Pero el próximo, seguro!",
+       "a": "dm_h4_14.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "એ તો પછી જોઈશું. શાબાશ, બેટા!",
+       "es": "Eso ya lo veremos. ¡Muy bien, hijo!",
+       "a": "dm_h4_15.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "મહેનત",
+       "es": "el esfuerzo, el trabajo duro",
+       "a": "dm_h4_p01.mp3"
+      },
+      {
+       "gu": "મહેનતુ",
+       "es": "trabajador",
+       "a": "dm_h4_p02.mp3"
+      },
+      {
+       "gu": "ઈમાનદાર",
+       "es": "honrado",
+       "a": "dm_h4_p03.mp3"
+      },
+      {
+       "gu": "બેઈમાન",
+       "es": "deshonesto",
+       "a": "dm_h4_p04.mp3"
+      },
+      {
+       "gu": "પૈસા",
+       "es": "el dinero",
+       "a": "dm_h4_p05.mp3"
+      },
+      {
+       "gu": "મોહ",
+       "es": "el apego, la codicia",
+       "a": "dm_h4_p06.mp3"
+      },
+      {
+       "gu": "શિક્ષણ",
+       "es": "la educación",
+       "a": "dm_h4_p07.mp3"
+      },
+      {
+       "gu": "નોકરી",
+       "es": "el empleo",
+       "a": "dm_h4_p08.mp3"
+      },
+      {
+       "gu": "દિવાળી",
+       "es": "Diwali (fiesta de las luces)",
+       "a": "dm_h4_p09.mp3"
+      },
+      {
+       "gu": "મીઠાઈ",
+       "es": "los dulces",
+       "a": "dm_h4_p10.mp3"
+      },
+      {
+       "gu": "દુકાન",
+       "es": "la tienda",
+       "a": "dm_h4_p11.mp3"
+      },
+      {
+       "gu": "ઊંઘ",
+       "es": "el sueño",
+       "a": "dm_h4_p12.mp3"
+      },
+      {
+       "gu": "દોસ્ત",
+       "es": "el amigo",
+       "a": "dm_h4_p13.mp3"
+      },
+      {
+       "gu": "બજાર",
+       "es": "el mercado",
+       "a": "dm_h4_p14.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "સંતોષ રાખવો",
+       "es": "estar conforme",
+       "a": "dm_h4_f01.mp3"
+      },
+      {
+       "gu": "પૈસાનો મોહ",
+       "es": "el amor al dinero",
+       "a": "dm_h4_f02.mp3"
+      },
+      {
+       "gu": "પૈસા પાછળ દોડવું",
+       "es": "vivir corriendo detrás del dinero",
+       "a": "dm_h4_f03.mp3"
+      },
+      {
+       "gu": "ઊંઘ ઊડી જવી",
+       "es": "perder el sueño",
+       "a": "dm_h4_f04.mp3"
+      },
+      {
+       "gu": "પાછા આપવા",
+       "es": "devolver",
+       "a": "dm_h4_f05.mp3"
+      },
+      {
+       "gu": "રાખી લેવું",
+       "es": "quedarse con algo",
+       "a": "dm_h4_f06.mp3"
+      },
+      {
+       "gu": "ખબર પડવી",
+       "es": "darse cuenta",
+       "a": "dm_h4_f07.mp3"
+      },
+      {
+       "gu": "જૂનાથી ચલાવી લેવું",
+       "es": "arreglárselas con lo viejo",
+       "a": "dm_h4_f08.mp3"
+      },
+      {
+       "gu": "છૂટા પૈસા",
+       "es": "el cambio, el vuelto",
+       "a": "dm_h4_f09.mp3"
+      },
+      {
+       "gu": "શાબાશ, બેટા!",
+       "es": "¡Muy bien, hijo!",
+       "a": "dm_h4_f10.mp3"
+      },
+      {
+       "gu": "મનની શાંતિ",
+       "es": "la paz interior",
+       "a": "dm_h4_f11.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h5",
+     "sec": "hindues",
+     "n": 5,
+     "titulo": "¿Por qué sufrimos, envejecemos y morimos?",
+     "titulo_gu": "આપણા પર દુઃખ, ઘડપણ અને મરણ કેમ આવે છે?",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021008",
+     "escenario": "En el hospital: la suegra de Nita (Ba) se está recuperando.",
+     "dialogo": [
+      {
+       "q": "વીણા",
+       "gu": "નીતાબેન, બા કેમ છે? હું થોડાં ફળ લાવી છું.",
+       "es": "Nita, ¿cómo está Ba? Le traje un poco de fruta.",
+       "a": "dm_h5_01.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "આવો, વીણાબેન. ડૉક્ટર કહે છે કે હવે સારું છે, પણ હજી નબળાઈ છે.",
+       "es": "Pase, Vina. El doctor dice que ya está mejor, pero todavía está débil.",
+       "a": "dm_h5_02.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "બેટા, ઘડપણ છે. શરીર હવે સાથ નથી આપતું.",
+       "es": "Hija, es la vejez. El cuerpo ya no me responde.",
+       "a": "dm_h5_03.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બા, તમે જલદી સાજાં થઈ જાઓ એવી આશા રાખું છું.",
+       "es": "Ba, espero que se mejore pronto.",
+       "a": "dm_h5_04.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "વીણાબેન, મને એક વાત નથી સમજાતી. બાએ આખી જિંદગી કોઈનું ખરાબ નથી કર્યું. તોય આટલું દુઃખ કેમ?",
+       "es": "Vina, hay algo que no entiendo. Ba nunca le hizo mal a nadie en toda su vida. ¿Por qué sufre tanto?",
+       "a": "dm_h5_05.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "બધા કહે છે, જેવાં કર્મ તેવાં ફળ.",
+       "es": "Todos dicen que es el karma: uno recibe según lo que hizo.",
+       "a": "dm_h5_06.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ઘણા લોકો એવું માને છે, બા. મને શાસ્ત્રમાંથી એક જુદી વાત જાણવા મળી, જેનાથી મને બહુ દિલાસો મળ્યો.",
+       "es": "Mucha gente lo cree así, Ba. Yo aprendí en las Escrituras algo diferente que me consoló mucho.",
+       "a": "dm_h5_07.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "કઈ વાત?",
+       "es": "¿Qué cosa?",
+       "a": "dm_h5_08.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "શાસ્ત્ર કહે છે કે ઈશ્વરે માણસને બનાવ્યો ત્યારે તેમની ઇચ્છા હતી કે તે કાયમ તંદુરસ્ત રહે. બીમારી ને ઘડપણ તો પછી આવ્યાં.",
+       "es": "Las Escrituras dicen que, cuando Dios creó al ser humano, quería que estuviera siempre sano. La enfermedad y la vejez vinieron después.",
+       "a": "dm_h5_09.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "તો પછી આ બધું ક્યાંથી આવ્યું?",
+       "es": "Entonces, ¿de dónde vino todo esto?",
+       "a": "dm_h5_10.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "પહેલા પુરુષ અને સ્ત્રીએ, એટલે કે આદમ અને હવાએ, ઈશ્વરની આજ્ઞા તોડી. એ પાપની અસર આપણા બધા પર આવી. એટલે જ આપણું શરીર બીમાર પડે છે ને ઘસાતું જાય છે.",
+       "es": "El primer hombre y la primera mujer, Adán y Eva, desobedecieron a Dios. Ese pecado nos afectó a todos. Por eso nuestro cuerpo se enferma y se va desgastando.",
+       "a": "dm_h5_11.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "એટલે આ ભગવાને આપેલી સજા નથી?",
+       "es": "¿O sea que esto no es un castigo de Dios?",
+       "a": "dm_h5_12.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ના. ઈશ્વર આપણને દુઃખી જોવા નથી ચાહતા. શાસ્ત્ર કહે છે કે દુનિયામાં જે ખરાબી છે, એની પાછળ શેતાન છે.",
+       "es": "No. Dios no quiere vernos sufrir. Las Escrituras dicen que detrás de la maldad del mundo está Satanás.",
+       "a": "dm_h5_13.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "શેતાન?",
+       "es": "¿Satanás?",
+       "a": "dm_h5_14.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા, એક દુષ્ટ દૂત, જે લોકોને ઈશ્વરથી દૂર લઈ જાય છે. પણ ઈશ્વરે વચન આપ્યું છે કે તે જલદી બીમારી અને ઘડપણ દૂર કરશે.",
+       "es": "Sí, un ángel malvado que aleja a la gente de Dios. Pero Dios ha prometido que pronto quitará la enfermedad y la vejez.",
+       "a": "dm_h5_15.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "બેટા, એ દિવસ જોવા મળે તો કેટલું સારું!",
+       "es": "Hija, ¡qué bueno sería ver ese día!",
+       "a": "dm_h5_16.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બા, ફરી આવું ત્યારે એ વચન વિશે વાત કરીએ?",
+       "es": "Ba, cuando vuelva, ¿le parece si hablamos de esa promesa?",
+       "a": "dm_h5_17.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "હા, જરૂર આવજે, બેટા.",
+       "es": "Sí, ven sin falta, hija.",
+       "a": "dm_h5_18.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "દુઃખ-તકલીફ",
+       "es": "el sufrimiento",
+       "a": "dm_h5_p01.mp3"
+      },
+      {
+       "gu": "ઘડપણ",
+       "es": "la vejez",
+       "a": "dm_h5_p02.mp3"
+      },
+      {
+       "gu": "મરણ",
+       "es": "la muerte",
+       "a": "dm_h5_p03.mp3"
+      },
+      {
+       "gu": "બીમાર",
+       "es": "enfermo",
+       "a": "dm_h5_p04.mp3"
+      },
+      {
+       "gu": "નબળાઈ",
+       "es": "la debilidad",
+       "a": "dm_h5_p05.mp3"
+      },
+      {
+       "gu": "હૉસ્પિટલ",
+       "es": "el hospital",
+       "a": "dm_h5_p06.mp3"
+      },
+      {
+       "gu": "પાપ",
+       "es": "el pecado",
+       "a": "dm_h5_p07.mp3"
+      },
+      {
+       "gu": "આજ્ઞા",
+       "es": "el mandato",
+       "a": "dm_h5_p08.mp3"
+      },
+      {
+       "gu": "શેતાન",
+       "es": "Satanás",
+       "a": "dm_h5_p09.mp3"
+      },
+      {
+       "gu": "દૂત",
+       "es": "el ángel",
+       "a": "dm_h5_p10.mp3"
+      },
+      {
+       "gu": "સજા",
+       "es": "el castigo",
+       "a": "dm_h5_p11.mp3"
+      },
+      {
+       "gu": "દિલાસો",
+       "es": "el consuelo",
+       "a": "dm_h5_p12.mp3"
+      },
+      {
+       "gu": "કર્મ",
+       "es": "las acciones (el karma)",
+       "a": "dm_h5_p13.mp3"
+      },
+      {
+       "gu": "વચન",
+       "es": "la promesa",
+       "a": "dm_h5_p14.mp3"
+      },
+      {
+       "gu": "ફળ",
+       "es": "la fruta; el fruto",
+       "a": "dm_h5_p15.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ઘરડા થવું",
+       "es": "envejecer",
+       "a": "dm_h5_f01.mp3"
+      },
+      {
+       "gu": "બીમાર પડવું",
+       "es": "enfermarse",
+       "a": "dm_h5_f02.mp3"
+      },
+      {
+       "gu": "આજ્ઞા તોડવી",
+       "es": "desobedecer un mandato",
+       "a": "dm_h5_f03.mp3"
+      },
+      {
+       "gu": "દિલાસો મળવો",
+       "es": "sentirse consolado",
+       "a": "dm_h5_f04.mp3"
+      },
+      {
+       "gu": "શરીર સાથ ન આપવું",
+       "es": "ya no responder el cuerpo",
+       "a": "dm_h5_f05.mp3"
+      },
+      {
+       "gu": "જેવાં કર્મ તેવાં ફળ",
+       "es": "según las obras, así es el fruto (el karma)",
+       "a": "dm_h5_f06.mp3"
+      },
+      {
+       "gu": "સાજા થવું",
+       "es": "recuperarse, sanarse",
+       "a": "dm_h5_f07.mp3"
+      },
+      {
+       "gu": "ઈશ્વરથી દૂર લઈ જવું",
+       "es": "alejar de Dios",
+       "a": "dm_h5_f08.mp3"
+      },
+      {
+       "gu": "જલદી સાજાં થઈ જાઓ",
+       "es": "que se mejore pronto",
+       "a": "dm_h5_f09.mp3"
+      },
+      {
+       "gu": "જરૂર આવજે",
+       "es": "ven sin falta",
+       "a": "dm_h5_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h6",
+     "sec": "hindues",
+     "n": 6,
+     "titulo": "Nuestro Creador nos da esperanza",
+     "titulo_gu": "સુંદર ભાવિનું વચન",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021009",
+     "escenario": "En casa de Nita, en el aniversario de la muerte del suegro: Ba está en el columpio del patio.",
+     "dialogo": [
+      {
+       "q": "વીણા",
+       "gu": "બા, તમને હીંચકે બેઠેલાં જોઈને મને બહુ આનંદ થયો!",
+       "es": "Ba, ¡qué alegría verla sentada en el columpio!",
+       "a": "dm_h6_01.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "આવ, બેટા. હવે સારું છે. પણ આજે મને જયના દાદા બહુ યાદ આવે છે.",
+       "es": "Ven, hija. Ya estoy mejor. Pero hoy extraño mucho al abuelo de Jay.",
+       "a": "dm_h6_02.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "આજે બાપુજીની પુણ્યતિથિ છે.",
+       "es": "Hoy es el aniversario de la muerte de mi suegro.",
+       "a": "dm_h6_03.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ઓહ, મને ખબર નહોતી. બા, તમને તેમની બહુ ખોટ સાલતી હશે.",
+       "es": "Oh, no lo sabía. Ba, debe extrañarlo mucho.",
+       "a": "dm_h6_04.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "હા. અમે પચાસ વર્ષ સાથે રહ્યાં.",
+       "es": "Sí. Vivimos juntos cincuenta años.",
+       "a": "dm_h6_05.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બા, ગયા વખતે મેં તમને ઈશ્વરના એક વચન વિશે કહ્યું હતું ને? આજે એવું જ બીજું એક વચન વાંચી સંભળાવું?",
+       "es": "Ba, la última vez le hablé de una promesa de Dios, ¿se acuerda? ¿Hoy le leo otra?",
+       "a": "dm_h6_06.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "હા, સંભળાવ.",
+       "es": "Sí, léemela.",
+       "a": "dm_h6_07.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "પ્રેરિતોનાં કાર્યો ૨૪:૧૫ પ્રમાણે, ઈશ્વર મરણ પામેલા લોકોને ફરીથી ઉઠાડશે.",
+       "es": "Según Hechos 24:15, Dios levantará otra vez a los que murieron.",
+       "a": "dm_h6_08.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ફરીથી? એટલે બીજો જન્મ?",
+       "es": "¿Otra vez? ¿O sea, volver a nacer?",
+       "a": "dm_h6_09.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ના, નીતાબેન. એ જ વ્યક્તિ, પોતાની યાદો સાથે, આ જ ધરતી પર પાછી આવશે. અને ઈશ્વરના આશીર્વાદથી આખી પૃથ્વી ફૂલોથી ભરેલા બગીચા જેવી હશે.",
+       "es": "No, Nita. La misma persona, con sus recuerdos, volverá aquí mismo en la tierra. Y con la bendición de Dios, toda la tierra será como un jardín lleno de flores.",
+       "a": "dm_h6_10.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "તો હું જયના દાદાને ફરી જોઈ શકીશ?",
+       "es": "¿Entonces podré volver a ver al abuelo de Jay?",
+       "a": "dm_h6_11.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા, બા. ઈસુએ પોતાના મિત્ર લાજરસને મરણમાંથી ઉઠાડ્યો હતો. અને ઈશ્વર જે વચન આપે, એ પાળે જ છે.",
+       "es": "Sí, Ba. Jesús resucitó a su amigo Lázaro. Y lo que Dios promete, lo cumple.",
+       "a": "dm_h6_12.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "વીણાબેન, આ સાંભળીને મનને બહુ શાંતિ મળી.",
+       "es": "Vina, escuchar esto me dio mucha paz.",
+       "a": "dm_h6_13.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "હે ભગવાન, એ દિવસ જલદી લાવજે!",
+       "es": "¡Ay, Dios, trae pronto ese día!",
+       "a": "dm_h6_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "ભાવિ",
+       "es": "el futuro",
+       "a": "dm_h6_p01.mp3"
+      },
+      {
+       "gu": "આશા",
+       "es": "la esperanza",
+       "a": "dm_h6_p02.mp3"
+      },
+      {
+       "gu": "આશીર્વાદ",
+       "es": "la bendición",
+       "a": "dm_h6_p03.mp3"
+      },
+      {
+       "gu": "બગીચો",
+       "es": "el jardín",
+       "a": "dm_h6_p04.mp3"
+      },
+      {
+       "gu": "પૃથ્વી",
+       "es": "la tierra (el planeta)",
+       "a": "dm_h6_p05.mp3"
+      },
+      {
+       "gu": "નાશ",
+       "es": "la destrucción",
+       "a": "dm_h6_p06.mp3"
+      },
+      {
+       "gu": "દુષ્ટ",
+       "es": "malvado",
+       "a": "dm_h6_p07.mp3"
+      },
+      {
+       "gu": "આંસુ",
+       "es": "las lágrimas",
+       "a": "dm_h6_p08.mp3"
+      },
+      {
+       "gu": "પુણ્યતિથિ",
+       "es": "el aniversario de una muerte",
+       "a": "dm_h6_p09.mp3"
+      },
+      {
+       "gu": "હીંચકો",
+       "es": "el columpio (banca colgante)",
+       "a": "dm_h6_p10.mp3"
+      },
+      {
+       "gu": "દાદા",
+       "es": "el abuelo",
+       "a": "dm_h6_p11.mp3"
+      },
+      {
+       "gu": "બાપુજી",
+       "es": "el suegro, el padre (con respeto)",
+       "a": "dm_h6_p12.mp3"
+      },
+      {
+       "gu": "ખોટ",
+       "es": "la falta, la ausencia",
+       "a": "dm_h6_p13.mp3"
+      },
+      {
+       "gu": "મિત્ર",
+       "es": "el amigo",
+       "a": "dm_h6_p14.mp3"
+      },
+      {
+       "gu": "ધરતી",
+       "es": "la tierra",
+       "a": "dm_h6_p15.mp3"
+      },
+      {
+       "gu": "યાદ",
+       "es": "el recuerdo",
+       "a": "dm_h6_p16.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ખોટ સાલવી",
+       "es": "extrañar a alguien que falta",
+       "a": "dm_h6_f01.mp3"
+      },
+      {
+       "gu": "વાંચી સંભળાવવું",
+       "es": "leerle en voz alta a alguien",
+       "a": "dm_h6_f02.mp3"
+      },
+      {
+       "gu": "મરણમાંથી ઉઠાડવું",
+       "es": "resucitar",
+       "a": "dm_h6_f03.mp3"
+      },
+      {
+       "gu": "વચન પાળવું",
+       "es": "cumplir una promesa",
+       "a": "dm_h6_f04.mp3"
+      },
+      {
+       "gu": "મનને શાંતિ મળવી",
+       "es": "sentir paz",
+       "a": "dm_h6_f05.mp3"
+      },
+      {
+       "gu": "યાદ આવવું",
+       "es": "acordarse, extrañar",
+       "a": "dm_h6_f06.mp3"
+      },
+      {
+       "gu": "ગુજરી જવું",
+       "es": "fallecer",
+       "a": "dm_h6_f07.mp3"
+      },
+      {
+       "gu": "હે ભગવાન!",
+       "es": "¡Ay, Dios!",
+       "a": "dm_h6_f08.mp3"
+      },
+      {
+       "gu": "ફૂલોથી ભરેલો બગીચો",
+       "es": "un jardín lleno de flores",
+       "a": "dm_h6_f09.mp3"
+      },
+      {
+       "gu": "બીજો જન્મ",
+       "es": "volver a nacer (la reencarnación)",
+       "a": "dm_h6_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h7",
+     "sec": "hindues",
+     "n": 7,
+     "titulo": "Conocer a Dios nos acerca a él",
+     "titulo_gu": "ઈશ્વરને ઓળખીએ, તેમના માર્ગે ચાલીએ",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021010",
+     "escenario": "En casa de Nita: Jay le pregunta a Vina por qué ella dice «Jehová».",
+     "dialogo": [
+      {
+       "q": "જય",
+       "gu": "માસી, તમારા પુસ્તકમાં “યહોવા” લખેલું છે. યહોવા કોણ છે?",
+       "es": "Tía, en su libro está escrito «Jehová». ¿Quién es Jehová?",
+       "a": "dm_h7_01.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "સરસ સવાલ, જય! શાસ્ત્ર, એટલે કે બાઇબલ, કહે છે કે આખું વિશ્વ બનાવનાર ઈશ્વરનું પોતાનું નામ છે: યહોવા.",
+       "es": "¡Buena pregunta, Jay! Las Escrituras, o sea, la Biblia, dicen que el Dios que hizo todo el universo tiene su propio nombre: Jehová.",
+       "a": "dm_h7_02.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "અમે તો ભગવાનને ઘણાં નામે બોલાવીએ છીએ.",
+       "es": "Nosotros llamamos a Dios con muchos nombres.",
+       "a": "dm_h7_03.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા, નીતાબેન. “ઈશ્વર” કે “ભગવાન” તો પદવી છે, જેમ “ડૉક્ટર” કે “શિક્ષક”. પણ દરેક વ્યક્તિનું પોતાનું નામ હોય, ખરું ને?",
+       "es": "Sí, Nita. Las palabras que usamos para decir «Dios» son títulos, como «doctor» o «maestro». Pero cada persona tiene su propio nombre, ¿verdad?",
+       "a": "dm_h7_04.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "જેમ મારું નામ જય છે!",
+       "es": "¡Como yo me llamo Jay!",
+       "a": "dm_h7_05.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બરાબર. ગીતશાસ્ત્ર ૮૩:૧૮માં ઈશ્વરનું નામ લખેલું છે.",
+       "es": "Exacto. En Salmo 83:18 está escrito el nombre de Dios.",
+       "a": "dm_h7_06.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "અને યહોવા કેવા છે?",
+       "es": "¿Y cómo es Jehová?",
+       "a": "dm_h7_07.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બાઇબલ કહે છે, “ઈશ્વર પ્રેમ છે.” તે આપણું દિલ જાણે છે, અને દિલથી માફી માગીએ તો માફ કરે છે.",
+       "es": "La Biblia dice: «Dios es amor». Él conoce nuestro corazón, y si le pedimos perdón de corazón, nos perdona.",
+       "a": "dm_h7_08.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "શું તે મારી પ્રાર્થના પણ સાંભળે?",
+       "es": "¿Y escucha mis oraciones también?",
+       "a": "dm_h7_09.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા, જય. જેમ તું તારા પપ્પા સાથે વાત કરે છે, એમ તું યહોવા સાથે પોતાના શબ્દોમાં વાત કરી શકે.",
+       "es": "Sí, Jay. Así como hablas con tu papá, puedes hablar con Jehová con tus propias palabras.",
+       "a": "dm_h7_10.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ગમે ત્યારે અને ગમે ત્યાં?",
+       "es": "¿A cualquier hora y en cualquier lugar?",
+       "a": "dm_h7_11.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા. તમે રસોડામાં હો કે બસમાં, યહોવા તમારી વાત સાંભળે છે, જો તમે સાચા દિલથી બોલો.",
+       "es": "Sí. Esté usted en la cocina o en el autobús, Jehová la escucha, si le habla de corazón.",
+       "a": "dm_h7_12.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "વાહ! તો હું આજે રાતે જ યહોવાને પ્રાર્થના કરીશ.",
+       "es": "¡Qué bien! Entonces esta misma noche voy a orar a Jehová.",
+       "a": "dm_h7_13.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "વીણાબેન, મને પણ યહોવા વિશે વધારે જાણવું છે.",
+       "es": "Vina, yo también quiero saber más sobre Jehová.",
+       "a": "dm_h7_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "નામ",
+       "es": "el nombre",
+       "a": "dm_h7_p01.mp3"
+      },
+      {
+       "gu": "યહોવા",
+       "es": "Jehová",
+       "a": "dm_h7_p02.mp3"
+      },
+      {
+       "gu": "પદવી",
+       "es": "el título",
+       "a": "dm_h7_p03.mp3"
+      },
+      {
+       "gu": "પ્રાર્થના",
+       "es": "la oración",
+       "a": "dm_h7_p04.mp3"
+      },
+      {
+       "gu": "ગુણ",
+       "es": "la cualidad",
+       "a": "dm_h7_p05.mp3"
+      },
+      {
+       "gu": "શક્તિ",
+       "es": "el poder",
+       "a": "dm_h7_p06.mp3"
+      },
+      {
+       "gu": "વિશ્વ",
+       "es": "el universo",
+       "a": "dm_h7_p07.mp3"
+      },
+      {
+       "gu": "શિક્ષક",
+       "es": "el maestro",
+       "a": "dm_h7_p08.mp3"
+      },
+      {
+       "gu": "શબ્દ",
+       "es": "la palabra",
+       "a": "dm_h7_p09.mp3"
+      },
+      {
+       "gu": "પસ્તાવો",
+       "es": "el arrepentimiento",
+       "a": "dm_h7_p10.mp3"
+      },
+      {
+       "gu": "રસોડું",
+       "es": "la cocina",
+       "a": "dm_h7_p11.mp3"
+      },
+      {
+       "gu": "બસ",
+       "es": "el autobús",
+       "a": "dm_h7_p12.mp3"
+      },
+      {
+       "gu": "દિલ",
+       "es": "el corazón",
+       "a": "dm_h7_p13.mp3"
+      },
+      {
+       "gu": "શાસ્ત્ર",
+       "es": "las Escrituras",
+       "a": "dm_h7_p14.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ઈશ્વર પ્રેમ છે",
+       "es": "Dios es amor",
+       "a": "dm_h7_f01.mp3"
+      },
+      {
+       "gu": "પોતાના શબ્દોમાં",
+       "es": "con sus propias palabras",
+       "a": "dm_h7_f02.mp3"
+      },
+      {
+       "gu": "ગમે ત્યારે અને ગમે ત્યાં",
+       "es": "a cualquier hora y en cualquier lugar",
+       "a": "dm_h7_f03.mp3"
+      },
+      {
+       "gu": "સાચા દિલથી",
+       "es": "de corazón, con sinceridad",
+       "a": "dm_h7_f04.mp3"
+      },
+      {
+       "gu": "માફી માગવી",
+       "es": "pedir perdón",
+       "a": "dm_h7_f05.mp3"
+      },
+      {
+       "gu": "પ્રાર્થના કરવી",
+       "es": "orar",
+       "a": "dm_h7_f06.mp3"
+      },
+      {
+       "gu": "સરસ સવાલ!",
+       "es": "¡Buena pregunta!",
+       "a": "dm_h7_f07.mp3"
+      },
+      {
+       "gu": "વધારે જાણવું",
+       "es": "saber más",
+       "a": "dm_h7_f08.mp3"
+      },
+      {
+       "gu": "ખરું ને?",
+       "es": "¿verdad?",
+       "a": "dm_h7_f09.mp3"
+      },
+      {
+       "gu": "ઘણાં નામે",
+       "es": "con muchos nombres",
+       "a": "dm_h7_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h8",
+     "sec": "hindues",
+     "n": 8,
+     "titulo": "Guía sabia a su alcance",
+     "titulo_gu": "ઈશ્વરની સલાહથી થતો ફાયદો",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021011",
+     "escenario": "Domingo por la mañana: Vina le regala a la familia de Nita una Biblia en gujarati.",
+     "dialogo": [
+      {
+       "q": "વીણા",
+       "gu": "મહેશભાઈ, આ તમારા કુટુંબ માટે એક ભેટ છે: ગુજરાતી બાઇબલ.",
+       "es": "Mahesh, este es un regalo para su familia: una Biblia en gujarati.",
+       "a": "dm_h8_01.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "આભાર, વીણાબેન. પણ આ તો ખ્રિસ્તીઓનું પુસ્તક છે ને?",
+       "es": "Gracias, Vina. Pero este es el libro de los cristianos, ¿no?",
+       "a": "dm_h8_02.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ઘણા એવું માને છે. પણ બાઇબલ પ્રમાણે ઈશ્વર આખી માણસજાતના ઈશ્વર છે. એટલે એમાંની સલાહ દરેક માટે છે.",
+       "es": "Muchos piensan eso. Pero según la Biblia, Dios es el Dios de toda la humanidad. Por eso los consejos que trae son para todos.",
+       "a": "dm_h8_03.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "માસી, આમાં કેટલાં પુસ્તક છે?",
+       "es": "Tía, ¿cuántos libros tiene?",
+       "a": "dm_h8_04.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "છાસઠ. અને એને લખનારા આશરે ચાલીસ જણ હતા.",
+       "es": "Sesenta y seis. Y la escribieron unas cuarenta personas.",
+       "a": "dm_h8_05.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "ચાલીસ જણ? તો પછી દરેકની વાત અલગ અલગ નહિ હોય?",
+       "es": "¿Cuarenta personas? ¿Y no dirá cada uno algo distinto?",
+       "a": "dm_h8_06.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ના. હાથ માણસોના હતા, પણ સંદેશો ઈશ્વરનો.",
+       "es": "No. Las manos eran de hombres, pero el mensaje era de Dios.",
+       "a": "dm_h8_07.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "એ કેટલું જૂનું છે?",
+       "es": "¿Qué tan antigua es?",
+       "a": "dm_h8_08.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બહુ જૂનું! એનો પહેલો ભાગ લખાયાને સાડા ત્રણ હજારથી વધારે વર્ષ થઈ ગયાં.",
+       "es": "¡Muy antigua! Ya pasaron más de tres mil quinientos años desde que se escribió su primera parte.",
+       "a": "dm_h8_09.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "વાહ! અને ગુજરાતીમાં પણ છે!",
+       "es": "¡Guau! ¡Y también está en gujarati!",
+       "a": "dm_h8_10.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા. ફક્ત ગુજરાતી જ નહિ, ત્રણ હજારથી વધુ ભાષામાં એનો ઓછામાં ઓછો થોડો ભાગ તો મળે જ છે.",
+       "es": "Sí. Y no solo en gujarati: en más de tres mil idiomas hay por lo menos una parte de ella.",
+       "a": "dm_h8_11.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "એવું લાગે છે કે ઈશ્વર ચાહે છે કે બધા એ સમજે.",
+       "es": "Parece que Dios quiere que todos la entiendan.",
+       "a": "dm_h8_12.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બરાબર. યશાયા ૪૮:૧૭માં યહોવા કહે છે કે તે આપણા ભલા માટે શીખવે છે.",
+       "es": "Exacto. En Isaías 48:17 Jehová dice que nos enseña para nuestro bien.",
+       "a": "dm_h8_13.mp3"
+      },
+      {
+       "q": "જય",
+       "gu": "પપ્પા, યહોવા એટલે ઈશ્વરનું નામ. માસીએ મને શીખવ્યું!",
+       "es": "Papá, Jehová es el nombre de Dios. ¡La tía me lo enseñó!",
+       "a": "dm_h8_14.mp3"
+      },
+      {
+       "q": "મહેશ",
+       "gu": "સારું. આજથી રોજ રાતે થોડું વાંચીશું.",
+       "es": "Bien. Desde hoy vamos a leer un poco cada noche.",
+       "a": "dm_h8_15.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "બાઇબલ",
+       "es": "la Biblia",
+       "a": "dm_h8_p01.mp3"
+      },
+      {
+       "gu": "પુસ્તક",
+       "es": "el libro",
+       "a": "dm_h8_p02.mp3"
+      },
+      {
+       "gu": "ભાષા",
+       "es": "el idioma",
+       "a": "dm_h8_p03.mp3"
+      },
+      {
+       "gu": "વિચાર",
+       "es": "la idea, el pensamiento",
+       "a": "dm_h8_p04.mp3"
+      },
+      {
+       "gu": "ભેટ",
+       "es": "el regalo",
+       "a": "dm_h8_p05.mp3"
+      },
+      {
+       "gu": "પ્રજા",
+       "es": "el pueblo, la nación",
+       "a": "dm_h8_p06.mp3"
+      },
+      {
+       "gu": "માણસજાત",
+       "es": "la humanidad",
+       "a": "dm_h8_p07.mp3"
+      },
+      {
+       "gu": "ખ્રિસ્તી",
+       "es": "cristiano",
+       "a": "dm_h8_p08.mp3"
+      },
+      {
+       "gu": "શાસ્ત્ર",
+       "es": "las Escrituras",
+       "a": "dm_h8_p09.mp3"
+      },
+      {
+       "gu": "ભલું",
+       "es": "el bien",
+       "a": "dm_h8_p10.mp3"
+      },
+      {
+       "gu": "હજાર",
+       "es": "mil",
+       "a": "dm_h8_p11.mp3"
+      },
+      {
+       "gu": "જૂનું",
+       "es": "antiguo, viejo",
+       "a": "dm_h8_p12.mp3"
+      },
+      {
+       "gu": "જણ",
+       "es": "persona (al contar)",
+       "a": "dm_h8_p13.mp3"
+      },
+      {
+       "gu": "સંદેશો",
+       "es": "el mensaje",
+       "a": "dm_h8_p14.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ઈશ્વરની પ્રેરણાથી",
+       "es": "inspirado por Dios",
+       "a": "dm_h8_f01.mp3"
+      },
+      {
+       "gu": "આપણા ભલા માટે",
+       "es": "para nuestro bien",
+       "a": "dm_h8_f02.mp3"
+      },
+      {
+       "gu": "લખનાર",
+       "es": "el que escribe, el escritor",
+       "a": "dm_h8_f03.mp3"
+      },
+      {
+       "gu": "સાડા ત્રણ હજાર વર્ષ",
+       "es": "tres mil quinientos años",
+       "a": "dm_h8_f04.mp3"
+      },
+      {
+       "gu": "ત્રણ હજારથી વધુ",
+       "es": "más de tres mil",
+       "a": "dm_h8_f05.mp3"
+      },
+      {
+       "gu": "દરેક માટે",
+       "es": "para todos",
+       "a": "dm_h8_f06.mp3"
+      },
+      {
+       "gu": "રોજ રાતે",
+       "es": "cada noche",
+       "a": "dm_h8_f07.mp3"
+      },
+      {
+       "gu": "અલગ અલગ",
+       "es": "distinto, cada uno a su modo",
+       "a": "dm_h8_f08.mp3"
+      },
+      {
+       "gu": "ઓછામાં ઓછો",
+       "es": "por lo menos",
+       "a": "dm_h8_f09.mp3"
+      },
+      {
+       "gu": "એવું લાગે છે",
+       "es": "parece que",
+       "a": "dm_h8_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "h9",
+     "sec": "hindues",
+     "n": 9,
+     "titulo": "¿Le gustaría saber más?",
+     "titulo_gu": "વધારે જાણવા આટલું કરો",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102021012",
+     "escenario": "En casa de Nita: Rohan, el hijo de Vina, le muestra un video a Ba.",
+     "dialogo": [
+      {
+       "q": "રોહન",
+       "gu": "બા, જુઓ! આ વીડિયોમાં છોકરો બધાને મદદ કરે છે.",
+       "es": "Ba, ¡mire! En este video el niño ayuda a todos.",
+       "a": "dm_h9_01.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "કેટલો સરસ વીડિયો! આ ક્યાંથી લાવ્યો, દીકરા?",
+       "es": "¡Qué video tan lindo! ¿De dónde lo sacaste, hijo?",
+       "a": "dm_h9_02.mp3"
+      },
+      {
+       "q": "રોહન",
+       "gu": "અમારી વેબસાઇટ પરથી! ત્યાં ઘણા વીડિયો છે.",
+       "es": "¡De nuestro sitio web! Ahí hay muchos videos.",
+       "a": "dm_h9_03.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "વીણાબેન, એ વેબસાઇટ પર બીજું શું છે?",
+       "es": "Vina, ¿qué más hay en ese sitio web?",
+       "a": "dm_h9_04.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "એનું નામ jw.org છે. એમાં બાઇબલ, બાળકો માટે કાર્ટૂન, લોકોના અનુભવો અને ઘણા લેખો. ગુજરાતીમાં પણ.",
+       "es": "Se llama jw.org. Tiene la Biblia, dibujos animados para niños, experiencias de personas y muchos artículos. También en gujarati.",
+       "a": "dm_h9_05.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "એના કેટલા પૈસા આપવા પડે?",
+       "es": "¿Cuánto hay que pagar por eso?",
+       "a": "dm_h9_06.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "કંઈ નહિ. બધું મફત છે, બધા માટે.",
+       "es": "Nada. Todo es gratis, para todos.",
+       "a": "dm_h9_07.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "આજકાલ મફતમાં કોણ કંઈ આપે છે!",
+       "es": "¡Hoy en día quién regala algo!",
+       "a": "dm_h9_08.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "સાચી વાત, બા. પણ અમે ચાહીએ છીએ કે આ ખુશખબર બધા સુધી પહોંચે.",
+       "es": "Es verdad, Ba. Pero nosotros queremos que estas buenas noticias lleguen a todos.",
+       "a": "dm_h9_09.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "આપણી આ બધી વાતો મને બહુ ગમી. પણ હજી મારે ઘણું પૂછવું છે.",
+       "es": "Me gustaron mucho todas nuestras conversaciones. Pero todavía tengo muchas preguntas.",
+       "a": "dm_h9_10.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "તો દર અઠવાડિયે આપણે સાથે બાઇબલમાંથી શીખીએ? એ પણ મફત છે.",
+       "es": "Entonces, ¿le parece si cada semana aprendemos juntas de la Biblia? Eso también es gratis.",
+       "a": "dm_h9_11.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "હા, ગુરુવારે બપોરે ફાવશે.",
+       "es": "Sí, el jueves por la tarde me queda bien.",
+       "a": "dm_h9_12.mp3"
+      },
+      {
+       "q": "રોહન",
+       "gu": "અને હું બાને બીજો વીડિયો બતાવીશ!",
+       "es": "¡Y yo le voy a mostrar otro video a Ba!",
+       "a": "dm_h9_13.mp3"
+      },
+      {
+       "q": "બા",
+       "gu": "હા, દીકરા. હવે તો રોજ આવજે!",
+       "es": "Sí, hijo. ¡Ahora ven todos los días!",
+       "a": "dm_h9_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "વેબસાઇટ",
+       "es": "el sitio web",
+       "a": "dm_h9_p01.mp3"
+      },
+      {
+       "gu": "વીડિયો",
+       "es": "el video",
+       "a": "dm_h9_p02.mp3"
+      },
+      {
+       "gu": "કાર્ટૂન",
+       "es": "los dibujos animados",
+       "a": "dm_h9_p03.mp3"
+      },
+      {
+       "gu": "અનુભવ",
+       "es": "la experiencia",
+       "a": "dm_h9_p04.mp3"
+      },
+      {
+       "gu": "લેખ",
+       "es": "el artículo",
+       "a": "dm_h9_p05.mp3"
+      },
+      {
+       "gu": "મફત",
+       "es": "gratis",
+       "a": "dm_h9_p06.mp3"
+      },
+      {
+       "gu": "બુદ્ધિ",
+       "es": "la sabiduría",
+       "a": "dm_h9_p07.mp3"
+      },
+      {
+       "gu": "સમજણ",
+       "es": "el entendimiento",
+       "a": "dm_h9_p08.mp3"
+      },
+      {
+       "gu": "ખુશખબર",
+       "es": "las buenas noticias",
+       "a": "dm_h9_p09.mp3"
+      },
+      {
+       "gu": "અઠવાડિયું",
+       "es": "la semana",
+       "a": "dm_h9_p10.mp3"
+      },
+      {
+       "gu": "ગુરુવાર",
+       "es": "el jueves",
+       "a": "dm_h9_p11.mp3"
+      },
+      {
+       "gu": "બપોર",
+       "es": "el mediodía, la tarde",
+       "a": "dm_h9_p12.mp3"
+      },
+      {
+       "gu": "દીકરો",
+       "es": "el hijo; también, con cariño, a un niño",
+       "a": "dm_h9_p13.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "કેટલા પૈસા આપવા પડે?",
+       "es": "¿cuánto hay que pagar?",
+       "a": "dm_h9_f01.mp3"
+      },
+      {
+       "gu": "બધું મફત છે",
+       "es": "todo es gratis",
+       "a": "dm_h9_f02.mp3"
+      },
+      {
+       "gu": "બાઇબલમાંથી શીખવું",
+       "es": "aprender de la Biblia",
+       "a": "dm_h9_f03.mp3"
+      },
+      {
+       "gu": "ફાવવું",
+       "es": "convenir, quedar bien",
+       "a": "dm_h9_f04.mp3"
+      },
+      {
+       "gu": "રોજ આવજે",
+       "es": "ven todos los días",
+       "a": "dm_h9_f05.mp3"
+      },
+      {
+       "gu": "સારા નિર્ણયો લેવા",
+       "es": "tomar buenas decisiones",
+       "a": "dm_h9_f06.mp3"
+      },
+      {
+       "gu": "દર અઠવાડિયે",
+       "es": "cada semana",
+       "a": "dm_h9_f07.mp3"
+      },
+      {
+       "gu": "આજકાલ",
+       "es": "hoy en día",
+       "a": "dm_h9_f08.mp3"
+      },
+      {
+       "gu": "jw.org વેબસાઇટ",
+       "es": "el sitio jw.org",
+       "a": "dm_h9_f09.mp3"
+      },
+      {
+       "gu": "સાચી વાત",
+       "es": "es verdad",
+       "a": "dm_h9_f10.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "musulmanes",
+   "titulo": "Con personas musulmanas",
+   "revista": "La Atalaya 2020, n.º 3 · «Bendiciones eternas de un Dios de amor»",
+   "nota": "Manisha visita a su vecina Salma y a su familia. Cada lección toma el tema de un artículo de la revista y usa su vocabulario: ખુદા, બરકત, પયગામ, કિતાબ.",
+   "lecciones": [
+    {
+     "id": "m1",
+     "sec": "musulmanes",
+     "n": 1,
+     "titulo": "Bendiciones eternas de un Dios de amor",
+     "titulo_gu": "આપણે ખુદા પાસેથી કાયમ બરકત મેળવી શકીએ",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020164",
+     "escenario": "Manisha toca a la puerta de Salma, una vecina musulmana, por primera vez.",
+     "dialogo": [
+      {
+       "q": "મનિષા",
+       "gu": "સલામ, બેન! કેમ છો?",
+       "es": "¡Saludos, señora! ¿Cómo está?",
+       "a": "dm_m1_01.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખુદાનો શુક્ર છે, મજામાં. બોલો, શું કામ હતું?",
+       "es": "Gracias a Dios, bien. Dígame, ¿qué se le ofrece?",
+       "a": "dm_m1_02.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "મારું નામ મનિષા. હું પડોશમાં બધાને મળવા આવી છું.",
+       "es": "Me llamo Manisha. Estoy visitando a todos los vecinos.",
+       "a": "dm_m1_03.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "અચ્છા.",
+       "es": "Ah, ya veo.",
+       "a": "dm_m1_04.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "બધા લોકો હળીમળીને રહે તો કેટલું સારું! તમને શું લાગે છે, એવો દિવસ આવશે?",
+       "es": "¡Qué bueno sería que todos vivieran en armonía! ¿Qué piensa usted? ¿Llegará ese día?",
+       "a": "dm_m1_05.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખુદા ચાહે તો. પણ આજે તો બધે પરેશાની જ છે.",
+       "es": "Si Dios quiere. Pero hoy en día hay problemas por todos lados.",
+       "a": "dm_m1_06.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "સાચી વાત. પણ ખુદાનો એક વાયદો છે, જે મને બહુ ગમે છે: તે આખી ધરતી પરથી પરેશાની દૂર કરીને અમન-ચેન લાવશે.",
+       "es": "Es verdad. Pero hay una promesa de Dios que me gusta mucho: él quitará los problemas de toda la tierra y traerá paz.",
+       "a": "dm_m1_07.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "એ વાયદો ક્યાં લખ્યો છે?",
+       "es": "¿Dónde está escrita esa promesa?",
+       "a": "dm_m1_08.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાની કિતાબમાં, ગીતશાસ્ત્ર ૩૭:૧૧માં. આ મૅગેઝિનમાં એ વિશે સરસ સમજાવ્યું છે. તમે એ રાખો.",
+       "es": "En el libro de Dios, en Salmo 37:11. Esta revista lo explica muy bien. Quédese con ella.",
+       "a": "dm_m1_09.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "શુક્રિયા. હું જરૂર વાંચીશ.",
+       "es": "Gracias. La voy a leer sin falta.",
+       "a": "dm_m1_10.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હું ફરી આવું ત્યારે એ વાયદા વિશે વધારે વાત કરીએ?",
+       "es": "Cuando vuelva, ¿le parece si hablamos más de esa promesa?",
+       "a": "dm_m1_11.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ભલે. ખુદા હાફિઝ.",
+       "es": "Está bien. Que Dios la proteja.",
+       "a": "dm_m1_12.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "ખુદા",
+       "es": "Dios (así lo dicen los musulmanes)",
+       "a": "dm_m1_p01.mp3"
+      },
+      {
+       "gu": "બરકત",
+       "es": "la bendición",
+       "a": "dm_m1_p02.mp3"
+      },
+      {
+       "gu": "કાયમ",
+       "es": "para siempre",
+       "a": "dm_m1_p03.mp3"
+      },
+      {
+       "gu": "પ્યાર",
+       "es": "el amor",
+       "a": "dm_m1_p04.mp3"
+      },
+      {
+       "gu": "વાયદો",
+       "es": "la promesa",
+       "a": "dm_m1_p05.mp3"
+      },
+      {
+       "gu": "ધરતી",
+       "es": "la tierra (el planeta)",
+       "a": "dm_m1_p06.mp3"
+      },
+      {
+       "gu": "અમન-ચેન",
+       "es": "la paz y la tranquilidad",
+       "a": "dm_m1_p07.mp3"
+      },
+      {
+       "gu": "પરેશાની",
+       "es": "la preocupación, los problemas",
+       "a": "dm_m1_p08.mp3"
+      },
+      {
+       "gu": "આફત",
+       "es": "el desastre, la calamidad",
+       "a": "dm_m1_p09.mp3"
+      },
+      {
+       "gu": "તબાહી",
+       "es": "la destrucción",
+       "a": "dm_m1_p10.mp3"
+      },
+      {
+       "gu": "મોત",
+       "es": "la muerte",
+       "a": "dm_m1_p11.mp3"
+      },
+      {
+       "gu": "ઇન્સાન",
+       "es": "el ser humano",
+       "a": "dm_m1_p12.mp3"
+      },
+      {
+       "gu": "પરવા",
+       "es": "la preocupación o el cuidado (por alguien)",
+       "a": "dm_m1_p13.mp3"
+      },
+      {
+       "gu": "કિતાબ",
+       "es": "el libro",
+       "a": "dm_m1_p14.mp3"
+      },
+      {
+       "gu": "પયગામ",
+       "es": "el mensaje",
+       "a": "dm_m1_p15.mp3"
+      },
+      {
+       "gu": "નબી",
+       "es": "el profeta",
+       "a": "dm_m1_p16.mp3"
+      },
+      {
+       "gu": "હકીકત",
+       "es": "la realidad",
+       "a": "dm_m1_p17.mp3"
+      },
+      {
+       "gu": "શુક્રિયા",
+       "es": "gracias (así lo dicen los musulmanes)",
+       "a": "dm_m1_p18.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "… તો કેટલું સારું!",
+       "es": "¡Qué bueno sería que…!",
+       "a": "dm_m1_f01.mp3"
+      },
+      {
+       "gu": "કોઈ ભૂખ્યું ન હોય તો કેટલું સારું!",
+       "es": "¡Qué bueno sería que nadie pasara hambre!",
+       "a": "dm_m1_f02.mp3"
+      },
+      {
+       "gu": "હળીમળીને રહેવું",
+       "es": "vivir en armonía, llevarse bien",
+       "a": "dm_m1_f03.mp3"
+      },
+      {
+       "gu": "સલામ",
+       "es": "saludo respetuoso (así saludan los musulmanes)",
+       "a": "dm_m1_f04.mp3"
+      },
+      {
+       "gu": "ખુદાનો શુક્ર છે",
+       "es": "gracias a Dios",
+       "a": "dm_m1_f05.mp3"
+      },
+      {
+       "gu": "ખુદા હાફિઝ",
+       "es": "adiós (que Dios lo proteja)",
+       "a": "dm_m1_f06.mp3"
+      },
+      {
+       "gu": "ખુદા ચાહે તો",
+       "es": "si Dios quiere",
+       "a": "dm_m1_f07.mp3"
+      },
+      {
+       "gu": "મને મારા પરિવારની બહુ પરવા છે",
+       "es": "mi familia me importa mucho",
+       "a": "dm_m1_f08.mp3"
+      },
+      {
+       "gu": "અમન-ચેનથી રહેવું",
+       "es": "vivir en paz",
+       "a": "dm_m1_f09.mp3"
+      },
+      {
+       "gu": "વાયદો કરવો",
+       "es": "prometer, hacer una promesa",
+       "a": "dm_m1_f10.mp3"
+      },
+      {
+       "gu": "વાયદો પૂરો કરવો",
+       "es": "cumplir una promesa",
+       "a": "dm_m1_f11.mp3"
+      },
+      {
+       "gu": "ખુદાની કિતાબ",
+       "es": "el libro de Dios (así llama la revista a las Sagradas Escrituras)",
+       "a": "dm_m1_f12.mp3"
+      },
+      {
+       "gu": "બરકત મેળવવી",
+       "es": "recibir bendiciones",
+       "a": "dm_m1_f13.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "sec": "musulmanes",
+     "n": 2,
+     "titulo": "¿Cómo nos comunica el Creador sus promesas?",
+     "titulo_gu": "ખુદાએ પોતાનો પયગામ આપણા સુધી કઈ રીતે પહોંચાડ્યો?",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020165",
+     "escenario": "En casa de Salma: su esposo Yusuf le dicta una carta a su secretario por teléfono.",
+     "dialogo": [
+      {
+       "q": "સલમા",
+       "gu": "આવો, મનિષાબેન! બેસો. મારા શૌહર ફોન પર કામમાં છે.",
+       "es": "¡Pase, Manisha! Siéntese. Mi esposo está ocupado en el teléfono.",
+       "a": "dm_m2_01.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "હા, ઇકબાલ, લખો: માલ સોમવારે મોકલી આપીશું. પત્ર તૈયાર કરીને મને સહી માટે મોકલજો.",
+       "es": "Sí, Iqbal, escriba: «La mercancía la enviaremos el lunes». Prepare la carta y mándemela para firmarla.",
+       "a": "dm_m2_02.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "યુસુફભાઈ, એ પત્ર તો ઇકબાલ લખશે. તોય એ કોના તરફથી ગણાશે?",
+       "es": "Yusuf, esa carta la va a escribir Iqbal. Aun así, ¿de parte de quién será?",
+       "a": "dm_m2_03.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "મારા તરફથી જ ને! ઇકબાલ તો ફક્ત લખે છે.",
+       "es": "¡Pues de mi parte! Iqbal solo la escribe.",
+       "a": "dm_m2_04.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાની કિતાબનું પણ એવું જ છે. લખનારા ઇન્સાન હતા, પણ પયગામ ખુદાનો છે.",
+       "es": "Con el libro de Dios pasa lo mismo. Los que escribieron fueron hombres, pero el mensaje es de Dios.",
+       "a": "dm_m2_05.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "પણ એ નેક ઇન્સાનોને કઈ રીતે ખબર પડી કે શું લખવું?",
+       "es": "Pero, ¿cómo supieron esos hombres justos qué escribir?",
+       "a": "dm_m2_06.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાએ પોતાની શક્તિથી તેઓને દોર્યા, એટલે તેઓએ જે લખ્યું એ ખુદાના જ ખયાલ હતા. ૨ પીતર ૧:૨૧ જુઓ.",
+       "es": "Dios los guio con su poder; por eso, lo que escribieron eran los pensamientos de Dios. Vea 2 Pedro 1:21.",
+       "a": "dm_m2_07.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "અમ્મી, મારી સ્કૂલમાં એક છોકરી સ્પૅનિશ બોલે છે. શું આ કિતાબ તેની ભાષામાં પણ છે?",
+       "es": "Mamá, en mi escuela hay una niña que habla español. ¿Este libro también está en su idioma?",
+       "a": "dm_m2_08.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા, ઝોયા! ખુદા ચાહે છે કે તેમનો પયગામ દુનિયાના દરેક ખૂણે પહોંચે. આજે આખી કિતાબ કે એના અમુક ભાગ ત્રણ હજારથી વધુ ભાષામાં મળે છે.",
+       "es": "¡Sí, Zoya! Dios quiere que su mensaje llegue a cada rincón del mundo. Hoy el libro está, completo o en parte, en más de tres mil idiomas.",
+       "a": "dm_m2_09.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "ત્રણ હજાર! એ તો કમાલ કહેવાય.",
+       "es": "¡Tres mil! Eso sí es impresionante.",
+       "a": "dm_m2_10.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખુદાની મહેરબાની છે.",
+       "es": "Es por la bondad de Dios.",
+       "a": "dm_m2_11.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હવે પછી આવું ત્યારે નબીઓ વિશે વાત કરીએ? ઈબ્રાહીમ નબી અને મુસા નબી વિશે.",
+       "es": "La próxima vez que venga, ¿le parece si hablamos de los profetas? Del profeta Abrahán y del profeta Moisés.",
+       "a": "dm_m2_12.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "મને મુસા નબીનો કિસ્સો બહુ ગમે છે!",
+       "es": "¡A mí me encanta el relato del profeta Moisés!",
+       "a": "dm_m2_13.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ભલે, મનિષાબેન. ખુદા હાફિઝ.",
+       "es": "Está bien, Manisha. Que Dios la proteja.",
+       "a": "dm_m2_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "પયગંબર",
+       "es": "el profeta",
+       "a": "dm_m2_p01.mp3"
+      },
+      {
+       "gu": "ફરિશ્તો",
+       "es": "el ángel",
+       "a": "dm_m2_p02.mp3"
+      },
+      {
+       "gu": "શૌહર",
+       "es": "el esposo",
+       "a": "dm_m2_p03.mp3"
+      },
+      {
+       "gu": "સેક્રેટરી",
+       "es": "el secretario",
+       "a": "dm_m2_p04.mp3"
+      },
+      {
+       "gu": "પત્ર",
+       "es": "la carta",
+       "a": "dm_m2_p05.mp3"
+      },
+      {
+       "gu": "સહી",
+       "es": "la firma",
+       "a": "dm_m2_p06.mp3"
+      },
+      {
+       "gu": "માલ",
+       "es": "la mercancía",
+       "a": "dm_m2_p07.mp3"
+      },
+      {
+       "gu": "લેખક",
+       "es": "el autor",
+       "a": "dm_m2_p08.mp3"
+      },
+      {
+       "gu": "ખયાલ",
+       "es": "el pensamiento, la idea",
+       "a": "dm_m2_p09.mp3"
+      },
+      {
+       "gu": "નેક",
+       "es": "justo, recto",
+       "a": "dm_m2_p10.mp3"
+      },
+      {
+       "gu": "ભાષા",
+       "es": "el idioma",
+       "a": "dm_m2_p11.mp3"
+      },
+      {
+       "gu": "કોમ",
+       "es": "el pueblo, la comunidad",
+       "a": "dm_m2_p12.mp3"
+      },
+      {
+       "gu": "ખૂણો",
+       "es": "el rincón",
+       "a": "dm_m2_p13.mp3"
+      },
+      {
+       "gu": "મહેરબાની",
+       "es": "la bondad, el favor",
+       "a": "dm_m2_p14.mp3"
+      },
+      {
+       "gu": "અમ્મી",
+       "es": "mamá",
+       "a": "dm_m2_p15.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ખુદાની મહેરબાનીથી",
+       "es": "por la bondad de Dios",
+       "a": "dm_m2_f01.mp3"
+      },
+      {
+       "gu": "પત્ર લખાવવો",
+       "es": "dictar una carta",
+       "a": "dm_m2_f02.mp3"
+      },
+      {
+       "gu": "સહી કરવી",
+       "es": "firmar",
+       "a": "dm_m2_f03.mp3"
+      },
+      {
+       "gu": "કોના તરફથી?",
+       "es": "¿de parte de quién?",
+       "a": "dm_m2_f04.mp3"
+      },
+      {
+       "gu": "એ તો કમાલ કહેવાય!",
+       "es": "¡eso es impresionante!",
+       "a": "dm_m2_f05.mp3"
+      },
+      {
+       "gu": "દુનિયાના દરેક ખૂણે",
+       "es": "en cada rincón del mundo",
+       "a": "dm_m2_f06.mp3"
+      },
+      {
+       "gu": "ખુદાની મરજી",
+       "es": "la voluntad de Dios",
+       "a": "dm_m2_f07.mp3"
+      },
+      {
+       "gu": "હવે પછી",
+       "es": "la próxima vez",
+       "a": "dm_m2_f08.mp3"
+      },
+      {
+       "gu": "કામમાં હોવું",
+       "es": "estar ocupado",
+       "a": "dm_m2_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m3",
+     "sec": "musulmanes",
+     "n": 3,
+     "titulo": "¿Qué nos enseñan los profetas sobre Dios?",
+     "titulo_gu": "ખુદા વિશે નબીઓ પાસેથી શીખીએ",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020166",
+     "escenario": "Zoya tiene que escribir sobre un profeta para la escuela y le pide ayuda a Manisha.",
+     "dialogo": [
+      {
+       "q": "ઝોયા",
+       "gu": "મનિષાખાલા, મારે સ્કૂલ માટે એક નબી વિશે લખવાનું છે. તમે મદદ કરશો?",
+       "es": "Tía Manisha, tengo que escribir sobre un profeta para la escuela. ¿Me ayuda?",
+       "a": "dm_m3_01.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "જરૂર, ઝોયા! કયા નબી વિશે?",
+       "es": "¡Claro, Zoya! ¿Sobre cuál profeta?",
+       "a": "dm_m3_02.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "ઈબ્રાહીમ નબી વિશે. પણ શું લખું, એ સમજાતું નથી.",
+       "es": "Sobre el profeta Abrahán. Pero no sé qué escribir.",
+       "a": "dm_m3_03.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "તું એક ખાસ વાત લખી શકે: ઈબ્રાહીમ નબી દ્વારા દુનિયાની બધી કોમોને બરકત મળશે, એવો ખુદાનો વાયદો હતો.",
+       "es": "Puedes escribir algo especial: Dios prometió que, por medio del profeta Abrahán, todas las naciones del mundo recibirían bendiciones.",
+       "a": "dm_m3_04.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "બધી કોમોને? ફક્ત એક કોમને નહિ?",
+       "es": "¿A todas las naciones? ¿No solo a una?",
+       "a": "dm_m3_05.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા. એનો અર્થ કે ખુદાની નજરમાં કોઈ ઊંચું કે નીચું નથી. મોટા હોય કે નાના, બધાને માટે તેમની બરકત છે.",
+       "es": "Sí. Eso quiere decir que para Dios nadie es más ni menos. Grandes o pequeños, su bendición es para todos.",
+       "a": "dm_m3_06.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "અને મુસા નબી?",
+       "es": "¿Y el profeta Moisés?",
+       "a": "dm_m3_07.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "મુસા નબીએ દુઆમાં ખુદાને કહ્યું: “મારે તમને હજી વધારે ઓળખવા છે.” ત્યારે ખુદાએ તેમને જણાવ્યું કે પોતે રહેમદિલ છે અને જલદી ગુસ્સે થતા નથી.",
+       "es": "El profeta Moisés le dijo a Dios en oración: «Quiero conocerte todavía mejor». Entonces Dios le dijo que él es misericordioso y que no se enoja fácilmente.",
+       "a": "dm_m3_08.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "વાહ! મુસા નબી જેવા નબીને પણ ખુદાને વધારે ઓળખવાની તમન્ના હતી.",
+       "es": "¡Vaya! Hasta un profeta como Moisés deseaba conocer mejor a Dios.",
+       "a": "dm_m3_09.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "અને ઈસા નબી? અમે તેમને પણ માનીએ છીએ.",
+       "es": "¿Y el profeta Jesús? También creemos en él.",
+       "a": "dm_m3_10.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ઈસા નબીએ બીમારોને સાજા કર્યા. તે બધા સાથે પ્રેમથી વર્ત્યા, અને ઔરતો સાથે પણ હંમેશાં માનથી પેશ આવ્યા.",
+       "es": "El profeta Jesús sanó a los enfermos y trató a todos con amor. También trató siempre con respeto a las mujeres.",
+       "a": "dm_m3_11.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "હા, એ સાચું. અને ઈસા નબી ખુદા નહોતા, નબી હતા.",
+       "es": "Sí, es verdad. Y el profeta Jesús no era Dios, era un profeta.",
+       "a": "dm_m3_12.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "બરાબર. યોહાન ૧૪:૨૮માં ઈસા નબી પોતે જણાવે છે કે ખુદાનો દરજ્જો તેમનાથી ઊંચો છે.",
+       "es": "Exacto. En Juan 14:28, el mismo profeta Jesús dice que Dios está por encima de él.",
+       "a": "dm_m3_13.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "શુક્રિયા, ખાલા! હવે મને ખબર પડી કે શું લખવું.",
+       "es": "¡Gracias, tía! Ahora sé qué escribir.",
+       "a": "dm_m3_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "નબી",
+       "es": "el profeta",
+       "a": "dm_m3_p01.mp3"
+      },
+      {
+       "gu": "તરફદારી",
+       "es": "el favoritismo",
+       "a": "dm_m3_p02.mp3"
+      },
+      {
+       "gu": "રહેમ",
+       "es": "la misericordia",
+       "a": "dm_m3_p03.mp3"
+      },
+      {
+       "gu": "રહેમદિલ",
+       "es": "misericordioso",
+       "a": "dm_m3_p04.mp3"
+      },
+      {
+       "gu": "ચમત્કાર",
+       "es": "el milagro",
+       "a": "dm_m3_p05.mp3"
+      },
+      {
+       "gu": "ઇજ્જત",
+       "es": "el respeto, la honra",
+       "a": "dm_m3_p06.mp3"
+      },
+      {
+       "gu": "ઔરત",
+       "es": "la mujer",
+       "a": "dm_m3_p07.mp3"
+      },
+      {
+       "gu": "આદમી",
+       "es": "el hombre",
+       "a": "dm_m3_p08.mp3"
+      },
+      {
+       "gu": "દરજ્જો",
+       "es": "el rango, la posición",
+       "a": "dm_m3_p09.mp3"
+      },
+      {
+       "gu": "તમન્ના",
+       "es": "el deseo",
+       "a": "dm_m3_p10.mp3"
+      },
+      {
+       "gu": "ખાલા",
+       "es": "tía (así le dicen los niños a una amiga de la familia)",
+       "a": "dm_m3_p11.mp3"
+      },
+      {
+       "gu": "કિસ્સો",
+       "es": "el relato",
+       "a": "dm_m3_p12.mp3"
+      },
+      {
+       "gu": "સ્કૂલ",
+       "es": "la escuela",
+       "a": "dm_m3_p13.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ઈબ્રાહીમ નબી",
+       "es": "el profeta Abrahán",
+       "a": "dm_m3_f01.mp3"
+      },
+      {
+       "gu": "મુસા નબી",
+       "es": "el profeta Moisés",
+       "a": "dm_m3_f02.mp3"
+      },
+      {
+       "gu": "ઈસા નબી",
+       "es": "el profeta Jesús",
+       "a": "dm_m3_f03.mp3"
+      },
+      {
+       "gu": "માનથી પેશ આવવું",
+       "es": "tratar con respeto",
+       "a": "dm_m3_f04.mp3"
+      },
+      {
+       "gu": "બરકત આપવી",
+       "es": "bendecir",
+       "a": "dm_m3_f05.mp3"
+      },
+      {
+       "gu": "સાજા કરવા",
+       "es": "sanar",
+       "a": "dm_m3_f06.mp3"
+      },
+      {
+       "gu": "કોઈ ઊંચું કે નીચું નથી",
+       "es": "nadie es más ni menos",
+       "a": "dm_m3_f07.mp3"
+      },
+      {
+       "gu": "જલદી ગુસ્સે ન થવું",
+       "es": "no enojarse fácilmente",
+       "a": "dm_m3_f08.mp3"
+      },
+      {
+       "gu": "શુક્રિયા, ખાલા!",
+       "es": "¡gracias, tía!",
+       "a": "dm_m3_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m4",
+     "sec": "musulmanes",
+     "n": 4,
+     "titulo": "¿Se han modificado las Sagradas Escrituras?",
+     "titulo_gu": "શું ખુદાની કિતાબમાં ઇન્સાને ફેરફાર કર્યા છે?",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020167",
+     "escenario": "En el taller de bordados de Yusuf: él le pregunta a Manisha si la Biblia fue cambiada.",
+     "dialogo": [
+      {
+       "q": "યુસુફ",
+       "gu": "મનિષાબેન, એક વાત પૂછું? ખોટું ન લગાડતા.",
+       "es": "Manisha, ¿le puedo preguntar algo? No se ofenda.",
+       "a": "dm_m4_01.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "બેધડક પૂછો, યુસુફભાઈ.",
+       "es": "Pregunte con confianza, Yusuf.",
+       "a": "dm_m4_02.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "ઘણા લોકો કહે છે કે સમય જતાં તમારી કિતાબનું લખાણ બદલાઈ ગયું છે. શું એ સાચું છે?",
+       "es": "Mucha gente dice que con el tiempo el texto de su libro cambió. ¿Es verdad?",
+       "a": "dm_m4_03.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "સારો સવાલ છે. યશાયા ૪૦:૮ કહે છે કે ખુદાનું કહેલું કદી મટી જતું નથી.",
+       "es": "Buena pregunta. Isaías 40:8 dice que lo que Dios dice nunca desaparece.",
+       "a": "dm_m4_04.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "પણ એ તો કિતાબ પોતે કહે છે.",
+       "es": "Pero eso lo dice el mismo libro.",
+       "a": "dm_m4_05.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "સાચું. તો હું એક દાખલો આપું. તમારા કારખાનામાં એક જ ડિઝાઇન ઘણા કારીગરો બનાવે, તો ભૂલ કઈ રીતે પકડો?",
+       "es": "Es cierto. Entonces le pongo un ejemplo. Si en su taller muchos artesanos hacen el mismo diseño, ¿cómo detecta un error?",
+       "a": "dm_m4_06.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "બધા પીસ એકબીજા સાથે સરખાવીએ. જે જુદું દેખાય, એમાં ભૂલ હોય.",
+       "es": "Comparamos todas las piezas entre sí. La que sale diferente es la que tiene el error.",
+       "a": "dm_m4_07.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "બસ, એમ જ. ખુદાની કિતાબની હાથે લખેલી જૂની નકલો હજારોની સંખ્યામાં મળી છે. એ બધીને સરખાવવાથી ખબર પડે કે લખાણ બદલાયું છે કે નહિ.",
+       "es": "Así mismo. Se han encontrado miles de copias antiguas del libro de Dios escritas a mano. Al compararlas se sabe si el texto cambió o no.",
+       "a": "dm_m4_08.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "અને એ નકલો કેટલી જૂની છે?",
+       "es": "¿Y qué tan antiguas son esas copias?",
+       "a": "dm_m4_09.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "તમે મૃત સરોવરના વીંટા વિશે સાંભળ્યું છે? એ વીંટા બે હજાર કરતાં પણ વધુ વર્ષ જૂના છે. ૧૯૪૭માં એક આરબ ભરવાડને ગુફામાંથી પહેલા વીંટા મળ્યા હતા.",
+       "es": "¿Han oído hablar de los rollos del mar Muerto? Tienen más de dos mil años. En 1947, un pastor beduino encontró los primeros rollos en una cueva.",
+       "a": "dm_m4_10.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "અને એમાં લખેલું આજના લખાણ જેવું જ છે?",
+       "es": "¿Y lo que dicen es igual al texto de hoy?",
+       "a": "dm_m4_11.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા. વિદ્વાનોએ બારીકીથી તપાસ કરી. યશાયાની કિતાબનો પયગામ આજે પણ બિલકુલ એ જ છે.",
+       "es": "Sí. Los expertos los examinaron con detalle. El mensaje del libro de Isaías sigue siendo exactamente el mismo.",
+       "a": "dm_m4_12.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "હં. એ તો જાણવા જેવું છે. મારે એના વિશે વધારે વાંચવું છે.",
+       "es": "Mmm. Eso vale la pena saberlo. Quiero leer más sobre eso.",
+       "a": "dm_m4_13.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હું તમને એક લેખ મોકલી આપીશ. સવાલ પૂછવા માટે શુક્રિયા!",
+       "es": "Le voy a enviar un artículo. ¡Gracias por preguntar!",
+       "a": "dm_m4_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "ફેરફાર",
+       "es": "el cambio",
+       "a": "dm_m4_p01.mp3"
+      },
+      {
+       "gu": "નકલ",
+       "es": "la copia",
+       "a": "dm_m4_p02.mp3"
+      },
+      {
+       "gu": "લખાણ",
+       "es": "el texto",
+       "a": "dm_m4_p03.mp3"
+      },
+      {
+       "gu": "વીંટો",
+       "es": "el rollo (manuscrito)",
+       "a": "dm_m4_p04.mp3"
+      },
+      {
+       "gu": "ગુફા",
+       "es": "la cueva",
+       "a": "dm_m4_p05.mp3"
+      },
+      {
+       "gu": "મૃત સરોવર",
+       "es": "el mar Muerto",
+       "a": "dm_m4_p06.mp3"
+      },
+      {
+       "gu": "વિદ્વાન",
+       "es": "el experto, el erudito",
+       "a": "dm_m4_p07.mp3"
+      },
+      {
+       "gu": "તપાસ",
+       "es": "el examen, la revisión",
+       "a": "dm_m4_p08.mp3"
+      },
+      {
+       "gu": "કારીગર",
+       "es": "el artesano",
+       "a": "dm_m4_p09.mp3"
+      },
+      {
+       "gu": "ડિઝાઇન",
+       "es": "el diseño",
+       "a": "dm_m4_p10.mp3"
+      },
+      {
+       "gu": "કારખાનું",
+       "es": "el taller, la fábrica",
+       "a": "dm_m4_p11.mp3"
+      },
+      {
+       "gu": "યકીન",
+       "es": "la certeza",
+       "a": "dm_m4_p12.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ખોટું ન લગાડતા",
+       "es": "no se ofenda",
+       "a": "dm_m4_f01.mp3"
+      },
+      {
+       "gu": "બેધડક પૂછો",
+       "es": "pregunte sin miedo, con confianza",
+       "a": "dm_m4_f02.mp3"
+      },
+      {
+       "gu": "ભૂલ પકડવી",
+       "es": "detectar un error",
+       "a": "dm_m4_f03.mp3"
+      },
+      {
+       "gu": "સરખાવવું",
+       "es": "comparar",
+       "a": "dm_m4_f04.mp3"
+      },
+      {
+       "gu": "બારીકીથી તપાસવું",
+       "es": "examinar con detalle",
+       "a": "dm_m4_f05.mp3"
+      },
+      {
+       "gu": "હાથે લખેલી નકલ",
+       "es": "una copia escrita a mano",
+       "a": "dm_m4_f06.mp3"
+      },
+      {
+       "gu": "યકીન રાખવું",
+       "es": "estar seguro, confiar",
+       "a": "dm_m4_f07.mp3"
+      },
+      {
+       "gu": "જાણવા જેવું",
+       "es": "vale la pena saberlo",
+       "a": "dm_m4_f08.mp3"
+      },
+      {
+       "gu": "સમય જતાં",
+       "es": "con el tiempo",
+       "a": "dm_m4_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m5",
+     "sec": "musulmanes",
+     "n": 5,
+     "titulo": "Pídale a Dios que lo bendiga",
+     "titulo_gu": "ખુદા તમારી દુઆ સાંભળવા બેતાબ છે",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020168",
+     "escenario": "Zoya tiene un examen importante y está enferma; Salma está preocupada.",
+     "dialogo": [
+      {
+       "q": "મનિષા",
+       "gu": "સલમાબેન, આજે તમે થોડાં પરેશાન લાગો છો.",
+       "es": "Salma, hoy la noto un poco preocupada.",
+       "a": "dm_m5_01.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "હા. કાલે ઝોયાની મોટી પરીક્ષા છે, અને તેની તબિયત પણ ઠીક નથી.",
+       "es": "Sí. Mañana Zoya tiene un examen importante, y además no se siente bien.",
+       "a": "dm_m5_02.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ઓહ! તમે ખુદાને દુઆ કરી?",
+       "es": "¡Oh! ¿Ya se lo pidió a Dios en oración?",
+       "a": "dm_m5_03.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "કરું છું, પણ ઘણી વાર મને થાય છે કે મારી દુઆ ખુદા સુધી પહોંચતી હશે કે નહિ.",
+       "es": "Sí le pido, pero muchas veces me pregunto si mis oraciones le llegan a Dios.",
+       "a": "dm_m5_04.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાની કિતાબમાં તેમને “દુઆ સાંભળનાર” કહ્યા છે. ગીતશાસ્ત્ર ૬૫:૨ જુઓ.",
+       "es": "En el libro de Dios se le llama «el que escucha la oración». Vea Salmo 65:2.",
+       "a": "dm_m5_05.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "પણ શું હું મારી પોતાની ભાષામાં, ગુજરાતીમાં દુઆ કરી શકું?",
+       "es": "¿Pero puedo orar en mi propio idioma, en gujarati?",
+       "a": "dm_m5_06.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા, બેશક! ખુદા દરેક ભાષા સમજે છે. તે આપણું દિલ જુએ છે.",
+       "es": "¡Sí, claro! Dios entiende todos los idiomas. Él ve nuestro corazón.",
+       "a": "dm_m5_07.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "તો દુઆમાં શું કહેવું?",
+       "es": "Entonces, ¿qué digo en la oración?",
+       "a": "dm_m5_08.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "જે કંઈ દિલમાં હોય એ બધું. ગીતશાસ્ત્ર ૬૨:૮ કહે છે કે આપણે ખુદા આગળ દિલ ખોલીને વાત કરીએ.",
+       "es": "Todo lo que tenga en el corazón. Salmo 62:8 dice que le abramos el corazón a Dios.",
+       "a": "dm_m5_09.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "અને ખુદાને કયા નામથી બોલાવું? કોઈ રબ કહે, કોઈ ખુદા કહે...",
+       "es": "¿Y con qué nombre llamo a Dios? Unos le dicen «Señor», otros le dicen «Dios»...",
+       "a": "dm_m5_10.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "એ બધા ખિતાબ છે. પણ યશાયા ૪૨:૮માં ખુદા પોતે જણાવે છે કે તેમનું નામ યહોવા છે.",
+       "es": "Todos esos son títulos. Pero en Isaías 42:8 Dios mismo dice que su nombre es Jehová.",
+       "a": "dm_m5_11.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "યહોવા... મેં આ નામ પહેલી વાર સાંભળ્યું.",
+       "es": "Jehová... Es la primera vez que oigo este nombre.",
+       "a": "dm_m5_12.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ઈબ્રાહીમ નબી જેવા ઘણા નબીઓએ એ નામ લઈને દુઆ કરી હતી.",
+       "es": "El profeta Abrahán y muchos otros profetas llamaban a Dios por ese nombre cuando oraban.",
+       "a": "dm_m5_13.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "અચ્છા... આ નામ વિશે મારે હજી વધારે જાણવું છે. પણ આજે રાતે તો હું ઝોયા માટે ખુદા આગળ દિલ ખોલીને દુઆ કરીશ.",
+       "es": "Ah, ya veo... Quiero saber más sobre ese nombre. Pero esta noche voy a abrirle mi corazón a Dios en oración por Zoya.",
+       "a": "dm_m5_14.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હું પણ ઝોયા માટે દુઆ કરીશ.",
+       "es": "Yo también voy a orar por Zoya.",
+       "a": "dm_m5_15.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "દુઆ",
+       "es": "la oración",
+       "a": "dm_m5_p01.mp3"
+      },
+      {
+       "gu": "બંદગી",
+       "es": "la adoración, la oración",
+       "a": "dm_m5_p02.mp3"
+      },
+      {
+       "gu": "રબ",
+       "es": "el Señor",
+       "a": "dm_m5_p03.mp3"
+      },
+      {
+       "gu": "ખિતાબ",
+       "es": "el título",
+       "a": "dm_m5_p04.mp3"
+      },
+      {
+       "gu": "નામ",
+       "es": "el nombre",
+       "a": "dm_m5_p05.mp3"
+      },
+      {
+       "gu": "પરીક્ષા",
+       "es": "el examen",
+       "a": "dm_m5_p06.mp3"
+      },
+      {
+       "gu": "તબિયત",
+       "es": "la salud",
+       "a": "dm_m5_p07.mp3"
+      },
+      {
+       "gu": "દિલ",
+       "es": "el corazón",
+       "a": "dm_m5_p08.mp3"
+      },
+      {
+       "gu": "આરઝૂ",
+       "es": "el anhelo",
+       "a": "dm_m5_p09.mp3"
+      },
+      {
+       "gu": "પરવરદિગાર",
+       "es": "el Sustentador (Dios)",
+       "a": "dm_m5_p10.mp3"
+      },
+      {
+       "gu": "પરેશાન",
+       "es": "preocupado",
+       "a": "dm_m5_p11.mp3"
+      },
+      {
+       "gu": "બેશક",
+       "es": "sin duda",
+       "a": "dm_m5_p12.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "દુઆ કરવી",
+       "es": "orar",
+       "a": "dm_m5_f01.mp3"
+      },
+      {
+       "gu": "દિલ ખોલીને વાત કરવી",
+       "es": "abrirle el corazón a alguien",
+       "a": "dm_m5_f02.mp3"
+      },
+      {
+       "gu": "તબિયત ઠીક ન હોવી",
+       "es": "no sentirse bien",
+       "a": "dm_m5_f03.mp3"
+      },
+      {
+       "gu": "નામ લઈને દુઆ કરવી",
+       "es": "orar usando el nombre",
+       "a": "dm_m5_f04.mp3"
+      },
+      {
+       "gu": "દુઆ સાંભળનાર",
+       "es": "el que escucha la oración",
+       "a": "dm_m5_f05.mp3"
+      },
+      {
+       "gu": "પહેલી વાર",
+       "es": "por primera vez",
+       "a": "dm_m5_f06.mp3"
+      },
+      {
+       "gu": "હા, બેશક!",
+       "es": "¡sí, claro!",
+       "a": "dm_m5_f07.mp3"
+      },
+      {
+       "gu": "પોતાની ભાષામાં",
+       "es": "en su propio idioma",
+       "a": "dm_m5_f08.mp3"
+      },
+      {
+       "gu": "ઘણી વાર",
+       "es": "muchas veces",
+       "a": "dm_m5_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m6",
+     "sec": "musulmanes",
+     "n": 6,
+     "titulo": "Dios bendice a los que le obedecen",
+     "titulo_gu": "ખુદાનું કહેવું માનીએ, બરકત મેળવીએ",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020169",
+     "escenario": "Yusuf está furioso con un comerciante que no le paga; llega Manisha.",
+     "dialogo": [
+      {
+       "q": "યુસુફ",
+       "gu": "એ માણસે મને દગો દીધો! હવે હું પણ તેને બતાવી દઈશ!",
+       "es": "¡Ese hombre me engañó! ¡Ahora yo también le voy a dar su merecido!",
+       "a": "dm_m6_01.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "અરે, સાંભળો છો? શાંત થાઓ. મનિષાબેન આવ્યાં છે.",
+       "es": "Oiga, cálmese. Llegó Manisha.",
+       "a": "dm_m6_02.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "માફ કરજો, મનિષાબેન. એક વેપારીએ મારા પૈસા દબાવી રાખ્યા છે.",
+       "es": "Disculpe, Manisha. Un comerciante no me quiere pagar lo que me debe.",
+       "a": "dm_m6_03.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "એ તો બહુ દુઃખની વાત છે. યુસુફભાઈ, તમારા નામ પરથી મને યાકૂબના દીકરા યુસુફ યાદ આવે છે.",
+       "es": "Eso es muy triste. Yusuf, su nombre me recuerda a José, el hijo de Jacob, al que ustedes llaman Yusuf.",
+       "a": "dm_m6_04.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "યુસુફ નબી? તેમના ભાઈઓએ તેમને વેચી દીધા હતા ને?",
+       "es": "¿El profeta Yusuf? Sus hermanos lo vendieron, ¿no?",
+       "a": "dm_m6_05.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા. અને કોઈ ગુનો કર્યા વગર તેમને કેદમાં રહેવું પડ્યું. પણ જ્યારે બદલો લેવાનો મોકો મળ્યો, ત્યારે પણ તેમણે ભાઈઓને માફ કરી દીધા.",
+       "es": "Sí. Y tuvo que estar preso sin haber cometido ningún delito. Pero cuando tuvo la oportunidad de vengarse, perdonó a sus hermanos.",
+       "a": "dm_m6_06.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખરેખર, એ મોટી વાત છે.",
+       "es": "De verdad, eso es admirable.",
+       "a": "dm_m6_07.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાની કિતાબમાં એવા ઘણા અસૂલો છે. એ પાળવાથી આપણે સમજદારીથી નિર્ણય લઈ શકીએ.",
+       "es": "En el libro de Dios hay muchos principios así. Seguirlos nos ayuda a tomar decisiones sabias.",
+       "a": "dm_m6_08.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "પણ લોકો ખુદાથી ડરે છે, એટલે તેમનું કહેવું માને છે.",
+       "es": "Pero la gente obedece a Dios porque le tiene miedo.",
+       "a": "dm_m6_09.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાનો ડર રાખવો તો સારું છે. પણ હું તેમનું કહેવું ખાસ તો એટલે માનું છું, કેમ કે મને તેમના પર પ્યાર છે. જેમ ઝોયા તમને પ્યાર કરે છે એટલે તમારું કહેવું માને છે.",
+       "es": "Es bueno temer a Dios. Pero yo le obedezco sobre todo porque lo quiero, así como Zoya los quiere y por eso les hace caso.",
+       "a": "dm_m6_10.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "હં... તો આ વેપારીનું શું કરું?",
+       "es": "Mmm... ¿Entonces qué hago con este comerciante?",
+       "a": "dm_m6_11.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ગુસ્સો ઠંડો પડે પછી શાંતિથી વાત કરો તો કેવું? ગુસ્સામાં લીધેલા નિર્ણય પર ઘણી વાર પસ્તાવો થાય છે.",
+       "es": "¿Y si habla con él con calma cuando se le pase el enojo? Muchas veces uno se arrepiente de lo que decide con enojo.",
+       "a": "dm_m6_12.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખુદાની સલાહમાં હંમેશાં ભલાઈ છે.",
+       "es": "Los consejos de Dios siempre nos hacen bien.",
+       "a": "dm_m6_13.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "ઠીક છે. કાલે હું તેને શાંતિથી ફોન કરીશ.",
+       "es": "Está bien. Mañana lo llamo con calma.",
+       "a": "dm_m6_14.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "અસૂલ",
+       "es": "el principio",
+       "a": "dm_m6_p01.mp3"
+      },
+      {
+       "gu": "ઈબાદત",
+       "es": "la adoración",
+       "a": "dm_m6_p02.mp3"
+      },
+      {
+       "gu": "દગો",
+       "es": "el engaño, la traición",
+       "a": "dm_m6_p03.mp3"
+      },
+      {
+       "gu": "વેપારી",
+       "es": "el comerciante",
+       "a": "dm_m6_p04.mp3"
+      },
+      {
+       "gu": "બદલો",
+       "es": "la venganza; la recompensa",
+       "a": "dm_m6_p05.mp3"
+      },
+      {
+       "gu": "કેદ",
+       "es": "la prisión",
+       "a": "dm_m6_p06.mp3"
+      },
+      {
+       "gu": "ગુનો",
+       "es": "el delito",
+       "a": "dm_m6_p07.mp3"
+      },
+      {
+       "gu": "માફી",
+       "es": "el perdón",
+       "a": "dm_m6_p08.mp3"
+      },
+      {
+       "gu": "સમજદાર",
+       "es": "sensato, sabio",
+       "a": "dm_m6_p09.mp3"
+      },
+      {
+       "gu": "પસ્તાવો",
+       "es": "el arrepentimiento",
+       "a": "dm_m6_p10.mp3"
+      },
+      {
+       "gu": "ભલાઈ",
+       "es": "el bien",
+       "a": "dm_m6_p11.mp3"
+      },
+      {
+       "gu": "ડર",
+       "es": "el miedo",
+       "a": "dm_m6_p12.mp3"
+      },
+      {
+       "gu": "મોકો",
+       "es": "la oportunidad",
+       "a": "dm_m6_p13.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "દગો દેવો",
+       "es": "engañar, traicionar",
+       "a": "dm_m6_f01.mp3"
+      },
+      {
+       "gu": "બદલો લેવો",
+       "es": "vengarse",
+       "a": "dm_m6_f02.mp3"
+      },
+      {
+       "gu": "પૈસા દબાવી રાખવા",
+       "es": "no pagar lo que se debe",
+       "a": "dm_m6_f03.mp3"
+      },
+      {
+       "gu": "ગુસ્સો ઠંડો પડવો",
+       "es": "pasarse el enojo",
+       "a": "dm_m6_f04.mp3"
+      },
+      {
+       "gu": "સાંભળો છો?",
+       "es": "¿me oye?, oiga",
+       "a": "dm_m6_f05.mp3"
+      },
+      {
+       "gu": "કહેવું માનવું",
+       "es": "obedecer",
+       "a": "dm_m6_f06.mp3"
+      },
+      {
+       "gu": "…યાદ આવવું",
+       "es": "acordarse de…, recordar a…",
+       "a": "dm_m6_f07.mp3"
+      },
+      {
+       "gu": "બતાવી દેવું",
+       "es": "darle su merecido",
+       "a": "dm_m6_f08.mp3"
+      },
+      {
+       "gu": "શાંતિથી ફોન કરવો",
+       "es": "llamar con calma",
+       "a": "dm_m6_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m7",
+     "sec": "musulmanes",
+     "n": 7,
+     "titulo": "¿Cómo les demostramos amor a los demás?",
+     "titulo_gu": "બધાને દિલોજાનથી પ્રેમ કરીએ",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020170",
+     "escenario": "Zoya aprobó el examen; Salma le lleva arroz con leche a Manisha.",
+     "dialogo": [
+      {
+       "q": "સલમા",
+       "gu": "મનિષાબેન, ખુશખબર! ઝોયા પરીક્ષામાં સારા માર્ક્સથી પાસ થઈ ગઈ. એટલે તમારા માટે ખીર બનાવીને લાવી છું.",
+       "es": "Manisha, ¡buenas noticias! Zoya aprobó el examen con buenas notas. Por eso le hice arroz con leche y se lo traje.",
+       "a": "dm_m7_01.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "વાહ, મુબારક હો! ઝોયાને મારા તરફથી શાબાશી આપજો. ખીર માટે શુક્રિયા!",
+       "es": "¡Qué bien, felicidades! Dígale a Zoya que la felicito. ¡Gracias por el arroz con leche!",
+       "a": "dm_m7_02.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "તમે અમારા માટે દુઆ કરી, એ હું ભૂલી નથી.",
+       "es": "No me olvido de que usted oró por nosotras.",
+       "a": "dm_m7_03.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "આપણે પડોશી છીએ. મઝહબ જુદો હોય તોય એકબીજાનો ખ્યાલ રાખવો જોઈએ.",
+       "es": "Somos vecinas. Aunque seamos de religiones diferentes, tenemos que cuidarnos unas a otras.",
+       "a": "dm_m7_04.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "બધા એવું નથી વિચારતા. મારાં ભાભી તો વર્ષોથી મારી સાથે બોલતાં નથી.",
+       "es": "No todos piensan así. Mi cuñada lleva años sin hablarme.",
+       "a": "dm_m7_05.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "અરે! શું થયું હતું?",
+       "es": "¡Ay! ¿Qué pasó?",
+       "a": "dm_m7_06.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "નાની વાત પર ગલતફહમી થઈ. પછી મેં પણ જીદ પકડી.",
+       "es": "Hubo un malentendido por una cosa pequeña. Después yo también me puse terca.",
+       "a": "dm_m7_07.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાની કિતાબમાં પ્રેમ વિશે સરસ લખ્યું છે. ૧ કોરીંથીઓ ૧૩:૪, ૫ કહે છે કે સાચો પ્રેમ ધીરજવાળો હોય છે અને જૂની વાતોનો હિસાબ નથી રાખતો.",
+       "es": "El libro de Dios dice cosas muy bonitas sobre el amor. Primera de Corintios 13:4, 5 dice que el amor verdadero es paciente y no lleva cuentas de lo pasado.",
+       "a": "dm_m7_08.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "હિસાબ ન રાખવો... એ અઘરું છે.",
+       "es": "No llevar la cuenta... eso es difícil.",
+       "a": "dm_m7_09.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા, અઘરું છે. પણ આપણે ખુદા પાસે માફી માંગીએ અને તે માફ કરી દે, ત્યારે આપણને કેટલી રાહત થાય છે, ખરું ને?",
+       "es": "Sí, es difícil. Pero cuando le pedimos perdón a Dios y él nos perdona, sentimos un gran alivio, ¿verdad?",
+       "a": "dm_m7_10.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખુદા રહેમદિલ છે.",
+       "es": "Dios es misericordioso.",
+       "a": "dm_m7_11.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "તો આપણે પણ તેમની જેમ રહેમ બતાવીએ. થોડી ખીર તમારાં ભાભી માટે પણ લઈ જાઓ તો?",
+       "es": "Entonces mostremos misericordia como él. ¿Y si le lleva un poco de arroz con leche a su cuñada también?",
+       "a": "dm_m7_12.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "તમારું દિલ તો દરિયા જેવું છે! ઠીક છે, કાલે જઈશ.",
+       "es": "¡Usted tiene un corazón enorme! Está bien, mañana voy.",
+       "a": "dm_m7_13.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "મહોબ્બત",
+       "es": "el amor",
+       "a": "dm_m7_p01.mp3"
+      },
+      {
+       "gu": "ખીર",
+       "es": "el arroz con leche",
+       "a": "dm_m7_p02.mp3"
+      },
+      {
+       "gu": "પડોશી",
+       "es": "el vecino",
+       "a": "dm_m7_p03.mp3"
+      },
+      {
+       "gu": "મઝહબ",
+       "es": "la religión",
+       "a": "dm_m7_p04.mp3"
+      },
+      {
+       "gu": "ભાભી",
+       "es": "la cuñada",
+       "a": "dm_m7_p05.mp3"
+      },
+      {
+       "gu": "ગલતફહમી",
+       "es": "el malentendido",
+       "a": "dm_m7_p06.mp3"
+      },
+      {
+       "gu": "જીદ",
+       "es": "la terquedad",
+       "a": "dm_m7_p07.mp3"
+      },
+      {
+       "gu": "ધીરજ",
+       "es": "la paciencia",
+       "a": "dm_m7_p08.mp3"
+      },
+      {
+       "gu": "હિસાબ",
+       "es": "la cuenta",
+       "a": "dm_m7_p09.mp3"
+      },
+      {
+       "gu": "ઈર્ષા",
+       "es": "la envidia",
+       "a": "dm_m7_p10.mp3"
+      },
+      {
+       "gu": "શક",
+       "es": "la sospecha",
+       "a": "dm_m7_p11.mp3"
+      },
+      {
+       "gu": "ગલતી",
+       "es": "el error",
+       "a": "dm_m7_p12.mp3"
+      },
+      {
+       "gu": "મુબારક હો!",
+       "es": "¡felicidades!",
+       "a": "dm_m7_p13.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ખ્યાલ રાખવો",
+       "es": "cuidar, estar pendiente",
+       "a": "dm_m7_f01.mp3"
+      },
+      {
+       "gu": "જીદ પકડવી",
+       "es": "ponerse terco",
+       "a": "dm_m7_f02.mp3"
+      },
+      {
+       "gu": "હિસાબ રાખવો",
+       "es": "llevar la cuenta",
+       "a": "dm_m7_f03.mp3"
+      },
+      {
+       "gu": "માફી માંગવી",
+       "es": "pedir perdón",
+       "a": "dm_m7_f04.mp3"
+      },
+      {
+       "gu": "રહેમ બતાવવી",
+       "es": "mostrar misericordia",
+       "a": "dm_m7_f05.mp3"
+      },
+      {
+       "gu": "વર્ષોથી બોલતાં નથી",
+       "es": "lleva años sin hablar (plural de respeto)",
+       "a": "dm_m7_f06.mp3"
+      },
+      {
+       "gu": "દિલ દરિયા જેવું",
+       "es": "un corazón enorme (muy generoso)",
+       "a": "dm_m7_f07.mp3"
+      },
+      {
+       "gu": "સારા માર્ક્સથી પાસ થવું",
+       "es": "aprobar con buenas notas",
+       "a": "dm_m7_f08.mp3"
+      },
+      {
+       "gu": "શાબાશી આપવી",
+       "es": "felicitar",
+       "a": "dm_m7_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m8",
+     "sec": "musulmanes",
+     "n": 8,
+     "titulo": "Dios bendice a quienes ayudan a los demás",
+     "titulo_gu": "લોકોને મદદ કરવાથી તમને બરકત મળશે",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020171",
+     "escenario": "Inundación en el barrio: Salma, Zoya y Manisha arman paquetes de comida.",
+     "dialogo": [
+      {
+       "q": "ઝોયા",
+       "gu": "અમ્મી, આ પૅકેટમાં દાળ-ચોખા મૂકી દીધા.",
+       "es": "Mamá, ya puse lentejas y arroz en este paquete.",
+       "a": "dm_m8_01.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "શાબાશ, બેટા. નદીમાં પૂર આવ્યું, અને કાંઠે રહેતા લોકોનું બધું પાણીમાં ડૂબી ગયું છે.",
+       "es": "Muy bien, hija. El río se desbordó, y a la gente que vive en la orilla se le inundó todo.",
+       "a": "dm_m8_02.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "સલમાબેન, તમે બહુ સારું કામ કરો છો.",
+       "es": "Salma, ustedes están haciendo algo muy bueno.",
+       "a": "dm_m8_03.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "એ લોકો કોઈ પણ મઝહબના હોય, મુસીબતમાં તો બધા સરખા.",
+       "es": "Sean de la religión que sean, en la desgracia todos somos iguales.",
+       "a": "dm_m8_04.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "સાચી વાત. ઈસા નબીએ એક દાખલો આપ્યો હતો. એક મુસાફર પર લૂંટારાઓએ હુમલો કર્યો અને તેને ઘાયલ હાલતમાં રસ્તે પડતો મૂક્યો.",
+       "es": "Es verdad. El profeta Jesús puso un ejemplo. Unos ladrones atacaron a un viajero y lo dejaron herido en el camino.",
+       "a": "dm_m8_05.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "પછી? કોઈએ મદદ કરી?",
+       "es": "¿Y después? ¿Alguien lo ayudó?",
+       "a": "dm_m8_06.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "બે ધાર્મિક માણસો ત્યાંથી પસાર થયા, પણ મોઢું ફેરવીને જતા રહ્યા.",
+       "es": "Pasaron por ahí dos hombres religiosos, pero voltearon la cara y siguieron de largo.",
+       "a": "dm_m8_07.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "અરેરે!",
+       "es": "¡Qué pena!",
+       "a": "dm_m8_08.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "પછી બીજી કોમનો એક માણસ આવ્યો. તેણે ઘા સાફ કરીને પાટો બાંધ્યો અને તેની સારવાર માટે પૈસા પણ ચૂકવ્યા.",
+       "es": "Luego llegó un hombre de otro pueblo. Le limpió las heridas, lo vendó y además pagó para que lo cuidaran.",
+       "a": "dm_m8_09.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "બીજી કોમનો હોવા છતાં!",
+       "es": "¡Y eso que era de otro pueblo!",
+       "a": "dm_m8_10.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા. નીતિવચનો ૧૯:૧૭ કહે છે કે ગરીબ પર રહેમ કરવી એ યહોવાને ઉછીનું આપવા જેવું છે.",
+       "es": "Sí. Proverbios 19:17 dice que tener compasión del pobre es como prestarle a Jehová.",
+       "a": "dm_m8_11.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "અને ખુદા એનો બદલો જરૂર આપે છે.",
+       "es": "Y Dios seguro lo recompensa.",
+       "a": "dm_m8_12.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "બેશક. ચાલો, આ પૅકેટ ગાડીમાં મૂકી દઈએ.",
+       "es": "Sin duda. Vamos, pongamos estos paquetes en el carro.",
+       "a": "dm_m8_13.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "હું પણ આવું? મારે પણ મદદ કરવી છે!",
+       "es": "¿Puedo ir yo también? ¡Yo también quiero ayudar!",
+       "a": "dm_m8_14.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "હા, બેટા, ચાલ.",
+       "es": "Sí, hija, vamos.",
+       "a": "dm_m8_15.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "પૂર",
+       "es": "la inundación",
+       "a": "dm_m8_p01.mp3"
+      },
+      {
+       "gu": "મુસીબત",
+       "es": "la desgracia, la dificultad",
+       "a": "dm_m8_p02.mp3"
+      },
+      {
+       "gu": "મદદ",
+       "es": "la ayuda",
+       "a": "dm_m8_p03.mp3"
+      },
+      {
+       "gu": "ગરીબ",
+       "es": "el pobre",
+       "a": "dm_m8_p04.mp3"
+      },
+      {
+       "gu": "લૂંટારો",
+       "es": "el ladrón, el asaltante",
+       "a": "dm_m8_p05.mp3"
+      },
+      {
+       "gu": "મુસાફર",
+       "es": "el viajero",
+       "a": "dm_m8_p06.mp3"
+      },
+      {
+       "gu": "ઘા",
+       "es": "la herida",
+       "a": "dm_m8_p07.mp3"
+      },
+      {
+       "gu": "પાટો",
+       "es": "la venda",
+       "a": "dm_m8_p08.mp3"
+      },
+      {
+       "gu": "સારવાર",
+       "es": "el tratamiento, el cuidado",
+       "a": "dm_m8_p09.mp3"
+      },
+      {
+       "gu": "ઉછીનું",
+       "es": "prestado",
+       "a": "dm_m8_p10.mp3"
+      },
+      {
+       "gu": "પૅકેટ",
+       "es": "el paquete",
+       "a": "dm_m8_p11.mp3"
+      },
+      {
+       "gu": "દાળ-ચોખા",
+       "es": "lentejas y arroz",
+       "a": "dm_m8_p12.mp3"
+      },
+      {
+       "gu": "કાંઠો",
+       "es": "la orilla",
+       "a": "dm_m8_p13.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "મદદ કરવી",
+       "es": "ayudar",
+       "a": "dm_m8_f01.mp3"
+      },
+      {
+       "gu": "મુસીબતમાં",
+       "es": "en la desgracia",
+       "a": "dm_m8_f02.mp3"
+      },
+      {
+       "gu": "પાણીમાં ડૂબી જવું",
+       "es": "quedar bajo el agua",
+       "a": "dm_m8_f03.mp3"
+      },
+      {
+       "gu": "મોઢું ફેરવી લેવું",
+       "es": "voltear la cara, desentenderse",
+       "a": "dm_m8_f04.mp3"
+      },
+      {
+       "gu": "પાટો બાંધવો",
+       "es": "vendar",
+       "a": "dm_m8_f05.mp3"
+      },
+      {
+       "gu": "ઉછીનું આપવું",
+       "es": "prestar",
+       "a": "dm_m8_f06.mp3"
+      },
+      {
+       "gu": "બદલો આપવો",
+       "es": "recompensar",
+       "a": "dm_m8_f07.mp3"
+      },
+      {
+       "gu": "…હોવા છતાં",
+       "es": "a pesar de ser…",
+       "a": "dm_m8_f08.mp3"
+      },
+      {
+       "gu": "અરેરે!",
+       "es": "¡qué pena!",
+       "a": "dm_m8_f09.mp3"
+      },
+      {
+       "gu": "ચાલ, બેટા",
+       "es": "vamos, hija",
+       "a": "dm_m8_f10.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m9",
+     "sec": "musulmanes",
+     "n": 9,
+     "titulo": "Nuestro Creador nos quiere y se preocupa por nosotros",
+     "titulo_gu": "ખુદાને આપણી પરવા છે",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020172",
+     "escenario": "Tarde de lluvia: la familia de Salma y Manisha en el balcón.",
+     "dialogo": [
+      {
+       "q": "ઝોયા",
+       "gu": "અમ્મી, જુઓ, પાછો વરસાદ આવ્યો!",
+       "es": "¡Mamá, mire, otra vez está lloviendo!",
+       "a": "dm_m9_01.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "વાહ! માટીની સુગંધ કેટલી સરસ આવે છે!",
+       "es": "¡Qué rico! ¡Qué lindo huele la tierra mojada!",
+       "a": "dm_m9_02.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "સલમાબેન, આ વરસાદ પણ ખુદાની નેમત છે. થોડા દિવસમાં ચારે બાજુ લીલુંછમ થઈ જશે, અને ખેતરોમાં પાક લહેરાશે.",
+       "es": "Salma, esta lluvia también es una bendición de Dios. En unos días todo va a estar verde y los campos se llenarán de cultivos.",
+       "a": "dm_m9_03.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "સાચું. ઉનાળામાં કેરી, ચોમાસામાં વરસાદ... દરેક મોસમની પોતાની મજા છે.",
+       "es": "Es verdad. En verano, mangos; en la temporada de lluvias, lluvia... Cada estación tiene su encanto.",
+       "a": "dm_m9_04.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "પણ આ વરસાદમાં ધંધો ઠંડો પડી જાય છે. મને તો ઘરના ખર્ચાની ફિકર છે.",
+       "es": "Pero con estas lluvias bajan las ventas. A mí me preocupan los gastos de la casa.",
+       "a": "dm_m9_05.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "યુસુફભાઈ, પેલાં કબૂતરો જુઓ. તેઓ ખેતી નથી કરતાં, તોય ખુદા તેમને ખાવાનું આપે છે.",
+       "es": "Yusuf, mire esas palomas. No cultivan, y aun así Dios les da de comer.",
+       "a": "dm_m9_06.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "હા, એ તો છે.",
+       "es": "Sí, eso es cierto.",
+       "a": "dm_m9_07.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ઈસા નબીએ કહ્યું હતું કે આપણે પક્ષીઓ કરતાં વધારે કીમતી છીએ. ખુદાને આપણી જરૂરિયાતોની ખબર છે.",
+       "es": "El profeta Jesús dijo que valemos más que los pájaros. Dios sabe lo que necesitamos.",
+       "a": "dm_m9_08.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "અબ્બુ, તો તમારે ફિકર કરવાની જરૂર નથી!",
+       "es": "Papá, ¡entonces no tiene que preocuparse!",
+       "a": "dm_m9_09.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "ઝોયા, તું તો મનિષાખાલાની જેમ બોલવા લાગી!",
+       "es": "Zoya, ¡ya hablas como la tía Manisha!",
+       "a": "dm_m9_10.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ફિકર તો થાય, યુસુફભાઈ. પણ આપણે મહેનત કરીએ અને બાકીનું ખુદા પર છોડીએ. જેમ તમે ઝોયાનું ધ્યાન રાખો છો, એમ ખુદા પણ આપણું ધ્યાન રાખે છે.",
+       "es": "Es normal preocuparse, Yusuf. Pero hagamos nuestro esfuerzo y dejemos lo demás en manos de Dios. Así como usted cuida a Zoya, Dios también nos cuida.",
+       "a": "dm_m9_11.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખુદાનો શુક્ર છે કે તેમણે આપણને આટલું બધું આપ્યું છે.",
+       "es": "Gracias a Dios, que nos ha dado tanto.",
+       "a": "dm_m9_12.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "ચાલો, હવે ગરમ ગરમ ભજિયાં ખાઈએ!",
+       "es": "¡Vamos, ahora comamos frituras calientitas!",
+       "a": "dm_m9_13.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "વરસાદ",
+       "es": "la lluvia",
+       "a": "dm_m9_p01.mp3"
+      },
+      {
+       "gu": "નેમત",
+       "es": "la bendición, el don de Dios",
+       "a": "dm_m9_p02.mp3"
+      },
+      {
+       "gu": "પાક",
+       "es": "la cosecha, los cultivos",
+       "a": "dm_m9_p03.mp3"
+      },
+      {
+       "gu": "મોસમ",
+       "es": "la estación (del año)",
+       "a": "dm_m9_p04.mp3"
+      },
+      {
+       "gu": "ચોમાસું",
+       "es": "la temporada de lluvias",
+       "a": "dm_m9_p05.mp3"
+      },
+      {
+       "gu": "ઉનાળો",
+       "es": "el verano",
+       "a": "dm_m9_p06.mp3"
+      },
+      {
+       "gu": "કેરી",
+       "es": "el mango",
+       "a": "dm_m9_p07.mp3"
+      },
+      {
+       "gu": "ખેતર",
+       "es": "el campo de cultivo",
+       "a": "dm_m9_p08.mp3"
+      },
+      {
+       "gu": "પક્ષી",
+       "es": "el pájaro",
+       "a": "dm_m9_p09.mp3"
+      },
+      {
+       "gu": "કબૂતર",
+       "es": "la paloma",
+       "a": "dm_m9_p10.mp3"
+      },
+      {
+       "gu": "ફિકર",
+       "es": "la preocupación",
+       "a": "dm_m9_p11.mp3"
+      },
+      {
+       "gu": "ધંધો",
+       "es": "el negocio",
+       "a": "dm_m9_p12.mp3"
+      },
+      {
+       "gu": "ખર્ચો",
+       "es": "el gasto",
+       "a": "dm_m9_p13.mp3"
+      },
+      {
+       "gu": "જરૂરિયાત",
+       "es": "la necesidad",
+       "a": "dm_m9_p14.mp3"
+      },
+      {
+       "gu": "ભજિયાં",
+       "es": "las frituras de verdura",
+       "a": "dm_m9_p15.mp3"
+      },
+      {
+       "gu": "અબ્બુ",
+       "es": "papá",
+       "a": "dm_m9_p16.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ધંધો ઠંડો પડવો",
+       "es": "bajar las ventas",
+       "a": "dm_m9_f01.mp3"
+      },
+      {
+       "gu": "ફિકર કરવી",
+       "es": "preocuparse",
+       "a": "dm_m9_f02.mp3"
+      },
+      {
+       "gu": "ખુદા પર છોડવું",
+       "es": "dejar en manos de Dios",
+       "a": "dm_m9_f03.mp3"
+      },
+      {
+       "gu": "માટીની સુગંધ",
+       "es": "el olor de la tierra mojada",
+       "a": "dm_m9_f04.mp3"
+      },
+      {
+       "gu": "લીલુંછમ",
+       "es": "verdísimo",
+       "a": "dm_m9_f05.mp3"
+      },
+      {
+       "gu": "રોટી-કપડાં",
+       "es": "la comida y la ropa",
+       "a": "dm_m9_f06.mp3"
+      },
+      {
+       "gu": "ધ્યાન રાખવું",
+       "es": "cuidar a alguien",
+       "a": "dm_m9_f07.mp3"
+      },
+      {
+       "gu": "ગરમ ગરમ",
+       "es": "calientito",
+       "a": "dm_m9_f08.mp3"
+      },
+      {
+       "gu": "એ તો છે",
+       "es": "eso es cierto",
+       "a": "dm_m9_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m10",
+     "sec": "musulmanes",
+     "n": 10,
+     "titulo": "Disfrute para siempre de las bendiciones del Creador",
+     "titulo_gu": "હંમેશ માટે ખુદાની બરકત મેળવો",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020173",
+     "escenario": "El papá de Salma está enfermo por la edad; Manisha la visita.",
+     "dialogo": [
+      {
+       "q": "મનિષા",
+       "gu": "સલમાબેન, મેં સાંભળ્યું કે તમારા અબ્બા બીમાર છે. હવે તેમની તબિયત કેવી છે?",
+       "es": "Salma, supe que su papá está enfermo. ¿Cómo sigue?",
+       "a": "dm_m10_01.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ઠીક નથી, મનિષાબેન. ડૉક્ટર કહે છે કે ઉંમરને લીધે શરીર નબળું પડી ગયું છે.",
+       "es": "No está bien, Manisha. El doctor dice que por la edad el cuerpo se ha debilitado.",
+       "a": "dm_m10_02.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "ખાલા, નાના પહેલાં જેવા સાજા નહિ થાય?",
+       "es": "Tía, ¿el abuelo no se va a poner bien como antes?",
+       "a": "dm_m10_03.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ઝોયા, તને ખબર છે, ઈસા નબીએ ઘણા બીમારોને સાજા કર્યા હતા?",
+       "es": "Zoya, ¿sabías que el profeta Jesús sanó a muchos enfermos?",
+       "a": "dm_m10_04.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "હા, મેં સાંભળ્યું છે.",
+       "es": "Sí, lo he oído.",
+       "a": "dm_m10_05.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "એક વાર રક્તપિત્તથી પીડાતો એક માણસ આવ્યો. બીજા લોકો તેનાથી દૂર રહેતા, પણ ઈસા નબીએ પ્રેમથી તેના પર હાથ મૂક્યો અને તે સાજો થઈ ગયો.",
+       "es": "Una vez llegó un hombre que sufría de lepra. La gente se mantenía lejos de él, pero el profeta Jesús le puso la mano con cariño y quedó sano.",
+       "a": "dm_m10_06.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "કેટલા રહેમદિલ!",
+       "es": "¡Qué compasivo!",
+       "a": "dm_m10_07.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ઈસા નબીએ થોડા લોકો માટે જે કર્યું, એ ખુદા એક દિવસ આ ધરતી પર બધા માટે કરશે. પ્રકટીકરણ ૨૧:૪ કહે છે કે ત્યારે મોત નહિ રહે, અને દુઃખ-દર્દ પણ નહિ રહે.",
+       "es": "Lo que el profeta Jesús hizo por algunos, Dios un día lo hará por todos aquí en la tierra. Apocalipsis 21:4 dice que entonces ya no habrá muerte, ni tampoco dolor.",
+       "a": "dm_m10_08.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "તો નાના પણ ફરી તંદુરસ્ત થઈ જશે?",
+       "es": "¿Entonces el abuelo también volverá a estar sano?",
+       "a": "dm_m10_09.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "ખુદાના વાયદા પ્રમાણે, હા. ખુદા જે વાયદો કરે છે, એ જરૂર પૂરો કરે છે.",
+       "es": "Según la promesa de Dios, sí. Lo que Dios promete, siempre lo cumple.",
+       "a": "dm_m10_10.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "મનિષાબેન, એ દિવસ જલદી આવે, એવી દુઆ કરું છું.",
+       "es": "Manisha, pido en oración que ese día llegue pronto.",
+       "a": "dm_m10_11.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હું પણ. અને ત્યાં સુધી આપણે નાનાની સારી દેખભાળ કરીએ.",
+       "es": "Yo también. Y mientras tanto, cuidemos bien al abuelo.",
+       "a": "dm_m10_12.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "હું રોજ નાના પાસે બેસીને તેમને ઈસા નબીના કિસ્સા સંભળાવીશ!",
+       "es": "¡Voy a sentarme con el abuelo todos los días a contarle relatos del profeta Jesús!",
+       "a": "dm_m10_13.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "ઉંમર",
+       "es": "la edad",
+       "a": "dm_m10_p01.mp3"
+      },
+      {
+       "gu": "નબળું",
+       "es": "débil",
+       "a": "dm_m10_p02.mp3"
+      },
+      {
+       "gu": "નાના",
+       "es": "el abuelo (materno)",
+       "a": "dm_m10_p03.mp3"
+      },
+      {
+       "gu": "રક્તપિત્ત",
+       "es": "la lepra",
+       "a": "dm_m10_p04.mp3"
+      },
+      {
+       "gu": "ચમત્કાર",
+       "es": "el milagro",
+       "a": "dm_m10_p05.mp3"
+      },
+      {
+       "gu": "દર્દ",
+       "es": "el dolor",
+       "a": "dm_m10_p06.mp3"
+      },
+      {
+       "gu": "દેખભાળ",
+       "es": "el cuidado",
+       "a": "dm_m10_p07.mp3"
+      },
+      {
+       "gu": "ભવિષ્ય",
+       "es": "el futuro",
+       "a": "dm_m10_p08.mp3"
+      },
+      {
+       "gu": "તંદુરસ્ત",
+       "es": "sano",
+       "a": "dm_m10_p09.mp3"
+      },
+      {
+       "gu": "અંત",
+       "es": "el fin",
+       "a": "dm_m10_p10.mp3"
+      },
+      {
+       "gu": "હાથ",
+       "es": "la mano",
+       "a": "dm_m10_p11.mp3"
+      },
+      {
+       "gu": "વાયદો",
+       "es": "la promesa",
+       "a": "dm_m10_p12.mp3"
+      },
+      {
+       "gu": "અબ્બા",
+       "es": "el padre, papá",
+       "a": "dm_m10_p13.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "શરીર નબળું પડવું",
+       "es": "debilitarse el cuerpo",
+       "a": "dm_m10_f01.mp3"
+      },
+      {
+       "gu": "હાથ મૂકવો",
+       "es": "poner la mano",
+       "a": "dm_m10_f02.mp3"
+      },
+      {
+       "gu": "સાજા થઈ જવું",
+       "es": "sanarse",
+       "a": "dm_m10_f03.mp3"
+      },
+      {
+       "gu": "દેખભાળ કરવી",
+       "es": "cuidar",
+       "a": "dm_m10_f04.mp3"
+      },
+      {
+       "gu": "કિસ્સા સંભળાવવા",
+       "es": "contar relatos",
+       "a": "dm_m10_f05.mp3"
+      },
+      {
+       "gu": "દુઃખ-દર્દ નહિ રહે",
+       "es": "no habrá más dolor",
+       "a": "dm_m10_f06.mp3"
+      },
+      {
+       "gu": "એ દિવસ જલદી આવે",
+       "es": "que ese día llegue pronto",
+       "a": "dm_m10_f07.mp3"
+      },
+      {
+       "gu": "પહેલાં જેવા",
+       "es": "como antes",
+       "a": "dm_m10_f08.mp3"
+      },
+      {
+       "gu": "ત્યાં સુધી",
+       "es": "mientras tanto",
+       "a": "dm_m10_f09.mp3"
+      }
+     ]
+    },
+    {
+     "id": "m11",
+     "sec": "musulmanes",
+     "n": 11,
+     "titulo": "¿Se ha hecho estas preguntas?",
+     "titulo_gu": "શું તમે કદી વિચાર્યું છે?",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2020174",
+     "escenario": "En casa de Salma: Yusuf tiene preguntas y Manisha ofrece un folleto y un curso.",
+     "dialogo": [
+      {
+       "q": "યુસુફ",
+       "gu": "મનિષાબેન, તમે આવો છો ત્યારે ઘરમાં સારી વાતો થાય છે.",
+       "es": "Manisha, cuando usted viene se habla de cosas buenas en la casa.",
+       "a": "dm_m11_01.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "શુક્રિયા, યુસુફભાઈ. તમારો પરિવાર બહુ પ્રેમાળ છે.",
+       "es": "Gracias, Yusuf. Su familia es muy cariñosa.",
+       "a": "dm_m11_02.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "પણ મારા મનમાં હજી ઘણા સવાલ છે. આજે બધે આટલી મુસીબતો કેમ જોવા મળે છે?",
+       "es": "Pero todavía tengo muchas preguntas. ¿Por qué se ven tantos problemas hoy por todas partes?",
+       "a": "dm_m11_03.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "અને ઘણી વાર મને થાય કે ખુદાને ખરેખર મારી ફિકર હશે કે નહિ.",
+       "es": "Y muchas veces me pregunto si Dios de verdad se preocupa por mí.",
+       "a": "dm_m11_04.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "અને ખુદાની મરજી શું છે, એ કઈ રીતે ખબર પડે?",
+       "es": "¿Y cómo se puede saber lo que Dios quiere?",
+       "a": "dm_m11_05.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "આ સવાલો તો ઘણા લોકો પૂછે છે. અને ખુદાની કિતાબમાં એના સાફ જવાબ છે.",
+       "es": "Mucha gente se hace estas preguntas. Y el libro de Dios tiene respuestas claras.",
+       "a": "dm_m11_06.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "તો ક્યાંથી શરૂઆત કરીએ?",
+       "es": "¿Y por dónde empezamos?",
+       "a": "dm_m11_07.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "આ નાની પુસ્તિકા જુઓ: “ઈશ્વર પાસેથી ખુશખબર!” એમાં ખુદાની કિતાબમાંથી સાદી રીતે સમજાવ્યું છે.",
+       "es": "Mire este folletito: «¡Buenas noticias de parte de Dios!». Explica con sencillez lo que dice el libro de Dios.",
+       "a": "dm_m11_08.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "એની કિંમત કેટલી?",
+       "es": "¿Cuánto cuesta?",
+       "a": "dm_m11_09.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "કંઈ નહિ, એ મફત છે. અને તમે ચાહો તો દર અઠવાડિયે આપણે સાથે બેસીને એમાંથી શીખી શકીએ.",
+       "es": "Nada, es gratis. Y si quieren, cada semana podemos sentarnos juntos a aprender de él.",
+       "a": "dm_m11_10.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "આખો પરિવાર સાથે?",
+       "es": "¿Toda la familia junta?",
+       "a": "dm_m11_11.mp3"
+      },
+      {
+       "q": "મનિષા",
+       "gu": "હા, બેશક!",
+       "es": "¡Sí, claro!",
+       "a": "dm_m11_12.mp3"
+      },
+      {
+       "q": "ઝોયા",
+       "gu": "અબ્બુ, હા પાડો ને! પ્લીઝ!",
+       "es": "Papá, ¡diga que sí! ¡Por favor!",
+       "a": "dm_m11_13.mp3"
+      },
+      {
+       "q": "યુસુફ",
+       "gu": "ઠીક છે. શનિવારે સાંજે આવો. ખુદા ચાહે તો, આપણે શરૂ કરીશું.",
+       "es": "Está bien. Venga el sábado por la tarde. Si Dios quiere, empezamos.",
+       "a": "dm_m11_14.mp3"
+      },
+      {
+       "q": "સલમા",
+       "gu": "ખુદાનો શુક્ર છે!",
+       "es": "¡Gracias a Dios!",
+       "a": "dm_m11_15.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "જવાબ",
+       "es": "la respuesta",
+       "a": "dm_m11_p01.mp3"
+      },
+      {
+       "gu": "પુસ્તિકા",
+       "es": "el folleto",
+       "a": "dm_m11_p02.mp3"
+      },
+      {
+       "gu": "કિંમત",
+       "es": "el precio",
+       "a": "dm_m11_p03.mp3"
+      },
+      {
+       "gu": "પરિવાર",
+       "es": "la familia",
+       "a": "dm_m11_p04.mp3"
+      },
+      {
+       "gu": "મરજી",
+       "es": "la voluntad",
+       "a": "dm_m11_p05.mp3"
+      },
+      {
+       "gu": "પ્રેમાળ",
+       "es": "cariñoso",
+       "a": "dm_m11_p06.mp3"
+      },
+      {
+       "gu": "શનિવાર",
+       "es": "el sábado",
+       "a": "dm_m11_p07.mp3"
+      },
+      {
+       "gu": "સાંજ",
+       "es": "la tarde, el anochecer",
+       "a": "dm_m11_p08.mp3"
+      },
+      {
+       "gu": "ખુશખબર",
+       "es": "las buenas noticias",
+       "a": "dm_m11_p09.mp3"
+      },
+      {
+       "gu": "સાદું",
+       "es": "sencillo",
+       "a": "dm_m11_p10.mp3"
+      },
+      {
+       "gu": "શરૂઆત",
+       "es": "el comienzo",
+       "a": "dm_m11_p11.mp3"
+      },
+      {
+       "gu": "સવાલ",
+       "es": "la pregunta",
+       "a": "dm_m11_p12.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "હા પાડવી",
+       "es": "decir que sí",
+       "a": "dm_m11_f01.mp3"
+      },
+      {
+       "gu": "સાથે બેસીને શીખવું",
+       "es": "sentarse juntos a aprender",
+       "a": "dm_m11_f02.mp3"
+      },
+      {
+       "gu": "એની કિંમત કેટલી?",
+       "es": "¿cuánto cuesta?",
+       "a": "dm_m11_f03.mp3"
+      },
+      {
+       "gu": "ઈશ્વર પાસેથી ખુશખબર!",
+       "es": "¡Buenas noticias de parte de Dios! (título del folleto)",
+       "a": "dm_m11_f04.mp3"
+      },
+      {
+       "gu": "ખુદાની મરજી જાણવી",
+       "es": "conocer la voluntad de Dios",
+       "a": "dm_m11_f05.mp3"
+      },
+      {
+       "gu": "સારી વાતો થવી",
+       "es": "hablarse de cosas buenas",
+       "a": "dm_m11_f06.mp3"
+      },
+      {
+       "gu": "સાફ જવાબ",
+       "es": "una respuesta clara",
+       "a": "dm_m11_f07.mp3"
+      },
+      {
+       "gu": "…હશે કે નહિ",
+       "es": "si… o no",
+       "a": "dm_m11_f08.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avanzado",
+   "titulo": "Para estudiantes avanzados",
+   "revista": "La Atalaya, 1 de enero de 2014",
+   "nota": "Conversaciones más largas, con modismos y un razonamiento completo. Siguen la historia de Vina y Nita.",
+   "lecciones": [
+    {
+     "id": "a1",
+     "sec": "avanzado",
+     "n": 1,
+     "titulo": "¿Por qué permite Dios el sufrimiento?",
+     "titulo_gu": "ઈશ્વર કેમ દુઃખ-તકલીફો ચાલવા દે છે?",
+     "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2014005",
+     "escenario": "Un jueves de estudio en casa de Nita: Ba vuelve a estar enferma y Nita tiene una pregunta difícil.",
+     "dialogo": [
+      {
+       "q": "વીણા",
+       "gu": "નીતાબેન, બાની તબિયત આજે કેવી છે?",
+       "es": "Nita, ¿cómo sigue hoy la salud de Ba?",
+       "a": "dm_a1_01.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ચડ-ઊતર ચાલે છે. સવારે સારું હતું, બપોર પછી પાછો તાવ આવ્યો.",
+       "es": "Tiene altibajos. En la mañana estaba bien, y después del mediodía le volvió la fiebre.",
+       "a": "dm_a1_02.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "તમે રાતદિવસ બાની સેવા કરો છો. થાકી જતાં હશો.",
+       "es": "Usted cuida a Ba día y noche. Debe estar agotada.",
+       "a": "dm_a1_03.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "થાક તો લાગે જ ને. પણ એનાથી વધારે તો મનમાં એક સવાલ ઘોળાયા કરે છે.",
+       "es": "Claro que me canso. Pero más que eso, hay una pregunta que me da vueltas en la cabeza.",
+       "a": "dm_a1_04.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "કયો સવાલ? બેધડક પૂછો.",
+       "es": "¿Qué pregunta? Pregunte sin miedo.",
+       "a": "dm_a1_05.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ભગવાન ધારે તો ચપટી વગાડતાં બધું દુઃખ મટાડી શકે. તો પછી મટાડતા કેમ નથી?",
+       "es": "Si Dios quisiera, podría acabar con todo el sufrimiento en un abrir y cerrar de ojos. ¿Entonces por qué no lo hace?",
+       "a": "dm_a1_06.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "આ સવાલ પૂછવામાં કંઈ ખોટું નથી. હબાક્કૂક નામના એક ભક્તે પણ ઈશ્વરને પૂછ્યું હતું કે ‘તમે અન્યાય કેમ ચાલવા દો છો?’ અને ઈશ્વરે તેમને ઠપકો નહોતો આપ્યો.",
+       "es": "No tiene nada de malo hacer esa pregunta. Un siervo de Dios llamado Habacuc también le preguntó a Dios por qué permitía la injusticia. Y Dios no lo reprendió.",
+       "a": "dm_a1_07.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ખરેખર? મને તો થતું કે આવું પૂછવું એટલે શ્રદ્ધાની કમી.",
+       "es": "¿De verdad? Yo pensaba que preguntar eso era falta de fe.",
+       "a": "dm_a1_08.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ના. યશાયા ૬૩:૯ બતાવે છે કે પોતાના લોકોનું દુઃખ જોઈને ઈશ્વરને પણ દુઃખ થયું.",
+       "es": "No. Isaías 63:9 muestra que a Dios le dolía ver sufrir a su pueblo.",
+       "a": "dm_a1_09.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "તો પછી તે રાહ કેમ જુએ છે?",
+       "es": "¿Entonces por qué espera?",
+       "a": "dm_a1_10.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ચાલો શરૂઆતથી જોઈએ. ઉત્પત્તિ ૩:૧-૫માં એદન બાગની એક વાત છે. તમે વાંચી સંભળાવશો?",
+       "es": "Veámoslo desde el principio. En Génesis 3:1-5 hay un relato del jardín de Edén. ¿Me lo lee en voz alta?",
+       "a": "dm_a1_11.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "સાપે તો હવાને સાફ કહી દીધું કે એ ફળ ખાશો તોય નહિ મરો.",
+       "es": "La serpiente le dijo claramente a Eva que, aunque comieran ese fruto, no iban a morir.",
+       "a": "dm_a1_12.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા. પણ ઈશ્વરે તો તેઓને ચેતવ્યાં હતાં કે એ ફળ ખાવાનું પરિણામ મોત છે. પ્રકટીકરણ ૧૨:૯ બતાવે છે કે એ સાપની પાછળ શેતાન હતો. એટલે શેતાન ખરેખર તો એમ કહેતો હતો કે ઈશ્વર જૂઠું બોલે છે.",
+       "es": "Sí. Pero Dios les había advertido que comer ese fruto traería la muerte. Apocalipsis 12:9 muestra que detrás de esa serpiente estaba Satanás. Así que, en realidad, Satanás estaba diciendo que Dios miente.",
+       "a": "dm_a1_13.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ભગવાન પર આટલો મોટો આરોપ!",
+       "es": "¡Una acusación tan grave contra Dios!",
+       "a": "dm_a1_14.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "અને તેની વાતમાં બીજો એક ઇશારો પણ હતો કે ઈશ્વર સારી વસ્તુ પોતાની પાસે રાખી મૂકે છે, અને માણસો ઈશ્વરનું કહ્યું છોડીને પોતાની મરજીથી જીવે તો જ સુખી થાય.",
+       "es": "Y en sus palabras había otra insinuación: que Dios se guardaba algo bueno y que los seres humanos solo serían felices si dejaban de hacerle caso y vivían a su manera.",
+       "a": "dm_a1_15.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "પણ ઈશ્વર તો તેને તરત જ ખોટો સાબિત કરી શકતા હતા ને?",
+       "es": "Pero Dios podía demostrar enseguida que mentía, ¿no?",
+       "a": "dm_a1_16.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "એક દાખલો લઈએ. ધારો કે મહેશભાઈ જ્યાં કામ કરે છે એ હીરાના કારખાનામાં એક કારીગર બધાની સામે શેઠને કહે: “તમે કહો છો કે આ નિયમો અમારા ભલા માટે છે, પણ એ વાત ખોટી છે. અમે અમારી રીતે કામ કરીએ તો વધારે સારું થશે.”",
+       "es": "Pongamos un ejemplo. Suponga que en la fábrica de diamantes donde trabaja Mahesh, un trabajador le dice al patrón delante de todos: «Usted dice que sus reglas son por nuestro bien, pero eso no es cierto. Si trabajamos a nuestra manera, nos irá mejor».",
+       "a": "dm_a1_17.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "તો શેઠ તેને કાઢી મૂકે!",
+       "es": "¡Pues el patrón lo echaría!",
+       "a": "dm_a1_18.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "કાઢી મૂકે, તો બીજા કારીગરોના મનમાં શંકા રહી જાય કે કદાચ એ સાચો હતો.",
+       "es": "Si lo echara, a los demás trabajadores les quedaría la duda de si él tenía razón.",
+       "a": "dm_a1_19.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "હા, એ વાત ખરી.",
+       "es": "Sí, eso es cierto.",
+       "a": "dm_a1_20.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "પણ જો શેઠ કહે, “ઠીક છે, થોડા મહિના તું તારી રીતે ચલાવી જો,” તો શું થાય?",
+       "es": "Pero si el patrón le dijera: «Está bien, haz la prueba: maneja las cosas a tu manera unos meses», ¿qué pasaría?",
+       "a": "dm_a1_21.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "થોડા જ વખતમાં બધાને દેખાઈ જાય કે કોની રીત સાચી છે.",
+       "es": "En poco tiempo todos verían de quién es la manera correcta.",
+       "a": "dm_a1_22.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "બરાબર, એવું જ. ઈશ્વરે શેતાન અને માણસોને થોડો સમય આપ્યો, જેથી બધા જોઈ શકે કે ઈશ્વર વગરનું રાજ કેવું હોય છે.",
+       "es": "¡Exacto! Dios les dio un tiempo a Satanás y a los seres humanos, para que todos vean cómo es gobernar sin Dios.",
+       "a": "dm_a1_23.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "અને આજે દુનિયામાં જે અંધાધૂંધી દેખાય છે, એ એનું જ પરિણામ છે.",
+       "es": "Y el caos que vemos hoy en el mundo es justamente el resultado de eso.",
+       "a": "dm_a1_24.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "હા. ૧ યોહાન ૫:૧૯ કહે છે કે આખી દુનિયા શેતાનના કાબૂમાં છે.",
+       "es": "Sí. 1 Juan 5:19 dice que el mundo entero está bajo el poder de Satanás.",
+       "a": "dm_a1_25.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "વાતમાં દમ છે. પણ બાના દુઃખનું શું?",
+       "es": "Tiene sentido lo que dice. ¿Pero qué pasa con el sufrimiento de Ba?",
+       "a": "dm_a1_26.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "ગીતશાસ્ત્ર ૩૧:૭માં દાઉદ જણાવે છે કે તેમની વેદના ઈશ્વરથી અજાણી નહોતી. એ જ રીતે, બાનું દુઃખ અને તમે બા માટે જે કંઈ સહન કરો છો, એમાંનું કશું યહોવાથી છાનું નથી.",
+       "es": "En Salmo 31:7 David dice que Dios conocía bien su aflicción. De la misma manera, ni el sufrimiento de Ba ni nada de lo que usted aguanta por ella se le escapa a Jehová.",
+       "a": "dm_a1_27.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "આ સાંભળીને મનનો ભાર હળવો થઈ ગયો.",
+       "es": "Escuchar esto me quitó un peso de encima.",
+       "a": "dm_a1_28.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "અને સૌથી સારી વાત: ઈશ્વરે આપેલો સમય હંમેશ માટે નથી. જલદી જ તે શેતાનના રાજને ખતમ કરશે અને બધાં દુઃખોનો અંત લાવશે, બાનાં દુઃખોનો પણ.",
+       "es": "Y lo mejor de todo: el tiempo que Dios dio no es para siempre. Pronto acabará con el gobierno de Satanás y pondrá fin a todo sufrimiento, también al de Ba.",
+       "a": "dm_a1_29.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "એ કઈ રીતે કરશે?",
+       "es": "¿Y cómo lo hará?",
+       "a": "dm_a1_30.mp3"
+      },
+      {
+       "q": "વીણા",
+       "gu": "એ આપણે આવતા ગુરુવારે જોઈશું. ત્યાં સુધી બાનું ધ્યાન રાખજો, અને થોડો આરામ પણ કરજો.",
+       "es": "Eso lo veremos el próximo jueves. Mientras tanto, cuide a Ba, y descanse un poco también.",
+       "a": "dm_a1_31.mp3"
+      },
+      {
+       "q": "નીતા",
+       "gu": "ચોક્કસ. આવજો, વીણાબેન.",
+       "es": "Por supuesto. Hasta luego, Vina.",
+       "a": "dm_a1_32.mp3"
+      }
+     ],
+     "palabras": [
+      {
+       "gu": "ચિંતા",
+       "es": "la preocupación",
+       "a": "dm_a1_p01.mp3"
+      },
+      {
+       "gu": "શ્રદ્ધા",
+       "es": "la fe",
+       "a": "dm_a1_p02.mp3"
+      },
+      {
+       "gu": "ભક્ત",
+       "es": "el siervo de Dios, el devoto",
+       "a": "dm_a1_p03.mp3"
+      },
+      {
+       "gu": "રાહત",
+       "es": "el alivio",
+       "a": "dm_a1_p04.mp3"
+      },
+      {
+       "gu": "દિલાસો",
+       "es": "el consuelo",
+       "a": "dm_a1_p05.mp3"
+      },
+      {
+       "gu": "આરોપ",
+       "es": "la acusación",
+       "a": "dm_a1_p06.mp3"
+      },
+      {
+       "gu": "દાવો",
+       "es": "la afirmación, el alegato",
+       "a": "dm_a1_p07.mp3"
+      },
+      {
+       "gu": "સ્પર્ધા",
+       "es": "la competencia",
+       "a": "dm_a1_p08.mp3"
+      },
+      {
+       "gu": "શક્તિશાળી",
+       "es": "poderoso",
+       "a": "dm_a1_p09.mp3"
+      },
+      {
+       "gu": "અહેવાલ",
+       "es": "el relato",
+       "a": "dm_a1_p10.mp3"
+      },
+      {
+       "gu": "સાપ",
+       "es": "la serpiente",
+       "a": "dm_a1_p11.mp3"
+      },
+      {
+       "gu": "વેદના",
+       "es": "el dolor, la aflicción",
+       "a": "dm_a1_p12.mp3"
+      },
+      {
+       "gu": "અતૂટ",
+       "es": "inquebrantable (અતૂટ પ્રેમ: amor leal)",
+       "a": "dm_a1_p13.mp3"
+      },
+      {
+       "gu": "રાજ",
+       "es": "el gobierno, el dominio",
+       "a": "dm_a1_p14.mp3"
+      },
+      {
+       "gu": "ભલું-ભૂંડું",
+       "es": "el bien y el mal",
+       "a": "dm_a1_p15.mp3"
+      },
+      {
+       "gu": "શંકા",
+       "es": "la duda",
+       "a": "dm_a1_p16.mp3"
+      },
+      {
+       "gu": "શેઠ",
+       "es": "el patrón, el dueño",
+       "a": "dm_a1_p17.mp3"
+      },
+      {
+       "gu": "નિયમ",
+       "es": "la regla",
+       "a": "dm_a1_p18.mp3"
+      },
+      {
+       "gu": "પરિણામ",
+       "es": "el resultado",
+       "a": "dm_a1_p19.mp3"
+      },
+      {
+       "gu": "અંધાધૂંધી",
+       "es": "el caos",
+       "a": "dm_a1_p20.mp3"
+      },
+      {
+       "gu": "તાવ",
+       "es": "la fiebre",
+       "a": "dm_a1_p21.mp3"
+      },
+      {
+       "gu": "સેવા",
+       "es": "el cuidado, el servicio",
+       "a": "dm_a1_p22.mp3"
+      }
+     ],
+     "frases": [
+      {
+       "gu": "ચાલવા દેવું",
+       "es": "permitir que algo siga",
+       "a": "dm_a1_f01.mp3"
+      },
+      {
+       "gu": "ઠપકો આપવો",
+       "es": "reprender",
+       "a": "dm_a1_f02.mp3"
+      },
+      {
+       "gu": "ખખડાવવું",
+       "es": "regañar",
+       "a": "dm_a1_f03.mp3"
+      },
+      {
+       "gu": "ચડ-ઊતર ચાલવી",
+       "es": "tener altibajos",
+       "a": "dm_a1_f04.mp3"
+      },
+      {
+       "gu": "આરોપ મૂકવો",
+       "es": "acusar",
+       "a": "dm_a1_f05.mp3"
+      },
+      {
+       "gu": "દાવો કરવો",
+       "es": "afirmar, alegar",
+       "a": "dm_a1_f06.mp3"
+      },
+      {
+       "gu": "જૂઠો સાબિત કરવો",
+       "es": "demostrar que alguien miente",
+       "a": "dm_a1_f07.mp3"
+      },
+      {
+       "gu": "પળભરમાં",
+       "es": "en un instante",
+       "a": "dm_a1_f08.mp3"
+      },
+      {
+       "gu": "વાતમાં દમ છે",
+       "es": "tiene sentido lo que dice",
+       "a": "dm_a1_f09.mp3"
+      },
+      {
+       "gu": "અમુક હદે",
+       "es": "hasta cierto punto",
+       "a": "dm_a1_f10.mp3"
+      },
+      {
+       "gu": "દિલને ટાઢક વળવી",
+       "es": "sentir alivio en el corazón",
+       "a": "dm_a1_f11.mp3"
+      },
+      {
+       "gu": "મનનો ભાર હળવો થવો",
+       "es": "quitarse un peso de encima",
+       "a": "dm_a1_f12.mp3"
+      },
+      {
+       "gu": "સમય પસાર થવા દેવો",
+       "es": "dejar pasar el tiempo",
+       "a": "dm_a1_f13.mp3"
+      },
+      {
+       "gu": "કાઢી મૂકવું",
+       "es": "echar, despedir",
+       "a": "dm_a1_f14.mp3"
+      },
+      {
+       "gu": "પોતાની રીતે ચલાવવું",
+       "es": "hacer las cosas a su manera",
+       "a": "dm_a1_f15.mp3"
+      },
+      {
+       "gu": "મનમાં ઘોળાયા કરવું",
+       "es": "darle vueltas en la cabeza",
+       "a": "dm_a1_f16.mp3"
+      },
+      {
+       "gu": "ચલાવી જોવું",
+       "es": "probar a manejar algo",
+       "a": "dm_a1_f17.mp3"
+      },
+      {
+       "gu": "ચપટી વગાડતાં",
+       "es": "en un abrir y cerrar de ojos",
+       "a": "dm_a1_f18.mp3"
+      },
+      {
+       "gu": "બેધડક પૂછવું",
+       "es": "preguntar con toda confianza",
+       "a": "dm_a1_f19.mp3"
+      },
+      {
+       "gu": "છાનું ન હોવું",
+       "es": "no estar oculto",
+       "a": "dm_a1_f20.mp3"
+      },
+      {
+       "gu": "અંત લાવવો",
+       "es": "poner fin",
+       "a": "dm_a1_f21.mp3"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
