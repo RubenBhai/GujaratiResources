@@ -7,10 +7,11 @@
    pfd.html#palabras   → tarjetas que se voltean, repaso espaciado (localStorage «pfdm_srs»)
    pfd.html#frases     → las frases de ejemplo, por situación
    pfd.html#dialogos   → los diálogos con audio por línea y «escuchar todo»
-   pfd.html#numeros    → los números que ya se leen
+   pfd.html#numeros    → los números que ya se leen (ordenados) y los ordinales («primero, segundo…»)
    El repaso de final de lección (con candados) es pfd_repaso.html.
    7-dic-2026: cada palabra y cada diálogo traen «lee»; el selector común «Llegué hasta la lección…» (hasta_leccion.js)
-   elige el tramo por defecto y atenúa lo que todavía no se lee. Las clases maestras viven en clases.html. */
+   elige el tramo por defecto y atenúa lo que todavía no se lee. Las clases maestras viven en clases.html.
+   8-dic-2026: números del 1 al 100, 200, 300, mil, diez mil, cien mil y un millón, y los ordinales del 1 al 20 (recursos/pfd/numeros.py). */
 (function () {
   'use strict';
   var $app = document.getElementById('app');
@@ -90,7 +91,7 @@
   function menu() {
     parar();
     document.getElementById('nav-atras').href = 'contenido.html';
-    var np = junta('palabras').length, nf = np, nd = junta('dialogos').length, nn = junta('numeros').length;
+    var np = junta('palabras').length, nf = np, nd = junta('dialogos').length, nn = junta('numeros').length + junta('ordinales').length;
     $app.innerHTML = '<span class="badge">Practica con lo que ya lees</span><h1>Palabra → Frase → Diálogo</h1>' +
       '<p class="sub">Palabras útiles para predicar, para las revisitas, el estudio, la reunión y la casa, ordenadas por las letras de cada tramo.</p>' +
       '<div id="hl"></div>' + filtrosHtml(false) +
@@ -230,17 +231,25 @@
   }
 
   /* ── números ── */
+  function valor(c) { var n = 0; String(c).replace(/[^૦-૯0-9]/g, '').split('').forEach(function (d) { var k = '૦૧૨૩૪૫૬૭૮૯'.indexOf(d); n = n * 10 + (k < 0 ? +d : k); }); return n; }
+  function unicos(lista) { var vistos = {}; return lista.filter(function (x) { if (vistos[x.cifra]) return false; vistos[x.cifra] = 1; return true; }).sort(function (a, b) { return valor(a.cifra) - valor(b.cifra); }); }
+  function numHtml(x) {
+    return '<button class="num" type="button"><span class="cifra gu' + (String(x.cifra).length > 5 ? ' larga' : '') + '">' + E(x.cifra) + '</span><span class="pal gu">' + E(x.gu) + '</span>' +
+      (x.es ? '<span class="es">' + E(x.es) + '</span>' : '') + '</button>';
+  }
   function numeros() {
     parar();
     document.getElementById('nav-atras').href = '#';
     var h = '<span class="badge">Números</span><h1>Los números que ya lees</h1>' + filtrosHtml(false) +
       '<p class="sub">Con estos ya puedes leer una cita: <span class="gu">યશાયા ૯:૭</span>, <span class="gu">રોમનો ૧૦:૧૩</span>. Los demás números se suman cuando aprendas sus letras.</p>';
-    var ns = junta('numeros'), vistos = {};
-    ns = ns.filter(function (x) { if (vistos[x.cifra]) return false; vistos[x.cifra] = 1; return true; });
-    if (!ns.length) { $app.innerHTML = h + vacio(); enlazarFiltros(numeros); return; }
-    h += '<div class="nums">' + ns.map(function (x) {
-      return '<button class="num" type="button"><span class="cifra gu">' + E(x.cifra) + '</span><span class="pal gu">' + E(x.gu) + '</span></button>';
-    }).join('') + '</div><p class="sub nota">Toca un número para ocultar o mostrar su palabra.</p>';
+    var ns = unicos(junta('numeros')), os = unicos(junta('ordinales'));
+    if (!ns.length && !os.length) { $app.innerHTML = h + vacio(); enlazarFiltros(numeros); return; }
+    h += '<div class="nums">' + ns.map(numHtml).join('') + '</div>';
+    if (ns.some(function (x) { return valor(x.cifra) >= 1000; }))
+      h += '<p class="sub nota">Los grandes se agrupan de a dos después del mil: <span class="gu">૧,૦૦,૦૦૦</span> es <span class="gu">એક લાખ</span> (cien mil).</p>';
+    if (os.length) h += '<h2>Primero, segundo, tercero…</h2><p class="sub">Cambian con lo que acompañan, como <span class="gu">મારો · મારી · મારું</span>: ' +
+      '<span class="gu">૧૩મો અધ્યાય</span> (capítulo 13), <span class="gu">૧૮મી કલમ</span> (versículo 18).</p><div class="nums">' + os.map(numHtml).join('') + '</div>';
+    h += '<p class="sub nota">Toca un número para ocultar o mostrar su palabra.</p>';
     $app.innerHTML = h; enlazarFiltros(numeros);
     $app.querySelectorAll('.num').forEach(function (b) { b.onclick = function () { b.classList.toggle('oculta'); }; });
   }
