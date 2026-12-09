@@ -1,0 +1,182 @@
+{
+  "1.3-1": {
+    "titulo": "Lección 1.3.1 — Consonantes, vocal ઋ, signo ઃ y opiniones",
+    "fuente": "Sesión 1.3",
+    "frases": [
+      {
+        "gujarati": "ખ",
+        "espanol": "Consonante kha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_kha.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_kha.mp3"
+      },
+      {
+        "gujarati": "ગ",
+        "espanol": "Consonante ga",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_ga.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_ga.mp3"
+      },
+      {
+        "gujarati": "ચ",
+        "espanol": "Consonante cha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_cha.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_cha.mp3"
+      },
+      {
+        "gujarati": "ઋ",
+        "espanol": "Vocal ru",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_ru.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_ru.mp3"
+      },
+      {
+        "gujarati": "કૃ",
+        "espanol": "sílaba kru",
+        "audioClip": "audios/clase_1_1/audio_m_kru.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_kru.mp3"
+      },
+      {
+        "gujarati": "હૃ",
+        "espanol": "sílaba hru",
+        "audioClip": "audios/clase_1_1/audio_m_hru.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_hru.mp3"
+      },
+      {
+        "gujarati": "વૃ",
+        "espanol": "sílaba vru",
+        "audioClip": "audios/clase_1_1/audio_m_vru.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_vru.mp3"
+      },
+      {
+        "gujarati": "ખબર",
+        "espanol": "noticia",
+        "audioClip": "audios/clase_1_1/audio_m_khabar.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_khabar.mp3"
+      },
+      {
+        "gujarati": "ખૂબ",
+        "espanol": "mucho, muy",
+        "audioClip": "audios/clase_1_1/audio_m_khuub.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_khuub.mp3"
+      },
+      {
+        "gujarati": "ખુશ",
+        "espanol": "contento, feliz",
+        "audioClip": "audios/clase_1_1/audio_m_khush.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_khush.mp3"
+      },
+      {
+        "gujarati": "વચન",
+        "espanol": "promesa",
+        "audioClip": "audios/clase_1_1/audio_m_vachan.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_vachan.mp3"
+      },
+      {
+        "gujarati": "કદાચ",
+        "espanol": "quizás, tal vez",
+        "audioClip": "audios/clase_1_1/audio_m_kadaach.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_kadaach.mp3"
+      },
+      {
+        "gujarati": "સાચું",
+        "espanol": "verdadero, cierto",
+        "audioClip": "audios/clase_1_1/audio_m_saachu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_saachu(m).mp3"
+      },
+      {
+        "gujarati": "જગ્યા",
+        "espanol": "lugar",
+        "audioClip": "audios/clase_1_1/audio_m_jagyaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_jagyaa.mp3"
+      },
+      {
+        "gujarati": "ઉપયોગ",
+        "espanol": "uso",
+        "audioClip": "audios/clase_1_1/audio_m_upyog.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_upyog.mp3"
+      },
+      {
+        "gujarati": "દુઃખ",
+        "espanol": "dolor, sufrimiento, pena",
+        "audioClip": "audios/clase_1_1/audio_m_duhkh.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_duhkh.mp3"
+      },
+      {
+        "gujarati": "ગીત",
+        "espanol": "canción",
+        "audioClip": "audios/clase_1_1/audio_m_giit.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_giit.mp3"
+      },
+      {
+        "gujarati": "બાગ",
+        "espanol": "jardín (el paraíso)",
+        "audioClip": "audios/clase_1_1/audio_m_baag.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_baag.mp3"
+      },
+      {
+        "gujarati": "વખત",
+        "espanol": "vez (= વાર)",
+        "audioClip": "audios/clase_1_1/audio_m_vakhat.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_vakhat.mp3"
+      },
+      {
+        "gujarati": "ચિંતા",
+        "espanol": "preocupación",
+        "audioClip": "audios/clase_1_1/audio_m_chintaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_chintaa.mp3"
+      },
+      {
+        "gujarati": "વિચાર",
+        "espanol": "idea, pensamiento",
+        "audioClip": "audios/clase_1_1/audio_m_vichaar.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_vichaar.mp3"
+      },
+      {
+        "gujarati": "કૃપા",
+        "espanol": "favor, bondad",
+        "audioClip": "audios/clase_1_1/audio_m_krupaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_krupaa.mp3"
+      },
+      {
+        "gujarati": "નમસ્તે સીમાબેન! કેમ છો?",
+        "espanol": "¡Hola, Seema! ¿Cómo está?",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_1_01.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_1_01.mp3"
+      },
+      {
+        "gujarati": "તે દિવસે તમને ત્યાં કેવું લાગ્યું?",
+        "espanol": "¿Cómo se sintió allá el otro día?",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_1_03.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_1_03.mp3"
+      },
+      {
+        "gujarati": "મને બહુ ગમ્યું! ત્યાંના લોકો ખૂબ સારા છે.",
+        "espanol": "¡Me gustó mucho! La gente de allá es muy buena.",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_1_04.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_1_04.mp3"
+      },
+      {
+        "gujarati": "પણ મને એક વાતની ખબર નથી.",
+        "espanol": "Pero hay algo que no sé.",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_1_06.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_1_06.mp3"
+      },
+      {
+        "gujarati": "સરસ સવાલ! કૃપા કરીને આ કલમ વાંચો.",
+        "espanol": "¡Buena pregunta! Por favor, lea este versículo.",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_1_08.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_1_08.mp3"
+      },
+      {
+        "gujarati": "મને ગમશે! તેમની પાસે ક્યારે સમય છે?",
+        "espanol": "¡Me gustaría! ¿Cuándo tiene tiempo ella?",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_1_13.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_1_13.mp3"
+      },
+      {
+        "gujarati": "તમને શું લાગે છે?",
+        "espanol": "¿qué le parece? (para la predicación)",
+        "audioClip": "audios/clase_1_1/audio_m_tamne_shu(m)_laage_chhe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_tamne_shu(m)_laage_chhe.mp3"
+      }
+    ]
+  }
+}

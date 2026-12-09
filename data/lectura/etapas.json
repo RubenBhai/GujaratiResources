@@ -14,5 +14,5 @@
   {"codigo": "1.4.2", "letras": "ષ y letras con ર", "consonantes": "ષ", "vocales": "", "signos": "", "pares": [], "reglas": ["ra"]},
   {"codigo": "1.4.3", "letras": "leo todo", "consonantes": "ઙઞ", "vocales": "", "signos": "ઁ", "pares": [], "reglas": ["resto"]}
  ],
- "excepciones": {"મનિષા": "1.1.2", "મનિષાના": "1.1.2", "મનિષાને": "1.1.2", "બધા": "1.2.3"}
+ "excepciones": {"મનિષા": "1.1.2", "મનિષાના": "1.1.2", "મનિષાને": "1.1.2", "મનિષાબેન": "1.1.2", "બધા": "1.2.3"}
 }

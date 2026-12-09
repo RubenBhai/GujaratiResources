@@ -1,0 +1,69 @@
+{
+  "leccion": "1.3.1",
+  "home": "leccion_intro.html?leccion=1.3.1",
+  "empezar": "leccion_palabra.html?leccion=1.3.1&item=1",
+  "anterior": "leccion_vocal.html?leccion=1.3.1&item=6",
+  "frase_ejemplo": "તમને શું લાગે છે?",
+  "palabras": [
+    {
+      "gujarati": "ખબર",
+      "significa": "noticia"
+    },
+    {
+      "gujarati": "ખૂબ",
+      "significa": "mucho, muy"
+    },
+    {
+      "gujarati": "ખુશ",
+      "significa": "contento, feliz"
+    },
+    {
+      "gujarati": "વચન",
+      "significa": "promesa"
+    },
+    {
+      "gujarati": "કદાચ",
+      "significa": "quizás, tal vez"
+    },
+    {
+      "gujarati": "સાચું",
+      "significa": "verdadero, cierto"
+    },
+    {
+      "gujarati": "જગ્યા",
+      "significa": "lugar"
+    },
+    {
+      "gujarati": "ઉપયોગ",
+      "significa": "uso"
+    },
+    {
+      "gujarati": "દુઃખ",
+      "significa": "dolor, sufrimiento, pena"
+    },
+    {
+      "gujarati": "ગીત",
+      "significa": "canción"
+    },
+    {
+      "gujarati": "બાગ",
+      "significa": "jardín (el paraíso)"
+    },
+    {
+      "gujarati": "વખત",
+      "significa": "vez (= વાર)"
+    },
+    {
+      "gujarati": "ચિંતા",
+      "significa": "preocupación"
+    },
+    {
+      "gujarati": "વિચાર",
+      "significa": "idea, pensamiento"
+    },
+    {
+      "gujarati": "કૃપા",
+      "significa": "favor, bondad"
+    }
+  ]
+}

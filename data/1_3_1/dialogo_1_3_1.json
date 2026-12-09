@@ -1,0 +1,562 @@
+{
+  "leccion": "1.3.1",
+  "video": {
+    "titulo": "Escucha esta conversación",
+    "subtitulo": "Antes de empezar",
+    "intro": "Unos días después de la reunión, Vina visita a Seema en su casa. Al terminar la lección podrás leer y entender toda la conversación.",
+    "audio": "videos/clase_1_1/leccion_1_3_1_video.mp3",
+    "altoPorDialogo": 175,
+    "subtitulo_fin": "Al terminar la lección",
+    "intro_fin": "Es el momento de probar tus conocimientos. ¿Cuántas palabras o frases puedes reconocer?",
+    "subtitulo_desafio": "El desafío final",
+    "titulo_desafio": "¿Te animas a conversar?",
+    "intro_desafio": "Ya escuchaste el diálogo muchas veces. Ahora te toca a ti: elige un personaje y participa en la conversación.",
+    "secuencias": [
+      {
+        "dialogos": [
+          1,
+          2
+        ]
+      },
+      {
+        "dialogos": [
+          3,
+          4
+        ]
+      },
+      {
+        "dialogos": [
+          5,
+          6
+        ]
+      },
+      {
+        "dialogos": [
+          7,
+          8
+        ]
+      },
+      {
+        "dialogos": [
+          9,
+          10
+        ]
+      },
+      {
+        "dialogos": [
+          11,
+          12
+        ]
+      },
+      {
+        "dialogos": [
+          13,
+          14
+        ]
+      }
+    ],
+    "vertical": "4:3"
+  },
+  "video_interactivo": {
+    "titulo": "Practica la conversación",
+    "subtitulo": "Tu turno de hablar",
+    "intro": "Escoge un personaje. Cuando llegue su turno, te tocará hablar a ti en gujarati. ¡Vamos a practicar!"
+  },
+  "avatares": {
+    "vina": {
+      "nombre": "વીણા",
+      "color": "#5F6E4F",
+      "imagen": "imagenes/Clase_1_1/avatar_vina.jpg"
+    },
+    "seema": {
+      "nombre": "સીમાબેન",
+      "color": "#C0703A",
+      "imagen": "imagenes/Clase_1_1/avatar_seema.jpg"
+    }
+  },
+  "imagenAvatarActivo": "imagenes/Clase_1_1/avatarActivo.jpg",
+  "dialogos": [
+    {
+      "id": 1,
+      "avatar": "vina",
+      "lado": "abajo",
+      "gujarati": "નમસ્તે સીમાબેન! કેમ છો?",
+      "espanol": "¡Hola, Seema! ¿Cómo está?",
+      "ini": 0.3,
+      "fin": 2.62,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_01.mp3",
+      "imagenFondo": "imagenes/Clase_1_1/D7_Dialogo_Fondo_1.jpg",
+      "Burbuja_Posicion": {
+        "x": 420,
+        "y": 600,
+        "cola": 420
+      },
+      "avatarActivo": {
+        "x": 420,
+        "y": 163
+      }
+    },
+    {
+      "id": 2,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "આવો, વીણાબેન! અંદર આવો.",
+      "espanol": "¡Pase, Vina! Adelante.",
+      "ini": 3.12,
+      "fin": 6.15,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_02.mp3",
+      "Burbuja_Posicion": {
+        "x": 940,
+        "y": 600,
+        "cola": 940
+      },
+      "avatarActivo": {
+        "x": 940,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_2_1.png",
+          "x": 724,
+          "y": 286,
+          "ancho": 200,
+          "alto": 167
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "avatar": "vina",
+      "lado": "abajo",
+      "gujarati": "તે દિવસે તમને ત્યાં કેવું લાગ્યું?",
+      "espanol": "¿Cómo se sintió allá el otro día?",
+      "ini": 6.65,
+      "fin": 9.22,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_03.mp3",
+      "Burbuja_Posicion": {
+        "x": 420,
+        "y": 600,
+        "cola": 420
+      },
+      "avatarActivo": {
+        "x": 420,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_3_1.png",
+          "x": 342,
+          "y": 163,
+          "ancho": 157,
+          "alto": 161
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_3_2.png",
+          "x": 444,
+          "y": 281,
+          "ancho": 151,
+          "alto": 262
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_3_3.png",
+          "x": 724,
+          "y": 288,
+          "ancho": 200,
+          "alto": 164
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "મને બહુ ગમ્યું! ત્યાંના લોકો ખૂબ સારા છે.",
+      "espanol": "¡Me gustó mucho! La gente de allá es muy buena.",
+      "ini": 9.72,
+      "fin": 13.28,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_04.mp3",
+      "Burbuja_Posicion": {
+        "x": 940,
+        "y": 600,
+        "cola": 940
+      },
+      "avatarActivo": {
+        "x": 940,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_4_1.png",
+          "x": 342,
+          "y": 163,
+          "ancho": 156,
+          "alto": 161
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_4_2.png",
+          "x": 444,
+          "y": 282,
+          "ancho": 150,
+          "alto": 261
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_4_3.png",
+          "x": 844,
+          "y": 295,
+          "ancho": 123,
+          "alto": 158
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "avatar": "vina",
+      "lado": "abajo",
+      "gujarati": "એ જાણીને હું ખૂબ ખુશ છું.",
+      "espanol": "Me alegra mucho saberlo.",
+      "ini": 13.78,
+      "fin": 15.69,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_05.mp3",
+      "Burbuja_Posicion": {
+        "x": 420,
+        "y": 600,
+        "cola": 420
+      },
+      "avatarActivo": {
+        "x": 420,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_5_1.png",
+          "x": 317,
+          "y": 228,
+          "ancho": 214,
+          "alto": 314
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_5_2.png",
+          "x": 844,
+          "y": 295,
+          "ancho": 122,
+          "alto": 158
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "પણ મને એક વાતની ખબર નથી.",
+      "espanol": "Pero hay algo que no sé.",
+      "ini": 16.19,
+      "fin": 18.65,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_06.mp3",
+      "Burbuja_Posicion": {
+        "x": 940,
+        "y": 600,
+        "cola": 940
+      },
+      "avatarActivo": {
+        "x": 940,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_6_1.png",
+          "x": 850,
+          "y": 189,
+          "ancho": 188,
+          "alto": 290
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_6_2.png",
+          "x": 317,
+          "y": 242,
+          "ancho": 214,
+          "alto": 300
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "ત્યાં લોકો વારંવાર યહોવાનું નામ લે છે. એ કોણ છે?",
+      "espanol": "Allá mencionan mucho el nombre de Jehová. ¿Quién es?",
+      "ini": 19.15,
+      "fin": 23.91,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_07.mp3",
+      "Burbuja_Posicion": {
+        "x": 940,
+        "y": 600,
+        "cola": 940
+      },
+      "avatarActivo": {
+        "x": 940,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_7_1.png",
+          "x": 773,
+          "y": 253,
+          "ancho": 265,
+          "alto": 217
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "avatar": "vina",
+      "lado": "abajo",
+      "gujarati": "સરસ સવાલ! કૃપા કરીને આ કલમ વાંચો.",
+      "espanol": "¡Buena pregunta! Por favor, lea este versículo.",
+      "ini": 24.41,
+      "fin": 27.34,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_08.mp3",
+      "Burbuja_Posicion": {
+        "x": 420,
+        "y": 600,
+        "cola": 420
+      },
+      "avatarActivo": {
+        "x": 420,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_8_1.png",
+          "x": 315,
+          "y": 186,
+          "ancho": 305,
+          "alto": 391
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_8_2.png",
+          "x": 773,
+          "y": 287,
+          "ancho": 180,
+          "alto": 182
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "ઓહ! યહોવા ઈશ્વરનું નામ છે?",
+      "espanol": "¡Ah! ¿Jehová es el nombre de Dios?",
+      "ini": 27.84,
+      "fin": 30.65,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_09.mp3",
+      "Burbuja_Posicion": {
+        "x": 940,
+        "y": 600,
+        "cola": 940
+      },
+      "avatarActivo": {
+        "x": 940,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_9_1.png",
+          "x": 836,
+          "y": 162,
+          "ancho": 216,
+          "alto": 395
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_9_2.png",
+          "x": 386,
+          "y": 187,
+          "ancho": 113,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_9_3.png",
+          "x": 315,
+          "y": 248,
+          "ancho": 305,
+          "alto": 329
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "avatar": "vina",
+      "lado": "abajo",
+      "gujarati": "હા. તમને શું લાગે છે, શું ઈશ્વરને આપણી ચિંતા છે?",
+      "espanol": "Sí. Y usted, ¿qué cree? ¿Le importamos a Dios?",
+      "ini": 31.15,
+      "fin": 35.0,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_10.mp3",
+      "Burbuja_Posicion": {
+        "x": 420,
+        "y": 600,
+        "cola": 420
+      },
+      "avatarActivo": {
+        "x": 420,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_10_1.png",
+          "x": 836,
+          "y": 162,
+          "ancho": 215,
+          "alto": 388
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_10_2.png",
+          "x": 444,
+          "y": 312,
+          "ancho": 167,
+          "alto": 231
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "સાચું કહું તો, ખબર નથી. દુનિયામાં ખૂબ દુઃખ છે.",
+      "espanol": "Para serle sincera, no sé. Hay mucho sufrimiento en el mundo.",
+      "ini": 35.5,
+      "fin": 41.09,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_11.mp3",
+      "Burbuja_Posicion": {
+        "x": 940,
+        "y": 600,
+        "cola": 940
+      },
+      "avatarActivo": {
+        "x": 940,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_11_1.png",
+          "x": 859,
+          "y": 163,
+          "ancho": 184,
+          "alto": 350
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_11_2.png",
+          "x": 444,
+          "y": 312,
+          "ancho": 167,
+          "alto": 231
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "avatar": "vina",
+      "lado": "abajo",
+      "gujarati": "મનિષાબેન તમને બાઇબલમાંથી આ વિશે શીખવી શકે.",
+      "espanol": "Manisha le puede enseñar sobre esto con la Biblia.",
+      "ini": 41.59,
+      "fin": 44.96,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_12.mp3",
+      "Burbuja_Posicion": {
+        "x": 420,
+        "y": 600,
+        "cola": 420
+      },
+      "avatarActivo": {
+        "x": 420,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_12_1.png",
+          "x": 859,
+          "y": 163,
+          "ancho": 184,
+          "alto": 346
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_12_2.png",
+          "x": 402,
+          "y": 303,
+          "ancho": 129,
+          "alto": 240
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "મને ગમશે! તેમની પાસે ક્યારે સમય છે?",
+      "espanol": "¡Me gustaría! ¿Cuándo tiene tiempo ella?",
+      "ini": 45.46,
+      "fin": 48.77,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_13.mp3",
+      "Burbuja_Posicion": {
+        "x": 940,
+        "y": 600,
+        "cola": 940
+      },
+      "avatarActivo": {
+        "x": 940,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_13_1.png",
+          "x": 844,
+          "y": 204,
+          "ancho": 197,
+          "alto": 269
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_13_2.png",
+          "x": 402,
+          "y": 303,
+          "ancho": 129,
+          "alto": 240
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "avatar": "vina",
+      "lado": "abajo",
+      "gujarati": "હું તેમને પૂછીને તમને કહીશ.",
+      "espanol": "Le pregunto y le aviso.",
+      "ini": 49.27,
+      "fin": 51.37,
+      "audio": "audios/clase_1_1/dialogo_1_3_1_14.mp3",
+      "Burbuja_Posicion": {
+        "x": 420,
+        "y": 600,
+        "cola": 420
+      },
+      "avatarActivo": {
+        "x": 420,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_14_1.png",
+          "x": 844,
+          "y": 237,
+          "ancho": 197,
+          "alto": 234
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D7_Dialogo_Cambio_Escena_14_2.png",
+          "x": 443,
+          "y": 276,
+          "ancho": 144,
+          "alto": 267
+        }
+      ]
+    }
+  ]
+}

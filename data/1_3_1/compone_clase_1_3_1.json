@@ -1,0 +1,227 @@
+{
+  "leccion": "1.3.1",
+  "boton_comprobar": "Comprobar",
+  "sonido_correcto": "audios/clase_1_1/Clase_1_1_Correcto.mp3",
+  "sonido_incorrecto": "audios/clase_1_1/Clase_1_1_Incorrecto.mp3",
+  "banco_palabras": [
+    {
+      "gujarati": "મને",
+      "audio": "audios/clase_1_1/audio_m_mane.mp3"
+    },
+    {
+      "gujarati": "આ",
+      "audio": "audios/clase_1_1/audio_alfa_m_aa.mp3"
+    },
+    {
+      "gujarati": "ગીત",
+      "audio": "audios/clase_1_1/audio_m_giit.mp3"
+    },
+    {
+      "gujarati": "ગમે",
+      "audio": "audios/clase_1_1/audio_m_game.mp3"
+    },
+    {
+      "gujarati": "છે",
+      "audio": "audios/clase_1_1/audio_m_chhe.mp3"
+    },
+    {
+      "gujarati": "ખબર",
+      "audio": "audios/clase_1_1/audio_m_khabar.mp3"
+    },
+    {
+      "gujarati": "નથી",
+      "audio": "audios/clase_1_1/audio_m_nathii.mp3"
+    },
+    {
+      "gujarati": "તમને",
+      "audio": "audios/clase_1_1/audio_m_tamne.mp3"
+    },
+    {
+      "gujarati": "શું",
+      "audio": "audios/clase_1_1/audio_m_shu(m).mp3"
+    },
+    {
+      "gujarati": "લાગે",
+      "audio": "audios/clase_1_1/audio_m_laage.mp3"
+    },
+    {
+      "gujarati": "કે",
+      "audio": "audios/clase_1_1/audio_m_ke.mp3"
+    },
+    {
+      "gujarati": "તે",
+      "audio": "audios/clase_1_1/audio_m_te.mp3"
+    },
+    {
+      "gujarati": "સાચું",
+      "audio": "audios/clase_1_1/audio_m_saachu(m).mp3"
+    },
+    {
+      "gujarati": "બાગ",
+      "audio": "audios/clase_1_1/audio_m_baag.mp3"
+    },
+    {
+      "gujarati": "જગ્યા",
+      "audio": "audios/clase_1_1/audio_m_jagyaa.mp3"
+    },
+    {
+      "gujarati": "ગમતી",
+      "audio": "audios/clase_1_1/audio_m_gamtii.mp3"
+    },
+    {
+      "gujarati": "સીમાને",
+      "audio": "audios/clase_1_1/audio_m_siimaane.mp3"
+    },
+    {
+      "gujarati": "ત્યાંના",
+      "audio": "audios/clase_1_1/audio_m_tyaa(m)naa.mp3"
+    },
+    {
+      "gujarati": "લોકો",
+      "audio": "audios/clase_1_1/audio_m_loko.mp3"
+    },
+    {
+      "gujarati": "કૃપા",
+      "audio": "audios/clase_1_1/audio_m_krupaa.mp3"
+    },
+    {
+      "gujarati": "કરીને",
+      "audio": "audios/clase_1_1/audio_m_kariine.mp3"
+    },
+    {
+      "gujarati": "કલમ",
+      "audio": "audios/clase_1_1/audio_m_kalam.mp3"
+    },
+    {
+      "gujarati": "વાંચો",
+      "audio": "audios/clase_1_1/audio_m_vaa(m)cho.mp3"
+    },
+    {
+      "gujarati": "હું",
+      "audio": "audios/clase_1_1/audio_m_hu(m).mp3"
+    },
+    {
+      "gujarati": "ખૂબ",
+      "audio": "audios/clase_1_1/audio_m_khuub.mp3"
+    },
+    {
+      "gujarati": "ખુશ",
+      "audio": "audios/clase_1_1/audio_m_khush.mp3"
+    },
+    {
+      "gujarati": "છું",
+      "audio": "audios/clase_1_1/audio_m_chhu(m).mp3"
+    },
+    {
+      "gujarati": "ગમશે",
+      "audio": "audios/clase_1_1/audio_m_gamshe.mp3"
+    }
+  ],
+  "oraciones": [
+    {
+      "id": "1",
+      "palabras": [
+        "મને",
+        "આ",
+        "ગીત",
+        "ગમે",
+        "છે"
+      ],
+      "espanol": "me gusta esta canción"
+    },
+    {
+      "id": "2",
+      "palabras": [
+        "મને",
+        "ખબર",
+        "નથી"
+      ],
+      "espanol": "no sé"
+    },
+    {
+      "id": "3",
+      "palabras": [
+        "તમને",
+        "શું",
+        "લાગે",
+        "છે"
+      ],
+      "espanol": "¿qué le parece?"
+    },
+    {
+      "id": "4",
+      "palabras": [
+        "મને",
+        "લાગે",
+        "છે",
+        "કે",
+        "તે",
+        "સાચું",
+        "છે"
+      ],
+      "espanol": "creo que es verdad"
+    },
+    {
+      "id": "5",
+      "palabras": [
+        "તમને",
+        "આ",
+        "બાગ",
+        "ગમે",
+        "છે"
+      ],
+      "espanol": "¿le gusta este jardín?"
+    },
+    {
+      "id": "6",
+      "palabras": [
+        "મને",
+        "આ",
+        "જગ્યા",
+        "ગમતી",
+        "નથી"
+      ],
+      "espanol": "no me gusta este lugar"
+    },
+    {
+      "id": "7",
+      "palabras": [
+        "સીમાને",
+        "ત્યાંના",
+        "લોકો",
+        "ગમે",
+        "છે"
+      ],
+      "espanol": "a Seema le gusta la gente de allá"
+    },
+    {
+      "id": "8",
+      "palabras": [
+        "કૃપા",
+        "કરીને",
+        "આ",
+        "કલમ",
+        "વાંચો"
+      ],
+      "espanol": "por favor, lea este versículo"
+    },
+    {
+      "id": "9",
+      "palabras": [
+        "હું",
+        "ખૂબ",
+        "ખુશ",
+        "છું"
+      ],
+      "espanol": "estoy muy contento"
+    },
+    {
+      "id": "10",
+      "palabras": [
+        "મને",
+        "ગમશે"
+      ],
+      "espanol": "¡me gustaría!"
+    }
+  ]
+}

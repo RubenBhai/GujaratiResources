@@ -1,0 +1,184 @@
+{
+  "leccion": "1.3.1",
+  "home": "leccion_intro.html?leccion=1.3.1",
+  "salir": "juego.html?leccion=1.3.1",
+  "fin": "leccion_pensarEnGUJ.html?leccion=1.3.1",
+  "intro": {
+    "titulo": "Algunas cosas curiosas del idioma",
+    "texto": "Antes de terminar, vamos a ver <strong>cómo se dice «me gusta»</strong> en gujarati, y las frases hechas del diálogo."
+  },
+  "notas": [
+    {
+      "destacado": true,
+      "practica_flash": [
+        "1",
+        "5",
+        "7"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "En gujarati, como en español, <strong>lo que gusta es el sujeto</strong> y la persona va con <span class=\"gu\">-ને</span>: «a mí me gusta» = <span class=\"gu\">મને ગમે છે</span>.",
+          "gu": "ને"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને આ ગીત ગમે છે.",
+          "literal": "a mí esta canción gusta",
+          "significado": "me gusta esta canción"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમને આ બાગ ગમે છે?",
+          "literal": "a usted este jardín gusta",
+          "significado": "¿le gusta este jardín?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "સીમાને ત્યાંના લોકો ગમે છે.",
+          "literal": "a Seema de-allá gente gusta",
+          "significado": "a Seema le gusta la gente de allá"
+        }
+      ]
+    },
+    {
+      "destacado": true,
+      "practica_flash": [
+        "6"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "En negativo, <span class=\"gu\">ગમે</span> cambia según lo que gusta, como <span class=\"gu\">મારો · મારી · મારું</span>: <span class=\"gu\">ગમતો · ગમતી · ગમતું નથી</span>, y en plural <span class=\"gu\">ગમતા નથી</span> (<span class=\"gu\">લોકો ગમતા નથી</span>). Nunca «ગમે નથી».",
+          "gu": "ગમતું"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને આ બાગ ગમતો નથી.",
+          "literal": "a mí este jardín no gusta (él)",
+          "significado": "no me gusta este jardín"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને આ જગ્યા ગમતી નથી.",
+          "literal": "a mí este lugar no gusta (ella)",
+          "significado": "no me gusta este lugar"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને આ ગીત ગમતું નથી.",
+          "literal": "a mí esta canción no gusta (eso)",
+          "significado": "no me gusta esta canción"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "3",
+        "4"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Para la predicación:</strong> <span class=\"gu\">તમને શું લાગે છે?</span> invita a dar su opinión. Y para contestar: <span class=\"gu\">મને લાગે છે કે…</span>"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમને શું લાગે છે?",
+          "literal": "a usted qué parece",
+          "significado": "¿qué le parece?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને લાગે છે કે તે સાચું છે.",
+          "literal": "a mí parece que eso verdadero es",
+          "significado": "creo que es verdad"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "2"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Con <span class=\"gu\">ખબર</span> («noticia») se dice «saber»: la persona también va con <span class=\"gu\">-ને</span>.",
+          "gu": "ખ"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને ખબર છે.",
+          "literal": "a mí noticia hay",
+          "significado": "lo sé"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને ખબર નથી.",
+          "literal": "a mí noticia no hay",
+          "significado": "no sé"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમને ખબર છે?",
+          "literal": "a usted noticia hay",
+          "significado": "¿usted sabe?"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "8",
+        "10"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Frases hechas del diálogo:"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "કૃપા કરીને",
+          "literal": "favor haciendo",
+          "significado": "por favor"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "સાચું કહું તો",
+          "literal": "verdad si digo",
+          "significado": "para serle sincera"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને ગમશે!",
+          "literal": "a mí gustará",
+          "significado": "¡me gustaría!"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "પૂછીને તમને કહીશ",
+          "literal": "tras preguntar, a usted diré",
+          "significado": "le pregunto y le aviso · -ીને = «después de…»"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ત્યાંના લોકો",
+          "literal": "de-allá gente",
+          "significado": "la gente de allá · -ના = «de»"
+        }
+      ]
+    }
+  ],
+  "fin_pantalla": {
+    "titulo": "Ya sabes decir lo que piensas",
+    "texto": "Con મને + ગમે, લાગે y ખબર puedes decir qué te gusta, qué te parece y qué sabes. ¡Vamos a crear algunas oraciones!",
+    "boton_extra": {
+      "habilitado": true,
+      "caption": "🎉Vamos a crear oraciones🥳",
+      "pagina": "compone.html"
+    }
+  }
+}

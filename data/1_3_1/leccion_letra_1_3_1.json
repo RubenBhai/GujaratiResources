@@ -1,0 +1,29 @@
+{
+  "leccion": "1.3.1",
+  "home": "leccion_intro.html?leccion=1.3.1",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.3.1",
+  "siguiente_leccion": "contenido_modulo.html?modulo=1.3",
+  "letras": [
+    {
+      "consonante": "ખ",
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\">kha</strong>: una «k» con un soplo de aire; no es la «j» española. Ojo: se parece a <span class=\"gu\">ર</span> + <span class=\"gu\">વ</span> juntas (en <span class=\"gu\">ખ</span> van pegadas; en <span class=\"gu\">રવિવાર</span>, separadas). Ejemplo: <span class=\"gu\">ખબર</span> (noticia)",
+      "audio": "audios/clase_1_1/audio_alfa_m_kha.mp3",
+      "reto_flash_json": "Leccion_1_3_1_c1",
+      "plana": "leccion_plana.html?leccion=1.3.1&item=1"
+    },
+    {
+      "consonante": "ગ",
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\">ga</strong>, como en «gato», nunca como en «gente»: <span class=\"gu\">ગી</span> se lee «gui», como en «guitarra». Ejemplo: <span class=\"gu\">ગીત</span> (canción)",
+      "audio": "audios/clase_1_1/audio_alfa_m_ga.mp3",
+      "reto_flash_json": "Leccion_1_3_1_c2",
+      "plana": "leccion_plana.html?leccion=1.3.1&item=2"
+    },
+    {
+      "consonante": "ચ",
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\">cha</strong>, como en «chico». Ejemplo: <span class=\"gu\">ચા</span> (té)",
+      "audio": "audios/clase_1_1/audio_alfa_m_cha.mp3",
+      "reto_flash_json": "Leccion_1_3_1_c3",
+      "plana": "leccion_plana.html?leccion=1.3.1&item=3"
+    }
+  ]
+}

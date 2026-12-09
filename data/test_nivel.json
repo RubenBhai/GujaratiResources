@@ -228,6 +228,44 @@
      ]
     }
    ]
+  },
+  {
+   "leccion": "1.3.1",
+   "preguntas": [
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_khabar.mp3",
+     "correcta": "ખબર",
+     "opciones": [
+      "ખબર",
+      "ખુશ",
+      "ખૂબ"
+     ],
+     "significado": "noticia · મને ખબર છે = sé"
+    },
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_vichaar.mp3",
+     "correcta": "વિચાર",
+     "opciones": [
+      "વિચાર",
+      "વચન",
+      "ચિંતા"
+     ],
+     "significado": "idea, pensamiento"
+    },
+    {
+     "tipo": "significa",
+     "gu": "તમને શું લાગે છે?",
+     "audio": "audios/clase_1_1/audio_m_tamne_shu(m)_laage_chhe.mp3",
+     "correcta": "¿Qué le parece?",
+     "opciones": [
+      "¿Qué le parece?",
+      "¿Qué le gusta?",
+      "¿Qué sabe usted?"
+     ]
+    }
+   ]
   }
  ]
 }

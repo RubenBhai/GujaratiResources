@@ -1,0 +1,50 @@
+{
+  "modulo": "1.3",
+  "atras": "contenido.html",
+  "home": "contenido.html",
+  "badge": "Opina y queda para otro día",
+  "titulo": "Lo que vas a aprender",
+  "subtitulo_html": "<span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">તમને શું લાગે છે?</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">¿Qué le parece?</span><br><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">મને ગમશે</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">Me gustaría</span><br><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ફરી મળીશું</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">Nos vemos</span>",
+  "secciones": [
+    {
+      "tipo": "info_box",
+      "columna": "izq",
+      "html": "<strong>💬 Ahora, a conversar de verdad</strong><br>En este módulo aprendes a <strong>decir lo que piensas</strong>: qué te gusta, qué te parece y qué sabes. Y a <strong>quedar para otro día</strong>, como en una revisita."
+    },
+    {
+      "tipo": "lista_lecciones",
+      "columna": "der",
+      "label": "Las {n} lecciones",
+      "items": [
+        {
+          "numero": 1,
+          "titulo": "તમને શું લાગે છે? - ¿qué le parece?",
+          "sub_html": "consonantes: <strong>ખ ગ ચ</strong><br>vocal independiente: <strong>ઋ</strong><br>vocal abreviada (matra): <strong>ૃ</strong><br>signo: <strong>ઃ</strong> (dos puntitos)",
+          "estado": "activa",
+          "codigo_leccion": "1.3.1"
+        },
+        {
+          "numero": 2,
+          "titulo": "Próximamente",
+          "sub_html": "consonantes: <strong>ટ ડ ધ</strong>",
+          "estado": "proxima",
+          "codigo_leccion": "1.3.2"
+        },
+        {
+          "numero": 3,
+          "titulo": "Próximamente",
+          "sub_html": "consonantes: <strong>ફ ભ ળ</strong>",
+          "estado": "proxima",
+          "codigo_leccion": "1.3.3"
+        },
+        {
+          "numero": 4,
+          "titulo": "Repaso del módulo",
+          "sub_html": "repasa los módulos 1.1 a 1.3",
+          "estado": "proxima",
+          "codigo_leccion": "1.3.R"
+        }
+      ]
+    }
+  ]
+}

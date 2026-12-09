@@ -1,0 +1,105 @@
+{
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "leccion": "1.3.1",
+  "resumen": {
+    "consonantes": 3,
+    "vocales": 1,
+    "palabras": 15,
+    "frase_ejemplo": "તમને શું લાગે છે?"
+  },
+  "letras_aprendidas": [
+    "ખ",
+    "ગ",
+    "ચ",
+    "ઋ",
+    "ૃ",
+    "ઃ"
+  ],
+  "palabras_aprendidas": [
+    {
+      "gujarati": "ખબર",
+      "significa": "noticia"
+    },
+    {
+      "gujarati": "ખૂબ",
+      "significa": "mucho, muy"
+    },
+    {
+      "gujarati": "ખુશ",
+      "significa": "contento, feliz"
+    },
+    {
+      "gujarati": "વચન",
+      "significa": "promesa"
+    },
+    {
+      "gujarati": "કદાચ",
+      "significa": "quizás, tal vez"
+    },
+    {
+      "gujarati": "સાચું",
+      "significa": "verdadero, cierto"
+    },
+    {
+      "gujarati": "જગ્યા",
+      "significa": "lugar"
+    },
+    {
+      "gujarati": "ઉપયોગ",
+      "significa": "uso"
+    },
+    {
+      "gujarati": "દુઃખ",
+      "significa": "dolor, sufrimiento, pena"
+    },
+    {
+      "gujarati": "ગીત",
+      "significa": "canción"
+    },
+    {
+      "gujarati": "બાગ",
+      "significa": "jardín (el paraíso)"
+    },
+    {
+      "gujarati": "વખત",
+      "significa": "vez (= વાર)"
+    },
+    {
+      "gujarati": "ચિંતા",
+      "significa": "preocupación"
+    },
+    {
+      "gujarati": "વિચાર",
+      "significa": "idea, pensamiento"
+    },
+    {
+      "gujarati": "કૃપા",
+      "significa": "favor, bondad"
+    }
+  ],
+  "proxima_leccion": {
+    "cantidad_letras": 5,
+    "letras": [
+      "ટ",
+      "ડ",
+      "ધ",
+      "ઍ",
+      "ઑ",
+      "ૅ",
+      "ૉ"
+    ],
+    "codigo": "1.3.2"
+  },
+  "kahevat": {
+    "numero": 101,
+    "gujarati": "નમે તે સૌને ગમે",
+    "literal": "El que se inclina, a todos gusta",
+    "significa": "A la persona humilde todos la aprecian",
+    "equivalente": "La humildad abre todas las puertas",
+    "cuando": "Se dice de alguien que trata a los demás con humildad y respeto, y por eso todos lo quieren. Lleva ગમે y -ને, como મને ગમે છે.",
+    "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌખગચઋૃઃ",
+    "audio_m": "audios/clase_1_1/kahevat_1_3_1_m.mp3",
+    "audio_h": "audios/clase_1_1/kahevat_1_3_1_h.mp3"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "leccion": "1.3.1",
+  "anterior": "contenido_modulo.html?modulo=1.3",
+  "home": "contenido_modulo.html?modulo=1.3",
+  "empezar": "leccion_letra.html?leccion=1.3.1&item=1",
+  "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+  "pantallas": [
+    {
+      "badge": "Lección 1 · Módulo 3",
+      "titulo": "¿Qué le parece?",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">તમને શું લાગે છે?</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">¿qué le parece?</span></p>"
+        },
+        {
+          "tipo": "info-box",
+          "html": "<p>En esta lección aprenderás <strong>3 consonantes</strong>, la vocal <strong>ઋ</strong> con su matra y el signo <strong>ઃ</strong>. Con ellas podrás <strong>decir lo que piensas</strong>: lo que te gusta, lo que te parece y lo que sabes.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ખ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "kha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>k</strong> con un soplo de aire: <span class=\"gu\">ખબર</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ગ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "ga"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>g</strong> de <em>gato</em>: <span class=\"gu\">ગીત</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ચ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "cha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ch</strong> de <em>chico</em>: <span class=\"gu\">ચા</span>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 2
+      },
+      "boton_secundario": {
+        "tipo": "href",
+        "texto": "⏭️ Siguiente lección",
+        "destino": "contenido_modulo.html?modulo=1.3"
+      }
+    },
+    {
+      "badge": "La vocal ઋ y el signo ઃ",
+      "titulo": "La vocal ઋ y el signo ઃ",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p><span class=\"gu\">ઋ</span> suena <strong>ru</strong>, corta. Sola casi no se usa; lo común es su matra <span class=\"gu\">ૃ</span>, que va <strong>debajo</strong> de la consonante: <span class=\"gu\">ક</span> + <span class=\"gu\">ૃ</span> = <span class=\"gu\">કૃ</span> (kru), como en <span class=\"gu\">કૃપા</span>.</p><br><p>El signo <span class=\"gu\">ઃ</span> son <strong>dos puntitos</strong> después de la letra, y casi no se oye: <span class=\"gu\">દુઃખ</span> se dice «dukh». Casi solo lo verás en <span class=\"gu\">દુઃખ</span> y <span class=\"gu\">દુઃખી</span>.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઋ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "'ru'"
+              },
+              {
+                "tipo": "matra",
+                "valor": "ૃ"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "દુઃખ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "'dukh'"
+              },
+              {
+                "tipo": "matra",
+                "valor": "ઃ"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 3
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 1
+      }
+    },
+    {
+      "badge": "Resumen",
+      "titulo": "Las consonantes y sus matras",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Mira cómo se combinan las letras nuevas con las matras que ya conoces:</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gujarati",
+            "Sonido",
+            "Matra",
+            "Letra+Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ખ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>kha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ુ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ખ + ુ  =  ખુ (khu)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ગ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ga</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ી"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ગ + ી  =  ગી (guii)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ચ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>cha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ા"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ચ + ા  =  ચા (chaa)</strong>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "empezar_leccion",
+        "texto": "¡Empezar la lección! →"
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 2
+      }
+    }
+  ]
+}

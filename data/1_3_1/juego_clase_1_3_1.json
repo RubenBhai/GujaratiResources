@@ -1,0 +1,207 @@
+{
+  "leccion": "1.3.1",
+  "letters": [
+    {
+      "letter": "ખ",
+      "answer": "kha",
+      "audio": "audios/clase_1_1/audio_alfa_m_kha.mp3"
+    },
+    {
+      "letter": "ગ",
+      "answer": "ga",
+      "audio": "audios/clase_1_1/audio_alfa_m_ga.mp3"
+    },
+    {
+      "letter": "ચ",
+      "answer": "cha",
+      "audio": "audios/clase_1_1/audio_alfa_m_cha.mp3"
+    },
+    {
+      "letter": "ઋ",
+      "answer": "ru",
+      "audio": "audios/clase_1_1/audio_alfa_m_ru.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ખા",
+      "answer": "khaa",
+      "audio": "audios/clase_1_1/audio_m_khaa.mp3"
+    },
+    {
+      "letter": "ખી",
+      "answer": "khii",
+      "audio": "audios/clase_1_1/audio_m_khii.mp3"
+    },
+    {
+      "letter": "ખુ",
+      "answer": "khu",
+      "audio": "audios/clase_1_1/audio_m_khu.mp3"
+    },
+    {
+      "letter": "ખે",
+      "answer": "khe",
+      "audio": "audios/clase_1_1/audio_m_khe.mp3"
+    },
+    {
+      "letter": "ખો",
+      "answer": "kho",
+      "audio": "audios/clase_1_1/audio_m_kho.mp3"
+    },
+    {
+      "letter": "ગા",
+      "answer": "gaa",
+      "audio": "audios/clase_1_1/audio_m_gaa.mp3"
+    },
+    {
+      "letter": "ગી",
+      "answer": "guii",
+      "audio": "audios/clase_1_1/audio_m_gii.mp3"
+    },
+    {
+      "letter": "ગુ",
+      "answer": "gu",
+      "audio": "audios/clase_1_1/audio_m_gu.mp3"
+    },
+    {
+      "letter": "ગે",
+      "answer": "gue",
+      "audio": "audios/clase_1_1/audio_m_ge.mp3"
+    },
+    {
+      "letter": "ગો",
+      "answer": "go",
+      "audio": "audios/clase_1_1/audio_m_go.mp3"
+    },
+    {
+      "letter": "ચા",
+      "answer": "chaa",
+      "audio": "audios/clase_1_1/audio_m_chaa.mp3"
+    },
+    {
+      "letter": "ચી",
+      "answer": "chii",
+      "audio": "audios/clase_1_1/audio_m_chii.mp3"
+    },
+    {
+      "letter": "ચુ",
+      "answer": "chu",
+      "audio": "audios/clase_1_1/audio_m_chu.mp3"
+    },
+    {
+      "letter": "ચે",
+      "answer": "che",
+      "audio": "audios/clase_1_1/audio_m_che.mp3"
+    },
+    {
+      "letter": "ચો",
+      "answer": "cho",
+      "audio": "audios/clase_1_1/audio_m_cho.mp3"
+    },
+    {
+      "letter": "કૃ",
+      "answer": "kru",
+      "audio": "audios/clase_1_1/audio_m_kru.mp3"
+    },
+    {
+      "letter": "હૃ",
+      "answer": "hru",
+      "audio": "audios/clase_1_1/audio_m_hru.mp3"
+    },
+    {
+      "letter": "વૃ",
+      "answer": "vru",
+      "audio": "audios/clase_1_1/audio_m_vru.mp3"
+    },
+    {
+      "letter": "ખબર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_khabar.mp3",
+      "significado": "noticia"
+    },
+    {
+      "letter": "ખૂબ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_khuub.mp3",
+      "significado": "mucho, muy"
+    },
+    {
+      "letter": "ખુશ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_khush.mp3",
+      "significado": "contento, feliz"
+    },
+    {
+      "letter": "વચન",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vachan.mp3",
+      "significado": "promesa"
+    },
+    {
+      "letter": "કદાચ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_kadaach.mp3",
+      "significado": "quizás, tal vez"
+    },
+    {
+      "letter": "સાચું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_saachu(m).mp3",
+      "significado": "verdadero, cierto"
+    },
+    {
+      "letter": "જગ્યા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_jagyaa.mp3",
+      "significado": "lugar"
+    },
+    {
+      "letter": "ઉપયોગ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_upyog.mp3",
+      "significado": "uso"
+    },
+    {
+      "letter": "દુઃખ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_duhkh.mp3",
+      "significado": "dolor, sufrimiento, pena"
+    },
+    {
+      "letter": "ગીત",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_giit.mp3",
+      "significado": "canción"
+    },
+    {
+      "letter": "બાગ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_baag.mp3",
+      "significado": "jardín (el paraíso)"
+    },
+    {
+      "letter": "વખત",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vakhat.mp3",
+      "significado": "vez (= વાર)"
+    },
+    {
+      "letter": "ચિંતા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_chintaa.mp3",
+      "significado": "preocupación"
+    },
+    {
+      "letter": "વિચાર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vichaar.mp3",
+      "significado": "idea, pensamiento"
+    },
+    {
+      "letter": "કૃપા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_krupaa.mp3",
+      "significado": "favor, bondad"
+    }
+  ]
+}

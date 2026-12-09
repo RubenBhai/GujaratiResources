@@ -1,0 +1,124 @@
+{
+  "leccion": "1.3.1",
+  "titulo": "Arma tus propias oraciones",
+  "subtitulo": "Elige una opción de cada columna. Todas las combinaciones son correctas.",
+  "generadores": [
+    {
+      "nombre": "¿Qué te gusta?",
+      "instruccion": "La persona va con -ને; ગમે છે no cambia.",
+      "columnas": [
+        {
+          "pregunta": "¿a quién?",
+          "pregunta_gu": "કોને?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "મને",
+              "es": "a mí",
+              "audio": "audios/clase_1_1/audio_m_mane.mp3"
+            },
+            {
+              "gu": "તમને",
+              "es": "a usted",
+              "audio": "audios/clase_1_1/audio_m_tamne.mp3"
+            },
+            {
+              "gu": "સીમાને",
+              "es": "a Seema",
+              "audio": "audios/clase_1_1/audio_m_siimaane.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿qué?",
+          "pregunta_gu": "શું?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "આ ગીત",
+              "es": "esta canción",
+              "audio": "audios/clase_1_1/audio_m_aa_giit.mp3"
+            },
+            {
+              "gu": "આ બાગ",
+              "es": "este jardín",
+              "audio": "audios/clase_1_1/audio_m_aa_baag.mp3"
+            },
+            {
+              "gu": "આ જગ્યા",
+              "es": "este lugar",
+              "audio": "audios/clase_1_1/audio_m_aa_jagyaa.mp3"
+            },
+            {
+              "gu": "આ કલમ",
+              "es": "este versículo",
+              "audio": "audios/clase_1_1/audio_m_aa_kalam.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "gusta",
+          "pregunta_gu": "ગમે છે",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "ગમે છે",
+              "es": "gusta",
+              "audio": "audios/clase_1_1/audio_m_game_chhe.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Me parece que…",
+      "instruccion": "મને લાગે છે કે abre la opinión; después va una frase completa.",
+      "columnas": [
+        {
+          "pregunta": "me parece que",
+          "pregunta_gu": "મને લાગે છે કે",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "મને લાગે છે કે",
+              "es": "me parece que",
+              "audio": "audios/clase_1_1/audio_m_mane_laage_chhe_ke.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿qué?",
+          "pregunta_gu": "શું?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "તે સાચું છે",
+              "es": "es verdad",
+              "audio": "audios/clase_1_1/audio_m_te_saachu(m)_chhe.mp3"
+            },
+            {
+              "gu": "આ જગ્યા સરસ છે",
+              "es": "este lugar es bonito",
+              "audio": "audios/clase_1_1/audio_m_aa_jagyaa_saras_chhe.mp3"
+            },
+            {
+              "gu": "સીમા ખુશ છે",
+              "es": "Seema está contenta",
+              "audio": "audios/clase_1_1/audio_m_siimaa_khush_chhe.mp3"
+            },
+            {
+              "gu": "તેમની પાસે સમય છે",
+              "es": "ella tiene tiempo",
+              "audio": "audios/clase_1_1/audio_m_temnii_paase_samay_chhe.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

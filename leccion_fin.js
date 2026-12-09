@@ -89,7 +89,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     if(r.texto_html) document.getElementById('subtitle').innerHTML = r.texto_html; else   // X.X.R (20-nov-2026)
     document.getElementById('subtitle').innerHTML =
       'Aprendiste <strong>' + r.consonantes + ' consonantes</strong>, ' +
-      '<strong>' + r.vocales + ' vocales</strong> y ' +
+      '<strong>' + r.vocales + (r.vocales === 1 ? ' vocal' : ' vocales') + '</strong> y ' +
       '<strong>' + r.palabras + ' palabras</strong> de verdad. ' +
       '¡Ya puedes preguntar <span class="gu-inline">' + r.frase_ejemplo + '</span>!';
 

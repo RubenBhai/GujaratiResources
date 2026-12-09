@@ -1,0 +1,238 @@
+{
+  "leccion": "1.3.1",
+  "titulo": "¡A pensar!",
+  "intro": "Escucha, lee o mira, y responde. Entiende lo que pasa y elige la respuesta correcta.",
+  "actividades": [
+    {
+      "id": "a1",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "મને આ ગીત ગમે છે."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué dice?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Me gusta esta canción.",
+              "correcta": true
+            },
+            {
+              "texto": "Esta canción es mía."
+            },
+            {
+              "texto": "No me gusta esta canción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_1_04.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué le pareció a Seema la reunión?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Le gustó mucho.",
+              "correcta": true
+            },
+            {
+              "texto": "No le gustó."
+            },
+            {
+              "texto": "No sabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_1_11.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué responde Seema?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Que no sabe.",
+              "correcta": true
+            },
+            {
+              "texto": "Que sí."
+            },
+            {
+              "texto": "Que mañana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_giit.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_giit_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_baag_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_jagyaa_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_khush.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Cómo está?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_khush_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_dukhii_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_chintaamaa(m)_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_1_06.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Ordena lo que escuchaste",
+          "modo": "ordenar",
+          "respuesta": [
+            "પણ",
+            "મને",
+            "એક",
+            "વાતની",
+            "ખબર",
+            "નથી"
+          ],
+          "distractores": [
+            "છે",
+            "ગમે"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "¿qué le parece?"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Elige la frase",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "તમને શું લાગે છે?",
+              "correcta": true
+            },
+            {
+              "texto": "તમને શું ગમે છે?"
+            },
+            {
+              "texto": "તમે શું કરો છો?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "મને ખબર નથી."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "No sé.",
+              "correcta": true
+            },
+            {
+              "texto": "No me gusta."
+            },
+            {
+              "texto": "No me parece."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "મને ગમતું નથી."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "No me gusta.",
+              "correcta": true
+            },
+            {
+              "texto": "Me gusta mucho."
+            },
+            {
+              "texto": "No sé."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

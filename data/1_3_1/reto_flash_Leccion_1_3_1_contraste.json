@@ -1,0 +1,89 @@
+{
+  "leccion": "1.3.1",
+  "titulo": "Contraste: ખ/બ, ચ/ય y ુ/ૃ",
+  "badge": "Contraste",
+  "letters": [
+    {
+      "letter": "ખ",
+      "answer": "kha",
+      "audio": "audios/clase_1_1/audio_alfa_m_kha.mp3"
+    },
+    {
+      "letter": "બ",
+      "answer": "ba",
+      "audio": "audios/clase_1_1/audio_alfa_m_ba.mp3"
+    },
+    {
+      "letter": "ચ",
+      "answer": "cha",
+      "audio": "audios/clase_1_1/audio_alfa_m_cha.mp3"
+    },
+    {
+      "letter": "ય",
+      "answer": "ya",
+      "audio": "audios/clase_1_1/audio_alfa_m_ya.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ખા",
+      "answer": "khaa",
+      "audio": "audios/clase_1_1/audio_m_khaa.mp3"
+    },
+    {
+      "letter": "બા",
+      "answer": "baa",
+      "audio": "audios/clase_1_1/audio_m_baa.mp3"
+    },
+    {
+      "letter": "ખી",
+      "answer": "khii",
+      "audio": "audios/clase_1_1/audio_m_khii.mp3"
+    },
+    {
+      "letter": "બી",
+      "answer": "bii",
+      "audio": "audios/clase_1_1/audio_m_bii.mp3"
+    },
+    {
+      "letter": "ખો",
+      "answer": "kho",
+      "audio": "audios/clase_1_1/audio_m_kho.mp3"
+    },
+    {
+      "letter": "બો",
+      "answer": "bo",
+      "audio": "audios/clase_1_1/audio_m_bo.mp3"
+    },
+    {
+      "letter": "ચા",
+      "answer": "chaa",
+      "audio": "audios/clase_1_1/audio_m_chaa.mp3"
+    },
+    {
+      "letter": "યા",
+      "answer": "yaa",
+      "audio": "audios/clase_1_1/audio_m_yaa.mp3"
+    },
+    {
+      "letter": "કુ",
+      "answer": "ku",
+      "audio": "audios/clase_1_1/audio_m_ku.mp3"
+    },
+    {
+      "letter": "કૃ",
+      "answer": "kru",
+      "audio": "audios/clase_1_1/audio_m_kru.mp3"
+    },
+    {
+      "letter": "વુ",
+      "answer": "vu",
+      "audio": "audios/clase_1_1/audio_m_vu.mp3"
+    },
+    {
+      "letter": "વૃ",
+      "answer": "vru",
+      "audio": "audios/clase_1_1/audio_m_vru.mp3"
+    }
+  ]
+}

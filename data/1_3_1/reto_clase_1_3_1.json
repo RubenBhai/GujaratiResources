@@ -1,0 +1,144 @@
+{
+  "leccion": "1.3.1",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "nivel1": {
+    "instruccion": "Lee el texto y toca cada etiqueta cada vez que encuentres ese elemento.",
+    "maxSesiones": 2,
+    "texto": "સીમાને ગીત ગમે છે. વીણા કહે છે: કૃપા કરીને આ કલમ વાંચો. સીમા વિચાર કરે છે. તેને દુનિયાના દુઃખની ચિંતા છે. મનિષા તેને બાઇબલમાંથી શીખવશે, અને સીમા ખુશ છે.",
+    "elementos": [
+      "ખ",
+      "ગ",
+      "ચ",
+      "ૃ",
+      "ઃ"
+    ]
+  },
+  "nivel2": {
+    "instruccion": "Escucha el audio y toca la etiqueta cada vez que escuches esa palabra.",
+    "sesiones": [
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_1_audio_1.mp3",
+        "elemento": "ગીત",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_1_audio_2.mp3",
+        "elemento": "ખબર",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_1_audio_3.mp3",
+        "elemento": "ખુશ",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_1_audio_4.mp3",
+        "elemento": "કૃપા",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_1_audio_5.mp3",
+        "elemento": "સાચું",
+        "respuesta": 3
+      }
+    ]
+  },
+  "nivel3": {
+    "instruccion": "Pronuncia cada frase. Gemini evaluará tu pronunciación.",
+    "maxSesiones": 2,
+    "elementos": [
+      {
+        "gujarati": "મને આ ગીત ગમે છે."
+      },
+      {
+        "gujarati": "તમને શું લાગે છે?"
+      },
+      {
+        "gujarati": "મને ખબર નથી."
+      },
+      {
+        "gujarati": "કૃપા કરીને આ કલમ વાંચો."
+      }
+    ]
+  },
+  "nivel4": {
+    "instruccion": "Escucha el audio y toca las palabras en Gujarati para completar la oración.",
+    "sesiones": [
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_3_1_06.mp3",
+        "oracion_completa": "પણ મને એક વાતની ખબર નથી.",
+        "espanol": "Pero hay algo que no sé."
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_3_1_04.mp3",
+        "oracion_completa": "મને બહુ ગમ્યું! ત્યાંના લોકો ખૂબ સારા છે.",
+        "espanol": "¡Me gustó mucho! La gente de allá es muy buena."
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_3_1_13.mp3",
+        "oracion_completa": "મને ગમશે! તેમની પાસે ક્યારે સમય છે?",
+        "espanol": "¡Me gustaría! ¿Cuándo tiene tiempo ella?"
+      }
+    ]
+  },
+  "nivel6": {
+    "instruccion": "Escucha cada parte y repítela en voz alta. La frase irá creciendo.",
+    "oraciones": [
+      {
+        "oracion_completa": "તમને શું લાગે છે",
+        "espanol": "¿Qué le parece?",
+        "fragmentos": [
+          {
+            "texto": "છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_01_frag_1.mp3"
+          },
+          {
+            "texto": "લાગે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_01_frag_2.mp3"
+          },
+          {
+            "texto": "શું લાગે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_01_frag_3.mp3"
+          },
+          {
+            "texto": "તમને શું લાગે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_01_frag_4.mp3"
+          }
+        ]
+      },
+      {
+        "oracion_completa": "મને આ ગીત બહુ ગમે છે",
+        "espanol": "Me gusta mucho esta canción",
+        "fragmentos": [
+          {
+            "texto": "છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_02_frag_1.mp3"
+          },
+          {
+            "texto": "ગમે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_02_frag_2.mp3"
+          },
+          {
+            "texto": "બહુ ગમે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_02_frag_3.mp3"
+          },
+          {
+            "texto": "ગીત બહુ ગમે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_02_frag_4.mp3"
+          },
+          {
+            "texto": "આ ગીત બહુ ગમે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_02_frag_5.mp3"
+          },
+          {
+            "texto": "મને આ ગીત બહુ ગમે છે",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_1_02_frag_6.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  "video_jw": false,
+  "cantar_jw": true
+}

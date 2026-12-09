@@ -1,0 +1,58 @@
+{
+  "leccion": "1.3.1",
+  "home": "leccion_intro.html?leccion=1.3.1",
+  "badge": "Canta en gujarati",
+  "titulo": "Aprende cantando",
+  "lead": "Canto 74: રાજ્યનું ગીત ગાઈએ — «Ven a cantar la gran canción del Reino». Con lo que ya sabes puedes leer 8 de cada 10 palabras.",
+  "antes": {
+    "titulo": "Busca estas en la letra",
+    "palabras": [
+      {
+        "gu": "ગીત",
+        "es": "canción"
+      },
+      {
+        "gu": "ખુશીથી",
+        "es": "con alegría"
+      },
+      {
+        "gu": "ચાલો",
+        "es": "¡vamos!"
+      },
+      {
+        "gu": "ખૂણે",
+        "es": "rincón · હર ખૂણે = en cada rincón"
+      }
+    ]
+  },
+  "escuchar": {
+    "titulo": "Primero, lee con la música",
+    "descripcion": "Suena la música con la letra en pantalla. Esta vez no cantes: sigue la letra con la vista y busca las palabras de la lección.",
+    "boton": "📖 Leer con la música",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si leíste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૭૪-રાજ્યનું-ગીત-ગાઈએ/?content=video"
+  },
+  "cantar": {
+    "titulo": "Ahora, canta tú",
+    "descripcion": "La misma música y la misma letra. Ahora te toca a ti: canta leyendo las palabras a tu propio ritmo.",
+    "boton": "🎤 Cantar",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si cantaste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૭૪-રાજ્યનું-ગીત-ગાઈએ/?content=video"
+  },
+  "despues": {
+    "titulo": "Después de cantar",
+    "escuchar": [
+      "En el título ya está <b class=\"gu\">ગીત</b>, una de las palabras de esta lección.",
+      "<b class=\"gu\">ખુશીથી</b> es <b class=\"gu\">ખુશી</b> («alegría», que viene de <b class=\"gu\">ખુશ</b>, contento) + <b class=\"gu\">-થી</b>: «con alegría». ¡Como el nombre del cancionero, <b class=\"gu\">ખુશીથી ગાઓ</b>!",
+      "La primera palabra de la canción es <b class=\"gu\">ચાલો</b>, «¡vamos!», con la nueva <b class=\"gu\">ચ</b>."
+    ],
+    "cantar": [
+      "¿Encontraste <b class=\"gu\">ગીત</b> y <b class=\"gu\">ખુશીથી</b>?",
+      "¿Te fijaste? <b class=\"gu\">સ્તુતિગીત</b> es un «canto de alabanza»: lleva <b class=\"gu\">ગીત</b> al final."
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.3.1",
+  "continuar_caption": "Continuar →"
+}

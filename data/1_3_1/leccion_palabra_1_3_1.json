@@ -1,0 +1,145 @@
+{
+  "leccion": "1.3.1",
+  "home": "leccion_intro.html?leccion=1.3.1",
+  "anterior_primera": "leccion_palabra_intro.html?leccion=1.3.1",
+  "practicar": "practica.html?modulo=1.3&leccion=1",
+  "siguiente_leccion": "contenido_modulo.html?modulo=1.3",
+  "siguiente_final": "juego.html?leccion=1.3.1",
+  "palabras": [
+    {
+      "gujarati": "ખબર",
+      "dictado": "ખબર",
+      "significado": "noticia",
+      "imagen": "imagenes/Clase_1_1/img_khabar.jpg",
+      "pronunciacion": "ખ-બર<br>મને ખબર છે = sé",
+      "audioH": "audios/clase_1_1/audio_h_khabar.mp3",
+      "audioM": "audios/clase_1_1/audio_m_khabar.mp3"
+    },
+    {
+      "gujarati": "ખૂબ",
+      "dictado": "ખૂબ",
+      "significado": "mucho, muy",
+      "imagen": "imagenes/Clase_1_1/img_khuub.jpg",
+      "pronunciacion": "ખૂબ",
+      "audioH": "audios/clase_1_1/audio_h_khuub.mp3",
+      "audioM": "audios/clase_1_1/audio_m_khuub.mp3"
+    },
+    {
+      "gujarati": "ખુશ",
+      "dictado": "ખુશ",
+      "significado": "contento, feliz",
+      "imagen": "imagenes/Clase_1_1/img_khush.jpg",
+      "pronunciacion": "ખુશ",
+      "audioH": "audios/clase_1_1/audio_h_khush.mp3",
+      "audioM": "audios/clase_1_1/audio_m_khush.mp3"
+    },
+    {
+      "gujarati": "વચન",
+      "dictado": "વચન",
+      "significado": "promesa",
+      "imagen": "imagenes/Clase_1_1/img_vachan.jpg",
+      "pronunciacion": "વ-ચન<br>ઈશ્વરનું વચન = la Palabra de Dios",
+      "audioH": "audios/clase_1_1/audio_h_vachan.mp3",
+      "audioM": "audios/clase_1_1/audio_m_vachan.mp3"
+    },
+    {
+      "gujarati": "કદાચ",
+      "dictado": "કદાચ",
+      "significado": "quizás, tal vez",
+      "imagen": "imagenes/Clase_1_1/img_kadaach.jpg",
+      "pronunciacion": "ક-દાચ",
+      "audioH": "audios/clase_1_1/audio_h_kadaach.mp3",
+      "audioM": "audios/clase_1_1/audio_m_kadaach.mp3"
+    },
+    {
+      "gujarati": "સાચું",
+      "dictado": "સાચું",
+      "significado": "verdadero, cierto",
+      "imagen": "imagenes/Clase_1_1/img_saachu(m).jpg",
+      "pronunciacion": "સા-ચું",
+      "audioH": "audios/clase_1_1/audio_h_saachu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_saachu(m).mp3"
+    },
+    {
+      "gujarati": "જગ્યા",
+      "dictado": "જગ્યા",
+      "significado": "lugar",
+      "imagen": "imagenes/Clase_1_1/img_jagyaa.jpg",
+      "pronunciacion": "જ-ગ્યા",
+      "audioH": "audios/clase_1_1/audio_h_jagyaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_jagyaa.mp3"
+    },
+    {
+      "gujarati": "ઉપયોગ",
+      "dictado": "ઉપયોગ",
+      "significado": "uso",
+      "imagen": "imagenes/Clase_1_1/img_upyog.jpg",
+      "pronunciacion": "ઉપ-યોગ<br>ઉપયોગ કરવો = usar",
+      "audioH": "audios/clase_1_1/audio_h_upyog.mp3",
+      "audioM": "audios/clase_1_1/audio_m_upyog.mp3"
+    },
+    {
+      "gujarati": "દુઃખ",
+      "dictado": "દુઃખ",
+      "significado": "dolor, sufrimiento, pena",
+      "imagen": "imagenes/Clase_1_1/img_duhkh.jpg",
+      "pronunciacion": "દુઃખ",
+      "audioH": "audios/clase_1_1/audio_h_duhkh.mp3",
+      "audioM": "audios/clase_1_1/audio_m_duhkh.mp3"
+    },
+    {
+      "gujarati": "ગીત",
+      "dictado": "ગીત",
+      "significado": "canción",
+      "imagen": "imagenes/Clase_1_1/img_giit.jpg",
+      "pronunciacion": "ગીત",
+      "audioH": "audios/clase_1_1/audio_h_giit.mp3",
+      "audioM": "audios/clase_1_1/audio_m_giit.mp3"
+    },
+    {
+      "gujarati": "બાગ",
+      "dictado": "બાગ",
+      "significado": "jardín (el paraíso)",
+      "imagen": "imagenes/Clase_1_1/img_baag.jpg",
+      "pronunciacion": "બાગ",
+      "audioH": "audios/clase_1_1/audio_h_baag.mp3",
+      "audioM": "audios/clase_1_1/audio_m_baag.mp3"
+    },
+    {
+      "gujarati": "વખત",
+      "dictado": "વખત",
+      "significado": "vez (= વાર)",
+      "imagen": "imagenes/Clase_1_1/img_vakhat.jpg",
+      "pronunciacion": "વ-ખત",
+      "audioH": "audios/clase_1_1/audio_h_vakhat.mp3",
+      "audioM": "audios/clase_1_1/audio_m_vakhat.mp3"
+    },
+    {
+      "gujarati": "ચિંતા",
+      "dictado": "ચિંતા",
+      "significado": "preocupación",
+      "imagen": "imagenes/Clase_1_1/img_chintaa.jpg",
+      "pronunciacion": "ચિં-તા",
+      "audioH": "audios/clase_1_1/audio_h_chintaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_chintaa.mp3"
+    },
+    {
+      "gujarati": "વિચાર",
+      "dictado": "વિચાર",
+      "significado": "idea, pensamiento",
+      "imagen": "imagenes/Clase_1_1/img_vichaar.jpg",
+      "pronunciacion": "વિ-ચાર",
+      "audioH": "audios/clase_1_1/audio_h_vichaar.mp3",
+      "audioM": "audios/clase_1_1/audio_m_vichaar.mp3"
+    },
+    {
+      "gujarati": "કૃપા",
+      "dictado": "કૃપા",
+      "significado": "favor, bondad",
+      "imagen": "imagenes/Clase_1_1/img_krupaa.jpg",
+      "pronunciacion": "કૃ-પા<br>કૃપા કરીને = por favor",
+      "audioH": "audios/clase_1_1/audio_h_krupaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_krupaa.mp3"
+    }
+  ]
+}
