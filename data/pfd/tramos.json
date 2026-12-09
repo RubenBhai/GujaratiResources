@@ -1535,7 +1535,759 @@
    "nombre": "1.4.1 → 1.4.3",
    "desde": "1.4.1",
    "hasta": "1.4.3",
-   "listo": false
+   "listo": true,
+   "palabras": [
+    {
+     "gu": "ઘર",
+     "es": "casa, hogar",
+     "sit": "puerta",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "આ અમારું ઘર છે.",
+      "es": "Esta es nuestra casa.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ઠીક",
+     "es": "bien (ઠીક છે: está bien)",
+     "sit": "puerta",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "ઠીક છે, હું પછી આવીશ.",
+      "es": "Está bien, vengo después.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "અઠવાડિયું",
+     "es": "semana",
+     "sit": "revisita",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "હું આવતા અઠવાડિયે ફરી આવીશ.",
+      "es": "Vuelvo la próxima semana.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ઘણું",
+     "es": "mucho",
+     "sit": "revisita",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "આ લેખમાંથી અમે ઘણું શીખ્યા.",
+      "es": "Aprendimos mucho de este artículo.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "પાઠ",
+     "es": "lección",
+     "sit": "estudio",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "આજે આપણે નવો પાઠ શરૂ કરીશું.",
+      "es": "Hoy empezamos una lección nueva.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "અઘરું",
+     "es": "difícil",
+     "sit": "estudio",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "શું આ અઘરું લાગે છે?",
+      "es": "¿Esto le parece difícil?",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ગોઠવણ",
+     "es": "arreglo, plan",
+     "sit": "reunion",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "પ્રચારમાં જવાની ગોઠવણ કેવી હોય છે?",
+      "es": "¿Cómo es el arreglo para ir a predicar?",
+      "audio": "audios/pfd/pfd_t3_d2_05.mp3"
+     }
+    },
+    {
+     "gu": "સંગઠન",
+     "es": "organización",
+     "sit": "reunion",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "યહોવાનું સંગઠન એક કુટુંબ જેવું છે.",
+      "es": "La organización de Jehová es como una familia.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ઠંડું",
+     "es": "frío",
+     "sit": "casa",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "આ પાણી બહુ ઠંડું છે.",
+      "es": "Esta agua está muy fría.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ઊઠવું",
+     "es": "levantarse",
+     "sit": "casa",
+     "lee": "1.4.1",
+     "ejemplo": {
+      "gu": "હું ઊઠ્યો ત્યારે માસી અહીં જ હતાં.",
+      "es": "Cuando me levanté, la tía estaba aquí.",
+      "audio": "audios/pfd/pfd_t3_d1_07.mp3"
+     }
+    },
+    {
+     "gu": "પત્રિકા",
+     "es": "tratado",
+     "sit": "puerta",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "નમસ્તે! હું તમારા માટે આ પત્રિકા લાવી છું.",
+      "es": "¡Hola! Le traje este tratado.",
+      "audio": "audios/pfd/pfd_t3_d4_11.mp3"
+     }
+    },
+    {
+     "gu": "ભાષા",
+     "es": "idioma",
+     "sit": "puerta",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "આ પત્રિકા તમારી ભાષામાં પણ છે.",
+      "es": "Este tratado también está en su idioma.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "શાસ્ત્ર",
+     "es": "las Escrituras",
+     "sit": "revisita",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "અને શાસ્ત્રમાંથી શું બતાવું?",
+      "es": "¿Y qué muestro de las Escrituras?",
+      "audio": "audios/pfd/pfd_t3_d4_07.mp3"
+     }
+    },
+    {
+     "gu": "વર્ષ",
+     "es": "año",
+     "sit": "revisita",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "અમે અહીં બે વર્ષથી રહીએ છીએ.",
+      "es": "Vivimos aquí desde hace dos años.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ચિત્ર",
+     "es": "imagen, dibujo",
+     "sit": "estudio",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "આ ચિત્રમાં તમે શું જુઓ છો?",
+      "es": "¿Qué ve en esta imagen?",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "અર્થ",
+     "es": "significado",
+     "sit": "estudio",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "આ કલમનો અર્થ શું છે?",
+      "es": "¿Qué significa este versículo?",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "પ્રાર્થના",
+     "es": "oración",
+     "sit": "reunion",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "ગીત પછી પ્રાર્થના થશે.",
+      "es": "Después de la canción va a haber una oración.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ચર્ચા",
+     "es": "análisis (de un tema)",
+     "sit": "reunion",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "રવિવારે આપણે ચોકીબુરજની ચર્ચા કરીએ છીએ.",
+      "es": "Los domingos analizamos La Atalaya.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "રાત્રે",
+     "es": "por la noche",
+     "sit": "casa",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "રાત્રે અમે સાથે જમીએ છીએ.",
+      "es": "Por la noche cenamos juntos.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "નિર્ણય",
+     "es": "decisión",
+     "sit": "casa",
+     "lee": "1.4.2",
+     "ejemplo": {
+      "gu": "આ નિર્ણય આપણે સાથે લઈશું.",
+      "es": "Esta decisión la tomaremos juntos.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "સાક્ષી",
+     "es": "testigo; Testigo de Jehová",
+     "sit": "puerta",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "અમે યહોવાના સાક્ષીઓ છીએ.",
+      "es": "Somos testigos de Jehová.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "પૃથ્વી",
+     "es": "la Tierra",
+     "sit": "puerta",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "પૃથ્વી એક સુંદર બગીચો બનશે.",
+      "es": "La Tierra será un hermoso jardín.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ઇચ્છા",
+     "es": "deseo, voluntad",
+     "sit": "revisita",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "ઈશ્વરની ઇચ્છા શું છે?",
+      "es": "¿Cuál es la voluntad de Dios?",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "મુશ્કેલી",
+     "es": "dificultad, problema",
+     "sit": "revisita",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "દરેક કુટુંબમાં મુશ્કેલીઓ આવે છે.",
+      "es": "En toda familia hay problemas.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "શ્રદ્ધા",
+     "es": "fe",
+     "sit": "estudio",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "યહોવામાં શ્રદ્ધા રાખો. તે તમારી સાથે છે.",
+      "es": "Tenga fe en Jehová. Él está con usted.",
+      "audio": "audios/pfd/pfd_t3_d5_07.mp3"
+     }
+    },
+    {
+     "gu": "શબ્દ",
+     "es": "palabra",
+     "sit": "estudio",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "આ શબ્દનો અર્થ શું છે?",
+      "es": "¿Qué significa esta palabra?",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "ઉત્તેજન",
+     "es": "ánimo (ઉત્તેજન આપવું: animar)",
+     "sit": "reunion",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "તમારા શબ્દોથી મને ઘણું ઉત્તેજન મળે છે.",
+      "es": "Sus palabras me animan mucho.",
+      "audio": "audios/pfd/pfd_t3_d5_08.mp3"
+     }
+    },
+    {
+     "gu": "ભક્તિ",
+     "es": "adoración",
+     "sit": "reunion",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "સભા યહોવાની ભક્તિનો એક ભાગ છે.",
+      "es": "La reunión es parte de la adoración a Jehová.",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "મમ્મી",
+     "es": "mamá",
+     "sit": "casa",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "મમ્મી, ચા તૈયાર છે?",
+      "es": "Mamá, ¿está listo el té?",
+      "audio": ""
+     }
+    },
+    {
+     "gu": "પપ્પા",
+     "es": "papá",
+     "sit": "casa",
+     "lee": "1.4.3",
+     "ejemplo": {
+      "gu": "પપ્પા આજે મોડા આવશે.",
+      "es": "Papá va a llegar tarde hoy.",
+      "audio": ""
+     }
+    }
+   ],
+   "dialogos": [
+    {
+     "id": "3-1",
+     "sit": "casa",
+     "titulo": "¿Quién vino?",
+     "lee": "1.4.1",
+     "lineas": [
+      {
+       "quien": "વીણા",
+       "gu": "હું ઘરે આવી ગઈ!",
+       "es": "¡Ya llegué a casa!",
+       "audio": "audios/pfd/pfd_t3_d1_01.mp3"
+      },
+      {
+       "quien": "રોહન",
+       "gu": "મા, તમે ક્યાં ગયાં હતાં?",
+       "es": "Mamá, ¿a dónde fuiste?",
+       "audio": "audios/pfd/pfd_t3_d1_02.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "હું બજારમાં ગઈ હતી.",
+       "es": "Fui al mercado.",
+       "audio": "audios/pfd/pfd_t3_d1_03.mp3"
+      },
+      {
+       "quien": "પરેશ",
+       "gu": "સીમાબેન આવ્યાં હતાં. તમને મળવા આવ્યાં હતાં.",
+       "es": "Vino Seema. Vino a verte.",
+       "audio": "audios/pfd/pfd_t3_d1_04.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "એમ? ક્યારે આવ્યાં હતાં?",
+       "es": "¿Ah, sí? ¿Cuándo vino?",
+       "audio": "audios/pfd/pfd_t3_d1_05.mp3"
+      },
+      {
+       "quien": "પરેશ",
+       "gu": "ચાર વાગ્યે. પણ તમે ઘરે ન હતાં, એટલે પાછાં ગયાં.",
+       "es": "A las cuatro. Pero tú no estabas en casa, así que se regresó.",
+       "audio": "audios/pfd/pfd_t3_d1_06.mp3"
+      },
+      {
+       "quien": "રોહન",
+       "gu": "હું ઊઠ્યો ત્યારે માસી અહીં જ હતાં.",
+       "es": "Cuando me levanté, la tía estaba aquí.",
+       "audio": "audios/pfd/pfd_t3_d1_07.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "એ ફરી ક્યારે આવશે?",
+       "es": "¿Cuándo vuelve?",
+       "audio": "audios/pfd/pfd_t3_d1_08.mp3"
+      },
+      {
+       "quien": "પરેશ",
+       "gu": "સાંજે છ વાગ્યે. એ તમારી સાથે પ્રચાર વિશે વાત કરવા માંગે છે.",
+       "es": "A las seis de la tarde. Quiere hablar contigo sobre la predicación.",
+       "audio": "audios/pfd/pfd_t3_d1_09.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "ઠીક છે. તો હું ઘરે જ રહીશ.",
+       "es": "Está bien. Entonces me quedo en casa.",
+       "audio": "audios/pfd/pfd_t3_d1_10.mp3"
+      },
+      {
+       "quien": "રોહન",
+       "gu": "મા, મને ઘણી ભૂખ લાગી છે!",
+       "es": "¡Mamá, tengo mucha hambre!",
+       "audio": "audios/pfd/pfd_t3_d1_11.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "આવ, તારા માટે નાસ્તો બનાવું.",
+       "es": "Ven, te preparo algo de merendar.",
+       "audio": "audios/pfd/pfd_t3_d1_12.mp3"
+      }
+     ]
+    },
+    {
+     "id": "3-2",
+     "sit": "reunion",
+     "titulo": "El arreglo para predicar",
+     "lee": "1.4.1",
+     "lineas": [
+      {
+       "quien": "સીમા",
+       "gu": "આજની સભા મને બહુ ગમી.",
+       "es": "La reunión de hoy me gustó mucho.",
+       "audio": "audios/pfd/pfd_t3_d2_01.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "મને પણ. તમારો જવાબ તો બહુ સરસ હતો!",
+       "es": "A mí también. ¡Su comentario estuvo muy bueno!",
+       "audio": "audios/pfd/pfd_t3_d2_02.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "આભાર. મારે તમને કંઈક પૂછવું છે.",
+       "es": "Gracias. Quiero preguntarle algo.",
+       "audio": "audios/pfd/pfd_t3_d2_03.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "હા, પૂછો ને.",
+       "es": "Sí, pregunte.",
+       "audio": "audios/pfd/pfd_t3_d2_04.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "પ્રચારમાં જવાની ગોઠવણ કેવી હોય છે?",
+       "es": "¿Cómo es el arreglo para ir a predicar?",
+       "audio": "audios/pfd/pfd_t3_d2_05.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "દર અઠવાડિયે અમે સાથે મળીને પ્રચારમાં જઈએ છીએ.",
+       "es": "Cada semana salimos juntos a predicar.",
+       "audio": "audios/pfd/pfd_t3_d2_06.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "શનિવારે સવારે નવ વાગ્યે અમે અહીં મળીએ છીએ.",
+       "es": "Los sábados a las nueve de la mañana nos reunimos aquí.",
+       "audio": "audios/pfd/pfd_t3_d2_07.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "મારે પણ એક દિવસ આવવું છે. પણ શું એ અઘરું છે?",
+       "es": "Yo también quiero ir algún día. Pero, ¿es difícil?",
+       "audio": "audios/pfd/pfd_t3_d2_08.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "શરૂઆતમાં થોડું અઘરું લાગે છે, પણ પછી સહેલું લાગે છે.",
+       "es": "Al principio parece un poco difícil, pero después se hace fácil.",
+       "audio": "audios/pfd/pfd_t3_d2_09.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "આવતી વખતે આપણે આ વિશે વાત કરીશું.",
+       "es": "La próxima vez hablamos de esto.",
+       "audio": "audios/pfd/pfd_t3_d2_10.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "સારું. ત્યાં સુધી હું વિચાર કરીશ.",
+       "es": "Bueno. Mientras tanto, lo voy a pensar.",
+       "audio": "audios/pfd/pfd_t3_d2_11.mp3"
+      }
+     ]
+    },
+    {
+     "id": "3-3",
+     "sit": "estudio",
+     "titulo": "Ya lo decidí",
+     "lee": "1.4.2",
+     "lineas": [
+      {
+       "quien": "મનિષા",
+       "gu": "નમસ્તે સીમાબેન! આજે તમે બહુ ખુશ દેખાઓ છો.",
+       "es": "¡Hola, Seema! Hoy se ve muy contenta.",
+       "audio": "audios/pfd/pfd_t3_d3_01.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "હા! મેં એક નિર્ણય લીધો છે.",
+       "es": "¡Sí! Tomé una decisión.",
+       "audio": "audios/pfd/pfd_t3_d3_02.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "કયો નિર્ણય?",
+       "es": "¿Qué decisión?",
+       "audio": "audios/pfd/pfd_t3_d3_03.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "મારે પણ પ્રચારમાં જવું છે.",
+       "es": "Yo también quiero ir a predicar.",
+       "audio": "audios/pfd/pfd_t3_d3_04.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "આ વિશે મેં ઘણી પ્રાર્થના કરી.",
+       "es": "Oré mucho por esto.",
+       "audio": "audios/pfd/pfd_t3_d3_05.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "વાહ! આ તો બહુ સારા સમાચાર છે!",
+       "es": "¡Qué bien! ¡Es una muy buena noticia!",
+       "audio": "audios/pfd/pfd_t3_d3_06.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "તમે આ નિર્ણય કેમ લીધો?",
+       "es": "¿Por qué tomó esta decisión?",
+       "audio": "audios/pfd/pfd_t3_d3_07.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "યહોવાએ મારું જીવન બદલી નાખ્યું છે. હવે મારે પણ બીજાઓને એ વિશે કહેવું છે.",
+       "es": "Jehová me cambió la vida. Ahora yo también quiero contarles de eso a otros.",
+       "audio": "audios/pfd/pfd_t3_d3_08.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "ઈસુએ પણ પ્રચાર કર્યો હતો. પ્રચારનો અર્થ છે બીજાઓને ખુશખબર કહેવી.",
+       "es": "Jesús también predicó. Predicar significa contarles las buenas noticias a otros.",
+       "audio": "audios/pfd/pfd_t3_d3_09.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "હું વડીલો સાથે વાત કરીશ. તેઓ તમને મળશે.",
+       "es": "Voy a hablar con los ancianos. Ellos se van a reunir con usted.",
+       "audio": "audios/pfd/pfd_t3_d3_10.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "સારું. શું મારે કંઈ તૈયારી કરવી પડશે?",
+       "es": "Bueno. ¿Voy a tener que preparar algo?",
+       "audio": "audios/pfd/pfd_t3_d3_11.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "ખાસ કંઈ નહિ. વડીલો તમારી સાથે થોડી વાત કરશે. હું પણ સાથે હોઈશ.",
+       "es": "Nada en especial. Los ancianos van a conversar un poco con usted. Yo también voy a estar.",
+       "audio": "audios/pfd/pfd_t3_d3_12.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "ચાલો, પહેલાં પ્રાર્થના કરીએ.",
+       "es": "Vamos, primero oremos.",
+       "audio": "audios/pfd/pfd_t3_d3_13.mp3"
+      }
+     ]
+    },
+    {
+     "id": "3-4",
+     "sit": "revisita",
+     "titulo": "¿Qué voy a decir?",
+     "lee": "1.4.2",
+     "lineas": [
+      {
+       "quien": "વીણા",
+       "gu": "નમસ્તે સીમાબેન! વડીલો સાથે વાત થઈ ગઈ?",
+       "es": "¡Hola, Seema! ¿Ya habló con los ancianos?",
+       "audio": "audios/pfd/pfd_t3_d4_01.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "હા! હવે હું પણ પ્રચારમાં જઈ શકું છું.",
+       "es": "¡Sí! Ahora yo también puedo ir a predicar.",
+       "audio": "audios/pfd/pfd_t3_d4_02.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "પણ મને ખબર નથી કે હું શું કહીશ.",
+       "es": "Pero no sé qué voy a decir.",
+       "audio": "audios/pfd/pfd_t3_d4_03.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "આપણે સાથે તૈયારી કરીએ. જુઓ, આ પત્રિકા ગુજરાતી ભાષામાં છે.",
+       "es": "Preparémonos juntas. Mire, este tratado está en gujarati.",
+       "audio": "audios/pfd/pfd_t3_d4_04.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "એમાં શું લખ્યું છે?",
+       "es": "¿Qué dice?",
+       "audio": "audios/pfd/pfd_t3_d4_05.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "એમાં લખ્યું છે કે ઈશ્વર દુઃખનો અંત લાવશે.",
+       "es": "Dice que Dios le pondrá fin al sufrimiento.",
+       "audio": "audios/pfd/pfd_t3_d4_06.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "અને શાસ્ત્રમાંથી શું બતાવું?",
+       "es": "¿Y qué muestro de las Escrituras?",
+       "audio": "audios/pfd/pfd_t3_d4_07.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "પ્રકટીકરણ ૨૧:૪. ત્યાં લખ્યું છે કે ઈશ્વર આંસુ લૂછી નાખશે.",
+       "es": "Apocalipsis 21:4. Ahí dice que Dios secará las lágrimas.",
+       "audio": "audios/pfd/pfd_t3_d4_08.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "ઈસુએ કહ્યું હતું ને કે ઈશ્વરનું રાજ્ય આવશે?",
+       "es": "Jesús dijo que vendría el Reino de Dios, ¿verdad?",
+       "audio": "audios/pfd/pfd_t3_d4_09.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "હા! એ પણ કહી શકો. હવે એક વાર બોલી જુઓ.",
+       "es": "¡Sí! Eso también lo puede decir. A ver, dígalo una vez.",
+       "audio": "audios/pfd/pfd_t3_d4_10.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "નમસ્તે! હું તમારા માટે આ પત્રિકા લાવી છું.",
+       "es": "¡Hola! Le traje este tratado.",
+       "audio": "audios/pfd/pfd_t3_d4_11.mp3"
+      },
+      {
+       "quien": "વીણા",
+       "gu": "બહુ સરસ, સીમાબેન! તમે તૈયાર છો.",
+       "es": "¡Muy bien, Seema! Ya está lista.",
+       "audio": "audios/pfd/pfd_t3_d4_12.mp3"
+      }
+     ]
+    },
+    {
+     "id": "3-5",
+     "sit": "puerta",
+     "titulo": "La primera vez",
+     "lee": "1.4.3",
+     "lineas": [
+      {
+       "quien": "સીમા",
+       "gu": "મનિષાબેન, મારું દિલ ઝડપથી ધબકે છે.",
+       "es": "Manisha, el corazón me late rápido.",
+       "audio": "audios/pfd/pfd_t3_d5_01.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "ચિંતા ન કરો. પહેલી વાર બધાને એવું થાય છે.",
+       "es": "No se preocupe. A todos nos pasa la primera vez.",
+       "audio": "audios/pfd/pfd_t3_d5_02.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "કોઈ સવાલ પૂછે અને મને જવાબ ન આવડે તો?",
+       "es": "¿Y si alguien me pregunta algo y no sé la respuesta?",
+       "audio": "audios/pfd/pfd_t3_d5_03.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "તો કહેજો: «હું તપાસ કરીને ફરી આવીશ.»",
+       "es": "Entonces dígale: «Lo voy a investigar y vuelvo».",
+       "audio": "audios/pfd/pfd_t3_d5_04.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "પહેલાં તો હું સાક્ષીઓ સાથે પ્રચાર કરવાનું વિચારતી પણ ન હતી!",
+       "es": "¡Antes ni se me ocurría predicar con los Testigos!",
+       "audio": "audios/pfd/pfd_t3_d5_05.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "અને આજે તમે પોતે લોકોના ઘરે જશો!",
+       "es": "¡Y hoy usted misma va a ir a las casas de la gente!",
+       "audio": "audios/pfd/pfd_t3_d5_06.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "યહોવામાં શ્રદ્ધા રાખો. તે તમારી સાથે છે.",
+       "es": "Tenga fe en Jehová. Él está con usted.",
+       "audio": "audios/pfd/pfd_t3_d5_07.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "તમારા શબ્દોથી મને ઘણું ઉત્તેજન મળે છે.",
+       "es": "Sus palabras me animan mucho.",
+       "audio": "audios/pfd/pfd_t3_d5_08.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "તમે ચોક્કસ સારું કરશો.",
+       "es": "Seguro que lo va a hacer bien.",
+       "audio": "audios/pfd/pfd_t3_d5_09.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "આ પહેલું ઘર છે?",
+       "es": "¿Esta es la primera casa?",
+       "audio": "audios/pfd/pfd_t3_d5_10.mp3"
+      },
+      {
+       "quien": "મનિષા",
+       "gu": "હા. હું તમારી સાથે જ છું.",
+       "es": "Sí. Aquí estoy con usted.",
+       "audio": "audios/pfd/pfd_t3_d5_11.mp3"
+      },
+      {
+       "quien": "સીમા",
+       "gu": "ઠીક છે... ચાલો, બારણું ખખડાવું.",
+       "es": "Está bien... Bueno, voy a tocar la puerta.",
+       "audio": "audios/pfd/pfd_t3_d5_12.mp3"
+      }
+     ]
+    }
+   ],
+   "numeros": [
+    {
+     "cifra": "૩",
+     "gu": "ત્રણ"
+    },
+    {
+     "cifra": "૮",
+     "gu": "આઠ"
+    },
+    {
+     "cifra": "૧૭",
+     "gu": "સત્તર"
+    },
+    {
+     "cifra": "૧૮",
+     "gu": "અઢાર"
+    }
+   ]
   },
   {
    "id": "4",
