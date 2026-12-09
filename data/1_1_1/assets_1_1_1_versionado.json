@@ -1,906 +1,911 @@
 {
   "leccion": "1.1.1",
-  "_generadoDesde": "https://rubenbhai.github.io/GujaratiResources/",
+  "_generadoDesde": "https://piensaengujarati.com/",
   "assets": [
     {
       "url": "audios/clase_1_1/Clase_1_1_Correcto.mp3",
-      "lastModified": 236293218705346,
+      "lastModified": 1796787342000,
       "size": 71647
     },
     {
       "url": "audios/clase_1_1/Clase_1_1_Incorrecto.mp3",
-      "lastModified": 205957911168991,
+      "lastModified": 1796787340000,
       "size": 70741
     },
     {
       "url": "audios/clase_1_1/audio_aa_kaakaa_chhe.mp3",
-      "lastModified": 122770530098595,
+      "lastModified": 1796787340000,
       "size": 105414
     },
     {
       "url": "audios/clase_1_1/audio_aa_kaam_chhe.mp3",
-      "lastModified": 157226246259713,
+      "lastModified": 1796787340000,
       "size": 97888
     },
     {
       "url": "audios/clase_1_1/audio_aa_maa_chhe.mp3",
-      "lastModified": 158719652385929,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_aa_maamaa_chhe.mp3",
-      "lastModified": 172446149392922,
+      "lastModified": 1796787342000,
       "size": 97888
     },
     {
       "url": "audios/clase_1_1/audio_aa_moko_chhe.mp3",
-      "lastModified": 55529944033984,
+      "lastModified": 1796787340000,
       "size": 112940
     },
     {
       "url": "audios/clase_1_1/audio_alfa_h_aa.mp3",
-      "lastModified": 224621377276668,
+      "lastModified": 1796787342000,
       "size": 67782
     },
     {
       "url": "audios/clase_1_1/audio_alfa_h_chha.mp3",
-      "lastModified": 85052280638627,
+      "lastModified": 1796787340000,
       "size": 82834
     },
     {
       "url": "audios/clase_1_1/audio_alfa_h_e.mp3",
-      "lastModified": 104599478896396,
+      "lastModified": 1796787340000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_alfa_h_ka.mp3",
-      "lastModified": 222670916467974,
+      "lastModified": 1796787340000,
       "size": 67782
     },
     {
       "url": "audios/clase_1_1/audio_alfa_h_ma.mp3",
-      "lastModified": 75336723347648,
+      "lastModified": 1796787340000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_alfa_h_o.mp3",
-      "lastModified": 29402568353287,
+      "lastModified": 1796787340000,
       "size": 60256
     },
     {
       "url": "audios/clase_1_1/audio_alfa_m_a.mp3",
-      "lastModified": 23153689537748,
+      "lastModified": 1796787342000,
       "size": 27321
     },
     {
       "url": "audios/clase_1_1/audio_alfa_m_aa.mp3",
-      "lastModified": 65119147879126,
+      "lastModified": 1796787340000,
       "size": 28301
     },
     {
       "url": "audios/clase_1_1/audio_alfa_m_chha.mp3",
-      "lastModified": 26047147036312,
+      "lastModified": 1796787340000,
       "size": 5242
     },
     {
       "url": "audios/clase_1_1/audio_alfa_m_e.mp3",
-      "lastModified": 142865173944834,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_alfa_m_ka.mp3",
-      "lastModified": 206926326724454,
+      "lastModified": 1796787342000,
       "size": 6810
     },
     {
       "url": "audios/clase_1_1/audio_alfa_m_ma.mp3",
-      "lastModified": 2285090815981,
+      "lastModified": 1796787340000,
       "size": 28991
     },
     {
       "url": "audios/clase_1_1/audio_alfa_m_o.mp3",
-      "lastModified": 54683930928482,
+      "lastModified": 1796787342000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_e_kaakaa_chhe.mp3",
-      "lastModified": 236261133886855,
+      "lastModified": 1796787340000,
       "size": 120466
     },
     {
       "url": "audios/clase_1_1/audio_e_kaam_chhe.mp3",
-      "lastModified": 219956174452000,
+      "lastModified": 1796787340000,
       "size": 97888
     },
     {
       "url": "audios/clase_1_1/audio_e_maa_chhe.mp3",
-      "lastModified": 257002529584927,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_e_maamaa_chhe.mp3",
-      "lastModified": 69556067989598,
+      "lastModified": 1796787340000,
       "size": 105414
     },
     {
       "url": "audios/clase_1_1/audio_e_moko_chhe.mp3",
-      "lastModified": 171250592432272,
+      "lastModified": 1796787342000,
       "size": 105414
     },
     {
       "url": "audios/clase_1_1/audio_h_aam.mp3",
-      "lastModified": 268516131671884,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_h_chha.mp3",
-      "lastModified": 85052280638627,
+      "lastModified": 1796787342000,
       "size": 82834
     },
     {
       "url": "audios/clase_1_1/audio_h_chhaa.mp3",
-      "lastModified": 207524300755846,
+      "lastModified": 1796787342000,
       "size": 60256
     },
     {
       "url": "audios/clase_1_1/audio_h_chhe.mp3",
-      "lastModified": 109732620334502,
+      "lastModified": 1796787342000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_h_chho.mp3",
-      "lastModified": 271975111554667,
+      "lastModified": 1796787340000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_h_kaa.mp3",
-      "lastModified": 93048470804552,
+      "lastModified": 1796787340000,
       "size": 67782
     },
     {
       "url": "audios/clase_1_1/audio_h_kaakaa.mp3",
-      "lastModified": 231148044862046,
+      "lastModified": 1796787340000,
       "size": 34836
     },
     {
       "url": "audios/clase_1_1/audio_h_kaam.mp3",
-      "lastModified": 218454389630616,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_h_ke.mp3",
-      "lastModified": 261828460950181,
+      "lastModified": 1796787340000,
       "size": 82834
     },
     {
       "url": "audios/clase_1_1/audio_h_kem.mp3",
-      "lastModified": 157924994890538,
+      "lastModified": 1796787340000,
       "size": 67782
     },
     {
       "url": "audios/clase_1_1/audio_h_kem_chho.mp3",
-      "lastModified": 26975974099550,
+      "lastModified": 1796787340000,
       "size": 105414
     },
     {
       "url": "audios/clase_1_1/audio_h_kem_ke.mp3",
-      "lastModified": 111612164935309,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_h_ko.mp3",
-      "lastModified": 116749005651916,
+      "lastModified": 1796787342000,
       "size": 60256
     },
     {
       "url": "audios/clase_1_1/audio_h_maa.mp3",
-      "lastModified": 175368632526592,
+      "lastModified": 1796787340000,
       "size": 82834
     },
     {
       "url": "audios/clase_1_1/audio_h_maamaa.mp3",
-      "lastModified": 123676720922790,
+      "lastModified": 1796787342000,
       "size": 37341
     },
     {
       "url": "audios/clase_1_1/audio_h_me.mp3",
-      "lastModified": 112945943931553,
+      "lastModified": 1796787342000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_h_mo.mp3",
-      "lastModified": 59795338940183,
+      "lastModified": 1796787340000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_h_moko.mp3",
-      "lastModified": 22886567367237,
+      "lastModified": 1796787342000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_h_ochho.mp3",
-      "lastModified": 217967663304295,
+      "lastModified": 1796787342000,
       "size": 82834
     },
     {
       "url": "audios/clase_1_1/audio_m_aam.mp3",
-      "lastModified": 53777279734082,
+      "lastModified": 1796787342000,
       "size": 67782
     },
     {
       "url": "audios/clase_1_1/audio_m_chha.mp3",
-      "lastModified": 155208037010491,
+      "lastModified": 1796787340000,
       "size": 67782
     },
     {
       "url": "audios/clase_1_1/audio_m_chhaa.mp3",
-      "lastModified": 42781918313501,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_m_chhe.mp3",
-      "lastModified": 164655152643072,
+      "lastModified": 1796787340000,
       "size": 6183
     },
     {
       "url": "audios/clase_1_1/audio_m_chho.mp3",
-      "lastModified": 67489284519716,
+      "lastModified": 1796787340000,
       "size": 135520
     },
     {
       "url": "audios/clase_1_1/audio_m_kaa.mp3",
-      "lastModified": 182050998893855,
+      "lastModified": 1796787340000,
       "size": 7750
     },
     {
       "url": "audios/clase_1_1/audio_m_kaakaa.mp3",
-      "lastModified": 55128956812405,
+      "lastModified": 1796787340000,
       "size": 67782
     },
     {
       "url": "audios/clase_1_1/audio_m_kaam.mp3",
-      "lastModified": 133296781925620,
+      "lastModified": 1796787342000,
       "size": 120466
     },
     {
       "url": "audios/clase_1_1/audio_m_ke.mp3",
-      "lastModified": 264582205916931,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_m_kem.mp3",
-      "lastModified": 76541269483173,
+      "lastModified": 1796787342000,
       "size": 82834
     },
     {
       "url": "audios/clase_1_1/audio_m_kem_chho.mp3",
-      "lastModified": 185811510318031,
+      "lastModified": 1796787340000,
       "size": 97888
     },
     {
       "url": "audios/clase_1_1/audio_m_kem_ke.mp3",
-      "lastModified": 259319747424827,
+      "lastModified": 1796787342000,
       "size": 127992
     },
     {
       "url": "audios/clase_1_1/audio_m_ko.mp3",
-      "lastModified": 244087178719233,
+      "lastModified": 1796787340000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_m_maa.mp3",
-      "lastModified": 86915488991597,
+      "lastModified": 1796787340000,
       "size": 75308
     },
     {
       "url": "audios/clase_1_1/audio_m_maamaa.mp3",
-      "lastModified": 230288757706620,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_m_me.mp3",
-      "lastModified": 142111653605688,
+      "lastModified": 1796787340000,
       "size": 32331
     },
     {
       "url": "audios/clase_1_1/audio_m_mo.mp3",
-      "lastModified": 130314402403006,
+      "lastModified": 1796787340000,
       "size": 39011
     },
     {
       "url": "audios/clase_1_1/audio_m_moko.mp3",
-      "lastModified": 211765566403614,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/audio_m_ochho.mp3",
-      "lastModified": 221933004704309,
+      "lastModified": 1796787340000,
       "size": 105414
     },
     {
       "url": "audios/clase_1_1/audio_moko_ochho_chhe.mp3",
-      "lastModified": 68668254834427,
+      "lastModified": 1796787340000,
       "size": 120466
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_01.mp3",
-      "lastModified": 70673196862368,
+      "lastModified": 1796787340000,
       "size": 65731
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_02.mp3",
-      "lastModified": 179610922838270,
+      "lastModified": 1796787342000,
       "size": 99966
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_03.mp3",
-      "lastModified": 207364971743906,
+      "lastModified": 1796787342000,
       "size": 74916
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_04.mp3",
-      "lastModified": 72191881011471,
+      "lastModified": 1796787340000,
       "size": 93286
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_05.mp3",
-      "lastModified": 158141479039249,
+      "lastModified": 1796787340000,
       "size": 90781
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_06.mp3",
-      "lastModified": 156083862831713,
+      "lastModified": 1796787342000,
       "size": 59011
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_07.mp3",
-      "lastModified": 40708331526798,
+      "lastModified": 1796787340000,
       "size": 72371
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_08.mp3",
-      "lastModified": 90187842844591,
+      "lastModified": 1796787342000,
       "size": 72371
     },
     {
       "url": "audios/clase_1_1/dialogo_1_1_1_09.mp3",
-      "lastModified": 229940304141687,
+      "lastModified": 1796787342000,
       "size": 86566
     },
     {
       "url": "audios/clase_1_1/dictado_backwards_1_1_1_01_frag_1.mp3",
-      "lastModified": 13680934452133,
+      "lastModified": 1796787340000,
       "size": 90360
     },
     {
       "url": "audios/clase_1_1/dictado_backwards_1_1_1_01_frag_2.mp3",
-      "lastModified": 2159790536191,
+      "lastModified": 1796787342000,
       "size": 97888
     },
     {
       "url": "audios/clase_1_1/dictado_backwards_1_1_1_01_frag_3.mp3",
-      "lastModified": 129566381265555,
+      "lastModified": 1796787342000,
       "size": 82834
     },
     {
       "url": "audios/clase_1_1/dictado_backwards_1_1_1_02_frag_1.mp3",
-      "lastModified": 96468355985298,
+      "lastModified": 1796787340000,
       "size": 42351
     },
     {
       "url": "audios/clase_1_1/dictado_backwards_1_1_1_02_frag_2.mp3",
-      "lastModified": 191487362878821,
+      "lastModified": 1796787340000,
       "size": 49019
     },
     {
       "url": "audios/clase_1_1/dictado_backwards_1_1_1_02_frag_3.mp3",
-      "lastModified": 81209567015046,
+      "lastModified": 1796787342000,
       "size": 63226
     },
     {
       "url": "audios/clase_1_1/leccion_1_1_1_audio_h_a_aa.mp3",
-      "lastModified": 171940606549433,
+      "lastModified": 1796787340000,
       "size": 70741
     },
     {
       "url": "audios/clase_1_1/leccion_1_1_1_audio_h_ka_kaa.mp3",
-      "lastModified": 30069785376162,
+      "lastModified": 1796787340000,
       "size": 64896
     },
     {
       "url": "audios/clase_1_1/leccion_1_1_1_audio_m_a_aa.mp3",
-      "lastModified": 260290808605823,
+      "lastModified": 1796787340000,
       "size": 73246
     },
     {
       "url": "audios/clase_1_1/leccion_1_1_1_audio_m_ka_kaa.mp3",
-      "lastModified": 81509537983199,
+      "lastModified": 1796787342000,
       "size": 70741
     },
     {
       "url": "audios/clase_1_1/lectura_1_1_1.mp3",
-      "lastModified": 67151502575777,
+      "lastModified": 1796787340000,
       "size": 314212
     },
     {
       "url": "audios/clase_1_1/reto_leccion_1_1_1_audio_1.mp3",
-      "lastModified": 249340154735634,
+      "lastModified": 1796787342000,
       "size": 185136
     },
     {
       "url": "audios/clase_1_1/reto_leccion_1_1_1_audio_2.mp3",
-      "lastModified": 3774041348448,
+      "lastModified": 1796787340000,
       "size": 215196
     },
     {
       "url": "audios/clase_1_1/reto_leccion_1_1_1_audio_3.mp3",
-      "lastModified": 105835733216459,
+      "lastModified": 1796787342000,
       "size": 92451
     },
     {
       "url": "audios/clase_1_1/reto_leccion_1_1_1_audio_4.mp3",
-      "lastModified": 92892684237612,
+      "lastModified": 1796787340000,
       "size": 104976
     },
     {
       "url": "audios/clase_1_1/victoria.mp3",
-      "lastModified": 67272592033335,
+      "lastModified": 1796787340000,
       "size": 121676
     },
     {
       "url": "audios/musica/Leccion_1_1_1_musica_ambiente.mp3",
-      "lastModified": 279688988795116,
+      "lastModified": 1796787340000,
       "size": 4090148
     },
     {
       "url": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_1.jpg",
-      "lastModified": 4334030752870,
+      "lastModified": 1796787341000,
       "size": 44019
     },
     {
       "url": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_2.jpg",
-      "lastModified": 216403848830207,
+      "lastModified": 1796787341000,
       "size": 47716
     },
     {
       "url": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_3.jpg",
-      "lastModified": 217937965174184,
+      "lastModified": 1796787342000,
       "size": 73756
     },
     {
       "url": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_4.jpg",
-      "lastModified": 61208270463374,
+      "lastModified": 1796787341000,
       "size": 65051
     },
     {
       "url": "imagenes/Clase_1_1/Dialogo_Fondo_1.jpg",
-      "lastModified": 15993797943017,
+      "lastModified": 1796787340000,
       "size": 116525
     },
     {
       "url": "imagenes/Clase_1_1/avatarActivo.jpg",
-      "lastModified": 163673536640200,
+      "lastModified": 1796787340000,
       "size": 971
     },
     {
       "url": "imagenes/Clase_1_1/avatar_rahul.jpg",
-      "lastModified": 92438288610531,
+      "lastModified": 1796787341000,
       "size": 14871
     },
     {
       "url": "imagenes/Clase_1_1/avatar_ritu.jpg",
-      "lastModified": 182573507556557,
+      "lastModified": 1796787341000,
       "size": 23930
     },
     {
       "url": "imagenes/Clase_1_1/avatar_shriya.jpg",
-      "lastModified": 175235769193119,
+      "lastModified": 1796787341000,
       "size": 15577
     },
     {
       "url": "imagenes/Clase_1_1/avatar_sohan.jpg",
-      "lastModified": 204129914159334,
+      "lastModified": 1796787341000,
       "size": 14753
     },
     {
       "url": "imagenes/Clase_1_1/guia_navegacion_alfabeto.jpg",
-      "lastModified": 147015417097352,
+      "lastModified": 1796787341000,
       "size": 4381
     },
     {
       "url": "imagenes/Clase_1_1/guia_navegacion_juegos.jpg",
-      "lastModified": 68944927862511,
+      "lastModified": 1796787343000,
       "size": 7346
     },
     {
       "url": "imagenes/Clase_1_1/guia_navegacion_pensarengujarati.jpg",
-      "lastModified": 276667684131272,
+      "lastModified": 1796787341000,
       "size": 6691
     },
     {
       "url": "imagenes/Clase_1_1/guia_navegacion_pronunciacion.jpg",
-      "lastModified": 7009653588366,
+      "lastModified": 1796787340000,
       "size": 7525
     },
     {
       "url": "imagenes/Clase_1_1/img_aa.jpg",
-      "lastModified": 109337268227101,
+      "lastModified": 1796787342000,
       "size": 258874
     },
     {
       "url": "imagenes/Clase_1_1/img_aa_noinfo.jpg",
-      "lastModified": 201439297451629,
+      "lastModified": 1796787341000,
       "size": 106979
     },
     {
       "url": "imagenes/Clase_1_1/img_aam_noinfo.jpg",
-      "lastModified": 104555449637180,
+      "lastModified": 1796787341000,
       "size": 46329
     },
     {
       "url": "imagenes/Clase_1_1/img_alfa_matra_aa.jpg",
-      "lastModified": 234446676836855,
+      "lastModified": 1796787341000,
       "size": 59380
     },
     {
       "url": "imagenes/Clase_1_1/img_alfa_matra_e.jpg",
-      "lastModified": 97631551944465,
+      "lastModified": 1796787342000,
       "size": 56391
     },
     {
       "url": "imagenes/Clase_1_1/img_alfa_matra_o.jpg",
-      "lastModified": 179453901260880,
+      "lastModified": 1796787341000,
       "size": 63743
     },
     {
       "url": "imagenes/Clase_1_1/img_chha.jpg",
-      "lastModified": 160496523444142,
+      "lastModified": 1796787341000,
       "size": 247461
     },
     {
       "url": "imagenes/Clase_1_1/img_chha_noinfo.jpg",
-      "lastModified": 188494526258445,
+      "lastModified": 1796787342000,
       "size": 144019
     },
     {
       "url": "imagenes/Clase_1_1/img_chhe.jpg",
-      "lastModified": 129966705811676,
+      "lastModified": 1796787341000,
       "size": 151721
     },
     {
       "url": "imagenes/Clase_1_1/img_chhe_noinfo.jpg",
-      "lastModified": 159182786153569,
+      "lastModified": 1796787341000,
       "size": 144233
     },
     {
       "url": "imagenes/Clase_1_1/img_e.jpg",
-      "lastModified": 50338130342037,
+      "lastModified": 1796787341000,
       "size": 200299
     },
     {
       "url": "imagenes/Clase_1_1/img_e_noinfo.jpg",
-      "lastModified": 58329746199539,
+      "lastModified": 1796787342000,
       "size": 84375
     },
     {
       "url": "imagenes/Clase_1_1/img_kaakaa.jpg",
-      "lastModified": 87861848370136,
+      "lastModified": 1796787341000,
       "size": 379609
     },
     {
       "url": "imagenes/Clase_1_1/img_kaakaa_noinfo.jpg",
-      "lastModified": 239606150614054,
+      "lastModified": 1796787341000,
       "size": 372607
     },
     {
       "url": "imagenes/Clase_1_1/img_kaam.jpg",
-      "lastModified": 105057167628733,
+      "lastModified": 1796787343000,
       "size": 245149
     },
     {
       "url": "imagenes/Clase_1_1/img_kaam_noinfo.jpg",
-      "lastModified": 13572702792937,
+      "lastModified": 1796787343000,
       "size": 136573
     },
     {
       "url": "imagenes/Clase_1_1/img_kem.jpg",
-      "lastModified": 72144188907090,
+      "lastModified": 1796787341000,
       "size": 84309
     },
     {
       "url": "imagenes/Clase_1_1/img_kem_chho.jpg",
-      "lastModified": 170897141429991,
+      "lastModified": 1796787341000,
       "size": 147094
     },
     {
       "url": "imagenes/Clase_1_1/img_kem_chho_noinfo.jpg",
-      "lastModified": 12405429166072,
+      "lastModified": 1796787341000,
       "size": 123210
     },
     {
       "url": "imagenes/Clase_1_1/img_kem_ke.jpg",
-      "lastModified": 178065269853947,
+      "lastModified": 1796787341000,
       "size": 147188
     },
     {
       "url": "imagenes/Clase_1_1/img_kem_ke_noinfo.jpg",
-      "lastModified": 146221124799745,
+      "lastModified": 1796787341000,
       "size": 129877
     },
     {
       "url": "imagenes/Clase_1_1/img_kem_noinfo.jpg",
-      "lastModified": 116941237347856,
+      "lastModified": 1796787342000,
       "size": 60714
     },
     {
       "url": "imagenes/Clase_1_1/img_maa.jpg",
-      "lastModified": 169896817533334,
+      "lastModified": 1796787341000,
       "size": 141947
     },
     {
       "url": "imagenes/Clase_1_1/img_maa_noinfo.jpg",
-      "lastModified": 64129390680041,
+      "lastModified": 1796787344000,
       "size": 121008
     },
     {
       "url": "imagenes/Clase_1_1/img_maamaa.jpg",
-      "lastModified": 137478344035974,
+      "lastModified": 1796787341000,
       "size": 382361
     },
     {
       "url": "imagenes/Clase_1_1/img_maamaa_noinfo.jpg",
-      "lastModified": 206900299498351,
+      "lastModified": 1796787341000,
       "size": 375833
     },
     {
       "url": "imagenes/Clase_1_1/img_moko.jpg",
-      "lastModified": 140729802677928,
+      "lastModified": 1796787343000,
       "size": 81406
     },
     {
       "url": "imagenes/Clase_1_1/img_moko_noinfo.jpg",
-      "lastModified": 113614231139558,
+      "lastModified": 1796787341000,
       "size": 63660
     },
     {
       "url": "imagenes/Clase_1_1/img_ochho.jpg",
-      "lastModified": 106976170081913,
+      "lastModified": 1796787343000,
       "size": 108005
     },
     {
       "url": "imagenes/Clase_1_1/img_ochho_noinfo.jpg",
-      "lastModified": 54789831871841,
+      "lastModified": 1796787341000,
       "size": 82426
     },
     {
       "url": "imagenes/Clase_1_1/img_plana_a.jpg",
-      "lastModified": 70235764043138,
+      "lastModified": 1796787341000,
       "size": 50651
     },
     {
       "url": "imagenes/Clase_1_1/img_plana_aa.jpg",
-      "lastModified": 7293517151746,
+      "lastModified": 1796787341000,
       "size": 67194
     },
     {
       "url": "imagenes/Clase_1_1/img_plana_chha.jpg",
-      "lastModified": 66329741550679,
+      "lastModified": 1796787343000,
       "size": 80644
     },
     {
       "url": "imagenes/Clase_1_1/img_plana_e.jpg",
-      "lastModified": 87123072727296,
+      "lastModified": 1796787343000,
       "size": 82027
     },
     {
       "url": "imagenes/Clase_1_1/img_plana_ka.jpg",
-      "lastModified": 65275206281028,
+      "lastModified": 1796787344000,
       "size": 72444
     },
     {
       "url": "imagenes/Clase_1_1/img_plana_ma.jpg",
-      "lastModified": 262607293398780,
+      "lastModified": 1796787340000,
       "size": 61606
     },
     {
       "url": "imagenes/Clase_1_1/img_plana_o.jpg",
-      "lastModified": 159119441636121,
+      "lastModified": 1796787341000,
       "size": 64931
     },
     {
       "url": "videos/clase_1_1/leccion_1_1_1_video.mp3",
-      "lastModified": 49068936255884,
+      "lastModified": 1796787341000,
       "size": 651901
     },
     {
       "url": "audios/clase_1_1/kahevat_1_1_1_h.mp3",
-      "lastModified": 216682233679562,
+      "lastModified": 1796787340000,
       "size": 8220
     },
     {
       "url": "audios/clase_1_1/kahevat_1_1_1_m.mp3",
-      "lastModified": 184885336771685,
+      "lastModified": 1796787340000,
       "size": 10728
     },
     {
       "url": "data/1_1_1/aprende_clase_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 3480
+      "lastModified": 1794604186232,
+      "size": 3597
     },
     {
       "url": "data/1_1_1/cantar_jw_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 1637
+      "lastModified": 1794604186233,
+      "size": 1687
     },
     {
       "url": "data/1_1_1/compone_clase_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 3669
+      "lastModified": 1794604186234,
+      "size": 3861
     },
     {
       "url": "data/1_1_1/dialogo_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 6390
+      "lastModified": 1794604186234,
+      "size": 6633
     },
     {
       "url": "data/1_1_1/generador_clase_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 2492
+      "lastModified": 1794604186235,
+      "size": 2582
     },
     {
       "url": "data/1_1_1/guia_navegacion_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 703
+      "lastModified": 1794604186236,
+      "size": 728
     },
     {
       "url": "data/1_1_1/juego_clase_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 3171
+      "lastModified": 1796787265983,
+      "size": 3125
     },
     {
       "url": "data/1_1_1/leccion_fin_1_1_1.json",
-      "lastModified": 1794629479477,
-      "size": 1954
+      "lastModified": 1796787265984,
+      "size": 1695
     },
     {
       "url": "data/1_1_1/leccion_intro_1_1_1.json",
-      "lastModified": 1793076231564,
-      "size": 7105
+      "lastModified": 1796787265985,
+      "size": 7010
     },
     {
       "url": "data/1_1_1/leccion_letra_1_1_1.json",
-      "lastModified": 1789796770730,
-      "size": 1288
+      "lastModified": 1794604186237,
+      "size": 1317
     },
     {
       "url": "data/1_1_1/leccion_notas_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 4318
+      "lastModified": 1796787265986,
+      "size": 4301
     },
     {
       "url": "data/1_1_1/leccion_palabra_1_1_1.json",
-      "lastModified": 1789796782257,
-      "size": 4671
+      "lastModified": 1796787265986,
+      "size": 4275
     },
     {
       "url": "data/1_1_1/leccion_palabra_intro_1_1_1.json",
-      "lastModified": 1793076231892,
-      "size": 1353
+      "lastModified": 1796787265987,
+      "size": 1079
     },
     {
       "url": "data/1_1_1/leccion_pensarEnGUJ_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 256
+      "lastModified": 1794604186239,
+      "size": 267
     },
     {
       "url": "data/1_1_1/leccion_plana_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 751
+      "lastModified": 1794604186239,
+      "size": 776
     },
     {
       "url": "data/1_1_1/leccion_vocal_1_1_1.json",
-      "lastModified": 1789796791706,
-      "size": 5020
+      "lastModified": 1794604186240,
+      "size": 5193
     },
     {
       "url": "data/1_1_1/lectura_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 1482
+      "lastModified": 1794604186240,
+      "size": 1529
+    },
+    {
+      "url": "data/1_1_1/piensa_clase_1_1_1 - ejemplo con video.json",
+      "lastModified": 1794604186240,
+      "size": 3597
     },
     {
       "url": "data/1_1_1/piensa_clase_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 2172
+      "lastModified": 1794604186241,
+      "size": 2251
     },
     {
       "url": "data/1_1_1/practica_clase_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 5185
+      "lastModified": 1794604186241,
+      "size": 5337
     },
     {
       "url": "data/1_1_1/reto_clase_1_1_1.json",
-      "lastModified": 1788926481000,
-      "size": 5265
+      "lastModified": 1794604186242,
+      "size": 5430
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_c1.json",
-      "lastModified": 1788926087000,
-      "size": 172
+      "lastModified": 1794604186242,
+      "size": 183
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_c2.json",
-      "lastModified": 1788926087000,
-      "size": 284
+      "lastModified": 1794604186243,
+      "size": 300
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_c3.json",
-      "lastModified": 1788926087000,
-      "size": 434
+      "lastModified": 1794604186243,
+      "size": 456
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_palabras.json",
-      "lastModified": 1788926087000,
-      "size": 1930
+      "lastModified": 1796787265988,
+      "size": 1888
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_repaso.json",
-      "lastModified": 1788926087000,
-      "size": 1992
+      "lastModified": 1794604186244,
+      "size": 2084
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_vo1.json",
-      "lastModified": 1788926087000,
-      "size": 835
+      "lastModified": 1794604186244,
+      "size": 875
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_vo2.json",
-      "lastModified": 1788926087000,
-      "size": 1080
+      "lastModified": 1794604186245,
+      "size": 1131
     },
     {
       "url": "data/1_1_1/reto_flash_Leccion_1_1_1_vo3.json",
-      "lastModified": 1788926087000,
-      "size": 1007
+      "lastModified": 1794604186245,
+      "size": 1056
     },
     {
       "url": "data/1_1_1/trazos_a.json",
-      "lastModified": 1788926087000,
+      "lastModified": 1794604186246,
       "size": 5807
     },
     {
       "url": "data/1_1_1/trazos_aa.json",
-      "lastModified": 1788926087000,
+      "lastModified": 1794604186246,
       "size": 6611
     },
     {
       "url": "data/1_1_1/trazos_chha.json",
-      "lastModified": 1788926087000,
+      "lastModified": 1794604186246,
       "size": 5567
     },
     {
       "url": "data/1_1_1/trazos_e.json",
-      "lastModified": 1788926087000,
+      "lastModified": 1794604186247,
       "size": 5552
     },
     {
       "url": "data/1_1_1/trazos_ka.json",
-      "lastModified": 1788926087000,
+      "lastModified": 1794604186247,
       "size": 3017
     },
     {
       "url": "data/1_1_1/trazos_ma.json",
-      "lastModified": 1788926087000,
+      "lastModified": 1794604186248,
       "size": 2781
     },
     {
       "url": "data/1_1_1/trazos_o.json",
-      "lastModified": 1788926087000,
+      "lastModified": 1794604186248,
       "size": 5708
     },
     {
       "url": "data/1_1_1/video_jw_1_1_1.json",
-      "lastModified": 1788926087000,
-      "size": 2131
+      "lastModified": 1794604186248,
+      "size": 2186
     }
   ]
 }
