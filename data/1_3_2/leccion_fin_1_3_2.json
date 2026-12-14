@@ -1,0 +1,102 @@
+{
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "leccion": "1.3.2",
+  "resumen": {
+    "consonantes": 3,
+    "vocales": 2,
+    "palabras": 15,
+    "frase_ejemplo": "થોડું ધીરે બોલશો?"
+  },
+  "letras_aprendidas": [
+    "ટ",
+    "ડ",
+    "ધ",
+    "ઍ",
+    "ઑ",
+    "ૅ",
+    "ૉ"
+  ],
+  "palabras_aprendidas": [
+    {
+      "gujarati": "માટે",
+      "significa": "para"
+    },
+    {
+      "gujarati": "એટલે",
+      "significa": "por eso, así que"
+    },
+    {
+      "gujarati": "બધું",
+      "significa": "todo (બધા = todos, ya lo conoces)"
+    },
+    {
+      "gujarati": "ધરતી",
+      "significa": "la tierra"
+    },
+    {
+      "gujarati": "કેટલું",
+      "significa": "cuánto"
+    },
+    {
+      "gujarati": "મોટું",
+      "significa": "grande; también mayor: મોટી બહેન = la hermana mayor"
+    },
+    {
+      "gujarati": "વધારે",
+      "significa": "más"
+    },
+    {
+      "gujarati": "કુટુંબ",
+      "significa": "familia"
+    },
+    {
+      "gujarati": "વીડિયો",
+      "significa": "video"
+    },
+    {
+      "gujarati": "થોડું",
+      "significa": "un poco"
+    },
+    {
+      "gujarati": "ખોટું",
+      "significa": "falso, mal"
+    },
+    {
+      "gujarati": "સુધી",
+      "significa": "hasta"
+    },
+    {
+      "gujarati": "ધ્યાન",
+      "significa": "atención"
+    },
+    {
+      "gujarati": "મૅસેજ",
+      "significa": "mensaje (también se escribe મેસેજ)"
+    },
+    {
+      "gujarati": "કૉલ",
+      "significa": "llamada"
+    }
+  ],
+  "proxima_leccion": {
+    "cantidad_letras": 3,
+    "letras": [
+      "ફ",
+      "ભ",
+      "ળ"
+    ],
+    "codigo": "1.3.3"
+  },
+  "kahevat": {
+    "numero": 99,
+    "gujarati": "ખાડો ખોદે તે પડે",
+    "literal": "El que cava un hoyo, ese cae",
+    "significa": "El mal que uno prepara para otro termina alcanzándolo a él",
+    "equivalente": "Le salió el tiro por la culata",
+    "cuando": "Se dice cuando a alguien le sale mal la trampa que le puso a otro. La Biblia dice lo mismo en Proverbios 26:27. Lleva dos veces la nueva ડ: ખાડો y પડે.",
+    "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌખગચઋૃઃટડધઍઑૅૉ",
+    "audio_m": "audios/clase_1_1/kahevat_1_3_2_m.mp3",
+    "audio_h": "audios/clase_1_1/kahevat_1_3_2_h.mp3"
+  }
+}

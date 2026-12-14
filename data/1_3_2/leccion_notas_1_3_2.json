@@ -1,0 +1,208 @@
+{
+  "leccion": "1.3.2",
+  "home": "leccion_intro.html?leccion=1.3.2",
+  "salir": "juego.html?leccion=1.3.2",
+  "fin": "leccion_pensarEnGUJ.html?leccion=1.3.2",
+  "intro": {
+    "titulo": "Algunas cosas curiosas del idioma",
+    "texto": "Antes de terminar, vamos a ver <strong>cómo se habla del futuro</strong> en gujarati, y las frases hechas del diálogo."
+  },
+  "notas": [
+    {
+      "destacado": true,
+      "practica_flash": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "El futuro es <strong>la raíz del verbo + una terminación</strong> según quién lo hace: <span class=\"gu\">-ીશ</span> (હું), <span class=\"gu\">-ીશું</span> (આપણે, અમે), <span class=\"gu\">-શો</span> (તમે) y <span class=\"gu\">-શે</span> (તે, તેઓ). No cambia si es hombre o mujer.",
+          "gu": "આવશે"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું આવીશ.",
+          "literal": "yo vendré",
+          "significado": "voy a venir"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આપણે આવીશું.",
+          "literal": "nosotros vendremos",
+          "significado": "vamos a venir"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમે આવશો.",
+          "literal": "usted vendrá",
+          "significado": "usted va a venir"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તેઓ આવશે.",
+          "literal": "ellos vendrán",
+          "significado": "van a venir"
+        }
+      ]
+    },
+    {
+      "destacado": true,
+      "practica_flash": [
+        "6"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "En la conversación, el negativo se dice con <span class=\"gu\">નહિ</span> delante + la forma del presente sin <span class=\"gu\">છે</span> (<span class=\"gu\">લાગે છે → નહિ લાગે</span>). En la Biblia también verás el futuro con <span class=\"gu\">નહિ</span> detrás: <span class=\"gu\">તે આવશે નહિ</span>. Lo que nunca se dice es <span class=\"gu\">નહિ</span> delante del futuro: «નહિ આવીશ».",
+          "gu": "નહિ"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું નહિ આવું.",
+          "literal": "yo no vengo",
+          "significado": "no voy a venir"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તે નહિ આવે.",
+          "literal": "él no viene",
+          "significado": "no va a venir"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "વધારે સમય નહિ લાગે.",
+          "literal": "más tiempo no toma",
+          "significado": "no va a tomar mucho tiempo"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તે આવશે નહિ.",
+          "literal": "él vendrá no",
+          "significado": "no va a venir (así se escribe en la Biblia)"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "8"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Si la raíz termina en vocal, con <span class=\"gu\">હું</span> y <span class=\"gu\">આપણે</span> se escribe <span class=\"gu\">ઈ</span>. Con <span class=\"gu\">-શો</span> y <span class=\"gu\">-શે</span> no cambia nada. <span class=\"gu\">જવું</span> (ir) también va así.",
+          "gu": "જોઈશ"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું જોઈશ.",
+          "literal": "yo veré",
+          "significado": "voy a ver"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આપણે જોઈશું.",
+          "literal": "nosotros veremos",
+          "significado": "vamos a ver"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમે જોશો.",
+          "literal": "usted verá",
+          "significado": "usted va a ver"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું જઈશ.",
+          "literal": "yo iré",
+          "significado": "voy a ir"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "9"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Para la predicación:</strong> con <span class=\"gu\">-શો?</span> se pide algo con cortesía."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "થોડું ધીરે બોલશો?",
+          "literal": "un poco despacio hablará",
+          "significado": "¿podría hablar un poco más despacio?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમારો નંબર આપશો?",
+          "literal": "su número dará",
+          "significado": "¿me da su número?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમે આ કલમ વાંચશો?",
+          "literal": "usted este versículo leerá",
+          "significado": "¿podría leer este versículo?"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "10",
+        "5"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Frases hechas del diálogo:"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમને ચાલશે?",
+          "literal": "a usted andará",
+          "significado": "¿le parece bien?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "વાંધો નહિ",
+          "literal": "objeción no",
+          "significado": "no hay problema"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "જરૂર પડે તો",
+          "literal": "necesidad cae si",
+          "significado": "si hace falta"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આ લો",
+          "literal": "esto tome",
+          "significado": "aquí tiene"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આવશો ને?",
+          "literal": "vendrá, ¿no?",
+          "significado": "¿verdad que viene? · ને? al final pide un «sí»"
+        }
+      ]
+    }
+  ],
+  "fin_pantalla": {
+    "titulo": "Ya sabes hablar del futuro",
+    "texto": "Con -ીશ, -ીશું, -શો y -શે puedes decir lo que vas a hacer y quedar para otro día. ¡Vamos a crear algunas oraciones!",
+    "boton_extra": {
+      "habilitado": true,
+      "caption": "🎉Vamos a crear oraciones🥳",
+      "pagina": "compone.html"
+    }
+  }
+}

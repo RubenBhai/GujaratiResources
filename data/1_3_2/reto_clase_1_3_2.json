@@ -1,0 +1,132 @@
+{
+  "leccion": "1.3.2",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "nivel1": {
+    "instruccion": "Lee el texto y toca cada etiqueta cada vez que encuentres ese elemento.",
+    "maxSesiones": 2,
+    "texto": "મનિષા ગુરુવારે સીમાને ત્યાં જશે. તેઓ સાથે બાઇબલ વાંચશે અને એક ટૂંકો વીડિયો પણ જોશે. વધારે સમય નહિ લાગે, અડધો કલાક. મનિષા તેને મૅસેજ કરશે, અને જરૂર પડે તો સીમા કૉલ કરશે. રવિવારે સીમા મનિષાના કુટુંબ સાથે જમશે.",
+    "elementos": [
+      "ટ",
+      "ડ",
+      "ધ",
+      "ૅ",
+      "ૉ"
+    ]
+  },
+  "nivel2": {
+    "instruccion": "Escucha el audio y toca la etiqueta cada vez que escuches esa palabra.",
+    "sesiones": [
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_2_audio_1.mp3",
+        "elemento": "વીડિયો",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_2_audio_2.mp3",
+        "elemento": "માટે",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_2_audio_3.mp3",
+        "elemento": "થોડું",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_2_audio_4.mp3",
+        "elemento": "બધું",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_3_2_audio_5.mp3",
+        "elemento": "ધરતી",
+        "respuesta": 2
+      }
+    ]
+  },
+  "nivel3": {
+    "instruccion": "Pronuncia cada frase. Gemini evaluará tu pronunciación.",
+    "maxSesiones": 2,
+    "elementos": [
+      {
+        "gujarati": "હું ગુરુવારે આવીશ."
+      },
+      {
+        "gujarati": "કેટલો સમય લાગશે?"
+      },
+      {
+        "gujarati": "થોડું ધીરે બોલશો?"
+      },
+      {
+        "gujarati": "હું તમને મૅસેજ કરીશ."
+      }
+    ]
+  },
+  "nivel4": {
+    "instruccion": "Escucha el audio y toca las palabras en Gujarati para completar la oración.",
+    "sesiones": [
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_3_2_03.mp3",
+        "oracion_completa": "સરસ! આપણે સાથે બાઇબલ વાંચીશું અને તમારા સવાલોના જવાબ શોધીશું.",
+        "espanol": "¡Qué bien! Vamos a leer la Biblia juntas y a buscar las respuestas a sus preguntas."
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_3_2_07.mp3",
+        "oracion_completa": "હું ગુરુવારે સાંજે પાંચ વાગ્યે આવીશ. તમને ચાલશે?",
+        "espanol": "Vengo el jueves a las cinco de la tarde. ¿Le parece bien?"
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_3_2_12.mp3",
+        "oracion_completa": "તમારો નંબર આપશો? જરૂર પડે તો હું તમને કૉલ કરીશ.",
+        "espanol": "¿Me da su número? Si hace falta, la llamo."
+      }
+    ]
+  },
+  "nivel6": {
+    "instruccion": "Escucha cada parte y repítela en voz alta. La frase irá creciendo.",
+    "oraciones": [
+      {
+        "oracion_completa": "હું ગુરુવારે આવીશ",
+        "espanol": "Vengo el jueves",
+        "fragmentos": [
+          {
+            "texto": "આવીશ",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_2_01_frag_1.mp3"
+          },
+          {
+            "texto": "ગુરુવારે આવીશ",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_2_01_frag_2.mp3"
+          },
+          {
+            "texto": "હું ગુરુવારે આવીશ",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_2_01_frag_3.mp3"
+          }
+        ]
+      },
+      {
+        "oracion_completa": "આપણે સાથે બાઇબલ વાંચીશું",
+        "espanol": "Vamos a leer la Biblia juntos",
+        "fragmentos": [
+          {
+            "texto": "વાંચીશું",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_2_02_frag_1.mp3"
+          },
+          {
+            "texto": "બાઇબલ વાંચીશું",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_2_02_frag_2.mp3"
+          },
+          {
+            "texto": "સાથે બાઇબલ વાંચીશું",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_2_02_frag_3.mp3"
+          },
+          {
+            "texto": "આપણે સાથે બાઇબલ વાંચીશું",
+            "audio": "audios/clase_1_1/dictado_backwards_1_3_2_02_frag_4.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  "video_jw": false,
+  "cantar_jw": true
+}

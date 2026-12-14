@@ -341,7 +341,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     } else if(actual.tipo === 'plana'){
       document.getElementById('page-title').textContent = 'Plana ' + actual.roman + ' · Piensa en Gujarati';
       document.getElementById('badge').style.display    = 'none';
-      document.getElementById('roman-label').textContent = '"' + actual.roman + '"';
+      document.getElementById('roman-label').textContent = '"' + (actual.pronuncia || actual.roman) + '"';   // pronuncia (1.3.2): è, ò
 
       var img = document.getElementById('img-plana');
       img.src = actual.imagen; img.alt = 'Plana ' + actual.roman;

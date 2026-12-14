@@ -1,0 +1,70 @@
+{
+  "leccion": "1.3.2",
+  "letters": [
+    {
+      "letter": "ઍ",
+      "answer": "è",
+      "audio": "audios/clase_1_1/audio_alfa_m_ae.mp3"
+    },
+    {
+      "letter": "એ",
+      "answer": "e",
+      "audio": "audios/clase_1_1/audio_alfa_m_e.mp3"
+    },
+    {
+      "letter": "ટ",
+      "answer": "ṭa",
+      "audio": "audios/clase_1_1/audio_alfa_m_tta.mp3"
+    },
+    {
+      "letter": "ડ",
+      "answer": "ḍa",
+      "audio": "audios/clase_1_1/audio_alfa_m_dda.mp3"
+    },
+    {
+      "letter": "ધ",
+      "answer": "dha",
+      "audio": "audios/clase_1_1/audio_alfa_m_dha.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "બૅ",
+      "answer": "bè",
+      "audio": "audios/clase_1_1/audio_m_bae.mp3"
+    },
+    {
+      "letter": "કૅ",
+      "answer": "kè",
+      "audio": "audios/clase_1_1/audio_m_kae.mp3"
+    },
+    {
+      "letter": "મૅ",
+      "answer": "mè",
+      "audio": "audios/clase_1_1/audio_m_mae.mp3"
+    },
+    {
+      "letter": "કે",
+      "answer": "ke",
+      "audio": "audios/clase_1_1/audio_m_ke.mp3"
+    },
+    {
+      "letter": "બૅંક",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_baenk.mp3",
+      "significado": "banco"
+    },
+    {
+      "letter": "ઍપ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aep.mp3",
+      "significado": "aplicación"
+    },
+    {
+      "letter": "મૅસેજ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_maesej.mp3",
+      "significado": "mensaje (también se escribe મેસેજ)"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "leccion": "1.3.2",
+  "titulo": "Contraste: ત/ટ y દ/ડ/ધ",
+  "badge": "Contraste",
+  "intro": "Para practicar los pares: તમે / ટીવી (t en los dientes y t con la lengua atrás) · દસ / ડર / ધરતી (d en los dientes, d atrás y d con aire). Míralas bien antes de contestar.",
+  "letters": [
+    {
+      "letter": "ત",
+      "answer": "ta",
+      "audio": "audios/clase_1_1/audio_alfa_m_ta.mp3"
+    },
+    {
+      "letter": "ટ",
+      "answer": "ṭa",
+      "audio": "audios/clase_1_1/audio_alfa_m_tta.mp3"
+    },
+    {
+      "letter": "દ",
+      "answer": "da",
+      "audio": "audios/clase_1_1/audio_alfa_m_da.mp3"
+    },
+    {
+      "letter": "ડ",
+      "answer": "ḍa",
+      "audio": "audios/clase_1_1/audio_alfa_m_dda.mp3"
+    },
+    {
+      "letter": "ધ",
+      "answer": "dha",
+      "audio": "audios/clase_1_1/audio_alfa_m_dha.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "તા",
+      "answer": "taa",
+      "audio": "audios/clase_1_1/audio_m_taa.mp3"
+    },
+    {
+      "letter": "ટા",
+      "answer": "ṭaa",
+      "audio": "audios/clase_1_1/audio_m_ttaa.mp3"
+    },
+    {
+      "letter": "તી",
+      "answer": "tii",
+      "audio": "audios/clase_1_1/audio_m_tii.mp3"
+    },
+    {
+      "letter": "ટી",
+      "answer": "ṭii",
+      "audio": "audios/clase_1_1/audio_m_ttii.mp3"
+    },
+    {
+      "letter": "તો",
+      "answer": "to",
+      "audio": "audios/clase_1_1/audio_m_to.mp3"
+    },
+    {
+      "letter": "ટો",
+      "answer": "ṭo",
+      "audio": "audios/clase_1_1/audio_m_tto.mp3"
+    },
+    {
+      "letter": "દા",
+      "answer": "daa",
+      "audio": "audios/clase_1_1/audio_m_daa.mp3"
+    },
+    {
+      "letter": "ડા",
+      "answer": "ḍaa",
+      "audio": "audios/clase_1_1/audio_m_ddaa.mp3"
+    },
+    {
+      "letter": "ધા",
+      "answer": "dhaa",
+      "audio": "audios/clase_1_1/audio_m_dhaa.mp3"
+    },
+    {
+      "letter": "દી",
+      "answer": "dii",
+      "audio": "audios/clase_1_1/audio_m_dii.mp3"
+    },
+    {
+      "letter": "ડી",
+      "answer": "ḍii",
+      "audio": "audios/clase_1_1/audio_m_ddii.mp3"
+    },
+    {
+      "letter": "ધી",
+      "answer": "dhii",
+      "audio": "audios/clase_1_1/audio_m_dhii.mp3"
+    },
+    {
+      "letter": "દો",
+      "answer": "do",
+      "audio": "audios/clase_1_1/audio_m_do.mp3"
+    },
+    {
+      "letter": "ડો",
+      "answer": "ḍo",
+      "audio": "audios/clase_1_1/audio_m_ddo.mp3"
+    },
+    {
+      "letter": "ધો",
+      "answer": "dho",
+      "audio": "audios/clase_1_1/audio_m_dho.mp3"
+    }
+  ]
+}

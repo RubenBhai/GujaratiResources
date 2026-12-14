@@ -1,0 +1,125 @@
+{
+  "leccion": "1.3.2",
+  "items": [
+    {
+      "id": "palabra_1",
+      "categoria": "palabra",
+      "gujarati": "માટે",
+      "significado": "para",
+      "audioM": "audios/clase_1_1/audio_m_maate.mp3",
+      "imagen": "imagenes/Clase_1_1/img_maate_noinfo.jpg"
+    },
+    {
+      "id": "palabra_2",
+      "categoria": "palabra",
+      "gujarati": "એટલે",
+      "significado": "por eso, así que",
+      "audioM": "audios/clase_1_1/audio_m_etle.mp3",
+      "imagen": "imagenes/Clase_1_1/img_etle_noinfo.jpg"
+    },
+    {
+      "id": "palabra_3",
+      "categoria": "palabra",
+      "gujarati": "બધું",
+      "significado": "todo (બધા = todos, ya lo conoces)",
+      "audioM": "audios/clase_1_1/audio_m_badhu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_badhu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_4",
+      "categoria": "palabra",
+      "gujarati": "ધરતી",
+      "significado": "la tierra",
+      "audioM": "audios/clase_1_1/audio_m_dhartii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_dhartii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_5",
+      "categoria": "palabra",
+      "gujarati": "કેટલું",
+      "significado": "cuánto",
+      "audioM": "audios/clase_1_1/audio_m_ketlu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_ketlu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_6",
+      "categoria": "palabra",
+      "gujarati": "મોટું",
+      "significado": "grande; también mayor: મોટી બહેન = la hermana mayor",
+      "audioM": "audios/clase_1_1/audio_m_motu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_motu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_7",
+      "categoria": "palabra",
+      "gujarati": "વધારે",
+      "significado": "más",
+      "audioM": "audios/clase_1_1/audio_m_vadhaare.mp3",
+      "imagen": "imagenes/Clase_1_1/img_vadhaare_noinfo.jpg"
+    },
+    {
+      "id": "palabra_8",
+      "categoria": "palabra",
+      "gujarati": "કુટુંબ",
+      "significado": "familia",
+      "audioM": "audios/clase_1_1/audio_m_kutu(m)b.mp3",
+      "imagen": "imagenes/Clase_1_1/img_kutu(m)b_noinfo.jpg"
+    },
+    {
+      "id": "palabra_9",
+      "categoria": "palabra",
+      "gujarati": "વીડિયો",
+      "significado": "video",
+      "audioM": "audios/clase_1_1/audio_m_viidiyo.mp3",
+      "imagen": "imagenes/Clase_1_1/img_viidiyo_noinfo.jpg"
+    },
+    {
+      "id": "palabra_10",
+      "categoria": "palabra",
+      "gujarati": "થોડું",
+      "significado": "un poco",
+      "audioM": "audios/clase_1_1/audio_m_thodu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_thodu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_11",
+      "categoria": "palabra",
+      "gujarati": "ખોટું",
+      "significado": "falso, mal",
+      "audioM": "audios/clase_1_1/audio_m_khotu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_khotu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_12",
+      "categoria": "palabra",
+      "gujarati": "સુધી",
+      "significado": "hasta",
+      "audioM": "audios/clase_1_1/audio_m_sudhii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_sudhii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_13",
+      "categoria": "palabra",
+      "gujarati": "ધ્યાન",
+      "significado": "atención",
+      "audioM": "audios/clase_1_1/audio_m_dhyaan.mp3",
+      "imagen": "imagenes/Clase_1_1/img_dhyaan_noinfo.jpg"
+    },
+    {
+      "id": "palabra_14",
+      "categoria": "palabra",
+      "gujarati": "મૅસેજ",
+      "significado": "mensaje (también se escribe મેસેજ)",
+      "audioM": "audios/clase_1_1/audio_m_maesej.mp3",
+      "imagen": "imagenes/Clase_1_1/img_maesej_noinfo.jpg"
+    },
+    {
+      "id": "palabra_15",
+      "categoria": "palabra",
+      "gujarati": "કૉલ",
+      "significado": "llamada",
+      "audioM": "audios/clase_1_1/audio_m_kawl.mp3",
+      "imagen": "imagenes/Clase_1_1/img_kawl_noinfo.jpg"
+    }
+  ]
+}

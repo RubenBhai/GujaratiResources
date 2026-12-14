@@ -266,6 +266,44 @@
      ]
     }
    ]
+  },
+  {
+   "leccion": "1.3.2",
+   "preguntas": [
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_viidiyo.mp3",
+     "correcta": "વીડિયો",
+     "opciones": [
+      "વીડિયો",
+      "વધારે",
+      "માટે"
+     ],
+     "significado": "video"
+    },
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_thodu(m).mp3",
+     "correcta": "થોડું",
+     "opciones": [
+      "થોડું",
+      "ખોટું",
+      "મોટું"
+     ],
+     "significado": "un poco"
+    },
+    {
+     "tipo": "significa",
+     "gu": "હું ગુરુવારે આવીશ.",
+     "audio": "audios/clase_1_1/audio_m_hu(m)_guruvaare_aaviish.mp3",
+     "correcta": "Vengo el jueves.",
+     "opciones": [
+      "Vengo el jueves.",
+      "Vine el jueves.",
+      "No vengo el jueves."
+     ]
+    }
+   ]
   }
  ]
 }

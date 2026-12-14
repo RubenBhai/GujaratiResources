@@ -1,0 +1,227 @@
+{
+  "leccion": "1.3.2",
+  "letters": [
+    {
+      "letter": "ટ",
+      "answer": "ṭa",
+      "audio": "audios/clase_1_1/audio_alfa_m_tta.mp3"
+    },
+    {
+      "letter": "ડ",
+      "answer": "ḍa",
+      "audio": "audios/clase_1_1/audio_alfa_m_dda.mp3"
+    },
+    {
+      "letter": "ધ",
+      "answer": "dha",
+      "audio": "audios/clase_1_1/audio_alfa_m_dha.mp3"
+    },
+    {
+      "letter": "ઍ",
+      "answer": "è",
+      "audio": "audios/clase_1_1/audio_alfa_m_ae.mp3"
+    },
+    {
+      "letter": "ઑ",
+      "answer": "ò",
+      "audio": "audios/clase_1_1/audio_alfa_m_aw.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ટા",
+      "answer": "ṭaa",
+      "audio": "audios/clase_1_1/audio_m_ttaa.mp3"
+    },
+    {
+      "letter": "ટી",
+      "answer": "ṭii",
+      "audio": "audios/clase_1_1/audio_m_ttii.mp3"
+    },
+    {
+      "letter": "ટુ",
+      "answer": "ṭu",
+      "audio": "audios/clase_1_1/audio_m_ttu.mp3"
+    },
+    {
+      "letter": "ટે",
+      "answer": "ṭe",
+      "audio": "audios/clase_1_1/audio_m_tte.mp3"
+    },
+    {
+      "letter": "ટો",
+      "answer": "ṭo",
+      "audio": "audios/clase_1_1/audio_m_tto.mp3"
+    },
+    {
+      "letter": "ડા",
+      "answer": "ḍaa",
+      "audio": "audios/clase_1_1/audio_m_ddaa.mp3"
+    },
+    {
+      "letter": "ડી",
+      "answer": "ḍii",
+      "audio": "audios/clase_1_1/audio_m_ddii.mp3"
+    },
+    {
+      "letter": "ડુ",
+      "answer": "ḍu",
+      "audio": "audios/clase_1_1/audio_m_ddu.mp3"
+    },
+    {
+      "letter": "ડે",
+      "answer": "ḍe",
+      "audio": "audios/clase_1_1/audio_m_dde.mp3"
+    },
+    {
+      "letter": "ડો",
+      "answer": "ḍo",
+      "audio": "audios/clase_1_1/audio_m_ddo.mp3"
+    },
+    {
+      "letter": "ધા",
+      "answer": "dhaa",
+      "audio": "audios/clase_1_1/audio_m_dhaa.mp3"
+    },
+    {
+      "letter": "ધી",
+      "answer": "dhii",
+      "audio": "audios/clase_1_1/audio_m_dhii.mp3"
+    },
+    {
+      "letter": "ધુ",
+      "answer": "dhu",
+      "audio": "audios/clase_1_1/audio_m_dhu.mp3"
+    },
+    {
+      "letter": "ધે",
+      "answer": "dhe",
+      "audio": "audios/clase_1_1/audio_m_dhe.mp3"
+    },
+    {
+      "letter": "ધો",
+      "answer": "dho",
+      "audio": "audios/clase_1_1/audio_m_dho.mp3"
+    },
+    {
+      "letter": "બૅ",
+      "answer": "bè",
+      "audio": "audios/clase_1_1/audio_m_bae.mp3"
+    },
+    {
+      "letter": "કૅ",
+      "answer": "kè",
+      "audio": "audios/clase_1_1/audio_m_kae.mp3"
+    },
+    {
+      "letter": "મૅ",
+      "answer": "mè",
+      "audio": "audios/clase_1_1/audio_m_mae.mp3"
+    },
+    {
+      "letter": "કૉ",
+      "answer": "kò",
+      "audio": "audios/clase_1_1/audio_m_kaw.mp3"
+    },
+    {
+      "letter": "ડૉ",
+      "answer": "ḍò",
+      "audio": "audios/clase_1_1/audio_m_ddaw.mp3"
+    },
+    {
+      "letter": "બૉ",
+      "answer": "bò",
+      "audio": "audios/clase_1_1/audio_m_baw.mp3"
+    },
+    {
+      "letter": "માટે",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_maate.mp3",
+      "significado": "para"
+    },
+    {
+      "letter": "એટલે",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_etle.mp3",
+      "significado": "por eso, así que"
+    },
+    {
+      "letter": "બધું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_badhu(m).mp3",
+      "significado": "todo (બધા = todos, ya lo conoces)"
+    },
+    {
+      "letter": "ધરતી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_dhartii.mp3",
+      "significado": "la tierra"
+    },
+    {
+      "letter": "કેટલું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_ketlu(m).mp3",
+      "significado": "cuánto"
+    },
+    {
+      "letter": "મોટું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_motu(m).mp3",
+      "significado": "grande; también mayor: મોટી બહેન = la hermana mayor"
+    },
+    {
+      "letter": "વધારે",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vadhaare.mp3",
+      "significado": "más"
+    },
+    {
+      "letter": "કુટુંબ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_kutu(m)b.mp3",
+      "significado": "familia"
+    },
+    {
+      "letter": "વીડિયો",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_viidiyo.mp3",
+      "significado": "video"
+    },
+    {
+      "letter": "થોડું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_thodu(m).mp3",
+      "significado": "un poco"
+    },
+    {
+      "letter": "ખોટું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_khotu(m).mp3",
+      "significado": "falso, mal"
+    },
+    {
+      "letter": "સુધી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_sudhii.mp3",
+      "significado": "hasta"
+    },
+    {
+      "letter": "ધ્યાન",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_dhyaan.mp3",
+      "significado": "atención"
+    },
+    {
+      "letter": "મૅસેજ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_maesej.mp3",
+      "significado": "mensaje (también se escribe મેસેજ)"
+    },
+    {
+      "letter": "કૉલ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_kawl.mp3",
+      "significado": "llamada"
+    }
+  ]
+}

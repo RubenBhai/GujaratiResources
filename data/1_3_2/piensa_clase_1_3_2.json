@@ -1,0 +1,239 @@
+{
+  "leccion": "1.3.2",
+  "titulo": "¡A pensar!",
+  "intro": "Escucha, lee o mira, y responde. Entiende lo que pasa y elige la respuesta correcta.",
+  "actividades": [
+    {
+      "id": "a1",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "હું ગુરુવારે આવીશ."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué dice?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Vengo el jueves.",
+              "correcta": true
+            },
+            {
+              "texto": "Vine el jueves."
+            },
+            {
+              "texto": "No vengo el jueves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_2_04.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué pregunta Seema?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Cuánto tiempo va a tomar.",
+              "correcta": true
+            },
+            {
+              "texto": "Qué hora es."
+            },
+            {
+              "texto": "Dónde van a estudiar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_2_07.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Cuándo va a venir Manisha?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "El jueves a las cinco de la tarde.",
+              "correcta": true
+            },
+            {
+              "texto": "El domingo a las cinco."
+            },
+            {
+              "texto": "El jueves a las diez de la mañana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_viidiyo.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_viidiyo_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_kutu(m)b_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_dhartii_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_kutu(m)b.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_kutu(m)b_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_viidiyo_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_dhartii_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_2_11.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Ordena lo que escuchaste",
+          "modo": "ordenar",
+          "respuesta": [
+            "વાંધો",
+            "નહિ",
+            "આપણે",
+            "મારા",
+            "મોબાઇલ",
+            "પર",
+            "જોઈશું"
+          ],
+          "distractores": [
+            "છે",
+            "આવીશ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "¿cuánto tiempo va a tomar?"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Elige la frase",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "કેટલો સમય લાગશે?",
+              "correcta": true
+            },
+            {
+              "texto": "કેટલો સમય લાગે છે?"
+            },
+            {
+              "texto": "તમે ક્યારે આવશો?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "વધારે સમય નહિ લાગે."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "No va a tomar mucho tiempo.",
+              "correcta": true
+            },
+            {
+              "texto": "Va a tomar mucho tiempo."
+            },
+            {
+              "texto": "No tengo tiempo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "તમારો નંબર આપશો?"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "¿Me da su número?",
+              "correcta": true
+            },
+            {
+              "texto": "¿Le doy mi número?"
+            },
+            {
+              "texto": "¿Tiene número?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

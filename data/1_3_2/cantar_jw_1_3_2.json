@@ -1,0 +1,58 @@
+{
+  "leccion": "1.3.2",
+  "home": "leccion_intro.html?leccion=1.3.2",
+  "badge": "Canta en gujarati",
+  "titulo": "Aprende cantando",
+  "lead": "Canto 66: ખુશખબર જણાવીએ — «Proclamemos las buenas noticias». Con lo que ya sabes puedes leer 9 de cada 10 palabras.",
+  "antes": {
+    "titulo": "Busca estas en la letra",
+    "palabras": [
+      {
+        "gu": "ખુશખબર",
+        "es": "buenas noticias"
+      },
+      {
+        "gu": "બધાને",
+        "es": "a todos"
+      },
+      {
+        "gu": "ધરતી",
+        "es": "la tierra · આકાશ + ધરતી = el cielo y la tierra"
+      },
+      {
+        "gu": "લાવશે",
+        "es": "traerá · futuro de લાવવું"
+      }
+    ]
+  },
+  "escuchar": {
+    "titulo": "Primero, lee con la música",
+    "descripcion": "Suena la música con la letra en pantalla. Esta vez no cantes: sigue la letra con la vista y busca las palabras de la lección.",
+    "boton": "📖 Leer con la música",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si leíste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૬૬-ખુશખબર-જણાવીએ/?content=video"
+  },
+  "cantar": {
+    "titulo": "Ahora, canta tú",
+    "descripcion": "La misma música y la misma letra. Ahora te toca a ti: canta leyendo las palabras a tu propio ritmo.",
+    "boton": "🎤 Cantar",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si cantaste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૬૬-ખુશખબર-જણાવીએ/?content=video"
+  },
+  "despues": {
+    "titulo": "Después de cantar",
+    "escuchar": [
+      "En el título está <b class=\"gu\">ખુશખબર</b>, «buenas noticias»: <b class=\"gu\">ખુશ</b> + <b class=\"gu\">ખબર</b>, dos palabras de la lección anterior.",
+      "<b class=\"gu\">લાવશે</b> es el futuro de <b class=\"gu\">લાવવું</b> (traer): lleva <b class=\"gu\">-શે</b>, como <b class=\"gu\">આવશે</b>.",
+      "<b class=\"gu\">ધરતી</b> también aparece pegada a <b class=\"gu\">આકાશ</b>: el cielo y la tierra."
+    ],
+    "cantar": [
+      "¿Encontraste <b class=\"gu\">બધાને</b> y <b class=\"gu\">ધરતી</b>?",
+      "El título termina en <b class=\"gu\">-ીએ</b>, como <b class=\"gu\">ગાઈએ</b> en el canto 74 de la lección anterior: es una invitación, «¡proclamemos!». No es el futuro: «vamos a proclamar» sería <b class=\"gu\">જણાવીશું</b>."
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.3.2",
+  "continuar_caption": "Continuar →"
+}

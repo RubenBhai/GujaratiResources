@@ -1,0 +1,69 @@
+{
+  "leccion": "1.3.2",
+  "home": "leccion_intro.html?leccion=1.3.2",
+  "empezar": "leccion_palabra.html?leccion=1.3.2&item=1",
+  "anterior": "leccion_vocal.html?leccion=1.3.2&item=8",
+  "frase_ejemplo": "થોડું ધીરે બોલશો?",
+  "palabras": [
+    {
+      "gujarati": "માટે",
+      "significa": "para"
+    },
+    {
+      "gujarati": "એટલે",
+      "significa": "por eso, así que"
+    },
+    {
+      "gujarati": "બધું",
+      "significa": "todo (બધા = todos, ya lo conoces)"
+    },
+    {
+      "gujarati": "ધરતી",
+      "significa": "la tierra"
+    },
+    {
+      "gujarati": "કેટલું",
+      "significa": "cuánto"
+    },
+    {
+      "gujarati": "મોટું",
+      "significa": "grande; también mayor: મોટી બહેન = la hermana mayor"
+    },
+    {
+      "gujarati": "વધારે",
+      "significa": "más"
+    },
+    {
+      "gujarati": "કુટુંબ",
+      "significa": "familia"
+    },
+    {
+      "gujarati": "વીડિયો",
+      "significa": "video"
+    },
+    {
+      "gujarati": "થોડું",
+      "significa": "un poco"
+    },
+    {
+      "gujarati": "ખોટું",
+      "significa": "falso, mal"
+    },
+    {
+      "gujarati": "સુધી",
+      "significa": "hasta"
+    },
+    {
+      "gujarati": "ધ્યાન",
+      "significa": "atención"
+    },
+    {
+      "gujarati": "મૅસેજ",
+      "significa": "mensaje (también se escribe મેસેજ)"
+    },
+    {
+      "gujarati": "કૉલ",
+      "significa": "llamada"
+    }
+  ]
+}

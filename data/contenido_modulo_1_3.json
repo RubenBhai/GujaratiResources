@@ -25,9 +25,9 @@
         },
         {
           "numero": 2,
-          "titulo": "Próximamente",
-          "sub_html": "consonantes: <strong>ટ ડ ધ</strong>",
-          "estado": "proxima",
+          "titulo": "આપણે ક્યારે શરૂ કરીશું? - ¿cuándo empezamos?",
+          "sub_html": "consonantes: <strong>ટ ડ ધ</strong><br>vocales (palabras del inglés): <strong>ઍ ઑ</strong><br>vocales abreviadas (matras): <strong>ૅ ૉ</strong>",
+          "estado": "activa",
           "codigo_leccion": "1.3.2"
         },
         {

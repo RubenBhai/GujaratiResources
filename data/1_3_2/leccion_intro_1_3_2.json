@@ -1,0 +1,227 @@
+{
+  "leccion": "1.3.2",
+  "anterior": "contenido_modulo.html?modulo=1.3",
+  "home": "contenido_modulo.html?modulo=1.3",
+  "empezar": "leccion_letra.html?leccion=1.3.2&item=1",
+  "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+  "pantallas": [
+    {
+      "badge": "Lección 2 · Módulo 3",
+      "titulo": "¿Cuándo empezamos?",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">આપણે ક્યારે શરૂ કરીશું?</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">¿cuándo empezamos?</span></p>"
+        },
+        {
+          "tipo": "info-box",
+          "html": "<p>En esta lección aprenderás <strong>3 consonantes</strong> y las vocales <strong>ઍ ઑ</strong> de las palabras del inglés. Con ellas podrás <strong>hablar del futuro</strong>: decir lo que vas a hacer y quedar para otro día.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ટ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "ṭa"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>t</strong> con la lengua doblada hacia atrás: <span class=\"gu\">માટે</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ડ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "ḍa"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>d</strong> con la lengua doblada hacia atrás: <span class=\"gu\">ડર</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ધ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "dha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>d</strong> con un soplo de aire: <span class=\"gu\">ધરતી</span>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 2
+      },
+      "boton_secundario": {
+        "tipo": "href",
+        "texto": "⏭️ Siguiente lección",
+        "destino": "contenido_modulo.html?modulo=1.3"
+      }
+    },
+    {
+      "badge": "Las vocales ઍ y ઑ",
+      "titulo": "Las vocales ઍ y ઑ",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p><span class=\"gu\">ઍ</span> es una <strong>e bien abierta</strong> y <span class=\"gu\">ઑ</span> una <strong>o bien abierta</strong>, como en el inglés «bank» y «call». Se usan para escribir <strong>palabras del inglés</strong>: <span class=\"gu\">બૅંક</span> (banco), <span class=\"gu\">મૅસેજ</span> (mensaje), <span class=\"gu\">કૉલ</span> (llamada).</p><br><p>Sus matras son <span class=\"gu\">ે</span> y <span class=\"gu\">ો</span> con una <strong>lunita</strong> en vez del trazo de arriba: <span class=\"gu\">ૅ</span> y <span class=\"gu\">ૉ</span>. Mucha gente las escribe sin la lunita (<span class=\"gu\">બેંક</span>, <span class=\"gu\">મેસેજ</span>): se pronuncian igual.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઍ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "'è'"
+              },
+              {
+                "tipo": "matra",
+                "valor": "ૅ"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઑ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "'ò'"
+              },
+              {
+                "tipo": "matra",
+                "valor": "ૉ"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 3
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 1
+      }
+    },
+    {
+      "badge": "Resumen",
+      "titulo": "Las consonantes y sus matras",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Mira cómo se combinan las letras nuevas con las matras que ya conoces:</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gujarati",
+            "Sonido",
+            "Matra",
+            "Letra+Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ટ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ṭa</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ા"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ટ + ા  =  ટા (ṭaa)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ડ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ḍa</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ી"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ડ + ી  =  ડી (ḍii)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ધ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>dha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ો"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ધ + ો  =  ધો (dho)</strong>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "empezar_leccion",
+        "texto": "¡Empezar la lección! →"
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 2
+      }
+    }
+  ]
+}
