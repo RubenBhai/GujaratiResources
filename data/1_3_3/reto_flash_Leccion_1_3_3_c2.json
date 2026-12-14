@@ -1,0 +1,16 @@
+{
+  "leccion": "1.3.3",
+  "letters": [
+    {
+      "letter": "ભ",
+      "answer": "bha",
+      "audio": "audios/clase_1_1/audio_alfa_m_bha.mp3"
+    },
+    {
+      "letter": "ફ",
+      "answer": "fa",
+      "audio": "audios/clase_1_1/audio_alfa_m_fa.mp3"
+    }
+  ],
+  "extras": []
+}

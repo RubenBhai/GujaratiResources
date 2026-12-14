@@ -1,0 +1,54 @@
+{
+  "leccion": "1.3.3",
+  "home": "leccion_intro.html?leccion=1.3.3",
+  "badge": "Canta en gujarati",
+  "titulo": "Aprende cantando",
+  "lead": "Canto 21: ઈશ્વરના રાજ્યને જીવનમાં પહેલા મૂકો — «Busquemos primero el Reino». Con lo que ya sabes puedes leer 60 de sus 61 palabras.",
+  "antes": {
+    "titulo": "Busca estas en la letra",
+    "palabras": [
+      {
+        "gu": "તકલીફ",
+        "es": "problema, dificultad · como en el diálogo"
+      },
+      {
+        "gu": "મળશે",
+        "es": "se recibirá · futuro de મળવું"
+      },
+      {
+        "gu": "ભરોસો",
+        "es": "confianza"
+      }
+    ]
+  },
+  "escuchar": {
+    "titulo": "Primero, lee con la música",
+    "descripcion": "Suena la música con la letra en pantalla. Esta vez no cantes: sigue la letra con la vista y busca las palabras de la lección.",
+    "boton": "📖 Leer con la música",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si leíste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૨૧-ઈશ્વરના-રાજ્યને-જીવનમાં-પહેલા-મૂકો/?content=video"
+  },
+  "cantar": {
+    "titulo": "Ahora, canta tú",
+    "descripcion": "La misma música y la misma letra. Ahora te toca a ti: canta leyendo las palabras a tu propio ritmo.",
+    "boton": "🎤 Cantar",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si cantaste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૨૧-ઈશ્વરના-રાજ્યને-જીવનમાં-પહેલા-મૂકો/?content=video"
+  },
+  "despues": {
+    "titulo": "Después de cantar",
+    "escuchar": [
+      "El título dice «pongan el Reino de Dios en primer lugar en su vida»: <b class=\"gu\">પહેલા</b> es «primero».",
+      "<b class=\"gu\">મળશે</b> es el futuro de <b class=\"gu\">મળવું</b>, una de las palabras de la lección: lleva <b class=\"gu\">-શે</b>, como <b class=\"gu\">આવશે</b>.",
+      "<b class=\"gu\">તકલીફ</b> es la palabra de Seema: «કોઈ તકલીફ નહોતી»."
+    ],
+    "cantar": [
+      "¿Encontraste <b class=\"gu\">તકલીફ</b> y <b class=\"gu\">ભરોસો</b>?",
+      "En <b class=\"gu\">ભરોસો</b> está la nueva <b class=\"gu\">ભ</b>: es la <b class=\"gu\">બ</b> con un soplo de aire."
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.3.3",
+  "continuar_caption": "Continuar →"
+}

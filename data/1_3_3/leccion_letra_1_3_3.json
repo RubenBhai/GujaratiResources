@@ -1,0 +1,31 @@
+{
+  "leccion": "1.3.3",
+  "home": "leccion_intro.html?leccion=1.3.3",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.3.3",
+  "siguiente_leccion": "contenido_modulo.html?modulo=1.3",
+  "letras": [
+    {
+      "consonante": "ફ",
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\">fa</strong>, como la «f» española. Algunas personas la dicen como una «p» con un soplo de aire; las dos se entienden. En el curso la decimos «f». Ejemplo: <span class=\"gu\">ફરી</span> (otra vez)",
+      "audio": "audios/clase_1_1/audio_alfa_m_fa.mp3",
+      "reto_flash_json": "Leccion_1_3_3_c1",
+      "plana": "leccion_plana.html?leccion=1.3.3&item=1"
+    },
+    {
+      "consonante": "ભ",
+      "detalle": "Es la <span class=\"gu\">બ</span> con un soplo de aire: <strong class=\"det-p det-s\">bha</strong>. Ejemplos: <span class=\"gu\">ભાઈ</span> (hermano) y <span class=\"gu\">આભાર</span> (gracias)",
+      "audio": "audios/clase_1_1/audio_alfa_m_bha.mp3",
+      "reto_flash_json": "Leccion_1_3_3_c2",
+      "plana": "leccion_plana.html?leccion=1.3.3&item=2"
+    },
+    {
+      "consonante": "ળ",
+      "detalle": "Una «l» con la punta de la lengua doblada hacia atrás, como en la <span class=\"gu\">ટ</span> y la <span class=\"gu\">ડ</span>: <strong class=\"det-p det-s\">ḷa</strong>. La <span class=\"gu\">લ</span> que ya conoces es como la «l» española. Nunca va al principio de una palabra. Ejemplo: <span class=\"gu\">ફળ</span> (fruta)",
+      "audio": "audios/clase_1_1/audio_alfa_m_lla.mp3",
+      "reto_flash_json": "Leccion_1_3_3_c3",
+      "plana": "leccion_plana.html?leccion=1.3.3&item=3",
+      "nota_especial": "reto_flash.html?json=Leccion_1_3_3_contraste",
+      "nota_especial_texto": "🎯 Reto de contraste"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "leccion": "1.3.3",
+  "resumen": {
+    "consonantes": 3,
+    "vocales": 0,
+    "palabras": 15,
+    "frase_ejemplo": "ફરી મળીશું!",
+    "texto_html": "Aprendiste <strong>3 consonantes</strong>, <strong>el ganchito de <span class=\"gu-inline\">ર્ય</span></strong> y <strong>15 palabras</strong> de verdad. ¡Ya puedes contar cómo estuvo algo y despedirte con <span class=\"gu-inline\">ફરી મળીશું!</span>"
+  },
+  "letras_aprendidas": [
+    "ફ",
+    "ભ",
+    "ળ",
+    "ર્ય"
+  ],
+  "palabras_aprendidas": [
+    {
+      "gujarati": "ફરી",
+      "significa": "otra vez"
+    },
+    {
+      "gujarati": "મળવું",
+      "significa": "encontrarse"
+    },
+    {
+      "gujarati": "બાળક",
+      "significa": "niño o niña"
+    },
+    {
+      "gujarati": "ભાગ",
+      "significa": "parte"
+    },
+    {
+      "gujarati": "ભાઈ",
+      "significa": "hermano"
+    },
+    {
+      "gujarati": "અભ્યાસ",
+      "significa": "estudio"
+    },
+    {
+      "gujarati": "ભેટ",
+      "significa": "regalo"
+    },
+    {
+      "gujarati": "ભૂલ",
+      "significa": "error"
+    },
+    {
+      "gujarati": "આભાર",
+      "significa": "gracias"
+    },
+    {
+      "gujarati": "માફ",
+      "significa": "perdonado"
+    },
+    {
+      "gujarati": "ફળ",
+      "significa": "fruta, fruto"
+    },
+    {
+      "gujarati": "સભા",
+      "significa": "reunión"
+    },
+    {
+      "gujarati": "ફોન",
+      "significa": "teléfono"
+    },
+    {
+      "gujarati": "સાંભળવું",
+      "significa": "escuchar, oír"
+    },
+    {
+      "gujarati": "કાર્ય",
+      "significa": "obra, trabajo"
+    }
+  ],
+  "proxima_leccion": {
+    "cantidad_letras": 0,
+    "letras": [],
+    "codigo": "1.3.R"
+  },
+  "kahevat": {
+    "numero": 87,
+    "gujarati": "ભાવતું હતું ને વૈદે કીધું",
+    "literal": "Era lo que me gustaba, y el médico lo dijo",
+    "significa": "Te piden o te dan justo lo que ya querías",
+    "equivalente": "No me lo tienen que decir dos veces",
+    "cuando": "Se dice cuando a alguien le piden hacer justo lo que ya tenía ganas de hacer. Lleva હતું, el pasado de esta lección, y ભ en ભાવતું: con la comida, «gustar» es ભાવવું. કીધું es la forma de la conversación para «dijo». Ese ને es «y», no la ને? de la 1.3.2.",
+    "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌખગચઋૃઃટડધઍઑૅૉફભળ",
+    "audio_m": "audios/clase_1_1/kahevat_1_3_3_m.mp3",
+    "audio_h": "audios/clase_1_1/kahevat_1_3_3_h.mp3"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "leccion": "1.3.3",
+  "home": "leccion_intro.html?leccion=1.3.3",
+  "anterior_primera": "leccion_palabra_intro.html?leccion=1.3.3",
+  "practicar": "practica.html?modulo=1.3&leccion=3",
+  "siguiente_leccion": "contenido_modulo.html?modulo=1.3",
+  "siguiente_final": "juego.html?leccion=1.3.3",
+  "palabras": [
+    {
+      "gujarati": "ફરી",
+      "dictado": "ફરી",
+      "significado": "otra vez",
+      "imagen": "imagenes/Clase_1_1/img_farii.jpg",
+      "pronunciacion": "ફ-રી<br>ફરી મળીશું = nos vemos",
+      "audioH": "audios/clase_1_1/audio_h_farii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_farii.mp3"
+    },
+    {
+      "gujarati": "મળવું",
+      "dictado": "મળવું",
+      "significado": "encontrarse",
+      "imagen": "imagenes/Clase_1_1/img_mallvu(m).jpg",
+      "pronunciacion": "મળ-વું<br>મળીશું = nos veremos · también recibir: મને મદદ મળે છે = recibo ayuda",
+      "audioH": "audios/clase_1_1/audio_h_mallvu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_mallvu(m).mp3"
+    },
+    {
+      "gujarati": "બાળક",
+      "dictado": "બાળક",
+      "significado": "niño o niña",
+      "imagen": "imagenes/Clase_1_1/img_baallak.jpg",
+      "pronunciacion": "બા-ળક<br>બાળકો = niños",
+      "audioH": "audios/clase_1_1/audio_h_baallak.mp3",
+      "audioM": "audios/clase_1_1/audio_m_baallak.mp3"
+    },
+    {
+      "gujarati": "ભાગ",
+      "dictado": "ભાગ",
+      "significado": "parte",
+      "imagen": "imagenes/Clase_1_1/img_bhaag.jpg",
+      "pronunciacion": "ભાગ<br>ભાગ લેવો = participar",
+      "audioH": "audios/clase_1_1/audio_h_bhaag.mp3",
+      "audioM": "audios/clase_1_1/audio_m_bhaag.mp3"
+    },
+    {
+      "gujarati": "ભાઈ",
+      "dictado": "ભાઈ",
+      "significado": "hermano",
+      "imagen": "imagenes/Clase_1_1/img_bhaaii.jpg",
+      "pronunciacion": "ભા-ઈ<br>también va después del nombre de un hombre, por respeto (રાહુલભાઈ), como બેન",
+      "audioH": "audios/clase_1_1/audio_h_bhaaii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_bhaaii.mp3"
+    },
+    {
+      "gujarati": "અભ્યાસ",
+      "dictado": "અભ્યાસ",
+      "significado": "estudio",
+      "imagen": "imagenes/Clase_1_1/img_abhyaas.jpg",
+      "pronunciacion": "અ-ભ્યાસ<br>બાઇબલ અભ્યાસ = estudio bíblico",
+      "audioH": "audios/clase_1_1/audio_h_abhyaas.mp3",
+      "audioM": "audios/clase_1_1/audio_m_abhyaas.mp3"
+    },
+    {
+      "gujarati": "ભેટ",
+      "dictado": "ભેટ",
+      "significado": "regalo",
+      "imagen": "imagenes/Clase_1_1/img_bhet.jpg",
+      "pronunciacion": "ભેટ",
+      "audioH": "audios/clase_1_1/audio_h_bhet.mp3",
+      "audioM": "audios/clase_1_1/audio_m_bhet.mp3"
+    },
+    {
+      "gujarati": "ભૂલ",
+      "dictado": "ભૂલ",
+      "significado": "error",
+      "imagen": "imagenes/Clase_1_1/img_bhuul.jpg",
+      "pronunciacion": "ભૂલ",
+      "audioH": "audios/clase_1_1/audio_h_bhuul.mp3",
+      "audioM": "audios/clase_1_1/audio_m_bhuul.mp3"
+    },
+    {
+      "gujarati": "આભાર",
+      "dictado": "આભાર",
+      "significado": "gracias",
+      "imagen": "imagenes/Clase_1_1/img_aabhaar.jpg",
+      "pronunciacion": "આ-ભાર",
+      "audioH": "audios/clase_1_1/audio_h_aabhaar.mp3",
+      "audioM": "audios/clase_1_1/audio_m_aabhaar.mp3"
+    },
+    {
+      "gujarati": "માફ",
+      "dictado": "માફ",
+      "significado": "perdonado",
+      "imagen": "imagenes/Clase_1_1/img_maaf.jpg",
+      "pronunciacion": "માફ<br>માફ કરવું = perdonar · માફ કરશો = disculpe",
+      "audioH": "audios/clase_1_1/audio_h_maaf.mp3",
+      "audioM": "audios/clase_1_1/audio_m_maaf.mp3"
+    },
+    {
+      "gujarati": "ફળ",
+      "dictado": "ફળ",
+      "significado": "fruta, fruto",
+      "imagen": "imagenes/Clase_1_1/img_fall.jpg",
+      "pronunciacion": "ફળ",
+      "audioH": "audios/clase_1_1/audio_h_fall.mp3",
+      "audioM": "audios/clase_1_1/audio_m_fall.mp3"
+    },
+    {
+      "gujarati": "સભા",
+      "dictado": "સભા",
+      "significado": "reunión",
+      "imagen": "imagenes/Clase_1_1/img_sabhaa.jpg",
+      "pronunciacion": "સ-ભા",
+      "audioH": "audios/clase_1_1/audio_h_sabhaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_sabhaa.mp3"
+    },
+    {
+      "gujarati": "ફોન",
+      "dictado": "ફોન",
+      "significado": "teléfono",
+      "imagen": "imagenes/Clase_1_1/img_fon.jpg",
+      "pronunciacion": "ફોન<br>ફોન કરવો = llamar",
+      "audioH": "audios/clase_1_1/audio_h_fon.mp3",
+      "audioM": "audios/clase_1_1/audio_m_fon.mp3"
+    },
+    {
+      "gujarati": "સાંભળવું",
+      "dictado": "સાંભળવું",
+      "significado": "escuchar, oír",
+      "imagen": "imagenes/Clase_1_1/img_saa(m)bhallvu(m).jpg",
+      "pronunciacion": "સાં-ભળ-વું",
+      "audioH": "audios/clase_1_1/audio_h_saa(m)bhallvu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_saa(m)bhallvu(m).mp3"
+    },
+    {
+      "gujarati": "કાર્ય",
+      "dictado": "કાર્ય",
+      "significado": "obra, trabajo",
+      "imagen": "imagenes/Clase_1_1/img_kaarya.jpg",
+      "pronunciacion": "કા-ર્ય<br>પ્રચારકાર્ય = la predicación",
+      "audioH": "audios/clase_1_1/audio_h_kaarya.mp3",
+      "audioM": "audios/clase_1_1/audio_m_kaarya.mp3"
+    }
+  ]
+}

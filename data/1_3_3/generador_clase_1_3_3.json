@@ -1,0 +1,152 @@
+{
+  "leccion": "1.3.3",
+  "titulo": "Arma tus propias oraciones",
+  "subtitulo": "Elige una opción de cada columna. Todas las combinaciones son correctas.",
+  "generadores": [
+    {
+      "nombre": "¿Cómo estuvo?",
+      "instruccion": "Con algo masculino (અભ્યાસ, વીડિયો, દિવસ), el pasado es હતો, y los adjetivos que cambian terminan en -ો (ટૂંકો, લાંબો).",
+      "columnas": [
+        {
+          "pregunta": "¿qué?",
+          "pregunta_gu": "શું?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "અભ્યાસ",
+              "es": "el estudio",
+              "audio": "audios/clase_1_1/audio_m_abhyaas.mp3"
+            },
+            {
+              "gu": "વીડિયો",
+              "es": "el video",
+              "audio": "audios/clase_1_1/audio_m_viidiyo.mp3"
+            },
+            {
+              "gu": "દિવસ",
+              "es": "el día",
+              "audio": "audios/clase_1_1/audio_m_divas.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿cómo?",
+          "pregunta_gu": "કેવો?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "સરસ",
+              "es": "muy bien",
+              "audio": "audios/clase_1_1/audio_m_saras.mp3"
+            },
+            {
+              "gu": "બહુ સરસ",
+              "es": "muy, muy bien",
+              "audio": "audios/clase_1_1/audio_m_bahu_saras.mp3"
+            },
+            {
+              "gu": "ટૂંકો",
+              "es": "corto",
+              "audio": "audios/clase_1_1/audio_m_ttuu(m)ko.mp3"
+            },
+            {
+              "gu": "લાંબો",
+              "es": "largo",
+              "audio": "audios/clase_1_1/audio_m_laa(m)bo.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "estuvo",
+          "pregunta_gu": "હતો",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "હતો",
+              "es": "estuvo",
+              "audio": "audios/clase_1_1/audio_m_hato.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "¿Dónde estaba?",
+      "instruccion": "Con ellos, con nosotros y con una persona a la que se respeta, el pasado es હતા.",
+      "columnas": [
+        {
+          "pregunta": "¿quién?",
+          "pregunta_gu": "કોણ?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "મારા પતિ",
+              "es": "mi esposo",
+              "audio": "audios/clase_1_1/audio_m_maaraa_pati.mp3"
+            },
+            {
+              "gu": "મનિષાબેન",
+              "es": "Manisha",
+              "audio": "audios/clase_1_1/audio_m_manishaaben.mp3"
+            },
+            {
+              "gu": "તેઓ",
+              "es": "ellos",
+              "audio": "audios/clase_1_1/audio_m_teo.mp3"
+            },
+            {
+              "gu": "આપણે",
+              "es": "nosotros",
+              "audio": "audios/clase_1_1/audio_m_aapne.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿dónde?",
+          "pregunta_gu": "ક્યાં?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "ત્યાં",
+              "es": "allá",
+              "audio": "audios/clase_1_1/audio_m_tyaa(m).mp3"
+            },
+            {
+              "gu": "નોકરીમાં",
+              "es": "en el trabajo",
+              "audio": "audios/clase_1_1/audio_m_nokriimaa(m).mp3"
+            },
+            {
+              "gu": "બજારમાં",
+              "es": "en el mercado",
+              "audio": "audios/clase_1_1/audio_m_bajaarmaa(m).mp3"
+            },
+            {
+              "gu": "સભામાં",
+              "es": "en la reunión",
+              "audio": "audios/clase_1_1/audio_m_sabhaamaa(m).mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "estaba",
+          "pregunta_gu": "હતા",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "હતા",
+              "es": "estaba · estaban · estábamos",
+              "audio": "audios/clase_1_1/audio_m_hataa.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

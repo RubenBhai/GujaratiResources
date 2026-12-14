@@ -1,0 +1,117 @@
+{
+  "leccion": "1.3.3",
+  "titulo": "Reto relámpago de palabras",
+  "badge": "Palabras",
+  "unidad": "palabras",
+  "estilo": "palabras",
+  "columnas": 2,
+  "espera_ms": 2500,
+  "vueltas": 3,
+  "letters": [
+    {
+      "letter": "ફરી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_farii.mp3",
+      "significado": "otra vez",
+      "audio_h": "audios/clase_1_1/audio_h_farii.mp3"
+    },
+    {
+      "letter": "મળવું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mallvu(m).mp3",
+      "significado": "encontrarse",
+      "audio_h": "audios/clase_1_1/audio_h_mallvu(m).mp3"
+    },
+    {
+      "letter": "બાળક",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_baallak.mp3",
+      "significado": "niño o niña",
+      "audio_h": "audios/clase_1_1/audio_h_baallak.mp3"
+    },
+    {
+      "letter": "ભાગ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhaag.mp3",
+      "significado": "parte",
+      "audio_h": "audios/clase_1_1/audio_h_bhaag.mp3"
+    },
+    {
+      "letter": "ભાઈ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhaaii.mp3",
+      "significado": "hermano",
+      "audio_h": "audios/clase_1_1/audio_h_bhaaii.mp3"
+    },
+    {
+      "letter": "અભ્યાસ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_abhyaas.mp3",
+      "significado": "estudio",
+      "audio_h": "audios/clase_1_1/audio_h_abhyaas.mp3"
+    },
+    {
+      "letter": "ભેટ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhet.mp3",
+      "significado": "regalo",
+      "audio_h": "audios/clase_1_1/audio_h_bhet.mp3"
+    },
+    {
+      "letter": "ભૂલ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhuul.mp3",
+      "significado": "error",
+      "audio_h": "audios/clase_1_1/audio_h_bhuul.mp3"
+    },
+    {
+      "letter": "આભાર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aabhaar.mp3",
+      "significado": "gracias",
+      "audio_h": "audios/clase_1_1/audio_h_aabhaar.mp3"
+    },
+    {
+      "letter": "માફ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_maaf.mp3",
+      "significado": "perdonado",
+      "audio_h": "audios/clase_1_1/audio_h_maaf.mp3"
+    },
+    {
+      "letter": "ફળ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_fall.mp3",
+      "significado": "fruta, fruto",
+      "audio_h": "audios/clase_1_1/audio_h_fall.mp3"
+    },
+    {
+      "letter": "સભા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_sabhaa.mp3",
+      "significado": "reunión",
+      "audio_h": "audios/clase_1_1/audio_h_sabhaa.mp3"
+    },
+    {
+      "letter": "ફોન",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_fon.mp3",
+      "significado": "teléfono",
+      "audio_h": "audios/clase_1_1/audio_h_fon.mp3"
+    },
+    {
+      "letter": "સાંભળવું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_saa(m)bhallvu(m).mp3",
+      "significado": "escuchar, oír",
+      "audio_h": "audios/clase_1_1/audio_h_saa(m)bhallvu(m).mp3"
+    },
+    {
+      "letter": "કાર્ય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_kaarya.mp3",
+      "significado": "obra, trabajo",
+      "audio_h": "audios/clase_1_1/audio_h_kaarya.mp3"
+    }
+  ]
+}

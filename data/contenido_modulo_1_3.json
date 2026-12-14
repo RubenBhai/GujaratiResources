@@ -32,9 +32,9 @@
         },
         {
           "numero": 3,
-          "titulo": "Próximamente",
-          "sub_html": "consonantes: <strong>ફ ભ ળ</strong>",
-          "estado": "proxima",
+          "titulo": "ફરી મળીશું! - ¡nos vemos!",
+          "sub_html": "consonantes: <strong>ફ ભ ળ</strong><br>la ર antes de otra consonante: <strong>ર્ય</strong>",
+          "estado": "activa",
           "codigo_leccion": "1.3.3"
         },
         {

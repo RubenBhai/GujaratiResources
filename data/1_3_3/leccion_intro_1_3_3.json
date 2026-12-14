@@ -1,0 +1,213 @@
+{
+  "leccion": "1.3.3",
+  "anterior": "contenido_modulo.html?modulo=1.3",
+  "home": "contenido_modulo.html?modulo=1.3",
+  "empezar": "leccion_letra.html?leccion=1.3.3&item=1",
+  "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+  "pantallas": [
+    {
+      "badge": "Lección 3 · Módulo 3",
+      "titulo": "¡Nos vemos!",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ફરી મળીશું!</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">¡nos vemos!</span></p>"
+        },
+        {
+          "tipo": "info-box",
+          "html": "<p>En esta lección aprenderás <strong>3 consonantes</strong> y el ganchito de <strong>ર્ય</strong>. Con ellas podrás <strong>hablar del pasado</strong>: contar cómo estuvo algo y dónde estaba alguien.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ફ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "fa"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>f</strong>, como en español: <span class=\"gu\">ફળ</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ભ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "bha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>b</strong> con un soplo de aire: <span class=\"gu\">ભાઈ</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ળ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "ḷa"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>l</strong> con la lengua doblada hacia atrás: <span class=\"gu\">બાળક</span>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 2
+      },
+      "boton_secundario": {
+        "tipo": "href",
+        "texto": "⏭️ Siguiente lección",
+        "destino": "contenido_modulo.html?modulo=1.3"
+      }
+    },
+    {
+      "badge": "El ganchito de ર્ય",
+      "titulo": "La ર antes de otra consonante",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Cuando la <span class=\"gu\">ર</span> va antes de otra consonante, se escribe como un <strong>ganchito</strong> arriba de la consonante que sigue, pero se pronuncia antes que ella: <span class=\"gu\">ર</span> + <span class=\"gu\">ય</span> = <span class=\"gu\">ર્ય</span> (rya). <span class=\"gu\">કાર્ય</span> se lee «kár-ya».</p><br><p>Ya conoces la <span class=\"gu\">ર</span> cuando va después (<span class=\"gu\">પ્ર</span>, una rayita abajo); cuando va antes, sube como ganchito.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gujarati",
+            "Cómo suena",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ર્ય"
+              },
+              {
+                "tipo": "acento",
+                "valor": "'rya'"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">કાર્ય</span> (obra) · <span class=\"gu\">સેવાકાર્ય</span> (el servicio)"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 3
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 1
+      }
+    },
+    {
+      "badge": "Resumen",
+      "titulo": "Las consonantes y sus matras",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Mira cómo se combinan las letras nuevas con las matras que ya conoces:</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gujarati",
+            "Sonido",
+            "Matra",
+            "Letra+Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ફ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>fa</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ા"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ફ + ા  =  ફા (faa)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ભ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>bha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ી"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ભ + ી  =  ભી (bhii)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ળ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ḷa</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ો"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ળ + ો  =  ળો (ḷo)</strong>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "empezar_leccion",
+        "texto": "¡Empezar la lección! →"
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 2
+      }
+    }
+  ]
+}

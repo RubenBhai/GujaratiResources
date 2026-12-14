@@ -1,0 +1,191 @@
+{
+  "leccion": "1.3.3",
+  "home": "leccion_intro.html?leccion=1.3.3",
+  "salir": "juego.html?leccion=1.3.3",
+  "fin": "leccion_pensarEnGUJ.html?leccion=1.3.3",
+  "intro": {
+    "titulo": "Algunas cosas curiosas del idioma",
+    "texto": "Antes de terminar, vamos a ver <strong>cómo se habla del pasado</strong> en gujarati, y las frases hechas del diálogo."
+  },
+  "notas": [
+    {
+      "destacado": true,
+      "practica_flash": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "El pasado de <span class=\"gu\">છે</span> cambia como <span class=\"gu\">મારો · મારી · મારું · મારા</span>: <span class=\"gu\">હતો</span> (él o algo masculino), <span class=\"gu\">હતી</span> (ella o algo femenino), <span class=\"gu\">હતું</span> (algo neutro) y <span class=\"gu\">હતા</span> (ellos, અમે, આપણે, તમે). A diferencia del presente (છું, છો, છે), no cambia según la persona.",
+          "gu": "હતો"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું ત્યાં હતો.",
+          "literal": "yo allá estaba",
+          "significado": "yo estaba allá (lo dice un hombre)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું ત્યાં હતી.",
+          "literal": "yo allá estaba",
+          "significado": "yo estaba allá (lo dice una mujer)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "અભ્યાસ સરસ હતો.",
+          "literal": "estudio bien estaba",
+          "significado": "el estudio estuvo muy bien"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "બધું સહેલું હતું.",
+          "literal": "todo fácil estaba",
+          "significado": "todo fue fácil"
+        }
+      ]
+    },
+    {
+      "destacado": true,
+      "practica_flash": [
+        "5"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "En negativo se dice <span class=\"gu\">નહોતો · નહોતી · નહોતું · નહોતા</span>: <span class=\"gu\">ન</span> + <span class=\"gu\">હતો</span> en una sola palabra. En las publicaciones casi siempre lo verás separado: <span class=\"gu\">ન હતો · ન હતી</span>. No digas «નહિ હતો».",
+          "gu": "નહોતી"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "કોઈ તકલીફ નહોતી.",
+          "literal": "ninguna dificultad no-estaba",
+          "significado": "no hubo ningún problema"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તે ત્યાં નહોતો.",
+          "literal": "él allá no-estaba",
+          "significado": "él no estaba allá"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "સભા લાંબી ન હતી.",
+          "literal": "reunión larga no estaba",
+          "significado": "la reunión no fue larga (así se escribe en las publicaciones)"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "4"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Con una persona a la que se respeta se usa <span class=\"gu\">હતા</span>, aunque sea una sola. Con una mujer también es frecuente <span class=\"gu\">હતાં</span>, sobre todo en las publicaciones.",
+          "gu": "હતા"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મારા પતિ નોકરીમાં હતા.",
+          "literal": "mi esposo empleo-en estaba",
+          "significado": "mi esposo estaba en el trabajo"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મનિષાબેન ત્યાં હતા.",
+          "literal": "Manisha allá estaba",
+          "significado": "Manisha estaba allá"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "10",
+        "8"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Para la predicación:</strong> para despedirse, para quedar en volver y para pedir que repitan."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ફરી મળીશું!",
+          "literal": "otra vez nos encontraremos",
+          "significado": "¡nos vemos!"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું ફરી આવીશ.",
+          "literal": "yo otra vez vendré",
+          "significado": "voy a volver (para la revisita)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ફરીથી કહેશો?",
+          "literal": "otra vez dirá",
+          "significado": "¿podría repetir?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "માફ કરશો.",
+          "literal": "perdonado hará",
+          "significado": "disculpe"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "7",
+        "9"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Frases hechas del diálogo:"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "અરે, તમે અહીં?",
+          "literal": "ay, usted aquí",
+          "significado": "¡usted por aquí! (sorpresa)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "કાલે જ!",
+          "literal": "mañana mismo",
+          "significado": "¡mañana mismo! · જ da fuerza"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "કેટલી સરસ ભેટ!",
+          "literal": "cuánto lindo regalo",
+          "significado": "¡qué lindo regalo! · ભેટ es femenina: કેટલી · કેટલો, કેટલી, કેટલું también dicen «¡qué…!»"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું ફળ લઉં છું.",
+          "literal": "yo fruta tomo",
+          "significado": "estoy comprando fruta · લેવું = tomar, comprar"
+        }
+      ]
+    }
+  ],
+  "fin_pantalla": {
+    "titulo": "Ya sabes hablar del pasado",
+    "texto": "Con હતો, હતી, હતું y હતા puedes contar cómo estuvo algo y dónde estaba alguien. ¡Vamos a crear algunas oraciones!",
+    "boton_extra": {
+      "habilitado": true,
+      "caption": "🎉Vamos a crear oraciones🥳",
+      "pagina": "compone.html"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "leccion": "1.3.3",
+  "letters": [
+    {
+      "letter": "ર",
+      "answer": "ra",
+      "audio": "audios/clase_1_1/audio_alfa_m_ra.mp3"
+    },
+    {
+      "letter": "ય",
+      "answer": "ya",
+      "audio": "audios/clase_1_1/audio_alfa_m_ya.mp3"
+    },
+    {
+      "letter": "ર્ય",
+      "answer": "rya",
+      "audio": "audios/clase_1_1/audio_alfa_m_rya.mp3"
+    },
+    {
+      "letter": "ફ",
+      "answer": "fa",
+      "audio": "audios/clase_1_1/audio_alfa_m_fa.mp3"
+    },
+    {
+      "letter": "ભ",
+      "answer": "bha",
+      "audio": "audios/clase_1_1/audio_alfa_m_bha.mp3"
+    },
+    {
+      "letter": "ળ",
+      "answer": "ḷa",
+      "audio": "audios/clase_1_1/audio_alfa_m_lla.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "કાર્ય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_kaarya.mp3",
+      "significado": "obra, trabajo"
+    },
+    {
+      "letter": "કર્યું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_karyu(m).mp3",
+      "significado": "hice"
+    },
+    {
+      "letter": "સેવાકાર્ય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_sevaakaarya.mp3",
+      "significado": "el servicio"
+    }
+  ]
+}

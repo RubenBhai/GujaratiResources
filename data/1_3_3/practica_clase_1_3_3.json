@@ -1,0 +1,260 @@
+{
+  "1.3-3": {
+    "titulo": "Lección 1.3.3 — Consonantes ફ ભ ળ, el ganchito ર્ય y el pasado",
+    "fuente": "Sesión 1.3",
+    "frases": [
+      {
+        "gujarati": "ફ",
+        "espanol": "Consonante fa",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_fa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_fa.mp3"
+      },
+      {
+        "gujarati": "ભ",
+        "espanol": "Consonante bha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_bha.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_bha.mp3"
+      },
+      {
+        "gujarati": "ળ",
+        "espanol": "Consonante ḷa",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_lla.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_lla.mp3"
+      },
+      {
+        "gujarati": "ર્ય",
+        "espanol": "La ર antes de otra consonante: rya",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_rya.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_rya.mp3"
+      },
+      {
+        "gujarati": "ફા",
+        "espanol": "sílaba faa",
+        "audioClip": "audios/clase_1_1/audio_m_faa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_faa.mp3"
+      },
+      {
+        "gujarati": "ફી",
+        "espanol": "sílaba fii",
+        "audioClip": "audios/clase_1_1/audio_m_fii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_fii.mp3"
+      },
+      {
+        "gujarati": "ફુ",
+        "espanol": "sílaba fu",
+        "audioClip": "audios/clase_1_1/audio_m_fu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_fu.mp3"
+      },
+      {
+        "gujarati": "ફે",
+        "espanol": "sílaba fe",
+        "audioClip": "audios/clase_1_1/audio_m_fe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_fe.mp3"
+      },
+      {
+        "gujarati": "ફો",
+        "espanol": "sílaba fo",
+        "audioClip": "audios/clase_1_1/audio_m_fo.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_fo.mp3"
+      },
+      {
+        "gujarati": "ભા",
+        "espanol": "sílaba bhaa",
+        "audioClip": "audios/clase_1_1/audio_m_bhaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_bhaa.mp3"
+      },
+      {
+        "gujarati": "ભી",
+        "espanol": "sílaba bhii",
+        "audioClip": "audios/clase_1_1/audio_m_bhii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_bhii.mp3"
+      },
+      {
+        "gujarati": "ભુ",
+        "espanol": "sílaba bhu",
+        "audioClip": "audios/clase_1_1/audio_m_bhu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_bhu.mp3"
+      },
+      {
+        "gujarati": "ભે",
+        "espanol": "sílaba bhe",
+        "audioClip": "audios/clase_1_1/audio_m_bhe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_bhe.mp3"
+      },
+      {
+        "gujarati": "ભો",
+        "espanol": "sílaba bho",
+        "audioClip": "audios/clase_1_1/audio_m_bho.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_bho.mp3"
+      },
+      {
+        "gujarati": "ળા",
+        "espanol": "sílaba ḷaa",
+        "audioClip": "audios/clase_1_1/audio_m_llaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_llaa.mp3"
+      },
+      {
+        "gujarati": "ળી",
+        "espanol": "sílaba ḷii",
+        "audioClip": "audios/clase_1_1/audio_m_llii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_llii.mp3"
+      },
+      {
+        "gujarati": "ળુ",
+        "espanol": "sílaba ḷu",
+        "audioClip": "audios/clase_1_1/audio_m_llu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_llu.mp3"
+      },
+      {
+        "gujarati": "ળે",
+        "espanol": "sílaba ḷe",
+        "audioClip": "audios/clase_1_1/audio_m_lle.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_lle.mp3"
+      },
+      {
+        "gujarati": "ળો",
+        "espanol": "sílaba ḷo",
+        "audioClip": "audios/clase_1_1/audio_m_llo.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_llo.mp3"
+      },
+      {
+        "gujarati": "ફરી",
+        "espanol": "otra vez",
+        "audioClip": "audios/clase_1_1/audio_m_farii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_farii.mp3"
+      },
+      {
+        "gujarati": "મળવું",
+        "espanol": "encontrarse",
+        "audioClip": "audios/clase_1_1/audio_m_mallvu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_mallvu(m).mp3"
+      },
+      {
+        "gujarati": "બાળક",
+        "espanol": "niño o niña",
+        "audioClip": "audios/clase_1_1/audio_m_baallak.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_baallak.mp3"
+      },
+      {
+        "gujarati": "ભાગ",
+        "espanol": "parte",
+        "audioClip": "audios/clase_1_1/audio_m_bhaag.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_bhaag.mp3"
+      },
+      {
+        "gujarati": "ભાઈ",
+        "espanol": "hermano",
+        "audioClip": "audios/clase_1_1/audio_m_bhaaii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_bhaaii.mp3"
+      },
+      {
+        "gujarati": "અભ્યાસ",
+        "espanol": "estudio",
+        "audioClip": "audios/clase_1_1/audio_m_abhyaas.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_abhyaas.mp3"
+      },
+      {
+        "gujarati": "ભેટ",
+        "espanol": "regalo",
+        "audioClip": "audios/clase_1_1/audio_m_bhet.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_bhet.mp3"
+      },
+      {
+        "gujarati": "ભૂલ",
+        "espanol": "error",
+        "audioClip": "audios/clase_1_1/audio_m_bhuul.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_bhuul.mp3"
+      },
+      {
+        "gujarati": "આભાર",
+        "espanol": "gracias",
+        "audioClip": "audios/clase_1_1/audio_m_aabhaar.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_aabhaar.mp3"
+      },
+      {
+        "gujarati": "માફ",
+        "espanol": "perdonado",
+        "audioClip": "audios/clase_1_1/audio_m_maaf.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_maaf.mp3"
+      },
+      {
+        "gujarati": "ફળ",
+        "espanol": "fruta, fruto",
+        "audioClip": "audios/clase_1_1/audio_m_fall.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_fall.mp3"
+      },
+      {
+        "gujarati": "સભા",
+        "espanol": "reunión",
+        "audioClip": "audios/clase_1_1/audio_m_sabhaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_sabhaa.mp3"
+      },
+      {
+        "gujarati": "ફોન",
+        "espanol": "teléfono",
+        "audioClip": "audios/clase_1_1/audio_m_fon.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_fon.mp3"
+      },
+      {
+        "gujarati": "સાંભળવું",
+        "espanol": "escuchar, oír",
+        "audioClip": "audios/clase_1_1/audio_m_saa(m)bhallvu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_saa(m)bhallvu(m).mp3"
+      },
+      {
+        "gujarati": "કાર્ય",
+        "espanol": "obra, trabajo",
+        "audioClip": "audios/clase_1_1/audio_m_kaarya.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_kaarya.mp3"
+      },
+      {
+        "gujarati": "અરે, સીમાબેન! તમે અહીં?",
+        "espanol": "¡Ay, Seema! ¿Usted por aquí?",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_3_01.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_3_01.mp3"
+      },
+      {
+        "gujarati": "ગુરુવારે અભ્યાસ કેવો હતો?",
+        "espanol": "¿Cómo estuvo el estudio el jueves?",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_3_03.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_3_03.mp3"
+      },
+      {
+        "gujarati": "અભ્યાસ શાના વિશે હતો?",
+        "espanol": "¿De qué se trató?",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_3_05.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_3_05.mp3"
+      },
+      {
+        "gujarati": "ના, કોઈ તકલીફ નહોતી. બધું સહેલું હતું.",
+        "espanol": "No, no hubo ningún problema. Todo fue fácil.",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_3_08.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_3_08.mp3"
+      },
+      {
+        "gujarati": "ના, તે નોકરીમાં હતા.",
+        "espanol": "No, estaba en el trabajo.",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_3_10.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_3_10.mp3"
+      },
+      {
+        "gujarati": "વાહ, કેટલી સરસ ભેટ! તેમને બહુ ગમશે.",
+        "espanol": "¡Qué lindo regalo! Le va a gustar mucho.",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_3_14.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_3_14.mp3"
+      },
+      {
+        "gujarati": "હા, ફરી મળીશું. આવજો!",
+        "espanol": "Sí, nos vemos. ¡Hasta luego!",
+        "audioClip": "audios/clase_1_1/dialogo_1_3_3_16.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_3_3_16.mp3"
+      },
+      {
+        "gujarati": "ફરીથી કહેશો?",
+        "espanol": "¿podría repetir? (para la predicación)",
+        "audioClip": "audios/clase_1_1/audio_m_fariithii_kahesho.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_fariithii_kahesho.mp3"
+      }
+    ]
+  }
+}

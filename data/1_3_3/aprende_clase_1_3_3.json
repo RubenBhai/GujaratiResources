@@ -1,0 +1,125 @@
+{
+  "leccion": "1.3.3",
+  "items": [
+    {
+      "id": "palabra_1",
+      "categoria": "palabra",
+      "gujarati": "ફરી",
+      "significado": "otra vez",
+      "audioM": "audios/clase_1_1/audio_m_farii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_farii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_2",
+      "categoria": "palabra",
+      "gujarati": "મળવું",
+      "significado": "encontrarse",
+      "audioM": "audios/clase_1_1/audio_m_mallvu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_mallvu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_3",
+      "categoria": "palabra",
+      "gujarati": "બાળક",
+      "significado": "niño o niña",
+      "audioM": "audios/clase_1_1/audio_m_baallak.mp3",
+      "imagen": "imagenes/Clase_1_1/img_baallak_noinfo.jpg"
+    },
+    {
+      "id": "palabra_4",
+      "categoria": "palabra",
+      "gujarati": "ભાગ",
+      "significado": "parte",
+      "audioM": "audios/clase_1_1/audio_m_bhaag.mp3",
+      "imagen": "imagenes/Clase_1_1/img_bhaag_noinfo.jpg"
+    },
+    {
+      "id": "palabra_5",
+      "categoria": "palabra",
+      "gujarati": "ભાઈ",
+      "significado": "hermano",
+      "audioM": "audios/clase_1_1/audio_m_bhaaii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_bhaaii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_6",
+      "categoria": "palabra",
+      "gujarati": "અભ્યાસ",
+      "significado": "estudio",
+      "audioM": "audios/clase_1_1/audio_m_abhyaas.mp3",
+      "imagen": "imagenes/Clase_1_1/img_abhyaas_noinfo.jpg"
+    },
+    {
+      "id": "palabra_7",
+      "categoria": "palabra",
+      "gujarati": "ભેટ",
+      "significado": "regalo",
+      "audioM": "audios/clase_1_1/audio_m_bhet.mp3",
+      "imagen": "imagenes/Clase_1_1/img_bhet_noinfo.jpg"
+    },
+    {
+      "id": "palabra_8",
+      "categoria": "palabra",
+      "gujarati": "ભૂલ",
+      "significado": "error",
+      "audioM": "audios/clase_1_1/audio_m_bhuul.mp3",
+      "imagen": "imagenes/Clase_1_1/img_bhuul_noinfo.jpg"
+    },
+    {
+      "id": "palabra_9",
+      "categoria": "palabra",
+      "gujarati": "આભાર",
+      "significado": "gracias",
+      "audioM": "audios/clase_1_1/audio_m_aabhaar.mp3",
+      "imagen": "imagenes/Clase_1_1/img_aabhaar_noinfo.jpg"
+    },
+    {
+      "id": "palabra_10",
+      "categoria": "palabra",
+      "gujarati": "માફ",
+      "significado": "perdonado",
+      "audioM": "audios/clase_1_1/audio_m_maaf.mp3",
+      "imagen": "imagenes/Clase_1_1/img_maaf_noinfo.jpg"
+    },
+    {
+      "id": "palabra_11",
+      "categoria": "palabra",
+      "gujarati": "ફળ",
+      "significado": "fruta, fruto",
+      "audioM": "audios/clase_1_1/audio_m_fall.mp3",
+      "imagen": "imagenes/Clase_1_1/img_fall_noinfo.jpg"
+    },
+    {
+      "id": "palabra_12",
+      "categoria": "palabra",
+      "gujarati": "સભા",
+      "significado": "reunión",
+      "audioM": "audios/clase_1_1/audio_m_sabhaa.mp3",
+      "imagen": "imagenes/Clase_1_1/img_sabhaa_noinfo.jpg"
+    },
+    {
+      "id": "palabra_13",
+      "categoria": "palabra",
+      "gujarati": "ફોન",
+      "significado": "teléfono",
+      "audioM": "audios/clase_1_1/audio_m_fon.mp3",
+      "imagen": "imagenes/Clase_1_1/img_fon_noinfo.jpg"
+    },
+    {
+      "id": "palabra_14",
+      "categoria": "palabra",
+      "gujarati": "સાંભળવું",
+      "significado": "escuchar, oír",
+      "audioM": "audios/clase_1_1/audio_m_saa(m)bhallvu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_saa(m)bhallvu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_15",
+      "categoria": "palabra",
+      "gujarati": "કાર્ય",
+      "significado": "obra, trabajo",
+      "audioM": "audios/clase_1_1/audio_m_kaarya.mp3",
+      "imagen": "imagenes/Clase_1_1/img_kaarya_noinfo.jpg"
+    }
+  ]
+}

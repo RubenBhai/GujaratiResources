@@ -1,0 +1,130 @@
+{
+  "leccion": "1.3.3",
+  "titulo": "Contraste: પ/ફ, બ/ભ y લ/ળ",
+  "badge": "Contraste",
+  "intro": "ફ suena «f», no «p»; ભ es la બ con un soplo de aire; ળ es una «l» con la lengua doblada hacia atrás. Míralas bien antes de contestar.",
+  "letters": [
+    {
+      "letter": "પ",
+      "answer": "pa",
+      "audio": "audios/clase_1_1/audio_alfa_m_pa.mp3"
+    },
+    {
+      "letter": "ફ",
+      "answer": "fa",
+      "audio": "audios/clase_1_1/audio_alfa_m_fa.mp3"
+    },
+    {
+      "letter": "બ",
+      "answer": "ba",
+      "audio": "audios/clase_1_1/audio_alfa_m_ba.mp3"
+    },
+    {
+      "letter": "ભ",
+      "answer": "bha",
+      "audio": "audios/clase_1_1/audio_alfa_m_bha.mp3"
+    },
+    {
+      "letter": "લ",
+      "answer": "la",
+      "audio": "audios/clase_1_1/audio_alfa_m_la.mp3"
+    },
+    {
+      "letter": "ળ",
+      "answer": "ḷa",
+      "audio": "audios/clase_1_1/audio_alfa_m_lla.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "પા",
+      "answer": "paa",
+      "audio": "audios/clase_1_1/audio_m_paa.mp3"
+    },
+    {
+      "letter": "ફા",
+      "answer": "faa",
+      "audio": "audios/clase_1_1/audio_m_faa.mp3"
+    },
+    {
+      "letter": "પી",
+      "answer": "pii",
+      "audio": "audios/clase_1_1/audio_m_pii.mp3"
+    },
+    {
+      "letter": "ફી",
+      "answer": "fii",
+      "audio": "audios/clase_1_1/audio_m_fii.mp3"
+    },
+    {
+      "letter": "પો",
+      "answer": "po",
+      "audio": "audios/clase_1_1/audio_m_po.mp3"
+    },
+    {
+      "letter": "ફો",
+      "answer": "fo",
+      "audio": "audios/clase_1_1/audio_m_fo.mp3"
+    },
+    {
+      "letter": "બા",
+      "answer": "baa",
+      "audio": "audios/clase_1_1/audio_m_baa.mp3"
+    },
+    {
+      "letter": "ભા",
+      "answer": "bhaa",
+      "audio": "audios/clase_1_1/audio_m_bhaa.mp3"
+    },
+    {
+      "letter": "બી",
+      "answer": "bii",
+      "audio": "audios/clase_1_1/audio_m_bii.mp3"
+    },
+    {
+      "letter": "ભી",
+      "answer": "bhii",
+      "audio": "audios/clase_1_1/audio_m_bhii.mp3"
+    },
+    {
+      "letter": "બો",
+      "answer": "bo",
+      "audio": "audios/clase_1_1/audio_m_bo.mp3"
+    },
+    {
+      "letter": "ભો",
+      "answer": "bho",
+      "audio": "audios/clase_1_1/audio_m_bho.mp3"
+    },
+    {
+      "letter": "લા",
+      "answer": "laa",
+      "audio": "audios/clase_1_1/audio_m_laa.mp3"
+    },
+    {
+      "letter": "ળા",
+      "answer": "ḷaa",
+      "audio": "audios/clase_1_1/audio_m_llaa.mp3"
+    },
+    {
+      "letter": "લી",
+      "answer": "lii",
+      "audio": "audios/clase_1_1/audio_m_lii.mp3"
+    },
+    {
+      "letter": "ળી",
+      "answer": "ḷii",
+      "audio": "audios/clase_1_1/audio_m_llii.mp3"
+    },
+    {
+      "letter": "લો",
+      "answer": "lo",
+      "audio": "audios/clase_1_1/audio_m_lo.mp3"
+    },
+    {
+      "letter": "ળો",
+      "answer": "ḷo",
+      "audio": "audios/clase_1_1/audio_m_llo.mp3"
+    }
+  ]
+}

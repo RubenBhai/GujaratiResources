@@ -304,6 +304,44 @@
      ]
     }
    ]
+  },
+  {
+   "leccion": "1.3.3",
+   "preguntas": [
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_fall.mp3",
+     "correcta": "ફળ",
+     "opciones": [
+      "ફળ",
+      "ફોન",
+      "ભૂલ"
+     ],
+     "significado": "fruta"
+    },
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_aabhaar.mp3",
+     "correcta": "આભાર",
+     "opciones": [
+      "આભાર",
+      "અભ્યાસ",
+      "બાળક"
+     ],
+     "significado": "gracias"
+    },
+    {
+     "tipo": "significa",
+     "gu": "અભ્યાસ સરસ હતો.",
+     "audio": "audios/clase_1_1/audio_m_abhyaas_saras_hato.mp3",
+     "correcta": "El estudio estuvo muy bien.",
+     "opciones": [
+      "El estudio estuvo muy bien.",
+      "El estudio va a estar muy bien.",
+      "El estudio no estuvo bien."
+     ]
+    }
+   ]
   }
  ]
 }
