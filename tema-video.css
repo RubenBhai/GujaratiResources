@@ -286,7 +286,7 @@ h1 { font-family:'Fraunces',serif; font-size:1.6rem; text-align:center; line-hei
   display:flex; 
   align-items:center; 
   gap:8px;
-  height:42px; 
+  height:auto; min-height:42px;   /* 14-dic-2026 (Rubén): si la traducción no cabe en una línea, el marco crece en vez de cortarla */
   box-sizing: border-box;
   overflow: hidden;
 }
@@ -297,9 +297,8 @@ h1 { font-family:'Fraunces',serif; font-size:1.6rem; text-align:center; line-hei
   align-items:center; 
   gap:8px; 
   min-width:0; 
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow: visible;
 }
 .subtitulos .sub-mensaje-escucha { 
   display:none; color:var(--ink-soft); font-size:0.9rem; font-style:italic; text-align:center; width:100%; 
@@ -307,7 +306,7 @@ h1 { font-family:'Fraunces',serif; font-size:1.6rem; text-align:center; line-hei
 }
 .subtitulos .es-texto { 
   color:#6FA8C9; font-weight:700; font-size:0.95rem; font-style:normal; margin-top:0; 
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  white-space: normal; overflow: visible; line-height: 1.3;
 }
 
 /* =========================================================
@@ -368,7 +367,8 @@ h1 { font-family:'Fraunces',serif; font-size:1.6rem; text-align:center; line-hei
      quedaban tapados por la escena en horizontal). */
   .wrap > div[style*="display:flex"] {
     position: fixed; 
-    bottom: 20px; 
+    top: 14px;      /* 14-dic-2026 (Rubén): arriba a la izquierda; abajo tapaban el comienzo de la burbuja de la izquierda */
+    bottom: auto; 
     left: 20px; 
     transform: none; 
     z-index: 100;

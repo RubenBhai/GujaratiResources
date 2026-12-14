@@ -242,7 +242,8 @@ h1 {
   color: var(--marron-oscuro);
   line-height: 1;
   background: var(--crema-oscuro);
-  width: 64px;
+  min-width: 64px;   /* crece con હતો o ર્ય (14-dic); una letra sola se ve igual */
+  padding: 0 6px;
   height: 64px;
   display: flex;
   align-items: center;
@@ -255,7 +256,7 @@ h1 {
   color: var(--naranja-acento);
   background: rgba(212, 132, 90, 0.08);
   font-size: 2.8rem;
-  width: 72px;
+  min-width: 72px;
   height: 72px;
 }
 
@@ -315,7 +316,7 @@ h1 {
   .aprendido-box, .proxima-box { padding: 20px 14px; }
   .aprendido-box { overflow-x: auto; }           /* a 320px: scroll interno de la tabla en vez de mover la página */
   .aprendido-tabla td { padding: 10px 6px; }
-  .aprendido-letras .gu, .proxima-letras .gu { font-size: 2.2rem; width: 52px; height: 52px; }
+  .aprendido-letras .gu, .proxima-letras .gu { font-size: 2.2rem; min-width: 52px; padding: 0 4px; height: 52px; }
   .aprendido-tabla .gu-cell { font-size: 1.6rem; }
 }
 

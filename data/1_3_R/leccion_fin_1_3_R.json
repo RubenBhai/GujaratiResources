@@ -1,0 +1,95 @@
+{
+ "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+ "programa_efecto_victoria": "estrellas",
+ "leccion": "1.3.R",
+ "resumen": {
+  "consonantes": 0,
+  "vocales": 0,
+  "palabras": 15,
+  "frase_ejemplo": "હવે તમને ખબર છે!",
+  "texto_html": "Repasaste <strong>15 palabras</strong> en frases de la predicación, aprendiste a decir <strong>antes, ahora y después</strong> (<span class=\"gu-inline\">હતો</span> · <span class=\"gu-inline\">છે</span> · <span class=\"gu-inline\">હશે</span>) y ya puedes conversar en una visita: <span class=\"gu-inline\">હવે તમને ખબર છે!</span>"
+ },
+ "letras_aprendidas": [
+  "હતો",
+  "છે",
+  "હશે"
+ ],
+ "palabras_aprendidas": [
+  {
+   "gujarati": "ખબર",
+   "significa": "noticia"
+  },
+  {
+   "gujarati": "ખુશ",
+   "significa": "contento, feliz"
+  },
+  {
+   "gujarati": "વચન",
+   "significa": "promesa"
+  },
+  {
+   "gujarati": "સાચું",
+   "significa": "verdadero, cierto"
+  },
+  {
+   "gujarati": "બાગ",
+   "significa": "jardín (el paraíso)"
+  },
+  {
+   "gujarati": "માટે",
+   "significa": "para"
+  },
+  {
+   "gujarati": "ધરતી",
+   "significa": "la tierra"
+  },
+  {
+   "gujarati": "કુટુંબ",
+   "significa": "familia"
+  },
+  {
+   "gujarati": "વધારે",
+   "significa": "más"
+  },
+  {
+   "gujarati": "ધ્યાન",
+   "significa": "atención"
+  },
+  {
+   "gujarati": "ફરી",
+   "significa": "otra vez"
+  },
+  {
+   "gujarati": "મળવું",
+   "significa": "encontrarse"
+  },
+  {
+   "gujarati": "અભ્યાસ",
+   "significa": "estudio"
+  },
+  {
+   "gujarati": "આભાર",
+   "significa": "gracias"
+  },
+  {
+   "gujarati": "ભૂલ",
+   "significa": "error"
+  }
+ ],
+ "proxima_leccion": {
+  "cantidad_letras": 0,
+  "letras": [],
+  "codigo": "1.4.1"
+ },
+ "kahevat": {
+  "numero": 60,
+  "gujarati": "સંગ તેવો રંગ",
+  "literal": "Como la compañía, así el color",
+  "significa": "Te pareces a la gente con la que andas",
+  "equivalente": "Dime con quién andas y te diré quién eres",
+  "cuando": "Se dice cuando alguien cambia por la gente con la que pasa el tiempo, para bien o para mal. Seema pasa tiempo con Manisha y con la congregación. La Biblia dice algo parecido en Proverbios 13:20. También se oye જેવો સંગ તેવો રંગ. Lleva તેવો, como કેવો y como જેવી en la frase de બાગ.",
+  "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌખગચઋૃઃટડધઍઑૅૉફભળ",
+  "audio_m": "audios/clase_1_1/kahevat_1_3_R_m.mp3",
+  "audio_h": "audios/clase_1_1/kahevat_1_3_R_h.mp3"
+ }
+}

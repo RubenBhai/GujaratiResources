@@ -1,0 +1,146 @@
+{
+ "leccion": "1.3.R",
+ "home": "leccion_intro.html?leccion=1.3.R",
+ "salir": "contenido_modulo.html?modulo=1.3",
+ "fin": "repaso.html?leccion=1.3.R#dialogo",
+ "terminar": "repaso.html?leccion=1.3.R#dialogo",
+ "terminar_texto": "Diálogo →",
+ "fin_texto": "Al diálogo →",
+ "intro": {
+  "titulo": "Nota especial: antes, ahora y después",
+  "texto": "Antes del diálogo, juntas lo que ya sabes con una sola cosa nueva: cómo decir que algo <strong>será</strong> (<span class=\"gu\">હશે</span>)."
+ },
+ "notas": [
+  {
+   "destacado": true,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "Ya sabes decir cómo era algo <strong>antes</strong> (<span class=\"gu\">હતો · હતી · હતું · હતા</span>, 1.3.3) y cómo es <strong>ahora</strong> (<span class=\"gu\">છે</span>). Para decir cómo será <strong>después</strong> se usa <span class=\"gu\">હશે</span>: es el futuro de <span class=\"gu\">છે</span>, con la <span class=\"gu\">-શે</span> de la 1.3.2. Palabras para el tiempo: <span class=\"gu\">પહેલાં</span> (antes) · <span class=\"gu\">હવે</span> (ahora) · <span class=\"gu\">પછી</span> (después)."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "ગુરુવારે અભ્યાસ હતો.",
+     "detalle": "antes · હતો",
+     "significado": "el jueves hubo estudio",
+     "audio": "audios/clase_1_1/nota_1_3_R_01.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "આજે અભ્યાસ છે.",
+     "detalle": "ahora · છે",
+     "significado": "hoy hay estudio",
+     "audio": "audios/clase_1_1/nota_1_3_R_02.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "કાલે અભ્યાસ હશે.",
+     "detalle": "después · હશે",
+     "significado": "mañana habrá estudio",
+     "audio": "audios/clase_1_1/nota_1_3_R_03.mp3"
+    }
+   ]
+  },
+  {
+   "destacado": true,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "<span class=\"gu\">હશે</span> cambia con la persona, como <span class=\"gu\">છું · છો · છે</span>: <span class=\"gu\">હું હોઈશ · તમે હશો · તે હશે · આપણે હોઈશું</span>. Así: antes <span class=\"gu\">હું હતી</span>, ahora <span class=\"gu\">હું છું</span>, después <span class=\"gu\">હું હોઈશ</span>."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "હું તૈયાર હોઈશ.",
+     "detalle": "después · હું → હોઈશ",
+     "significado": "voy a estar lista",
+     "audio": "audios/clase_1_1/nota_1_3_R_04.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "તમે તૈયાર હશો?",
+     "detalle": "después · તમે → હશો",
+     "significado": "¿va a estar lista?",
+     "audio": "audios/clase_1_1/nota_1_3_R_05.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "આપણે ત્યાં હોઈશું.",
+     "detalle": "después · આપણે → હોઈશું",
+     "significado": "vamos a estar allá",
+     "audio": "audios/clase_1_1/nota_1_3_R_06.mp3"
+    }
+   ]
+  },
+  {
+   "destacado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "Pero <span class=\"gu\">હશે</span> no cambia con él, ella o eso: lo que cambia es la palabra que acompaña. El pasado es al revés: cambia como <span class=\"gu\">મારો · મારી · મારું</span>. Y ojo: <span class=\"gu\">કાલે</span> es «mañana» y también «ayer»; lo dice el verbo."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "અભ્યાસ લાંબો હશે.",
+     "detalle": "હશે no cambia · લાંબો (él)",
+     "significado": "el estudio va a ser largo",
+     "audio": "audios/clase_1_1/nota_1_3_R_07.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "સભા લાંબી હશે.",
+     "detalle": "હશે no cambia · લાંબી (ella)",
+     "significado": "la reunión va a ser larga",
+     "audio": "audios/clase_1_1/nota_1_3_R_08.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "બધું સહેલું હશે.",
+     "detalle": "હશે no cambia · સહેલું (eso)",
+     "significado": "todo va a ser fácil",
+     "audio": "audios/clase_1_1/nota_1_3_R_09.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "કાલે સભા લાંબી હતી.",
+     "detalle": "antes · હતી (ella)",
+     "significado": "ayer la reunión fue larga",
+     "audio": "audios/clase_1_1/nota_1_3_R_10.mp3"
+    }
+   ]
+  },
+  {
+   "destacado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "<strong>Con los verbos pasa igual:</strong> <span class=\"gu\">ગમે છે → ગમશે</span>, como <span class=\"gu\">છે → હશે</span>. Con <span class=\"gu\">ગમે</span>, <span class=\"gu\">લાગે</span> y <span class=\"gu\">ભાવે</span> siempre es <span class=\"gu\">-ે</span>, porque lo que gusta es él, ella o eso."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "મને આ ગીત ગમે છે.",
+     "detalle": "ahora · ગમે છે",
+     "significado": "me gusta esta canción",
+     "audio": "audios/clase_1_1/nota_1_3_R_11.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "તમને આ ગીત ગમશે.",
+     "detalle": "después · ગમશે",
+     "significado": "le va a gustar esta canción",
+     "audio": "audios/clase_1_1/nota_1_3_R_12.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "તમને દાળ-ભાત ભાવશે.",
+     "detalle": "después · ભાવશે",
+     "significado": "le va a gustar el dal con arroz",
+     "audio": "audios/clase_1_1/nota_1_3_R_13.mp3"
+    }
+   ]
+  }
+ ],
+ "fin_pantalla": {
+  "titulo": "Ya sabes decir antes, ahora y después",
+  "texto": "Ahora escúchalo en un diálogo. Fíjate en <span class=\"gu\">નહોતી</span>, <span class=\"gu\">હવે</span> y <span class=\"gu\">હોઈશ</span>.<br><br>La clase maestra 1 ya trae el presente, el futuro y el pasado: practica la nota tocando fichas. <a href=\"transforma.html?clase=1\" style=\"color:inherit;font-weight:700\">Clase maestra 1: ¿Cómo está? →</a>"
+ }
+}

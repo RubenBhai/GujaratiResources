@@ -6,7 +6,7 @@
   'use strict';
   var app = document.getElementById('app'), player = document.getElementById('player');
   var D = null, iN = 0, iP = 0, aciertos = 0, resumen = [], ordenOps = [];
-  var LECCIONES = ['1.1.1', '1.1.2', '1.1.3', '1.2.1', '1.2.2', '1.2.3', '1.2.R', '1.3.1', '1.3.2', '1.3.3'];
+  var LECCIONES = ['1.1.1', '1.1.2', '1.1.3', '1.2.1', '1.2.2', '1.2.3', '1.2.R', '1.3.1', '1.3.2', '1.3.3', '1.3.R'];
 
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function mezclar(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
@@ -82,7 +82,7 @@
     } else {
       var sig = LECCIONES.filter(function (c) { return !hecha(c); })[0];
       h += '<div class="tn-res-t">¡Lo tienes firme! 🎉</div><p style="line-height:1.55">Recuerdas bien todas las lecciones hasta la 1.3.3.' +
-        (sig ? ' Sigue con la ' + sig + (sig === '1.2.R' ? ', el repaso del módulo.' : '.') : ' Practica con los recursos mientras sale la próxima lección.') + '</p>' + chips +
+        (sig ? ' Sigue con la ' + sig + (/\.R$/.test(sig) ? ', el repaso del módulo.' : '.') : ' Practica con los recursos mientras sale la próxima lección.') + '</p>' + chips +
         '<div class="tn-btns">' + (sig ? '<a class="btn sabe" href="leccion_loader.html?leccion=' + sig + '">Ir a la lección ' + sig + ' →</a>' : '<a class="btn sabe" href="contenido.html">Ir al menú →</a>') + '</div>';
     }
     h += '<a class="tn-sec" href="guia.html">🧭 Volver a «¿Por dónde empiezo?»</a></div>';

@@ -35,7 +35,7 @@
       '<div class="rp-btns"><button class="play" data-a="' + E(p.audioM) + '" aria-label="Escuchar (mujer)">▶</button>' +
       (p.audioH ? '<button class="play h" data-a="' + E(p.audioH) + '" aria-label="Escuchar (hombre)">▶</button>' : '') + '</div>';
     if (frase) {
-      h += '<div class="ejemplo rp-frase"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="gu">' + marcar(p.frase.gu, p.gu) +
+      h += '<div class="ejemplo rp-frase"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="gu">' + marcar(p.frase.gu, p.frase.marca || p.gu) +
         '</div><div class="es2">' + E(p.frase.es) + '</div></div><button class="play" id="pf" data-a="' + E(p.frase.audio) + '" aria-label="Escuchar la frase">▶</button></div></div>';
     }
     h += '</div><div class="botones">' +

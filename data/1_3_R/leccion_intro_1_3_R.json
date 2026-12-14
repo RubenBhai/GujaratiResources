@@ -1,0 +1,152 @@
+{
+ "leccion": "1.3.R",
+ "anterior": "contenido_modulo.html?modulo=1.3",
+ "home": "contenido_modulo.html?modulo=1.3",
+ "empezar": "repaso.html?leccion=1.3.R",
+ "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+ "pantallas": [
+  {
+   "badge": "Repaso · Módulo 3",
+   "titulo": "El domingo en casa de Manisha",
+   "bloques": [
+    {
+     "tipo": "frase-destacada",
+     "gu": "હવે તમને ખબર છે!",
+     "traduccion": "¡Ahora ya lo sabe!"
+    },
+    {
+     "tipo": "info-box",
+     "html": "<p>Esta lección <strong>no trae letras nuevas</strong>. Repasas el módulo 1.3 (y los anteriores) en tres pasos: <strong>Palabra → Frase → Diálogo</strong>. Y juntas lo que ya sabes, cómo era algo <strong>antes</strong> (<span class=\"gu\">હતો</span>) y cómo es <strong>ahora</strong> (<span class=\"gu\">છે</span>), con lo nuevo: cómo será <strong>después</strong> (<span class=\"gu\">હશે</span>).</p>"
+    }
+   ],
+   "boton_principal": {
+    "tipo": "pantalla",
+    "texto": "Siguiente →",
+    "destino": 2
+   },
+   "boton_secundario": {
+    "tipo": "href",
+    "texto": "🧭 Mapa de la lección",
+    "destino": "guia_navegacion.html?leccion=1.3.R"
+   }
+  },
+  {
+   "badge": "Lo que ya lees",
+   "titulo": "Mira todo lo que ya lees",
+   "bloques": [
+    {
+     "tipo": "info-box",
+     "html": "<p>Estas son las letras de las 9 lecciones. Con ellas lees todo lo de este repaso.</p>"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Lección",
+      "Letras"
+     ],
+     "filas": [
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.1.1</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ક મ છ આ એ ઓ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.1.2</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">સ ર હ ઉ ુ ં</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.1.3</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ન ત શ ઇ ઈ િ ી સ્ત</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.2.1</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ણ પ વ ઊ ૂ શ્વ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.2.2</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">જ થ ય ઐ ૈ પ્ર</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.2.3</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">દ બ લ ઔ ૌ ત્ય ક્ય હ્ય</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.3.1</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ખ ગ ચ ઋ ૃ ઃ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.3.2</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ટ ડ ધ ઍ ઑ ૅ ૉ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.3.3</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ફ ભ ળ ર્ય</span>"
+       }
+      ]
+     ]
+    }
+   ],
+   "boton_principal": {
+    "tipo": "empezar_leccion",
+    "texto": "¡Empezar el repaso! →"
+   },
+   "boton_secundario": {
+    "tipo": "pantalla",
+    "texto": "← Anterior",
+    "destino": 1
+   }
+  }
+ ]
+}

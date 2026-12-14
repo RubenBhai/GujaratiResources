@@ -1,0 +1,302 @@
+{
+ "leccion": "1.3.R",
+ "salir": "contenido_modulo.html?modulo=1.3",
+ "home": "contenido_modulo.html?modulo=1.3",
+ "anterior": "leccion_intro.html?leccion=1.3.R",
+ "despues_palabras": "leccion_notas.html?leccion=1.3.R",
+ "despues_dialogo": "leccion_fin.html?leccion=1.3.R",
+ "palabras": [
+  {
+   "gu": "ખબર",
+   "es": "noticia · મને ખબર છે = sé",
+   "img": "imagenes/Clase_1_1/img_khabar.jpg",
+   "audioM": "audios/clase_1_1/audio_m_khabar.mp3",
+   "audioH": "audios/clase_1_1/audio_h_khabar.mp3",
+   "leccion": "1.3.1",
+   "frase": {
+    "gu": "યહોવા કોણ છે, તમને ખબર છે?",
+    "es": "¿Quién es Jehová, usted sabe?",
+    "audio": "audios/clase_1_1/frase_1_3_R_01.mp3"
+   }
+  },
+  {
+   "gu": "ખુશ",
+   "es": "contento, feliz",
+   "img": "imagenes/Clase_1_1/img_khush.jpg",
+   "audioM": "audios/clase_1_1/audio_m_khush.mp3",
+   "audioH": "audios/clase_1_1/audio_h_khush.mp3",
+   "leccion": "1.3.1",
+   "frase": {
+    "gu": "બાઇબલમાંથી શીખીને સીમા ખુશ છે.",
+    "es": "Seema está contenta de aprender de la Biblia.",
+    "audio": "audios/clase_1_1/frase_1_3_R_02.mp3"
+   }
+  },
+  {
+   "gu": "વચન",
+   "es": "promesa · ઈશ્વરનું વચન = la Palabra de Dios",
+   "img": "imagenes/Clase_1_1/img_vachan.jpg",
+   "audioM": "audios/clase_1_1/audio_m_vachan.mp3",
+   "audioH": "audios/clase_1_1/audio_h_vachan.mp3",
+   "leccion": "1.3.1",
+   "frase": {
+    "gu": "ઈશ્વરના વચનમાં આપણા માટે આશા છે.",
+    "es": "En la Palabra de Dios hay esperanza para nosotros.",
+    "audio": "audios/clase_1_1/frase_1_3_R_03.mp3"
+   }
+  },
+  {
+   "gu": "સાચું",
+   "es": "verdadero, cierto",
+   "img": "imagenes/Clase_1_1/img_saachu(m).jpg",
+   "audioM": "audios/clase_1_1/audio_m_saachu(m).mp3",
+   "audioH": "audios/clase_1_1/audio_h_saachu(m).mp3",
+   "leccion": "1.3.1",
+   "frase": {
+    "gu": "તમે સાચું કહો છો.",
+    "es": "Tiene razón (literal: usted dice la verdad).",
+    "audio": "audios/clase_1_1/frase_1_3_R_04.mp3"
+   }
+  },
+  {
+   "gu": "બાગ",
+   "es": "jardín (el paraíso)",
+   "img": "imagenes/Clase_1_1/img_baag.jpg",
+   "audioM": "audios/clase_1_1/audio_m_baag.mp3",
+   "audioH": "audios/clase_1_1/audio_h_baag.mp3",
+   "leccion": "1.3.1",
+   "frase": {
+    "gu": "આખી ધરતી એક સુંદર બાગ જેવી બનશે.",
+    "es": "Toda la tierra llegará a ser como un jardín hermoso.",
+    "audio": "audios/clase_1_1/frase_1_3_R_05.mp3"
+   }
+  },
+  {
+   "gu": "માટે",
+   "es": "para",
+   "img": "imagenes/Clase_1_1/img_maate.jpg",
+   "audioM": "audios/clase_1_1/audio_m_maate.mp3",
+   "audioH": "audios/clase_1_1/audio_h_maate.mp3",
+   "leccion": "1.3.2",
+   "frase": {
+    "gu": "આ પુસ્તિકા તમારા માટે છે.",
+    "es": "Este folleto es para usted.",
+    "audio": "audios/clase_1_1/frase_1_3_R_06.mp3"
+   }
+  },
+  {
+   "gu": "ધરતી",
+   "es": "la tierra",
+   "img": "imagenes/Clase_1_1/img_dhartii.jpg",
+   "audioM": "audios/clase_1_1/audio_m_dhartii.mp3",
+   "audioH": "audios/clase_1_1/audio_h_dhartii.mp3",
+   "leccion": "1.3.2",
+   "frase": {
+    "gu": "ધરતી પર કાયમ શાંતિ હશે.",
+    "es": "En la tierra habrá paz para siempre.",
+    "audio": "audios/clase_1_1/frase_1_3_R_07.mp3"
+   }
+  },
+  {
+   "gu": "કુટુંબ",
+   "es": "familia",
+   "img": "imagenes/Clase_1_1/img_kutu(m)b.jpg",
+   "audioM": "audios/clase_1_1/audio_m_kutu(m)b.mp3",
+   "audioH": "audios/clase_1_1/audio_h_kutu(m)b.mp3",
+   "leccion": "1.3.2",
+   "frase": {
+    "gu": "બાઇબલમાં કુટુંબ માટે સારી સલાહ છે.",
+    "es": "En la Biblia hay buenos consejos para la familia.",
+    "audio": "audios/clase_1_1/frase_1_3_R_08.mp3"
+   }
+  },
+  {
+   "gu": "વધારે",
+   "es": "más",
+   "img": "imagenes/Clase_1_1/img_vadhaare.jpg",
+   "audioM": "audios/clase_1_1/audio_m_vadhaare.mp3",
+   "audioH": "audios/clase_1_1/audio_h_vadhaare.mp3",
+   "leccion": "1.3.2",
+   "frase": {
+    "gu": "તમે વધારે જાણવા માંગો છો?",
+    "es": "¿Quiere saber más?",
+    "audio": "audios/clase_1_1/frase_1_3_R_09.mp3"
+   }
+  },
+  {
+   "gu": "ધ્યાન",
+   "es": "atención · ધ્યાન આપવું = prestar atención",
+   "img": "imagenes/Clase_1_1/img_dhyaan.jpg",
+   "audioM": "audios/clase_1_1/audio_m_dhyaan.mp3",
+   "audioH": "audios/clase_1_1/audio_h_dhyaan.mp3",
+   "leccion": "1.3.2",
+   "frase": {
+    "gu": "આ કલમ ધ્યાનથી સાંભળો.",
+    "es": "Escuche este versículo con atención.",
+    "audio": "audios/clase_1_1/frase_1_3_R_10.mp3"
+   }
+  },
+  {
+   "gu": "ફરી",
+   "es": "otra vez",
+   "img": "imagenes/Clase_1_1/img_farii.jpg",
+   "audioM": "audios/clase_1_1/audio_m_farii.mp3",
+   "audioH": "audios/clase_1_1/audio_h_farii.mp3",
+   "leccion": "1.3.3",
+   "frase": {
+    "gu": "હું શનિવારે ફરી આવીશ.",
+    "es": "El sábado vengo otra vez.",
+    "audio": "audios/clase_1_1/frase_1_3_R_11.mp3"
+   }
+  },
+  {
+   "gu": "મળવું",
+   "es": "encontrarse · મળીને = al conocer(la)",
+   "img": "imagenes/Clase_1_1/img_mallvu(m).jpg",
+   "audioM": "audios/clase_1_1/audio_m_mallvu(m).mp3",
+   "audioH": "audios/clase_1_1/audio_h_mallvu(m).mp3",
+   "leccion": "1.3.3",
+   "frase": {
+    "gu": "તમને મળીને મને ખુશી થઈ.",
+    "es": "Me alegró conocerla.",
+    "audio": "audios/clase_1_1/frase_1_3_R_12.mp3",
+    "marca": "મળીને"
+   }
+  },
+  {
+   "gu": "અભ્યાસ",
+   "es": "estudio",
+   "img": "imagenes/Clase_1_1/img_abhyaas.jpg",
+   "audioM": "audios/clase_1_1/audio_m_abhyaas.mp3",
+   "audioH": "audios/clase_1_1/audio_h_abhyaas.mp3",
+   "leccion": "1.3.3",
+   "frase": {
+    "gu": "બાઇબલ અભ્યાસ મફત છે.",
+    "es": "El estudio bíblico es gratis.",
+    "audio": "audios/clase_1_1/frase_1_3_R_13.mp3"
+   }
+  },
+  {
+   "gu": "આભાર",
+   "es": "gracias",
+   "img": "imagenes/Clase_1_1/img_aabhaar.jpg",
+   "audioM": "audios/clase_1_1/audio_m_aabhaar.mp3",
+   "audioH": "audios/clase_1_1/audio_h_aabhaar.mp3",
+   "leccion": "1.3.3",
+   "frase": {
+    "gu": "તમારા સમય માટે આભાર.",
+    "es": "Gracias por su tiempo.",
+    "audio": "audios/clase_1_1/frase_1_3_R_14.mp3"
+   }
+  },
+  {
+   "gu": "ભૂલ",
+   "es": "error",
+   "img": "imagenes/Clase_1_1/img_bhuul.jpg",
+   "audioM": "audios/clase_1_1/audio_m_bhuul.mp3",
+   "audioH": "audios/clase_1_1/audio_h_bhuul.mp3",
+   "leccion": "1.3.3",
+   "frase": {
+    "gu": "ઈશ્વર આપણી ભૂલો માફ કરે છે.",
+    "es": "Dios perdona nuestros errores.",
+    "audio": "audios/clase_1_1/frase_1_3_R_15.mp3"
+   }
+  }
+ ],
+ "dialogo": {
+  "titulo": "El domingo en casa de Manisha",
+  "intro": "El domingo, Seema va a comer a casa de Manisha y le lleva fruta. Todo lo que dicen ya lo sabes leer.",
+  "avatares": {
+   "manisha": {
+    "nombre": "મનિષા",
+    "color": "#A8362A",
+    "img": "imagenes/Clase_1_1/avatar_manisha.jpg"
+   },
+   "seema": {
+    "nombre": "સીમા",
+    "color": "#C0703A",
+    "img": "imagenes/Clase_1_1/avatar_seema.jpg"
+   }
+  },
+  "lineas": [
+   {
+    "quien": "manisha",
+    "gu": "આવો, સીમાબેન! અંદર આવો.",
+    "es": "¡Pase, Seema! Adelante.",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_01.mp3"
+   },
+   {
+    "quien": "seema",
+    "gu": "નમસ્તે, મનિષાબેન! આ ફળ તમારા માટે છે.",
+    "es": "¡Hola, Manisha! Esta fruta es para usted.",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_02.mp3"
+   },
+   {
+    "quien": "manisha",
+    "gu": "અરે, આની શી જરૂર હતી? આભાર!",
+    "es": "¡Ay! ¿Para qué se molestó? ¡Gracias! (literal: ¿qué necesidad había de esto?)",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_03.mp3"
+   },
+   {
+    "quien": "seema",
+    "gu": "વાહ, કેટલી સરસ જગ્યા છે!",
+    "es": "¡Vaya, qué lugar tan bonito!",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_04.mp3"
+   },
+   {
+    "quien": "manisha",
+    "gu": "આભાર! બેસો, જમવાનું તૈયાર છે. તમને દાળ-ભાત ભાવે છે?",
+    "es": "¡Gracias! Siéntese, la comida está lista. ¿Le gusta el dal (lentejas) con arroz?",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_05.mp3"
+   },
+   {
+    "quien": "seema",
+    "gu": "હા, મને બહુ ભાવે છે!",
+    "es": "¡Sí, me gusta mucho!",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_06.mp3"
+   },
+   {
+    "quien": "manisha",
+    "gu": "તમને અભ્યાસ કેવો લાગે છે?",
+    "es": "¿Qué le parece el estudio?",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_07.mp3"
+   },
+   {
+    "quien": "seema",
+    "gu": "મને ખૂબ ગમે છે. પહેલાં મને ઈશ્વરના નામની ખબર નહોતી.",
+    "es": "Me gusta mucho. Antes yo no sabía el nombre de Dios.",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_08.mp3"
+   },
+   {
+    "quien": "manisha",
+    "gu": "હવે તમને ખબર છે! આવતા ગુરુવારે આપણે ફરી અભ્યાસ કરીશું?",
+    "es": "¡Ahora ya lo sabe! ¿Estudiamos otra vez el próximo jueves?",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_09.mp3"
+   },
+   {
+    "quien": "seema",
+    "gu": "હા, જરૂર. હું પાંચ વાગ્યે તૈયાર હોઈશ.",
+    "es": "Sí, claro. A las cinco voy a estar lista.",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_10.mp3"
+   },
+   {
+    "quien": "seema",
+    "gu": "જમવાનું ખૂબ સરસ હતું. આભાર, મનિષાબેન!",
+    "es": "La comida estuvo muy rica. ¡Gracias, Manisha!",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_11.mp3"
+   },
+   {
+    "quien": "manisha",
+    "gu": "તમે આવ્યા એટલે મને ખૂબ ખુશી થઈ. ફરી આવજો!",
+    "es": "Me alegró mucho que viniera (literal: usted vino, por eso me dio mucha alegría). ¡Vuelva pronto!",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_12.mp3"
+   },
+   {
+    "quien": "seema",
+    "gu": "હા, ફરી મળીશું. આવજો!",
+    "es": "Sí, nos vemos. ¡Hasta luego!",
+    "audio": "audios/clase_1_1/dialogo_1_3_R_13.mp3"
+   }
+  ]
+ }
+}

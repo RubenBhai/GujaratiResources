@@ -1,0 +1,33 @@
+{
+ "leccion": "1.3.R",
+ "iconos": {
+  "alfabeto": "imagenes/Clase_1_1/guia_navegacion_alfabeto.jpg",
+  "juegos": "imagenes/Clase_1_1/guia_navegacion_juegos.jpg",
+  "practica": "imagenes/Clase_1_1/guia_navegacion_pronunciacion.jpg",
+  "pensar": "imagenes/Clase_1_1/guia_navegacion_pensarengujarati.jpg"
+ },
+ "botones": {},
+ "enlaces_titulo": "Repaso del módulo 1.3",
+ "enlaces": [
+  {
+   "texto": "🔤 Palabra → frase",
+   "href": "repaso.html?leccion=1.3.R"
+  },
+  {
+   "texto": "📝 Nota: antes, ahora y después",
+   "href": "leccion_notas.html?leccion=1.3.R"
+  },
+  {
+   "texto": "🎭 Diálogo «El domingo en casa de Manisha»",
+   "href": "repaso.html?leccion=1.3.R#dialogo"
+  },
+  {
+   "texto": "🎛️ Clase maestra 1: ¿Cómo está?",
+   "href": "transforma.html?clase=1"
+  },
+  {
+   "texto": "🗂️ Repaso de lecciones (tarjetas)",
+   "href": "pfd_repaso.html"
+  }
+ ]
+}

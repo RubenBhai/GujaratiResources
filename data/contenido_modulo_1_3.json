@@ -39,9 +39,9 @@
         },
         {
           "numero": 4,
-          "titulo": "Repaso del módulo",
-          "sub_html": "repasa los módulos 1.1 a 1.3",
-          "estado": "proxima",
+          "titulo": "Repaso: el domingo en casa de Manisha",
+          "sub_html": "repasa los módulos 1.1 a 1.3<br>nota especial: <strong>antes, ahora y después (હતો · છે · હશે)</strong>",
+          "estado": "activa",
           "codigo_leccion": "1.3.R"
         }
       ]
