@@ -25,22 +25,22 @@
         },
         {
           "numero": 2,
-          "titulo": "Las letras unidas con ર",
-          "sub_html": "consonante: <strong>ષ</strong><br>la ર unida a otra letra",
+          "titulo": "ઈસુએ કહ્યું - Jesús dijo",
+          "sub_html": "consonante: <strong>ષ</strong><br>la ર unida a otra letra: <strong>પ્ર ત્ર શ્ર</strong><br>el pasado con cosa: <strong>મેં કહ્યું</strong>",
           "estado": "proxima",
           "codigo_leccion": "1.4.2"
         },
         {
           "numero": 3,
-          "titulo": "Las letras dobles",
-          "sub_html": "letras dobles<br><strong>ક્ષ જ્ઞ</strong>",
+          "titulo": "લખ્યું છે કે… - está escrito que…",
+          "sub_html": "letras dobles: <strong>મમ્મી, પપ્પા</strong><br>y las últimas: <strong>ક્ષ જ્ઞ</strong><br><strong>કે</strong>, «que»",
           "estado": "proxima",
           "codigo_leccion": "1.4.3"
         },
         {
           "numero": 4,
-          "titulo": "Repaso del módulo",
-          "sub_html": "repasa todo lo que aprendiste a leer",
+          "titulo": "Repaso: ya lees todo",
+          "sub_html": "repasa el módulo 1.4<br>nota especial: <strong>lo que pasó y lo que hice (આવ્યો · મેં કહ્યું)</strong>",
           "estado": "proxima",
           "codigo_leccion": "1.4.R"
         }
