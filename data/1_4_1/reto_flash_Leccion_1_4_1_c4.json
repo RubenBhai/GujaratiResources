@@ -1,0 +1,26 @@
+{
+  "leccion": "1.4.1",
+  "letters": [
+    {
+      "letter": "ઢ",
+      "answer": "ḍha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ddha.mp3"
+    },
+    {
+      "letter": "ઠ",
+      "answer": "ṭha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ttha.mp3"
+    },
+    {
+      "letter": "ઝ",
+      "answer": "jha",
+      "audio": "audios/clase_1_1/audio_alfa_m_jha.mp3"
+    },
+    {
+      "letter": "ઘ",
+      "answer": "gha",
+      "audio": "audios/clase_1_1/audio_alfa_m_gha.mp3"
+    }
+  ],
+  "extras": []
+}

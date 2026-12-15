@@ -1,0 +1,207 @@
+{
+  "leccion": "1.4.1",
+  "boton_comprobar": "Comprobar",
+  "sonido_correcto": "audios/clase_1_1/Clase_1_1_Correcto.mp3",
+  "sonido_incorrecto": "audios/clase_1_1/Clase_1_1_Incorrecto.mp3",
+  "banco_palabras": [
+    {
+      "gujarati": "હું",
+      "audio": "audios/clase_1_1/audio_m_hu(m).mp3"
+    },
+    {
+      "gujarati": "હમણાં",
+      "audio": "audios/clase_1_1/audio_m_hamnnaa(m).mp3"
+    },
+    {
+      "gujarati": "જ",
+      "audio": "audios/clase_1_1/audio_m_j.mp3"
+    },
+    {
+      "gujarati": "આવી",
+      "audio": "audios/clase_1_1/audio_m_aavii.mp3"
+    },
+    {
+      "gujarati": "બસ",
+      "audio": "audios/clase_1_1/audio_m_bas.mp3"
+    },
+    {
+      "gujarati": "મોડી",
+      "audio": "audios/clase_1_1/audio_m_moddii.mp3"
+    },
+    {
+      "gujarati": "તમને",
+      "audio": "audios/clase_1_1/audio_m_tamne.mp3"
+    },
+    {
+      "gujarati": "શું",
+      "audio": "audios/clase_1_1/audio_m_shu(m).mp3"
+    },
+    {
+      "gujarati": "થયું",
+      "audio": "audios/clase_1_1/audio_m_thayu(m).mp3"
+    },
+    {
+      "gujarati": "બજારમાં",
+      "audio": "audios/clase_1_1/audio_m_bajaarmaa(m).mp3"
+    },
+    {
+      "gujarati": "ગઈ",
+      "audio": "audios/clase_1_1/audio_m_gaii.mp3"
+    },
+    {
+      "gujarati": "તમે",
+      "audio": "audios/clase_1_1/audio_m_tame.mp3"
+    },
+    {
+      "gujarati": "ક્યારે",
+      "audio": "audios/clase_1_1/audio_m_kyaare.mp3"
+    },
+    {
+      "gujarati": "આવ્યા",
+      "audio": "audios/clase_1_1/audio_m_aavyaa.mp3"
+    },
+    {
+      "gujarati": "મને",
+      "audio": "audios/clase_1_1/audio_m_mane.mp3"
+    },
+    {
+      "gujarati": "પાઠ",
+      "audio": "audios/clase_1_1/audio_m_paatth.mp3"
+    },
+    {
+      "gujarati": "ગમ્યો",
+      "audio": "audios/clase_1_1/audio_m_gamyo.mp3"
+    },
+    {
+      "gujarati": "અઘરો",
+      "audio": "audios/clase_1_1/audio_m_aghro.mp3"
+    },
+    {
+      "gujarati": "લાગ્યો",
+      "audio": "audios/clase_1_1/audio_m_laagyo.mp3"
+    },
+    {
+      "gujarati": "ઘરે",
+      "audio": "audios/clase_1_1/audio_m_ghare.mp3"
+    },
+    {
+      "gujarati": "કોણ",
+      "audio": "audios/clase_1_1/audio_m_konn.mp3"
+    },
+    {
+      "gujarati": "છે",
+      "audio": "audios/clase_1_1/audio_m_chhe.mp3"
+    },
+    {
+      "gujarati": "બહુ",
+      "audio": "audios/clase_1_1/audio_m_bahu.mp3"
+    },
+    {
+      "gujarati": "થાકી",
+      "audio": "audios/clase_1_1/audio_m_thaakii.mp3"
+    },
+    {
+      "gujarati": "ઠીક",
+      "audio": "audios/clase_1_1/audio_m_tthiik.mp3"
+    },
+    {
+      "gujarati": "આભાર",
+      "audio": "audios/clase_1_1/audio_m_aabhaar.mp3"
+    }
+  ],
+  "oraciones": [
+    {
+      "id": "1",
+      "palabras": [
+        "હું",
+        "હમણાં",
+        "જ",
+        "આવી"
+      ],
+      "espanol": "acabo de llegar (mujer)"
+    },
+    {
+      "id": "2",
+      "palabras": [
+        "બસ",
+        "મોડી",
+        "આવી"
+      ],
+      "espanol": "el bus llegó tarde"
+    },
+    {
+      "id": "3",
+      "palabras": [
+        "તમને",
+        "શું",
+        "થયું"
+      ],
+      "espanol": "¿qué le pasó?"
+    },
+    {
+      "id": "4",
+      "palabras": [
+        "હું",
+        "બજારમાં",
+        "ગઈ"
+      ],
+      "espanol": "fui al mercado (mujer)"
+    },
+    {
+      "id": "5",
+      "palabras": [
+        "તમે",
+        "ક્યારે",
+        "આવ્યા"
+      ],
+      "espanol": "¿cuándo llegó?"
+    },
+    {
+      "id": "6",
+      "palabras": [
+        "મને",
+        "પાઠ",
+        "ગમ્યો"
+      ],
+      "espanol": "me gustó la lección"
+    },
+    {
+      "id": "7",
+      "palabras": [
+        "મને",
+        "પાઠ",
+        "અઘરો",
+        "લાગ્યો"
+      ],
+      "espanol": "la lección me pareció difícil"
+    },
+    {
+      "id": "8",
+      "palabras": [
+        "ઘરે",
+        "કોણ",
+        "છે"
+      ],
+      "espanol": "¿quién está en casa?"
+    },
+    {
+      "id": "9",
+      "palabras": [
+        "હું",
+        "બહુ",
+        "થાકી",
+        "ગઈ"
+      ],
+      "espanol": "me cansé mucho (mujer)"
+    },
+    {
+      "id": "10",
+      "palabras": [
+        "ઠીક",
+        "છે",
+        "આભાર"
+      ],
+      "espanol": "está bien, gracias"
+    }
+  ]
+}

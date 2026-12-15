@@ -1,0 +1,145 @@
+{
+  "leccion": "1.4.1",
+  "home": "leccion_intro.html?leccion=1.4.1",
+  "anterior_primera": "leccion_palabra_intro.html?leccion=1.4.1",
+  "practicar": "practica.html?modulo=1.4&leccion=1",
+  "siguiente_leccion": "contenido_modulo.html?modulo=1.4",
+  "siguiente_final": "juego.html?leccion=1.4.1",
+  "palabras": [
+    {
+      "gujarati": "ઘણું",
+      "dictado": "ઘણું",
+      "significado": "mucho",
+      "imagen": "imagenes/Clase_1_1/img_ghannu(m).jpg",
+      "pronunciacion": "ઘ-ણું<br>ઘણા = muchos · ઘણી વાર = muchas veces",
+      "audioH": "audios/clase_1_1/audio_h_ghannu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_ghannu(m).mp3"
+    },
+    {
+      "gujarati": "ઘર",
+      "dictado": "ઘર",
+      "significado": "casa",
+      "imagen": "imagenes/Clase_1_1/img_ghar.jpg",
+      "pronunciacion": "ઘર<br>ઘરે = en casa, a casa · ઘરમાં = dentro de la casa",
+      "audioH": "audios/clase_1_1/audio_h_ghar.mp3",
+      "audioM": "audios/clase_1_1/audio_m_ghar.mp3"
+    },
+    {
+      "gujarati": "મૅગેઝિન",
+      "dictado": "મૅગેઝિન",
+      "significado": "revista",
+      "imagen": "imagenes/Clase_1_1/img_maegejhin.jpg",
+      "pronunciacion": "મૅ-ગે-ઝિન",
+      "audioH": "audios/clase_1_1/audio_h_maegejhin.mp3",
+      "audioM": "audios/clase_1_1/audio_m_maegejhin.mp3"
+    },
+    {
+      "gujarati": "કાઢવું",
+      "dictado": "કાઢવું",
+      "significado": "sacar",
+      "imagen": "imagenes/Clase_1_1/img_kaaddhvu(m).jpg",
+      "pronunciacion": "કાઢ-વું<br>સમય કાઢવો = sacar tiempo · શોધી કાઢવું = descubrir",
+      "audioH": "audios/clase_1_1/audio_h_kaaddhvu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_kaaddhvu(m).mp3"
+    },
+    {
+      "gujarati": "ગોઠવણ",
+      "dictado": "ગોઠવણ",
+      "significado": "arreglo, disposición",
+      "imagen": "imagenes/Clase_1_1/img_gotthvann.jpg",
+      "pronunciacion": "ગોઠ-વણ<br>પ્રચારની ગોઠવણ = el arreglo para predicar",
+      "audioH": "audios/clase_1_1/audio_h_gotthvann.mp3",
+      "audioM": "audios/clase_1_1/audio_m_gotthvann.mp3"
+    },
+    {
+      "gujarati": "ઝાડ",
+      "dictado": "ઝાડ",
+      "significado": "árbol",
+      "imagen": "imagenes/Clase_1_1/img_jhaadd.jpg",
+      "pronunciacion": "ઝાડ",
+      "audioH": "audios/clase_1_1/audio_h_jhaadd.mp3",
+      "audioM": "audios/clase_1_1/audio_m_jhaadd.mp3"
+    },
+    {
+      "gujarati": "અઘરું",
+      "dictado": "અઘરું",
+      "significado": "difícil",
+      "imagen": "imagenes/Clase_1_1/img_aghru(m).jpg",
+      "pronunciacion": "અઘ-રું",
+      "audioH": "audios/clase_1_1/audio_h_aghru(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_aghru(m).mp3"
+    },
+    {
+      "gujarati": "અઠવાડિયું",
+      "dictado": "અઠવાડિયું",
+      "significado": "semana",
+      "imagen": "imagenes/Clase_1_1/img_atthvaaddiyu(m).jpg",
+      "pronunciacion": "અઠ-વા-ડિ-યું<br>આ અઠવાડિયે = esta semana",
+      "audioH": "audios/clase_1_1/audio_h_atthvaaddiyu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3"
+    },
+    {
+      "gujarati": "ઘેટું",
+      "dictado": "ઘેટું",
+      "significado": "oveja",
+      "imagen": "imagenes/Clase_1_1/img_ghettu(m).jpg",
+      "pronunciacion": "ઘે-ટું<br>ઘેટાં = ovejas · ઘેટાંપાળક = pastor",
+      "audioH": "audios/clase_1_1/audio_h_ghettu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_ghettu(m).mp3"
+    },
+    {
+      "gujarati": "ઊઠવું",
+      "dictado": "ઊઠવું",
+      "significado": "levantarse",
+      "imagen": "imagenes/Clase_1_1/img_uutthvu(m).jpg",
+      "pronunciacion": "ઊઠ-વું<br>સવારે વહેલા ઊઠવું = levantarse temprano",
+      "audioH": "audios/clase_1_1/audio_h_uutthvu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_uutthvu(m).mp3"
+    },
+    {
+      "gujarati": "મોઢું",
+      "dictado": "મોઢું",
+      "significado": "cara, boca",
+      "imagen": "imagenes/Clase_1_1/img_moddhu(m).jpg",
+      "pronunciacion": "મો-ઢું<br>મોઢે = de memoria",
+      "audioH": "audios/clase_1_1/audio_h_moddhu(m).mp3",
+      "audioM": "audios/clase_1_1/audio_m_moddhu(m).mp3"
+    },
+    {
+      "gujarati": "પાઠ",
+      "dictado": "પાઠ",
+      "significado": "lección",
+      "imagen": "imagenes/Clase_1_1/img_paatth.jpg",
+      "pronunciacion": "પાઠ",
+      "audioH": "audios/clase_1_1/audio_h_paatth.mp3",
+      "audioM": "audios/clase_1_1/audio_m_paatth.mp3"
+    },
+    {
+      "gujarati": "સંગઠન",
+      "dictado": "સંગઠન",
+      "significado": "organización",
+      "imagen": "imagenes/Clase_1_1/img_sa(m)gatthan.jpg",
+      "pronunciacion": "સંગ-ઠન<br>યહોવાનું સંગઠન = la organización de Jehová",
+      "audioH": "audios/clase_1_1/audio_h_sa(m)gatthan.mp3",
+      "audioM": "audios/clase_1_1/audio_m_sa(m)gatthan.mp3"
+    },
+    {
+      "gujarati": "ઠીક",
+      "dictado": "ઠીક",
+      "significado": "bien",
+      "imagen": "imagenes/Clase_1_1/img_tthiik.jpg",
+      "pronunciacion": "ઠીક<br>ઠીક છે = está bien, de acuerdo",
+      "audioH": "audios/clase_1_1/audio_h_tthiik.mp3",
+      "audioM": "audios/clase_1_1/audio_m_tthiik.mp3"
+    },
+    {
+      "gujarati": "ઝડપથી",
+      "dictado": "ઝડપથી",
+      "significado": "rápido, deprisa",
+      "imagen": "imagenes/Clase_1_1/img_jhaddapthii.jpg",
+      "pronunciacion": "ઝ-ડપ-થી<br>ઝડપી = rápido (como adjetivo)",
+      "audioH": "audios/clase_1_1/audio_h_jhaddapthii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_jhaddapthii.mp3"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "1.4-1": {
+    "titulo": "Lección 1.4.1 — Consonantes ઘ ઝ ઠ ઢ y el pasado",
+    "fuente": "Sesión 1.4",
+    "frases": [
+      {
+        "gujarati": "ઘ",
+        "espanol": "Consonante gha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_gha.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_gha.mp3"
+      },
+      {
+        "gujarati": "ઝ",
+        "espanol": "Consonante jha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_jha.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_jha.mp3"
+      },
+      {
+        "gujarati": "ઠ",
+        "espanol": "Consonante ṭha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_ttha.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_ttha.mp3"
+      },
+      {
+        "gujarati": "ઢ",
+        "espanol": "Consonante ḍha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_ddha.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_ddha.mp3"
+      },
+      {
+        "gujarati": "ઘા",
+        "espanol": "sílaba ghaa",
+        "audioClip": "audios/clase_1_1/audio_m_ghaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ghaa.mp3"
+      },
+      {
+        "gujarati": "ઘી",
+        "espanol": "sílaba ghii",
+        "audioClip": "audios/clase_1_1/audio_m_ghii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ghii.mp3"
+      },
+      {
+        "gujarati": "ઘુ",
+        "espanol": "sílaba ghu",
+        "audioClip": "audios/clase_1_1/audio_m_ghu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ghu.mp3"
+      },
+      {
+        "gujarati": "ઘે",
+        "espanol": "sílaba ghe",
+        "audioClip": "audios/clase_1_1/audio_m_ghe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ghe.mp3"
+      },
+      {
+        "gujarati": "ઘો",
+        "espanol": "sílaba gho",
+        "audioClip": "audios/clase_1_1/audio_m_gho.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_gho.mp3"
+      },
+      {
+        "gujarati": "ઝા",
+        "espanol": "sílaba jhaa",
+        "audioClip": "audios/clase_1_1/audio_m_jhaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jhaa.mp3"
+      },
+      {
+        "gujarati": "ઝી",
+        "espanol": "sílaba jhii",
+        "audioClip": "audios/clase_1_1/audio_m_jhii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jhii.mp3"
+      },
+      {
+        "gujarati": "ઝુ",
+        "espanol": "sílaba jhu",
+        "audioClip": "audios/clase_1_1/audio_m_jhu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jhu.mp3"
+      },
+      {
+        "gujarati": "ઝે",
+        "espanol": "sílaba jhe",
+        "audioClip": "audios/clase_1_1/audio_m_jhe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jhe.mp3"
+      },
+      {
+        "gujarati": "ઝો",
+        "espanol": "sílaba jho",
+        "audioClip": "audios/clase_1_1/audio_m_jho.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jho.mp3"
+      },
+      {
+        "gujarati": "ઠા",
+        "espanol": "sílaba ṭhaa",
+        "audioClip": "audios/clase_1_1/audio_m_tthaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_tthaa.mp3"
+      },
+      {
+        "gujarati": "ઠી",
+        "espanol": "sílaba ṭhii",
+        "audioClip": "audios/clase_1_1/audio_m_tthii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_tthii.mp3"
+      },
+      {
+        "gujarati": "ઠુ",
+        "espanol": "sílaba ṭhu",
+        "audioClip": "audios/clase_1_1/audio_m_tthu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_tthu.mp3"
+      },
+      {
+        "gujarati": "ઠે",
+        "espanol": "sílaba ṭhe",
+        "audioClip": "audios/clase_1_1/audio_m_tthe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_tthe.mp3"
+      },
+      {
+        "gujarati": "ઠો",
+        "espanol": "sílaba ṭho",
+        "audioClip": "audios/clase_1_1/audio_m_ttho.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ttho.mp3"
+      },
+      {
+        "gujarati": "ઢા",
+        "espanol": "sílaba ḍhaa",
+        "audioClip": "audios/clase_1_1/audio_m_ddhaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ddhaa.mp3"
+      },
+      {
+        "gujarati": "ઢી",
+        "espanol": "sílaba ḍhii",
+        "audioClip": "audios/clase_1_1/audio_m_ddhii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ddhii.mp3"
+      },
+      {
+        "gujarati": "ઢુ",
+        "espanol": "sílaba ḍhu",
+        "audioClip": "audios/clase_1_1/audio_m_ddhu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ddhu.mp3"
+      },
+      {
+        "gujarati": "ઢે",
+        "espanol": "sílaba ḍhe",
+        "audioClip": "audios/clase_1_1/audio_m_ddhe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ddhe.mp3"
+      },
+      {
+        "gujarati": "ઢો",
+        "espanol": "sílaba ḍho",
+        "audioClip": "audios/clase_1_1/audio_m_ddho.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ddho.mp3"
+      },
+      {
+        "gujarati": "ઘણું",
+        "espanol": "mucho",
+        "audioClip": "audios/clase_1_1/audio_m_ghannu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_ghannu(m).mp3"
+      },
+      {
+        "gujarati": "ઘર",
+        "espanol": "casa",
+        "audioClip": "audios/clase_1_1/audio_m_ghar.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_ghar.mp3"
+      },
+      {
+        "gujarati": "મૅગેઝિન",
+        "espanol": "revista",
+        "audioClip": "audios/clase_1_1/audio_m_maegejhin.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_maegejhin.mp3"
+      },
+      {
+        "gujarati": "કાઢવું",
+        "espanol": "sacar",
+        "audioClip": "audios/clase_1_1/audio_m_kaaddhvu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_kaaddhvu(m).mp3"
+      },
+      {
+        "gujarati": "ગોઠવણ",
+        "espanol": "arreglo, disposición",
+        "audioClip": "audios/clase_1_1/audio_m_gotthvann.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_gotthvann.mp3"
+      },
+      {
+        "gujarati": "ઝાડ",
+        "espanol": "árbol",
+        "audioClip": "audios/clase_1_1/audio_m_jhaadd.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_jhaadd.mp3"
+      },
+      {
+        "gujarati": "અઘરું",
+        "espanol": "difícil",
+        "audioClip": "audios/clase_1_1/audio_m_aghru(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_aghru(m).mp3"
+      },
+      {
+        "gujarati": "અઠવાડિયું",
+        "espanol": "semana",
+        "audioClip": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_atthvaaddiyu(m).mp3"
+      },
+      {
+        "gujarati": "ઘેટું",
+        "espanol": "oveja",
+        "audioClip": "audios/clase_1_1/audio_m_ghettu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_ghettu(m).mp3"
+      },
+      {
+        "gujarati": "ઊઠવું",
+        "espanol": "levantarse",
+        "audioClip": "audios/clase_1_1/audio_m_uutthvu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_uutthvu(m).mp3"
+      },
+      {
+        "gujarati": "મોઢું",
+        "espanol": "cara, boca",
+        "audioClip": "audios/clase_1_1/audio_m_moddhu(m).mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_moddhu(m).mp3"
+      },
+      {
+        "gujarati": "પાઠ",
+        "espanol": "lección",
+        "audioClip": "audios/clase_1_1/audio_m_paatth.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_paatth.mp3"
+      },
+      {
+        "gujarati": "સંગઠન",
+        "espanol": "organización",
+        "audioClip": "audios/clase_1_1/audio_m_sa(m)gatthan.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_sa(m)gatthan.mp3"
+      },
+      {
+        "gujarati": "ઠીક",
+        "espanol": "bien",
+        "audioClip": "audios/clase_1_1/audio_m_tthiik.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_tthiik.mp3"
+      },
+      {
+        "gujarati": "ઝડપથી",
+        "espanol": "rápido, deprisa",
+        "audioClip": "audios/clase_1_1/audio_m_jhaddapthii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_jhaddapthii.mp3"
+      },
+      {
+        "gujarati": "દોઢ",
+        "espanol": "uno y medio (la ઢ suave)",
+        "audioClip": "audios/clase_1_1/audio_m_ddoddh.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ddoddh.mp3"
+      },
+      {
+        "gujarati": "ઢોલ",
+        "espanol": "tambor",
+        "audioClip": "audios/clase_1_1/audio_m_ddhol.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ddhol.mp3"
+      },
+      {
+        "gujarati": "સીમાબેન! નમસ્તે!",
+        "espanol": "¡Seema! ¡Hola!",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_01.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_01.mp3"
+      },
+      {
+        "gujarati": "આવો, મનિષાબેન! માફ કરશો, હું હમણાં જ ઘરે આવી.",
+        "espanol": "¡Pase, Manisha! Disculpe, acabo de llegar a casa.",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_03.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_03.mp3"
+      },
+      {
+        "gujarati": "કંઈ વાંધો નહિ. શું થયું?",
+        "espanol": "No hay problema. ¿Qué pasó?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_04.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_04.mp3"
+      },
+      {
+        "gujarati": "અરે! તમે ઠીક છો?",
+        "espanol": "¡Ay! ¿Está bien?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_06.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_06.mp3"
+      },
+      {
+        "gujarati": "ઘરે કોણ છે? તમારા પતિ આવ્યા?",
+        "espanol": "¿Quién está en casa? ¿Llegó su esposo?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_09.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_09.mp3"
+      },
+      {
+        "gujarati": "સરસ! તમને પાઠ કેવો લાગ્યો?",
+        "espanol": "¡Qué bien! ¿Qué le pareció la lección?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_12.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_12.mp3"
+      },
+      {
+        "gujarati": "ચિંતા ન કરો. તમે ઝડપથી શીખો છો!",
+        "espanol": "No se preocupe. ¡Usted aprende rápido!",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_14.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_14.mp3"
+      },
+      {
+        "gujarati": "હા, ઠીક છે!",
+        "espanol": "¡Sí, está bien!",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_1_16.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_1_16.mp3"
+      },
+      {
+        "gujarati": "ઘરે કોણ છે?",
+        "espanol": "¿quién está en casa? (para la predicación)",
+        "audioClip": "audios/clase_1_1/audio_m_ghare_konn_chhe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_ghare_konn_chhe.mp3"
+      }
+    ]
+  }
+}

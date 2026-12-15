@@ -1,0 +1,227 @@
+{
+  "leccion": "1.4.1",
+  "home": "leccion_intro.html?leccion=1.4.1",
+  "salir": "juego.html?leccion=1.4.1",
+  "fin": "leccion_pensarEnGUJ.html?leccion=1.4.1",
+  "intro": {
+    "titulo": "Algunas cosas curiosas del idioma",
+    "texto": "Antes de terminar, vamos a ver <strong>cómo se cuenta lo que pasó</strong> en gujarati, y las frases hechas del diálogo."
+  },
+  "notas": [
+    {
+      "destacado": true,
+      "practica_flash": [
+        "1",
+        "2",
+        "5"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "El pasado de los verbos sin cosa cambia como <span class=\"gu\">હતો · હતી · હતું · હતા</span>: <span class=\"gu\">આવ્યો</span> (él o algo masculino), <span class=\"gu\">આવી</span> (ella o algo femenino), <span class=\"gu\">આવ્યું</span> (algo neutro) y <span class=\"gu\">આવ્યા</span> (ellos, અમે, આપણે, તમે, y por respeto). Como con હતો, no cambia según la persona: <span class=\"gu\">હું આવ્યો · તે આવ્યો</span>. En femenino no lleva ય: <span class=\"gu\">આવી</span>.",
+          "gu": "આવ્યો"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું આવ્યો.",
+          "literal": "yo vine",
+          "significado": "vine, llegué (lo dice un hombre)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું આવી.",
+          "literal": "yo vine",
+          "significado": "vine, llegué (lo dice una mujer)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "બસ મોડી આવી.",
+          "literal": "bus tarde vino",
+          "significado": "el bus llegó tarde · બસ es femenina"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમે ક્યારે આવ્યા?",
+          "literal": "usted cuándo vino",
+          "significado": "¿cuándo llegó?"
+        }
+      ]
+    },
+    {
+      "destacado": true,
+      "practica_flash": [
+        "3",
+        "4"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Tres verbos muy usados cambian más: <span class=\"gu\">જવું</span> (ir) → <span class=\"gu\">ગયો · ગઈ · ગયું · ગયા</span>; <span class=\"gu\">થવું</span> (pasar) → <span class=\"gu\">થયો · થઈ · થયું · થયા</span>; <span class=\"gu\">બેસવું</span> (sentarse) → <span class=\"gu\">બેઠો · બેઠી · બેઠું · બેઠા</span>.",
+          "gu": "ગયો"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું બજારમાં ગઈ.",
+          "literal": "yo mercado-en fui",
+          "significado": "fui al mercado (mujer)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "શું થયું?",
+          "literal": "qué pasó",
+          "significado": "¿qué pasó?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તે ત્યાં બેઠો.",
+          "literal": "él allá se sentó",
+          "significado": "él se sentó allá"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "6",
+        "7"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Con <span class=\"gu\">મને</span> + <span class=\"gu\">ગમવું</span>, <span class=\"gu\">લાગવું</span> o <span class=\"gu\">મળવું</span>, el verbo va con lo que gusta, parece o se recibe, no con la persona.",
+          "gu": "ગમ્યો"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને પાઠ ગમ્યો.",
+          "literal": "a-mí lección gustó",
+          "significado": "me gustó la lección · પાઠ es masculino"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને વાત ગમી.",
+          "literal": "a-mí plática gustó",
+          "significado": "me gustó la plática · વાત es femenina"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને સમય મળ્યો.",
+          "literal": "a-mí tiempo se-dio",
+          "significado": "tuve tiempo"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "9"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Con <span class=\"gu\">-ી ગયો · -ી ગઈ</span> el verbo dice que algo ya pasó del todo. Lo practicas en la clase maestra 13, «Se me olvidó».",
+          "gu": "થાકી ગઈ"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું થાકી ગઈ.",
+          "literal": "yo cansando fui",
+          "significado": "me cansé (mujer)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું ભૂલી ગયો.",
+          "literal": "yo olvidando fui",
+          "significado": "se me olvidó (hombre)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તે સમજી ગયા.",
+          "literal": "él entendiendo fue",
+          "significado": "ya entendió (con respeto)"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "8"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Para la predicación:</strong> para preguntar quién está o quiénes viven en la casa, y para contar cuándo viniste."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ઘરે કોણ છે?",
+          "literal": "casa-en quién está",
+          "significado": "¿quién está en casa?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ઘરમાં કોણ કોણ છે?",
+          "literal": "casa-dentro quién quién está",
+          "significado": "¿quiénes viven en la casa? (para preguntar por la familia)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમારા પતિ ઘરે છે?",
+          "literal": "su esposo casa-en está",
+          "significado": "¿su esposo está en casa?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું ગયા અઠવાડિયે આવ્યો હતો.",
+          "literal": "yo pasada semana vine estaba",
+          "significado": "vine la semana pasada (para la revisita; una mujer: આવી હતી) · ગયા = pasada · con હતો se oye más natural para algo de hace días"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "10"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Frases hechas del diálogo:"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "એક મિનિટ, આવું છું!",
+          "literal": "un minuto, vengo",
+          "significado": "¡un momento, ya voy!"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "કંઈ વાંધો નહિ.",
+          "literal": "nada problema no",
+          "significado": "no hay problema"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમે ઝડપથી શીખો છો!",
+          "literal": "usted rápido aprende",
+          "significado": "¡usted aprende rápido!"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ઠીક છે!",
+          "literal": "bien está",
+          "significado": "¡está bien!"
+        }
+      ]
+    }
+  ],
+  "fin_pantalla": {
+    "titulo": "Ya sabes contar lo que pasó",
+    "texto": "Con આવ્યો, ગયો, થયું y બેઠો puedes contar a dónde fuiste, cuándo llegaste y qué pasó. ¡Vamos a crear algunas oraciones!",
+    "boton_extra": {
+      "habilitado": true,
+      "caption": "🎉Vamos a crear oraciones🥳",
+      "pagina": "compone.html"
+    }
+  }
+}

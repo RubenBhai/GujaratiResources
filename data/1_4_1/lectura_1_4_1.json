@@ -1,0 +1,48 @@
+{
+  "leccion": "1.4.1",
+  "lectura": {
+    "titulo": "Práctica de Echo Reading",
+    "subtitulo": "Lectura guiada",
+    "intro": "Sigue el texto en gujarati con el dedo y lee en voz baja sincronizado con el audio. Toca cualquier frase para repetirla.",
+    "audio": "audios/clase_1_1/lectura_1_4_1.mp3",
+    "subtitulo_fin": "¡Excelente lectura!",
+    "intro_fin": "Has completado la lectura guiada. Ahora estás listo para poner a prueba tu pronunciación."
+  },
+  "segmentos": [
+    {
+      "id": 1,
+      "gujarati": "ગુરુવારે સાંજે મનિષા સીમાના ઘરે અભ્યાસ માટે ગઈ.",
+      "espanol": "El jueves en la tarde, Manisha fue a casa de Seema para el estudio.",
+      "ini": 0.3,
+      "fin": 4.65
+    },
+    {
+      "id": 2,
+      "gujarati": "સીમા બજારમાંથી મોડી આવી, કારણ કે બસ મોડી હતી.",
+      "espanol": "Seema llegó tarde del mercado, porque el bus estaba atrasado (literal: estaba tarde).",
+      "ini": 5.35,
+      "fin": 9.08
+    },
+    {
+      "id": 3,
+      "gujarati": "તે દોઢ કલાક બસ માટે ઊભી રહી, અને બહુ થાકી ગઈ.",
+      "espanol": "Estuvo parada hora y media esperando el bus (literal: por el bus), y se cansó mucho.",
+      "ini": 9.78,
+      "fin": 13.56
+    },
+    {
+      "id": 4,
+      "gujarati": "પાઠ સીમાને થોડો અઘરો લાગ્યો, પણ તેને ગમ્યો.",
+      "espanol": "A Seema la lección le pareció un poco difícil, pero le gustó.",
+      "ini": 14.26,
+      "fin": 17.68
+    },
+    {
+      "id": 5,
+      "gujarati": "પછી અભ્યાસ શરૂ થયો.",
+      "espanol": "Después empezó el estudio.",
+      "ini": 18.38,
+      "fin": 20.09
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "leccion": "1.4.1",
+  "items": [
+    {
+      "id": "palabra_1",
+      "categoria": "palabra",
+      "gujarati": "ઘણું",
+      "significado": "mucho",
+      "audioM": "audios/clase_1_1/audio_m_ghannu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_ghannu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_2",
+      "categoria": "palabra",
+      "gujarati": "ઘર",
+      "significado": "casa",
+      "audioM": "audios/clase_1_1/audio_m_ghar.mp3",
+      "imagen": "imagenes/Clase_1_1/img_ghar_noinfo.jpg"
+    },
+    {
+      "id": "palabra_3",
+      "categoria": "palabra",
+      "gujarati": "મૅગેઝિન",
+      "significado": "revista",
+      "audioM": "audios/clase_1_1/audio_m_maegejhin.mp3",
+      "imagen": "imagenes/Clase_1_1/img_maegejhin_noinfo.jpg"
+    },
+    {
+      "id": "palabra_4",
+      "categoria": "palabra",
+      "gujarati": "કાઢવું",
+      "significado": "sacar",
+      "audioM": "audios/clase_1_1/audio_m_kaaddhvu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_kaaddhvu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_5",
+      "categoria": "palabra",
+      "gujarati": "ગોઠવણ",
+      "significado": "arreglo, disposición",
+      "audioM": "audios/clase_1_1/audio_m_gotthvann.mp3",
+      "imagen": "imagenes/Clase_1_1/img_gotthvann_noinfo.jpg"
+    },
+    {
+      "id": "palabra_6",
+      "categoria": "palabra",
+      "gujarati": "ઝાડ",
+      "significado": "árbol",
+      "audioM": "audios/clase_1_1/audio_m_jhaadd.mp3",
+      "imagen": "imagenes/Clase_1_1/img_jhaadd_noinfo.jpg"
+    },
+    {
+      "id": "palabra_7",
+      "categoria": "palabra",
+      "gujarati": "અઘરું",
+      "significado": "difícil",
+      "audioM": "audios/clase_1_1/audio_m_aghru(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_aghru(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_8",
+      "categoria": "palabra",
+      "gujarati": "અઠવાડિયું",
+      "significado": "semana",
+      "audioM": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_atthvaaddiyu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_9",
+      "categoria": "palabra",
+      "gujarati": "ઘેટું",
+      "significado": "oveja",
+      "audioM": "audios/clase_1_1/audio_m_ghettu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_ghettu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_10",
+      "categoria": "palabra",
+      "gujarati": "ઊઠવું",
+      "significado": "levantarse",
+      "audioM": "audios/clase_1_1/audio_m_uutthvu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_uutthvu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_11",
+      "categoria": "palabra",
+      "gujarati": "મોઢું",
+      "significado": "cara, boca",
+      "audioM": "audios/clase_1_1/audio_m_moddhu(m).mp3",
+      "imagen": "imagenes/Clase_1_1/img_moddhu(m)_noinfo.jpg"
+    },
+    {
+      "id": "palabra_12",
+      "categoria": "palabra",
+      "gujarati": "પાઠ",
+      "significado": "lección",
+      "audioM": "audios/clase_1_1/audio_m_paatth.mp3",
+      "imagen": "imagenes/Clase_1_1/img_paatth_noinfo.jpg"
+    },
+    {
+      "id": "palabra_13",
+      "categoria": "palabra",
+      "gujarati": "સંગઠન",
+      "significado": "organización",
+      "audioM": "audios/clase_1_1/audio_m_sa(m)gatthan.mp3",
+      "imagen": "imagenes/Clase_1_1/img_sa(m)gatthan_noinfo.jpg"
+    },
+    {
+      "id": "palabra_14",
+      "categoria": "palabra",
+      "gujarati": "ઠીક",
+      "significado": "bien",
+      "audioM": "audios/clase_1_1/audio_m_tthiik.mp3",
+      "imagen": "imagenes/Clase_1_1/img_tthiik_noinfo.jpg"
+    },
+    {
+      "id": "palabra_15",
+      "categoria": "palabra",
+      "gujarati": "ઝડપથી",
+      "significado": "rápido, deprisa",
+      "audioM": "audios/clase_1_1/audio_m_jhaddapthii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_jhaddapthii_noinfo.jpg"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "leccion": "1.4.1",
+  "home": "leccion_intro.html?leccion=1.4.1",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.4.1",
+  "siguiente_palabras": "leccion_palabra_intro.html?leccion=1.4.1",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "planas": [
+    {
+      "roman": "gha",
+      "pronuncia": "Gha",
+      "imagen": "imagenes/Clase_1_1/img_plana_gha.jpg",
+      "audio": "audios/clase_1_1/audio_alfa_m_gha.mp3"
+    },
+    {
+      "roman": "jha",
+      "pronuncia": "Jha",
+      "imagen": "imagenes/Clase_1_1/img_plana_jha.jpg",
+      "audio": "audios/clase_1_1/audio_alfa_m_jha.mp3"
+    },
+    {
+      "roman": "ttha",
+      "pronuncia": "Ṭha",
+      "imagen": "imagenes/Clase_1_1/img_plana_ttha.jpg",
+      "audio": "audios/clase_1_1/audio_alfa_m_ttha.mp3"
+    },
+    {
+      "roman": "ddha",
+      "pronuncia": "Ḍha",
+      "imagen": "imagenes/Clase_1_1/img_plana_ddha.jpg",
+      "audio": "audios/clase_1_1/audio_alfa_m_ddha.mp3"
+    }
+  ]
+}

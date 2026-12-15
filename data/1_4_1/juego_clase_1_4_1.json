@@ -1,0 +1,217 @@
+{
+  "leccion": "1.4.1",
+  "letters": [
+    {
+      "letter": "ઘ",
+      "answer": "gha",
+      "audio": "audios/clase_1_1/audio_alfa_m_gha.mp3"
+    },
+    {
+      "letter": "ઝ",
+      "answer": "jha",
+      "audio": "audios/clase_1_1/audio_alfa_m_jha.mp3"
+    },
+    {
+      "letter": "ઠ",
+      "answer": "ṭha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ttha.mp3"
+    },
+    {
+      "letter": "ઢ",
+      "answer": "ḍha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ddha.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ઘા",
+      "answer": "ghaa",
+      "audio": "audios/clase_1_1/audio_m_ghaa.mp3"
+    },
+    {
+      "letter": "ઘી",
+      "answer": "ghii",
+      "audio": "audios/clase_1_1/audio_m_ghii.mp3"
+    },
+    {
+      "letter": "ઘુ",
+      "answer": "ghu",
+      "audio": "audios/clase_1_1/audio_m_ghu.mp3"
+    },
+    {
+      "letter": "ઘે",
+      "answer": "ghe",
+      "audio": "audios/clase_1_1/audio_m_ghe.mp3"
+    },
+    {
+      "letter": "ઘો",
+      "answer": "gho",
+      "audio": "audios/clase_1_1/audio_m_gho.mp3"
+    },
+    {
+      "letter": "ઝા",
+      "answer": "jhaa",
+      "audio": "audios/clase_1_1/audio_m_jhaa.mp3"
+    },
+    {
+      "letter": "ઝી",
+      "answer": "jhii",
+      "audio": "audios/clase_1_1/audio_m_jhii.mp3"
+    },
+    {
+      "letter": "ઝુ",
+      "answer": "jhu",
+      "audio": "audios/clase_1_1/audio_m_jhu.mp3"
+    },
+    {
+      "letter": "ઝે",
+      "answer": "jhe",
+      "audio": "audios/clase_1_1/audio_m_jhe.mp3"
+    },
+    {
+      "letter": "ઝો",
+      "answer": "jho",
+      "audio": "audios/clase_1_1/audio_m_jho.mp3"
+    },
+    {
+      "letter": "ઠા",
+      "answer": "ṭhaa",
+      "audio": "audios/clase_1_1/audio_m_tthaa.mp3"
+    },
+    {
+      "letter": "ઠી",
+      "answer": "ṭhii",
+      "audio": "audios/clase_1_1/audio_m_tthii.mp3"
+    },
+    {
+      "letter": "ઠુ",
+      "answer": "ṭhu",
+      "audio": "audios/clase_1_1/audio_m_tthu.mp3"
+    },
+    {
+      "letter": "ઠે",
+      "answer": "ṭhe",
+      "audio": "audios/clase_1_1/audio_m_tthe.mp3"
+    },
+    {
+      "letter": "ઠો",
+      "answer": "ṭho",
+      "audio": "audios/clase_1_1/audio_m_ttho.mp3"
+    },
+    {
+      "letter": "ઢા",
+      "answer": "ḍhaa",
+      "audio": "audios/clase_1_1/audio_m_ddhaa.mp3"
+    },
+    {
+      "letter": "ઢી",
+      "answer": "ḍhii",
+      "audio": "audios/clase_1_1/audio_m_ddhii.mp3"
+    },
+    {
+      "letter": "ઢુ",
+      "answer": "ḍhu",
+      "audio": "audios/clase_1_1/audio_m_ddhu.mp3"
+    },
+    {
+      "letter": "ઢે",
+      "answer": "ḍhe",
+      "audio": "audios/clase_1_1/audio_m_ddhe.mp3"
+    },
+    {
+      "letter": "ઢો",
+      "answer": "ḍho",
+      "audio": "audios/clase_1_1/audio_m_ddho.mp3"
+    },
+    {
+      "letter": "ઘણું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_ghannu(m).mp3",
+      "significado": "mucho"
+    },
+    {
+      "letter": "ઘર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_ghar.mp3",
+      "significado": "casa"
+    },
+    {
+      "letter": "મૅગેઝિન",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_maegejhin.mp3",
+      "significado": "revista"
+    },
+    {
+      "letter": "કાઢવું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_kaaddhvu(m).mp3",
+      "significado": "sacar"
+    },
+    {
+      "letter": "ગોઠવણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_gotthvann.mp3",
+      "significado": "arreglo, disposición"
+    },
+    {
+      "letter": "ઝાડ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_jhaadd.mp3",
+      "significado": "árbol"
+    },
+    {
+      "letter": "અઘરું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aghru(m).mp3",
+      "significado": "difícil"
+    },
+    {
+      "letter": "અઠવાડિયું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3",
+      "significado": "semana"
+    },
+    {
+      "letter": "ઘેટું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_ghettu(m).mp3",
+      "significado": "oveja"
+    },
+    {
+      "letter": "ઊઠવું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_uutthvu(m).mp3",
+      "significado": "levantarse"
+    },
+    {
+      "letter": "મોઢું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_moddhu(m).mp3",
+      "significado": "cara, boca"
+    },
+    {
+      "letter": "પાઠ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_paatth.mp3",
+      "significado": "lección"
+    },
+    {
+      "letter": "સંગઠન",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_sa(m)gatthan.mp3",
+      "significado": "organización"
+    },
+    {
+      "letter": "ઠીક",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_tthiik.mp3",
+      "significado": "bien"
+    },
+    {
+      "letter": "ઝડપથી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_jhaddapthii.mp3",
+      "significado": "rápido, deprisa"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "leccion": "1.4.1",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "nivel1": {
+    "instruccion": "Lee el texto y toca cada etiqueta cada vez que encuentres ese elemento.",
+    "maxSesiones": 2,
+    "texto": "ગુરુવારે સાંજે મનિષા સીમાના ઘરે અભ્યાસ માટે ગઈ. સીમા પણ થોડી વાર પહેલાં જ બજારમાંથી આવી: બસ મોડી આવી, અને તે દોઢ કલાક ઊભી રહી. તે બહુ થાકી ગઈ. આ અઠવાડિયે સીમાને પાઠ વાંચવાનો ઘણો સમય મળ્યો. પાઠ થોડો અઘરો લાગ્યો, પણ તેને ગમ્યો. મનિષા બોલી: “ચિંતા ન કરો. તમે ઝડપથી શીખો છો!” પછી અભ્યાસ શરૂ થયો.",
+    "elementos": [
+      "ઘ",
+      "ઝ",
+      "ઠ",
+      "ઢ"
+    ]
+  },
+  "nivel2": {
+    "instruccion": "Escucha el audio y toca la etiqueta cada vez que escuches esa palabra.",
+    "sesiones": [
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_1_audio_1.mp3",
+        "elemento": "ઘર",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_1_audio_2.mp3",
+        "elemento": "ઠીક",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_1_audio_3.mp3",
+        "elemento": "ઝાડ",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_1_audio_4.mp3",
+        "elemento": "પાઠ",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_1_audio_5.mp3",
+        "elemento": "દોઢ",
+        "respuesta": 2
+      }
+    ]
+  },
+  "nivel3": {
+    "instruccion": "Pronuncia cada frase. Gemini evaluará tu pronunciación.",
+    "maxSesiones": 2,
+    "elementos": [
+      {
+        "gujarati": "ઘરે કોણ છે?"
+      },
+      {
+        "gujarati": "શું થયું?"
+      },
+      {
+        "gujarati": "તમે ક્યારે આવ્યા?"
+      },
+      {
+        "gujarati": "ઠીક છે!"
+      }
+    ]
+  },
+  "nivel4": {
+    "instruccion": "Escucha el audio y toca las palabras en Gujarati para completar la oración.",
+    "sesiones": [
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_1_03.mp3",
+        "oracion_completa": "આવો, મનિષાબેન! માફ કરશો, હું હમણાં જ ઘરે આવી.",
+        "espanol": "¡Pase, Manisha! Disculpe, acabo de llegar a casa."
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_1_09.mp3",
+        "oracion_completa": "ઘરે કોણ છે? તમારા પતિ આવ્યા?",
+        "espanol": "¿Quién está en casa? ¿Llegó su esposo?"
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_1_13.mp3",
+        "oracion_completa": "થોડો અઘરો લાગ્યો, પણ મને ગમ્યો.",
+        "espanol": "Me pareció un poco difícil, pero me gustó."
+      }
+    ]
+  },
+  "nivel6": {
+    "instruccion": "Escucha cada parte y repítela en voz alta. La frase irá creciendo.",
+    "oraciones": [
+      {
+        "oracion_completa": "બસ મોડી આવી",
+        "espanol": "El bus llegó tarde",
+        "fragmentos": [
+          {
+            "texto": "આવી",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_1_01_frag_1.mp3"
+          },
+          {
+            "texto": "મોડી આવી",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_1_01_frag_2.mp3"
+          },
+          {
+            "texto": "બસ મોડી આવી",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_1_01_frag_3.mp3"
+          }
+        ]
+      },
+      {
+        "oracion_completa": "મને પાઠ બહુ ગમ્યો",
+        "espanol": "Me gustó mucho la lección",
+        "fragmentos": [
+          {
+            "texto": "ગમ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_1_02_frag_1.mp3"
+          },
+          {
+            "texto": "બહુ ગમ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_1_02_frag_2.mp3"
+          },
+          {
+            "texto": "પાઠ બહુ ગમ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_1_02_frag_3.mp3"
+          },
+          {
+            "texto": "મને પાઠ બહુ ગમ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_1_02_frag_4.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  "video_jw": false,
+  "cantar_jw": true
+}

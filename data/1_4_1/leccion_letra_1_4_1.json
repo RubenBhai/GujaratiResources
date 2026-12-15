@@ -1,0 +1,38 @@
+{
+  "leccion": "1.4.1",
+  "home": "leccion_intro.html?leccion=1.4.1",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.4.1",
+  "siguiente_leccion": "contenido_modulo.html?modulo=1.4",
+  "letras": [
+    {
+      "consonante": "ઘ",
+      "detalle": "Es la <span class=\"gu\">ગ</span> con un soplo de aire: <strong class=\"det-p det-s\">gha</strong>. Ejemplo: <span class=\"gu\">ઘર</span> (casa). Se parece a la <span class=\"gu\">ધ</span> de la 1.3.2: fíjate bien en la forma",
+      "audio": "audios/clase_1_1/audio_alfa_m_gha.mp3",
+      "reto_flash_json": "Leccion_1_4_1_c1",
+      "plana": "leccion_plana.html?leccion=1.4.1&item=1"
+    },
+    {
+      "consonante": "ઝ",
+      "detalle": "Es la <span class=\"gu\">જ</span> con un soplo de aire: <strong class=\"det-p det-s\">jha</strong>. En palabras del inglés y en nombres de la Biblia suena como la «z» inglesa, con zumbido: <span class=\"gu\">મૅગેઝિન</span> (revista), <span class=\"gu\">ઇઝરાયેલ</span> (Israel). Ejemplo: <span class=\"gu\">ઝાડ</span> (árbol)",
+      "audio": "audios/clase_1_1/audio_alfa_m_jha.mp3",
+      "reto_flash_json": "Leccion_1_4_1_c2",
+      "plana": "leccion_plana.html?leccion=1.4.1&item=2"
+    },
+    {
+      "consonante": "ઠ",
+      "detalle": "Es la <span class=\"gu\">ટ</span> con un soplo de aire: <strong class=\"det-p det-s\">ṭha</strong>, con la punta de la lengua doblada hacia atrás. Ejemplos: <span class=\"gu\">ઠીક</span> (bien) y <span class=\"gu\">પાઠ</span> (lección)",
+      "audio": "audios/clase_1_1/audio_alfa_m_ttha.mp3",
+      "reto_flash_json": "Leccion_1_4_1_c3",
+      "plana": "leccion_plana.html?leccion=1.4.1&item=3"
+    },
+    {
+      "consonante": "ઢ",
+      "detalle": "Es la <span class=\"gu\">ડ</span> con un soplo de aire: <strong class=\"det-p det-s\">ḍha</strong>. Como la <span class=\"gu\">ડ</span>, después de una vocal suena más suave, casi como una «r» con aire: <span class=\"gu\">મોઢું</span> (cara, boca). Ejemplo: <span class=\"gu\">દોઢ</span> (uno y medio)",
+      "audio": "audios/clase_1_1/audio_alfa_m_ddha.mp3",
+      "reto_flash_json": "Leccion_1_4_1_c4",
+      "plana": "leccion_plana.html?leccion=1.4.1&item=4",
+      "nota_especial": "reto_flash.html?json=Leccion_1_4_1_contraste",
+      "nota_especial_texto": "🎯 Reto de contraste"
+    }
+  ]
+}

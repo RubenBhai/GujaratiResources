@@ -342,6 +342,44 @@
      ]
     }
    ]
+  },
+  {
+   "leccion": "1.4.1",
+   "preguntas": [
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_ghar.mp3",
+     "correcta": "ઘર",
+     "opciones": [
+      "ઘર",
+      "ઝાડ",
+      "પાઠ"
+     ],
+     "significado": "casa"
+    },
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_tthiik.mp3",
+     "correcta": "ઠીક",
+     "opciones": [
+      "ઠીક",
+      "ઘેટું",
+      "મોઢું"
+     ],
+     "significado": "bien"
+    },
+    {
+     "tipo": "significa",
+     "gu": "મને પાઠ ગમ્યો.",
+     "audio": "audios/clase_1_1/audio_m_mane_paatth_gamyo.mp3",
+     "correcta": "Me gustó la lección.",
+     "opciones": [
+      "Me gustó la lección.",
+      "Me gusta la lección.",
+      "No me gustó la lección."
+     ]
+    }
+   ]
   }
  ]
 }

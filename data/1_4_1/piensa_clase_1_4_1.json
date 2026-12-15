@@ -1,0 +1,238 @@
+{
+  "leccion": "1.4.1",
+  "titulo": "¡A pensar!",
+  "intro": "Escucha, lee o mira, y responde. Entiende lo que pasa y elige la respuesta correcta.",
+  "actividades": [
+    {
+      "id": "a1",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "બસ મોડી આવી."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué dice?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "El bus llegó tarde.",
+              "correcta": true
+            },
+            {
+              "texto": "El bus va a llegar tarde."
+            },
+            {
+              "texto": "El bus no llegó."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_1_05.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿A dónde fue Seema?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Al mercado.",
+              "correcta": true
+            },
+            {
+              "texto": "Al trabajo."
+            },
+            {
+              "texto": "A la reunión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_1_10.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Dónde está el esposo de Seema?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "En el trabajo.",
+              "correcta": true
+            },
+            {
+              "texto": "En la casa."
+            },
+            {
+              "texto": "En el mercado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_ghar.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_ghar_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_jhaadd_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_ghettu(m)_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_jhaadd.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_jhaadd_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_ghar_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_maegejhin_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_1_13.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Ordena lo que escuchaste",
+          "modo": "ordenar",
+          "respuesta": [
+            "થોડો",
+            "અઘરો",
+            "લાગ્યો",
+            "પણ",
+            "મને",
+            "ગમ્યો"
+          ],
+          "distractores": [
+            "ગમી",
+            "છે"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "me cansé mucho (lo dice una mujer)"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Elige la frase",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "હું બહુ થાકી ગઈ.",
+              "correcta": true
+            },
+            {
+              "texto": "હું બહુ થાકી ગયો."
+            },
+            {
+              "texto": "હું બહુ થાકી જઈશ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "તમે ક્યારે આવ્યા?"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "¿Cuándo llegó?",
+              "correcta": true
+            },
+            {
+              "texto": "¿Cuándo va a venir?"
+            },
+            {
+              "texto": "¿A dónde fue?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "ઘરે કોણ છે?"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "¿Quién está en casa?",
+              "correcta": true
+            },
+            {
+              "texto": "¿Dónde está la casa?"
+            },
+            {
+              "texto": "¿Cuándo llega a casa?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

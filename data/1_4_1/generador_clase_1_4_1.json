@@ -1,0 +1,157 @@
+{
+  "leccion": "1.4.1",
+  "titulo": "Arma tus propias oraciones",
+  "subtitulo": "Elige una opción de cada columna. Todas las combinaciones son correctas.",
+  "generadores": [
+    {
+      "nombre": "¿Quién llegó?",
+      "instruccion": "Con una mujer o con algo femenino (બસ), el pasado de આવવું es આવી. Un hombre diría આવ્યો.",
+      "columnas": [
+        {
+          "pregunta": "¿quién?",
+          "pregunta_gu": "કોણ?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "હું",
+              "es": "yo (mujer)",
+              "audio": "audios/clase_1_1/audio_m_hu(m).mp3"
+            },
+            {
+              "gu": "સીમા",
+              "es": "Seema",
+              "audio": "audios/clase_1_1/audio_m_siimaa.mp3"
+            },
+            {
+              "gu": "બસ",
+              "es": "el bus",
+              "audio": "audios/clase_1_1/audio_m_bas.mp3"
+            },
+            {
+              "gu": "મનિષા",
+              "es": "Manisha",
+              "audio": "audios/clase_1_1/audio_m_manishaa.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿cuándo?",
+          "pregunta_gu": "ક્યારે?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "હમણાં જ",
+              "es": "justo ahora",
+              "audio": "audios/clase_1_1/audio_m_hamnnaa(m)_j.mp3"
+            },
+            {
+              "gu": "મોડી",
+              "es": "tarde",
+              "audio": "audios/clase_1_1/audio_m_moddii.mp3"
+            },
+            {
+              "gu": "સવારે",
+              "es": "en la mañana",
+              "audio": "audios/clase_1_1/audio_m_savaare.mp3"
+            },
+            {
+              "gu": "ગઈ કાલે",
+              "es": "ayer",
+              "audio": "audios/clase_1_1/audio_m_gaii_kaale.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "llegó",
+          "pregunta_gu": "આવી",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "આવી",
+              "es": "llegó · llegué",
+              "audio": "audios/clase_1_1/audio_m_aavii.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "¿A dónde fue?",
+      "instruccion": "Con ellos, con nosotros y con una persona a la que se respeta, el pasado de જવું es ગયા.",
+      "columnas": [
+        {
+          "pregunta": "¿quién?",
+          "pregunta_gu": "કોણ?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "મારા પતિ",
+              "es": "mi esposo",
+              "audio": "audios/clase_1_1/audio_m_maaraa_pati.mp3"
+            },
+            {
+              "gu": "મનિષાબેન",
+              "es": "Manisha",
+              "audio": "audios/clase_1_1/audio_m_manishaaben.mp3"
+            },
+            {
+              "gu": "તેઓ",
+              "es": "ellos",
+              "audio": "audios/clase_1_1/audio_m_teo.mp3"
+            },
+            {
+              "gu": "અમે",
+              "es": "nosotros",
+              "audio": "audios/clase_1_1/audio_m_ame.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿a dónde?",
+          "pregunta_gu": "ક્યાં?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "નોકરીએ",
+              "es": "al trabajo",
+              "audio": "audios/clase_1_1/audio_m_nokriie.mp3"
+            },
+            {
+              "gu": "બજારમાં",
+              "es": "al mercado",
+              "audio": "audios/clase_1_1/audio_m_bajaarmaa(m).mp3"
+            },
+            {
+              "gu": "સભામાં",
+              "es": "a la reunión",
+              "audio": "audios/clase_1_1/audio_m_sabhaamaa(m).mp3"
+            },
+            {
+              "gu": "ઘરે",
+              "es": "a casa",
+              "audio": "audios/clase_1_1/audio_m_ghare.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "fue",
+          "pregunta_gu": "ગયા",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "ગયા",
+              "es": "fue · fueron · fuimos",
+              "audio": "audios/clase_1_1/audio_m_gayaa.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

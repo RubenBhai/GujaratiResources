@@ -1,0 +1,54 @@
+{
+  "leccion": "1.4.1",
+  "home": "leccion_intro.html?leccion=1.4.1",
+  "badge": "Canta en gujarati",
+  "titulo": "Aprende cantando",
+  "lead": "Canto 89: યહોવાની વાતો પાળીએ — «Jehová bendice al que escucha y obedece». Con lo que ya sabes puedes leer todas sus 78 palabras.",
+  "antes": {
+    "titulo": "Busca estas en la letra",
+    "palabras": [
+      {
+        "gu": "ઘરને",
+        "es": "la casa · ઘર + ને, una palabra de la lección"
+      },
+      {
+        "gu": "ઝાડને",
+        "es": "el árbol · ઝાડ + ને, otra palabra de la lección"
+      },
+      {
+        "gu": "ઊઠશે",
+        "es": "futuro de ઊઠવું · aquí ayuda a otro verbo: «florecerá»"
+      }
+    ]
+  },
+  "escuchar": {
+    "titulo": "Primero, lee con la música",
+    "descripcion": "Suena la música con la letra en pantalla. Esta vez no cantes: sigue la letra con la vista y busca las palabras de la lección.",
+    "boton": "📖 Leer con la música",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si leíste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૮૯-યહોવાની-વાતો-પાળીએ/?content=video"
+  },
+  "cantar": {
+    "titulo": "Ahora, canta tú",
+    "descripcion": "La misma música y la misma letra. Ahora te toca a ti: canta leyendo las palabras a tu propio ritmo.",
+    "boton": "🎤 Cantar",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si cantaste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૮૯-યહોવાની-વાતો-પાળીએ/?content=video"
+  },
+  "despues": {
+    "titulo": "Después de cantar",
+    "escuchar": [
+      "El título dice «obedezcamos las palabras de Jehová»: <b class=\"gu\">પાળીએ</b> es de <b class=\"gu\">પાળવું</b>, cumplir u obedecer.",
+      "<b class=\"gu\">ઘરને</b> y <b class=\"gu\">ઝાડને</b> traen dos palabras de la lección: <b class=\"gu\">ઘર</b> (casa) y <b class=\"gu\">ઝાડ</b> (árbol).",
+      "<b class=\"gu\">ઊઠશે</b> es el futuro de <b class=\"gu\">ઊઠવું</b>: lleva <b class=\"gu\">-શે</b>, como <b class=\"gu\">આવશે</b>."
+    ],
+    "cantar": [
+      "¿Encontraste <b class=\"gu\">ઘરને</b> y <b class=\"gu\">ઝાડને</b>?",
+      "En <b class=\"gu\">ઘરને</b> está la nueva <b class=\"gu\">ઘ</b>: es la <b class=\"gu\">ગ</b> con un soplo de aire."
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.4.1",
+  "continuar_caption": "Continuar →"
+}

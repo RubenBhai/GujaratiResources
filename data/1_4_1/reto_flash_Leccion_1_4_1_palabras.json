@@ -1,0 +1,117 @@
+{
+  "leccion": "1.4.1",
+  "titulo": "Reto relámpago de palabras",
+  "badge": "Palabras",
+  "unidad": "palabras",
+  "estilo": "palabras",
+  "columnas": 2,
+  "espera_ms": 2500,
+  "vueltas": 3,
+  "letters": [
+    {
+      "letter": "ઘણું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_ghannu(m).mp3",
+      "significado": "mucho",
+      "audio_h": "audios/clase_1_1/audio_h_ghannu(m).mp3"
+    },
+    {
+      "letter": "ઘર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_ghar.mp3",
+      "significado": "casa",
+      "audio_h": "audios/clase_1_1/audio_h_ghar.mp3"
+    },
+    {
+      "letter": "મૅગેઝિન",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_maegejhin.mp3",
+      "significado": "revista",
+      "audio_h": "audios/clase_1_1/audio_h_maegejhin.mp3"
+    },
+    {
+      "letter": "કાઢવું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_kaaddhvu(m).mp3",
+      "significado": "sacar",
+      "audio_h": "audios/clase_1_1/audio_h_kaaddhvu(m).mp3"
+    },
+    {
+      "letter": "ગોઠવણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_gotthvann.mp3",
+      "significado": "arreglo, disposición",
+      "audio_h": "audios/clase_1_1/audio_h_gotthvann.mp3"
+    },
+    {
+      "letter": "ઝાડ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_jhaadd.mp3",
+      "significado": "árbol",
+      "audio_h": "audios/clase_1_1/audio_h_jhaadd.mp3"
+    },
+    {
+      "letter": "અઘરું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aghru(m).mp3",
+      "significado": "difícil",
+      "audio_h": "audios/clase_1_1/audio_h_aghru(m).mp3"
+    },
+    {
+      "letter": "અઠવાડિયું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3",
+      "significado": "semana",
+      "audio_h": "audios/clase_1_1/audio_h_atthvaaddiyu(m).mp3"
+    },
+    {
+      "letter": "ઘેટું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_ghettu(m).mp3",
+      "significado": "oveja",
+      "audio_h": "audios/clase_1_1/audio_h_ghettu(m).mp3"
+    },
+    {
+      "letter": "ઊઠવું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_uutthvu(m).mp3",
+      "significado": "levantarse",
+      "audio_h": "audios/clase_1_1/audio_h_uutthvu(m).mp3"
+    },
+    {
+      "letter": "મોઢું",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_moddhu(m).mp3",
+      "significado": "cara, boca",
+      "audio_h": "audios/clase_1_1/audio_h_moddhu(m).mp3"
+    },
+    {
+      "letter": "પાઠ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_paatth.mp3",
+      "significado": "lección",
+      "audio_h": "audios/clase_1_1/audio_h_paatth.mp3"
+    },
+    {
+      "letter": "સંગઠન",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_sa(m)gatthan.mp3",
+      "significado": "organización",
+      "audio_h": "audios/clase_1_1/audio_h_sa(m)gatthan.mp3"
+    },
+    {
+      "letter": "ઠીક",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_tthiik.mp3",
+      "significado": "bien",
+      "audio_h": "audios/clase_1_1/audio_h_tthiik.mp3"
+    },
+    {
+      "letter": "ઝડપથી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_jhaddapthii.mp3",
+      "significado": "rápido, deprisa",
+      "audio_h": "audios/clase_1_1/audio_h_jhaddapthii.mp3"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "leccion": "1.4.1",
+  "resumen": {
+    "consonantes": 4,
+    "vocales": 0,
+    "palabras": 15,
+    "frase_ejemplo": "ઘરે કોણ છે?",
+    "texto_html": "Aprendiste <strong>4 consonantes</strong> con soplo de aire, <strong>el pasado</strong> de los verbos sin cosa y <strong>15 palabras</strong> de verdad. Ya puedes contar lo que pasó y preguntar <span class=\"gu-inline\">ઘરે કોણ છે?</span>"
+  },
+  "letras_aprendidas": [
+    "ઘ",
+    "ઝ",
+    "ઠ",
+    "ઢ"
+  ],
+  "palabras_aprendidas": [
+    {
+      "gujarati": "ઘણું",
+      "significa": "mucho"
+    },
+    {
+      "gujarati": "ઘર",
+      "significa": "casa"
+    },
+    {
+      "gujarati": "મૅગેઝિન",
+      "significa": "revista"
+    },
+    {
+      "gujarati": "કાઢવું",
+      "significa": "sacar"
+    },
+    {
+      "gujarati": "ગોઠવણ",
+      "significa": "arreglo, disposición"
+    },
+    {
+      "gujarati": "ઝાડ",
+      "significa": "árbol"
+    },
+    {
+      "gujarati": "અઘરું",
+      "significa": "difícil"
+    },
+    {
+      "gujarati": "અઠવાડિયું",
+      "significa": "semana"
+    },
+    {
+      "gujarati": "ઘેટું",
+      "significa": "oveja"
+    },
+    {
+      "gujarati": "ઊઠવું",
+      "significa": "levantarse"
+    },
+    {
+      "gujarati": "મોઢું",
+      "significa": "cara, boca"
+    },
+    {
+      "gujarati": "પાઠ",
+      "significa": "lección"
+    },
+    {
+      "gujarati": "સંગઠન",
+      "significa": "organización"
+    },
+    {
+      "gujarati": "ઠીક",
+      "significa": "bien"
+    },
+    {
+      "gujarati": "ઝડપથી",
+      "significa": "rápido, deprisa"
+    }
+  ],
+  "proxima_leccion": {
+    "cantidad_letras": 0,
+    "letras": [],
+    "codigo": "1.4.2"
+  },
+  "kahevat": {
+    "numero": 6,
+    "gujarati": "બકરું કાઢતાં ઊંટ પેઠું",
+    "literal": "Al sacar una cabra, se metió un camello",
+    "significa": "Por arreglar un problema chico, uno se mete en uno más grande",
+    "equivalente": "Salir de Guatemala y meterse en Guatepeor",
+    "cuando": "Se dice cuando el remedio salió peor que el problema. Lleva કાઢતાં, de કાઢવું (una palabra de la lección), y પેઠું, el pasado de પેસવું (meterse), que cambia como બેઠું: ઊંટ es neutro, por eso પેઠું. Las dos traen letras nuevas: ઢ y ઠ.",
+    "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌખગચઋૃઃટડધઍઑૅૉફભળઘઝઠઢ",
+    "audio_m": "audios/clase_1_1/kahevat_1_4_1_m.mp3",
+    "audio_h": "audios/clase_1_1/kahevat_1_4_1_h.mp3"
+  }
+}

@@ -1,0 +1,666 @@
+{
+  "leccion": "1.4.1",
+  "video": {
+    "titulo": "Escucha esta conversación",
+    "subtitulo": "Antes de empezar",
+    "intro": "El jueves, Manisha llega a casa de Seema para el segundo estudio. Al terminar la lección podrás leer y entender toda la conversación.",
+    "audio": "videos/clase_1_1/leccion_1_4_1_video.mp3",
+    "altoPorDialogo": 175,
+    "subtitulo_fin": "Al terminar la lección",
+    "intro_fin": "Es el momento de probar tus conocimientos. ¿Cuántas palabras o frases puedes reconocer?",
+    "subtitulo_desafio": "El desafío final",
+    "titulo_desafio": "¿Te animas a conversar?",
+    "intro_desafio": "Ya escuchaste el diálogo muchas veces. Ahora te toca a ti: elige un personaje y participa en la conversación.",
+    "secuencias": [
+      {
+        "dialogos": [
+          1,
+          2
+        ]
+      },
+      {
+        "dialogos": [
+          3,
+          4
+        ]
+      },
+      {
+        "dialogos": [
+          5,
+          6
+        ]
+      },
+      {
+        "dialogos": [
+          7,
+          8
+        ]
+      },
+      {
+        "dialogos": [
+          9,
+          10
+        ]
+      },
+      {
+        "dialogos": [
+          11,
+          12
+        ]
+      },
+      {
+        "dialogos": [
+          13,
+          14
+        ]
+      },
+      {
+        "dialogos": [
+          15,
+          16
+        ]
+      }
+    ],
+    "vertical": "4:3"
+  },
+  "video_interactivo": {
+    "titulo": "Practica la conversación",
+    "subtitulo": "Tu turno de hablar",
+    "intro": "Escoge un personaje. Cuando llegue su turno, te tocará hablar a ti en gujarati. ¡Vamos a practicar!"
+  },
+  "avatares": {
+    "manisha": {
+      "nombre": "મનિષાબેન",
+      "color": "#A8362A",
+      "imagen": "imagenes/Clase_1_1/avatar_manisha.jpg"
+    },
+    "seema": {
+      "nombre": "સીમાબેન",
+      "color": "#C0703A",
+      "imagen": "imagenes/Clase_1_1/avatar_seema.jpg"
+    }
+  },
+  "imagenAvatarActivo": "imagenes/Clase_1_1/avatarActivo.jpg",
+  "dialogos": [
+    {
+      "id": 1,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "સીમાબેન! નમસ્તે!",
+      "espanol": "¡Seema! ¡Hola!",
+      "ini": 0.3,
+      "fin": 2.24,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_01.mp3",
+      "imagenFondo": "imagenes/Clase_1_1/D10_Dialogo_Fondo_1.jpg",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      }
+    },
+    {
+      "id": 2,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "એક મિનિટ, આવું છું!",
+      "espanol": "¡Un momento, ya voy!",
+      "ini": 2.74,
+      "fin": 4.66,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_02.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_2_1.png",
+          "x": 799,
+          "y": 44,
+          "ancho": 355,
+          "alto": 724
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "આવો, મનિષાબેન! માફ કરશો, હું હમણાં જ ઘરે આવી.",
+      "espanol": "¡Pase, Manisha! Disculpe, acabo de llegar a casa.",
+      "ini": 5.16,
+      "fin": 10.66,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_03.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_3_1.png",
+          "x": 769,
+          "y": 43,
+          "ancho": 385,
+          "alto": 725
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "કંઈ વાંધો નહિ. શું થયું?",
+      "espanol": "No hay problema. ¿Qué pasó?",
+      "ini": 11.16,
+      "fin": 12.98,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_04.mp3",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_4_1.png",
+          "x": 922,
+          "y": 58,
+          "ancho": 91,
+          "alto": 108
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_4_2.png",
+          "x": 403,
+          "y": 222,
+          "ancho": 179,
+          "alto": 272
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_4_3.png",
+          "x": 770,
+          "y": 234,
+          "ancho": 211,
+          "alto": 173
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "હું બજારમાં ગઈ, પણ બસ મોડી આવી. હું દોઢ કલાક ઊભી રહી!",
+      "espanol": "Fui al mercado, pero el bus llegó tarde. ¡Estuve parada hora y media!",
+      "ini": 13.48,
+      "fin": 18.97,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_05.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_5_1.png",
+          "x": 788,
+          "y": 43,
+          "ancho": 406,
+          "alto": 511
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_5_2.png",
+          "x": 403,
+          "y": 222,
+          "ancho": 179,
+          "alto": 271
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_5_3.png",
+          "x": 1005,
+          "y": 540,
+          "ancho": 237,
+          "alto": 228
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "અરે! તમે ઠીક છો?",
+      "espanol": "¡Ay! ¿Está bien?",
+      "ini": 19.47,
+      "fin": 21.07,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_06.mp3",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_6_1.png",
+          "x": 788,
+          "y": 44,
+          "ancho": 405,
+          "alto": 509
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_6_2.png",
+          "x": 345,
+          "y": 211,
+          "ancho": 151,
+          "alto": 283
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_6_3.png",
+          "x": 1005,
+          "y": 540,
+          "ancho": 237,
+          "alto": 228
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "હા, ઠીક છું, પણ બહુ થાકી ગઈ.",
+      "espanol": "Sí, estoy bien, pero me cansé mucho.",
+      "ini": 21.57,
+      "fin": 24.77,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_07.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_7_1.png",
+          "x": 833,
+          "y": 45,
+          "ancho": 248,
+          "alto": 244
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_7_2.png",
+          "x": 345,
+          "y": 212,
+          "ancho": 151,
+          "alto": 281
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_7_3.png",
+          "x": 898,
+          "y": 264,
+          "ancho": 118,
+          "alto": 148
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "તો બેસો, આરામ કરો.",
+      "espanol": "Entonces siéntese y descanse.",
+      "ini": 25.27,
+      "fin": 26.82,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_08.mp3",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_8_1.png",
+          "x": 833,
+          "y": 46,
+          "ancho": 248,
+          "alto": 236
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_8_2.png",
+          "x": 403,
+          "y": 119,
+          "ancho": 212,
+          "alto": 375
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_8_3.png",
+          "x": 897,
+          "y": 264,
+          "ancho": 105,
+          "alto": 147
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "ઘરે કોણ છે? તમારા પતિ આવ્યા?",
+      "espanol": "¿Quién está en casa? ¿Llegó su esposo?",
+      "ini": 27.32,
+      "fin": 29.59,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_09.mp3",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_9_1.png",
+          "x": 403,
+          "y": 210,
+          "ancho": 211,
+          "alto": 189
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "ના, તે હજી નોકરીમાં છે.",
+      "espanol": "No, todavía está en el trabajo.",
+      "ini": 30.09,
+      "fin": 32.24,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_10.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_10_1.png",
+          "x": 821,
+          "y": 185,
+          "ancho": 158,
+          "alto": 209
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_10_2.png",
+          "x": 403,
+          "y": 210,
+          "ancho": 177,
+          "alto": 283
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "આ અઠવાડિયે મને પાઠ વાંચવાનો ઘણો સમય મળ્યો!",
+      "espanol": "¡Esta semana tuve mucho tiempo para leer la lección! (literal: se me dio mucho tiempo de leer la lección)",
+      "ini": 32.74,
+      "fin": 37.92,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_11.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_11_1.png",
+          "x": 918,
+          "y": 79,
+          "ancho": 109,
+          "alto": 136
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_11_2.png",
+          "x": 821,
+          "y": 185,
+          "ancho": 330,
+          "alto": 367
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "સરસ! તમને પાઠ કેવો લાગ્યો?",
+      "espanol": "¡Qué bien! ¿Qué le pareció la lección?",
+      "ini": 38.42,
+      "fin": 40.76,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_12.mp3",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_12_1.png",
+          "x": 244,
+          "y": 41,
+          "ancho": 309,
+          "alto": 675
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_12_2.png",
+          "x": 918,
+          "y": 78,
+          "ancho": 104,
+          "alto": 137
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_12_3.png",
+          "x": 821,
+          "y": 190,
+          "ancho": 330,
+          "alto": 364
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "થોડો અઘરો લાગ્યો, પણ મને ગમ્યો.",
+      "espanol": "Me pareció un poco difícil, pero me gustó.",
+      "ini": 41.26,
+      "fin": 44.41,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_13.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_13_1.png",
+          "x": 244,
+          "y": 42,
+          "ancho": 309,
+          "alto": 640
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_13_2.png",
+          "x": 878,
+          "y": 45,
+          "ancho": 204,
+          "alto": 361
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "ચિંતા ન કરો. તમે ઝડપથી શીખો છો!",
+      "espanol": "No se preocupe. ¡Usted aprende rápido!",
+      "ini": 44.91,
+      "fin": 47.48,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_14.mp3",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_14_1.png",
+          "x": 878,
+          "y": 46,
+          "ancho": 204,
+          "alto": 363
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_14_2.png",
+          "x": 249,
+          "y": 203,
+          "ancho": 335,
+          "alto": 290
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "આભાર! પહેલાં ચા પીશો?",
+      "espanol": "¡Gracias! ¿Primero se toma un té?",
+      "ini": 47.98,
+      "fin": 50.05,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_15.mp3",
+      "Burbuja_Posicion": {
+        "x": 992,
+        "y": 600,
+        "cola": 992
+      },
+      "avatarActivo": {
+        "x": 992,
+        "y": 45
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_15_1.png",
+          "x": 249,
+          "y": 204,
+          "ancho": 335,
+          "alto": 289
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_15_2.png",
+          "x": 793,
+          "y": 232,
+          "ancho": 357,
+          "alto": 321
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "હા, ઠીક છે!",
+      "espanol": "¡Sí, está bien!",
+      "ini": 50.55,
+      "fin": 51.79,
+      "audio": "audios/clase_1_1/dialogo_1_4_1_16.mp3",
+      "Burbuja_Posicion": {
+        "x": 380,
+        "y": 600,
+        "cola": 380
+      },
+      "avatarActivo": {
+        "x": 380,
+        "y": 42
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_16_1.png",
+          "x": 277,
+          "y": 42,
+          "ancho": 185,
+          "alto": 174
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_16_2.png",
+          "x": 249,
+          "y": 196,
+          "ancho": 247,
+          "alto": 298
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_16_3.png",
+          "x": 792,
+          "y": 234,
+          "ancho": 230,
+          "alto": 159
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D10_Dialogo_Cambio_Escena_16_4.png",
+          "x": 964,
+          "y": 290,
+          "ancho": 186,
+          "alto": 264
+        }
+      ]
+    }
+  ]
+}

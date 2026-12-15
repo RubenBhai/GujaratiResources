@@ -1,0 +1,130 @@
+{
+  "leccion": "1.4.1",
+  "titulo": "Contraste: ગ/ઘ, જ/ઝ, ટ/ઠ y ડ/ઢ",
+  "badge": "Contraste",
+  "intro": "Cada letra nueva es la pareja con un soplo de aire de una que ya conoces. Escucha bien el aire antes de contestar.",
+  "letters": [
+    {
+      "letter": "ગ",
+      "answer": "ga",
+      "audio": "audios/clase_1_1/audio_alfa_m_ga.mp3"
+    },
+    {
+      "letter": "ઘ",
+      "answer": "gha",
+      "audio": "audios/clase_1_1/audio_alfa_m_gha.mp3"
+    },
+    {
+      "letter": "જ",
+      "answer": "ja",
+      "audio": "audios/clase_1_1/audio_alfa_m_ja.mp3"
+    },
+    {
+      "letter": "ઝ",
+      "answer": "jha",
+      "audio": "audios/clase_1_1/audio_alfa_m_jha.mp3"
+    },
+    {
+      "letter": "ટ",
+      "answer": "ṭa",
+      "audio": "audios/clase_1_1/audio_alfa_m_tta.mp3"
+    },
+    {
+      "letter": "ઠ",
+      "answer": "ṭha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ttha.mp3"
+    },
+    {
+      "letter": "ડ",
+      "answer": "ḍa",
+      "audio": "audios/clase_1_1/audio_alfa_m_dda.mp3"
+    },
+    {
+      "letter": "ઢ",
+      "answer": "ḍha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ddha.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ગા",
+      "answer": "gaa",
+      "audio": "audios/clase_1_1/audio_m_gaa.mp3"
+    },
+    {
+      "letter": "ઘા",
+      "answer": "ghaa",
+      "audio": "audios/clase_1_1/audio_m_ghaa.mp3"
+    },
+    {
+      "letter": "ગો",
+      "answer": "go",
+      "audio": "audios/clase_1_1/audio_m_go.mp3"
+    },
+    {
+      "letter": "ઘો",
+      "answer": "gho",
+      "audio": "audios/clase_1_1/audio_m_gho.mp3"
+    },
+    {
+      "letter": "જા",
+      "answer": "jaa",
+      "audio": "audios/clase_1_1/audio_m_jaa.mp3"
+    },
+    {
+      "letter": "ઝા",
+      "answer": "jhaa",
+      "audio": "audios/clase_1_1/audio_m_jhaa.mp3"
+    },
+    {
+      "letter": "જી",
+      "answer": "jii",
+      "audio": "audios/clase_1_1/audio_m_jii.mp3"
+    },
+    {
+      "letter": "ઝી",
+      "answer": "jhii",
+      "audio": "audios/clase_1_1/audio_m_jhii.mp3"
+    },
+    {
+      "letter": "ટા",
+      "answer": "ṭaa",
+      "audio": "audios/clase_1_1/audio_m_ttaa.mp3"
+    },
+    {
+      "letter": "ઠા",
+      "answer": "ṭhaa",
+      "audio": "audios/clase_1_1/audio_m_tthaa.mp3"
+    },
+    {
+      "letter": "ટો",
+      "answer": "ṭo",
+      "audio": "audios/clase_1_1/audio_m_tto.mp3"
+    },
+    {
+      "letter": "ઠો",
+      "answer": "ṭho",
+      "audio": "audios/clase_1_1/audio_m_ttho.mp3"
+    },
+    {
+      "letter": "ડા",
+      "answer": "ḍaa",
+      "audio": "audios/clase_1_1/audio_m_ddaa.mp3"
+    },
+    {
+      "letter": "ઢા",
+      "answer": "ḍhaa",
+      "audio": "audios/clase_1_1/audio_m_ddhaa.mp3"
+    },
+    {
+      "letter": "ડી",
+      "answer": "ḍii",
+      "audio": "audios/clase_1_1/audio_m_ddii.mp3"
+    },
+    {
+      "letter": "ઢી",
+      "answer": "ḍhii",
+      "audio": "audios/clase_1_1/audio_m_ddhii.mp3"
+    }
+  ]
+}

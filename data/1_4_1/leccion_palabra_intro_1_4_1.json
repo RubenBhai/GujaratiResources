@@ -1,0 +1,69 @@
+{
+  "leccion": "1.4.1",
+  "home": "leccion_intro.html?leccion=1.4.1",
+  "empezar": "leccion_palabra.html?leccion=1.4.1&item=1",
+  "anterior": "leccion_plana.html?leccion=1.4.1&item=4",
+  "frase_ejemplo": "ઘરે કોણ છે?",
+  "palabras": [
+    {
+      "gujarati": "ઘણું",
+      "significa": "mucho"
+    },
+    {
+      "gujarati": "ઘર",
+      "significa": "casa"
+    },
+    {
+      "gujarati": "મૅગેઝિન",
+      "significa": "revista"
+    },
+    {
+      "gujarati": "કાઢવું",
+      "significa": "sacar"
+    },
+    {
+      "gujarati": "ગોઠવણ",
+      "significa": "arreglo, disposición"
+    },
+    {
+      "gujarati": "ઝાડ",
+      "significa": "árbol"
+    },
+    {
+      "gujarati": "અઘરું",
+      "significa": "difícil"
+    },
+    {
+      "gujarati": "અઠવાડિયું",
+      "significa": "semana"
+    },
+    {
+      "gujarati": "ઘેટું",
+      "significa": "oveja"
+    },
+    {
+      "gujarati": "ઊઠવું",
+      "significa": "levantarse"
+    },
+    {
+      "gujarati": "મોઢું",
+      "significa": "cara, boca"
+    },
+    {
+      "gujarati": "પાઠ",
+      "significa": "lección"
+    },
+    {
+      "gujarati": "સંગઠન",
+      "significa": "organización"
+    },
+    {
+      "gujarati": "ઠીક",
+      "significa": "bien"
+    },
+    {
+      "gujarati": "ઝડપથી",
+      "significa": "rápido, deprisa"
+    }
+  ]
+}

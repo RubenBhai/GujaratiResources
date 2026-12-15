@@ -1,0 +1,287 @@
+{
+  "leccion": "1.4.1",
+  "anterior": "contenido_modulo.html?modulo=1.4",
+  "home": "contenido_modulo.html?modulo=1.4",
+  "empezar": "leccion_letra.html?leccion=1.4.1&item=1",
+  "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+  "pantallas": [
+    {
+      "badge": "Lección 1 · Módulo 4",
+      "titulo": "¿Quién está en casa?",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ઘરે કોણ છે?</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">¿quién está en casa?</span></p>"
+        },
+        {
+          "tipo": "info-box",
+          "html": "<p>En esta lección aprenderás <strong>4 consonantes</strong> con soplo de aire. Con ellas podrás <strong>contar lo que pasó</strong>: a dónde fuiste, cuándo llegaste y qué pasó.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઘ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "gha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>g</strong> con un soplo de aire: <span class=\"gu\">ઘર</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઝ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "jha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "la <strong>j</strong> del inglés (jeans) con un soplo de aire: <span class=\"gu\">ઝાડ</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઠ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "ṭha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>t</strong> con la lengua doblada hacia atrás y un soplo de aire: <span class=\"gu\">ઠીક</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઢ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "ḍha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una <strong>d</strong> con la lengua doblada hacia atrás y un soplo de aire: <span class=\"gu\">ઢોલ</span> (tambor)"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 2
+      },
+      "boton_secundario": {
+        "tipo": "href",
+        "texto": "⏭️ Siguiente lección",
+        "destino": "contenido_modulo.html?modulo=1.4"
+      }
+    },
+    {
+      "badge": "Sin aire y con aire",
+      "titulo": "Cuatro parejas",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Para practicar los pares, sin aire y con aire:</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sin aire",
+            "Con aire",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ગ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ઘ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ગરમ</span> / <span class=\"gu\">ઘર</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "જ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ઝ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">જગ્યા</span> / <span class=\"gu\">ઝાડ</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ટ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ઠ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ટીવી</span> / <span class=\"gu\">ઠીક</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ડ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ઢ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ડોલ</span> (balde) / <span class=\"gu\">ઢોલ</span> (tambor)"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 3
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 1
+      }
+    },
+    {
+      "badge": "Resumen",
+      "titulo": "Las consonantes y sus matras",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Mira cómo se combinan las letras nuevas con las matras que ya conoces:</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gujarati",
+            "Sonido",
+            "Matra",
+            "Letra+Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઘ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>gha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ા"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ઘ + ા  =  ઘા (ghaa)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઝ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>jha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ી"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ઝ + ી  =  ઝી (jhii)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઠ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ṭha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ો"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ઠ + ો  =  ઠો (ṭho)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ઢ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ḍha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ે"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ઢ + ે  =  ઢે (ḍhe)</strong>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "empezar_leccion",
+        "texto": "¡Empezar la lección! →"
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 2
+      }
+    }
+  ]
+}
