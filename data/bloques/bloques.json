@@ -628,8 +628,8 @@
    "que": "aun así, a pesar de",
    "cat": "unir",
    "explica": "Une dos ideas que <b>chocan</b>: «aun así», «sin embargo». Con un verbo en <b>-વા</b> significa «a pesar de»: <b>બીમાર હોવા છતાં</b> (a pesar de estar enfermo).",
-   "ojo": "También se dice <b>તોપણ</b> (aun así). Con <b>-વા છતાં</b>, el verbo más común es <b>હોવા</b>.",
-   "marca": "[઀-૿]*વા છતાં|છતાં",
+   "ojo": "También se dice <b>તોપણ</b> (aun así). Con <b>-વા છતાં</b>, el verbo más común es <b>હોવા</b>. <b>જો કે</b> también es «aunque»: va al empezar la idea que choca.",
+   "marca": "[઀-૿]*વા છતાં|છતાં|જો કે",
    "cm": null,
    "lee": "1.2.3",
    "ejemplos": [
@@ -653,6 +653,13 @@
      "natural": "Se lo expliqué dos veces, y aun así no entendió.",
      "origen": "○",
      "audio": "audios/bloques/blq_chhata_3.mp3"
+    },
+    {
+     "gu": "હું આવીશ, જો કે થાકેલો છું.",
+     "literal": "yo · vendré · si · que · cansado · estoy",
+     "natural": "Voy a ir, aunque estoy cansado.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_chhata_4.mp3"
     }
    ],
    "arma": [
@@ -671,7 +678,8 @@
     "તો પણ",
     "-વા છતાં",
     "X હોવા છતાં",
-    "તેમ છતાં"
+    "તેમ છતાં",
+    "જો કે"
    ]
   },
   {
@@ -2892,8 +2900,8 @@
    "que": "cada vez que…, cuando quiera que…",
    "cat": "tiempo",
    "explica": "<b>જ્યારે</b> (cuando) + <b>પણ</b> = «cada vez que», «siempre que». La segunda parte puede empezar con <b>ત્યારે</b> o ir directo.",
-   "ojo": "Para un «cuando» de una sola vez está el bloque <b>જ્યારે … ત્યારે</b>.",
-   "marca": "જ્યારે પણ",
+   "ojo": "Para un «cuando» de una sola vez está el bloque <b>જ્યારે … ત્યારે</b>. Con lugares es igual: <b>જ્યાં પણ</b> (dondequiera que).",
+   "marca": "જ્યા(?:રે|ં) પણ",
    "cm": null,
    "lee": "1.2.3",
    "ejemplos": [
@@ -2917,6 +2925,13 @@
      "natural": "Cada vez que estoy triste, se lo cuento a Jehová.",
      "origen": "○",
      "audio": "audios/bloques/blq_jyare_pan_3.mp3"
+    },
+    {
+     "gu": "તમે જ્યાં પણ જાઓ, યહોવા તમારી સાથે છે.",
+     "literal": "usted · donde · también · vaya · Jehová · su · con · está",
+     "natural": "Vaya donde vaya, Jehová está con usted.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_jyare_pan_4.mp3"
     }
    ],
    "arma": [
@@ -2932,7 +2947,8 @@
     }
    ],
    "conectores": [
-    "જ્યારે પણ"
+    "જ્યારે પણ",
+    "જ્યાં પણ"
    ]
   },
   {
@@ -5784,7 +5800,7 @@
    "que": "hasta X · desde X hasta Y",
    "cat": "precisar",
    "explica": "<b>સુધી</b> marca el límite: «hasta». Con <b>-થી</b> se dice desde dónde: <b>સવારથી સાંજ સુધી</b> (de la mañana a la tarde).",
-   "ojo": "<b>ત્યાં સુધી</b> es «hasta entonces» o «hasta allá»; <b>ક્યાં સુધી?</b>, «¿hasta cuándo?» o «¿hasta dónde?».",
+   "ojo": "<b>ત્યાં સુધી</b> es «hasta entonces» o «hasta allá»; <b>ક્યાં સુધી?</b>, «¿hasta cuándo?» o «¿hasta dónde?». <b>જ્યાં સુધી …, ત્યાં સુધી …</b> es «mientras…» o «hasta que…».",
    "marca": "(?<![઀-૿])સુધી(?![઀-૿])",
    "cm": null,
    "lee": "1.3.2",
@@ -5802,6 +5818,13 @@
      "natural": "Llovió de la mañana a la tarde.",
      "origen": "○",
      "audio": "audios/bloques/blq_sudhi_2.mp3"
+    },
+    {
+     "gu": "જ્યાં સુધી વરસાદ પડે છે, ત્યાં સુધી અંદર રહીએ.",
+     "literal": "donde · hasta · lluvia · cae · está · allí · hasta · adentro · quedémonos",
+     "natural": "Mientras siga lloviendo, quedémonos adentro.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sudhi_3.mp3"
     }
    ],
    "arma": [
@@ -5818,7 +5841,8 @@
     }
    ],
    "conectores": [
-    "ત્યાં સુધી"
+    "ત્યાં સુધી",
+    "જ્યાં સુધી"
    ]
   },
   {
@@ -7666,6 +7690,477 @@
       "છે."
      ]
     }
+   ]
+  },
+  {
+   "id": "orden",
+   "bloque": "એ પછી · બીજા દિવસે",
+   "que": "para contar en orden",
+   "cat": "tiempo",
+   "explica": "Para contar lo que pasó, paso a paso: <b>એ પછી</b> (después de eso), <b>અને પછી</b> (y luego), <b>થોડા સમય પછી</b> (poco después) y <b>બીજા દિવસે</b> (al día siguiente).",
+   "ojo": "Con un verbo es el bloque <b>…યા પછી</b>: <b>જમ્યા પછી</b> (después de comer).",
+   "marca": "(?:એ|અને|સમય) પછી|બીજા દિવસે",
+   "cm": null,
+   "lee": "1.3.2",
+   "ejemplos": [
+    {
+     "gu": "અમે જમ્યા. એ પછી ચાલવા ગયા.",
+     "literal": "nosotros · comimos · eso · después · caminar · fuimos",
+     "natural": "Comimos. Después fuimos a caminar.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_orden_1.mp3"
+    },
+    {
+     "gu": "થોડા સમય પછી વરસાદ બંધ થયો.",
+     "literal": "poco · tiempo · después · lluvia · cerrada · pasó",
+     "natural": "Poco después dejó de llover.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_orden_2.mp3"
+    },
+    {
+     "gu": "બીજા દિવસે તે પાછો આવ્યો.",
+     "literal": "otro · día-en · él · de vuelta · vino",
+     "natural": "Al día siguiente volvió.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_orden_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Al día siguiente volvió.",
+     "piezas": [
+      "બીજા",
+      "દિવસે",
+      "તે",
+      "પાછો",
+      "આવ્યો."
+     ]
+    }
+   ],
+   "conectores": [
+    "એ પછી",
+    "અને પછી",
+    "થોડા સમય પછી",
+    "બીજા દિવસે"
+   ]
+  },
+  {
+   "id": "jem",
+   "bloque": "X ની જેમ",
+   "que": "como X (de la misma manera)",
+   "cat": "comparar",
+   "explica": "<b>જેમ</b> después de una persona o cosa en <b>-ની</b> es «como»: <b>પિતાની જેમ</b> (como su papá), <b>મારી જેમ</b> (como yo). Dice que algo se hace de la misma manera.",
+   "ojo": "<b>… જેવું</b> dice que algo se parece; <b>ની જેમ</b>, que se hace igual. <b>તેમ જ</b> une dos cosas: «y también».",
+   "marca": "(?<![઀-૿])જેમ(?![઀-૿])|તેમ જ",
+   "cm": null,
+   "lee": "1.3.2",
+   "ejemplos": [
+    {
+     "gu": "તે તેના પિતાની જેમ બોલે છે.",
+     "literal": "él · su · papá-de · como · habla · está",
+     "natural": "Habla como su papá.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_jem_1.mp3"
+    },
+    {
+     "gu": "મારી જેમ કરો.",
+     "literal": "mi · como · hagan",
+     "natural": "Háganlo como yo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_jem_2.mp3"
+    },
+    {
+     "gu": "નાના તેમ જ મોટા, બધા આવ્યા.",
+     "literal": "pequeños · así · también · grandes · todos · vinieron",
+     "natural": "Vinieron todos, chicos y grandes.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_jem_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Háganlo como yo.",
+     "piezas": [
+      "મારી",
+      "જેમ",
+      "કરો."
+     ]
+    }
+   ],
+   "conectores": [
+    "X ની જેમ",
+    "તેમ જ"
+   ]
+  },
+  {
+   "id": "to",
+   "bloque": "તો",
+   "que": "entonces, ahora sí, solo así",
+   "cat": "conversar",
+   "explica": "Además del «si…, entonces» (<b>જો …, તો …</b>), <b>તો</b> sirve para sacar una conclusión: <b>તો પછી</b> (entonces), <b>તો શું …?</b> (¿entonces…?); para destacar algo: <b>હવે તો</b> (ahora sí), <b>એ તો</b> (eso sí); y para una condición que no tiene otra salida: <b>તો જ</b> (solo así).",
+   "ojo": "<b>તોપણ</b> (aun así) está en el bloque <b>છતાં</b>.",
+   "marca": "(?<![઀-૿])તો(?![઀-૿])",
+   "cm": null,
+   "lee": "1.3.3",
+   "ejemplos": [
+    {
+     "gu": "તો પછી કાલે મળીએ.",
+     "literal": "entonces · después · mañana · encontrémonos",
+     "natural": "Entonces nos vemos mañana.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_to_1.mp3"
+    },
+    {
+     "gu": "હવે તો મને સમજાયું.",
+     "literal": "ahora · (destaca) · a mí · se entendió",
+     "natural": "Ahora sí lo entendí.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_to_2.mp3"
+    },
+    {
+     "gu": "રોજ અભ્યાસ કરશો, તો જ શીખશો.",
+     "literal": "cada día · estudio · harán · entonces · solo · aprenderán",
+     "natural": "Solo si estudian cada día, van a aprender.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_to_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Entonces nos vemos mañana.",
+     "piezas": [
+      "તો",
+      "પછી",
+      "કાલે",
+      "મળીએ."
+     ]
+    }
+   ],
+   "conectores": [
+    "એ તો",
+    "તો શું…?",
+    "તો પછી",
+    "હવે તો",
+    "તો જ"
+   ]
+  },
+  {
+   "id": "pan",
+   "bloque": "પણ",
+   "que": "«pero» o «también», según dónde va",
+   "cat": "unir",
+   "explica": "<b>પણ</b> tiene dos caras. Al empezar la segunda idea es «pero»: <b>હા, પણ …</b> (sí, pero…). Justo después de una palabra es «también» o «incluso»: <b>હું પણ</b> (yo también), <b>આજે પણ</b> (aún hoy), <b>હજી પણ</b> (todavía).",
+   "ojo": "Para «no…, sino…» está el bloque <b>નહિ …, પણ …</b>.",
+   "marca": "(?<![઀-૿])પણ(?![઀-૿])",
+   "cm": null,
+   "lee": "1.3.3",
+   "ejemplos": [
+    {
+     "gu": "હા, પણ આજે નહિ.",
+     "literal": "sí · pero · hoy · no",
+     "natural": "Sí, pero hoy no.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pan_1.mp3"
+    },
+    {
+     "gu": "હું પણ સભામાં આવીશ.",
+     "literal": "yo · también · reunión-en · vendré",
+     "natural": "Yo también voy a ir a la reunión.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pan_2.mp3"
+    },
+    {
+     "gu": "તે હજી પણ બીમાર છે.",
+     "literal": "él · aún · también · enfermo · está",
+     "natural": "Todavía está enfermo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pan_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Sí, pero hoy no.",
+     "piezas": [
+      "હા,",
+      "પણ",
+      "આજે",
+      "નહિ."
+     ]
+    }
+   ],
+   "conectores": [
+    "પણ હવે",
+    "હા પણ",
+    "આજે પણ",
+    "હજી પણ",
+    "પણ પછી",
+    "અને એ પણ"
+   ]
+  },
+  {
+   "id": "mate",
+   "bloque": "X માટે · શા માટે?",
+   "que": "para X · ¿por qué?",
+   "cat": "razon",
+   "explica": "<b>માટે</b> después de una persona o cosa es «para»: <b>તમારા માટે</b> (para usted). <b>શા માટે?</b> pregunta «¿por qué?» o «¿para qué?», y se responde con <b>કારણ કે</b>. <b>એટલા માટે</b> (o <b>એ માટે</b>) es «por eso».",
+   "ojo": "Con un verbo es el bloque <b>…વા માટે</b>: <b>શીખવા માટે</b> (para aprender).",
+   "marca": "(?:શા |એટલા |એ )?માટે",
+   "cm": null,
+   "lee": "1.3.3",
+   "ejemplos": [
+    {
+     "gu": "આ ભેટ તમારા માટે છે.",
+     "literal": "este · regalo · su · para · está",
+     "natural": "Este regalo es para usted.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_mate_1.mp3"
+    },
+    {
+     "gu": "શા માટે મોડું થયું?",
+     "literal": "qué · para · tarde · pasó",
+     "natural": "¿Por qué se hizo tarde?",
+     "origen": "○",
+     "audio": "audios/bloques/blq_mate_2.mp3"
+    },
+    {
+     "gu": "બસ ન આવી, એટલા માટે હું ચાલીને આવ્યો.",
+     "literal": "bus · no · vino · tanto · para · yo · caminando · vine",
+     "natural": "No pasó el bus; por eso vine caminando.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_mate_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Este regalo es para usted.",
+     "piezas": [
+      "આ",
+      "ભેટ",
+      "તમારા",
+      "માટે",
+      "છે."
+     ]
+    }
+   ],
+   "conectores": [
+    "એ માટે",
+    "શા માટે",
+    "X ના માટે",
+    "X નું કારણ",
+    "એટલા માટે"
+   ]
+  },
+  {
+   "id": "etlu-ke",
+   "bloque": "એટલું … કે",
+   "que": "tan… que, tanto… que",
+   "cat": "describir",
+   "explica": "<b>એટલું</b> (tanto) marca la medida y <b>કે</b> dice lo que pasa por eso: «tan… que». Concuerda como un adjetivo: <b>એટલો</b> (él), <b>એટલી</b> (ella), <b>એટલું</b> (eso). <b>એટલું બધું</b> lo hace más fuerte.",
+   "ojo": "Para comparar dos medidas está el bloque <b>જેટલું …, એટલું …</b>.",
+   "marca": "એટલ(?:ું|ો|ી|ા)(?: બધ[઀-૿]+)?|(?<![઀-૿])કે(?![઀-૿])",
+   "cm": null,
+   "lee": "1.3.3",
+   "ejemplos": [
+    {
+     "gu": "તે એટલો થાકેલો હતો કે તરત સૂઈ ગયો.",
+     "literal": "él · tan · cansado · estaba · que · enseguida · dormido · fue",
+     "natural": "Estaba tan cansado que se durmió enseguida.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_etlu_ke_1.mp3"
+    },
+    {
+     "gu": "આ ચા એટલી ગરમ છે કે હું પી શકતો નથી.",
+     "literal": "este · té · tan · caliente · está · que · yo · beber · podiendo · no estoy",
+     "natural": "Este té está tan caliente que no lo puedo tomar.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_etlu_ke_2.mp3"
+    },
+    {
+     "gu": "ત્યાં એટલું બધું પાણી હતું કે અમે પાછા વળ્યા.",
+     "literal": "allí · tanto · todo · agua · había · que · nosotros · atrás · volvimos",
+     "natural": "Había tanta agua que nos regresamos.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_etlu_ke_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Estaba tan cansado que se durmió enseguida.",
+     "piezas": [
+      "તે",
+      "એટલો",
+      "થાકેલો",
+      "હતો",
+      "કે",
+      "તરત",
+      "સૂઈ",
+      "ગયો."
+     ]
+    }
+   ],
+   "conectores": [
+    "એટલું બધું … કે"
+   ]
+  },
+  {
+   "id": "pase",
+   "bloque": "X પાસે",
+   "que": "X tiene · junto a X",
+   "cat": "precisar",
+   "explica": "<b>પાસે</b> es «junto a, cerca de»: <b>બારી પાસે</b> (junto a la ventana). Con una persona dice lo que tiene: <b>મારી પાસે સમય છે</b> (tengo tiempo; literalmente «junto a mí hay tiempo»). Con un pronombre va en <b>-ની</b>: <b>મારી, તમારી, તેની પાસે</b>.",
+   "ojo": "Para la familia se usa otra forma: <b>મારે બે દીકરા છે</b> (tengo dos hijos).",
+   "marca": "પાસે",
+   "cm": null,
+   "lee": "1.4.1",
+   "ejemplos": [
+    {
+     "gu": "મારી પાસે સમય નથી.",
+     "literal": "mi · junto a · tiempo · no está",
+     "natural": "No tengo tiempo.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pase_1.mp3"
+    },
+    {
+     "gu": "તમારી પાસે બાઇબલ છે?",
+     "literal": "su · junto a · Biblia · está",
+     "natural": "¿Tiene una Biblia?",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pase_2.mp3"
+    },
+    {
+     "gu": "તે બારી પાસે બેઠો છે.",
+     "literal": "él · ventana · junto a · sentado · está",
+     "natural": "Está sentado junto a la ventana.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_pase_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "No tengo tiempo.",
+     "piezas": [
+      "મારી",
+      "પાસે",
+      "સમય",
+      "નથી."
+     ]
+    }
+   ],
+   "conectores": [
+    "X ની પાસે"
+   ]
+  },
+  {
+   "id": "sathe-dur",
+   "bloque": "X ની સાથે · X થી દૂર · X ની સામે",
+   "que": "con X · lejos de X · frente a X",
+   "cat": "precisar",
+   "explica": "Tres para ubicar: <b>X ની સાથે</b> (con X), <b>X થી દૂર</b> (lejos de X) y <b>X ની સામે</b> (frente a X; también «contra X»). <b>એકબીજા સાથે</b> es «unos con otros».",
+   "ojo": "Con un pronombre: <b>મારી સાથે</b>, <b>તમારી સામે</b>, <b>મારાથી દૂર</b>.",
+   "marca": "(?:ની )?સાથે|થી દૂર|ની સામે",
+   "cm": null,
+   "lee": "1.4.1",
+   "ejemplos": [
+    {
+     "gu": "હું મારા ભાઈની સાથે આવ્યો.",
+     "literal": "yo · mi · hermano-de · con · vine",
+     "natural": "Vine con mi hermano.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sathe_dur_1.mp3"
+    },
+    {
+     "gu": "અમારું ઘર શહેરથી દૂર છે.",
+     "literal": "nuestra · casa · ciudad-de · lejos · está",
+     "natural": "Nuestra casa está lejos de la ciudad.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sathe_dur_2.mp3"
+    },
+    {
+     "gu": "દુકાન શાળાની સામે છે.",
+     "literal": "tienda · escuela-de · frente · está",
+     "natural": "La tienda está frente a la escuela.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sathe_dur_3.mp3"
+    },
+    {
+     "gu": "ભાઈ-બહેનો એકબીજા સાથે વાત કરે છે.",
+     "literal": "hermanos · hermanas · unos-otros · con · charla · hacen · están",
+     "natural": "Los hermanos conversan unos con otros.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_sathe_dur_4.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Vine con mi hermano.",
+     "piezas": [
+      "હું",
+      "મારા",
+      "ભાઈની",
+      "સાથે",
+      "આવ્યો."
+     ]
+    }
+   ],
+   "conectores": [
+    "X ની સાથે",
+    "X થી દૂર",
+    "X ની સામે",
+    "એકબીજા સાથે"
+   ]
+  },
+  {
+   "id": "khas",
+   "bloque": "ખાસ કરીને · બીજી બાજુ",
+   "que": "para ordenar las ideas",
+   "cat": "conversar",
+   "explica": "Frases fijas para ordenar lo que se dice: <b>ખાસ કરીને</b> (sobre todo), <b>બીજી બાજુ</b> (por otro lado), <b>બીજા શબ્દોમાં</b> (en otras palabras) y <b>કેમ નહીં?</b> (¿por qué no?, claro que sí).",
+   "ojo": "<b>બાજુ</b> es «lado»: <b>એક બાજુ …, બીજી બાજુ …</b> (por un lado…, por otro…).",
+   "marca": "ખાસ કરીને|બીજી બાજુ|બીજા શબ્દોમાં|કેમ નહીં",
+   "cm": null,
+   "lee": "1.4.3",
+   "ejemplos": [
+    {
+     "gu": "બધાને મદદ જોઈએ છે, ખાસ કરીને વૃદ્ધોને.",
+     "literal": "a todos · ayuda · se necesita · está · especial · haciendo · a los mayores",
+     "natural": "Todos necesitan ayuda, sobre todo los mayores.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_khas_1.mp3"
+    },
+    {
+     "gu": "કામ અઘરું છે. બીજી બાજુ, પગાર સારો છે.",
+     "literal": "trabajo · difícil · está · otro · lado · sueldo · bueno · está",
+     "natural": "El trabajo es difícil. Por otro lado, el sueldo es bueno.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_khas_2.mp3"
+    },
+    {
+     "gu": "બીજા શબ્દોમાં, આપણે રાહ જોવી પડશે.",
+     "literal": "otras · palabras-en · nosotros · camino · ver · caerá",
+     "natural": "En otras palabras, vamos a tener que esperar.",
+     "origen": "○",
+     "audio": "audios/bloques/blq_khas_3.mp3"
+    }
+   ],
+   "arma": [
+    {
+     "es": "Todos necesitan ayuda, sobre todo los mayores.",
+     "piezas": [
+      "બધાને",
+      "મદદ",
+      "જોઈએ",
+      "છે,",
+      "ખાસ",
+      "કરીને",
+      "વૃદ્ધોને."
+     ]
+    }
+   ],
+   "conectores": [
+    "ખાસ કરીને",
+    "કેમ નહીં?",
+    "બીજા શબ્દોમાં",
+    "બીજી બાજુ"
    ]
   }
  ]
