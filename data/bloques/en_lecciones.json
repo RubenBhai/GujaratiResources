@@ -1,0 +1,1299 @@
+{
+ "_nota": "Generado por recursos/bloques/bloques_en_lecciones.py desde en_lecciones_lista.json. No editar a mano.",
+ "lecciones": [
+  {
+   "leccion": "1.1.3",
+   "bloques": [
+    {
+     "id": "shu-karu",
+     "bloque": "હું શું કરું?",
+     "que": "¿qué hago?, ¿le digo?",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 11,
+       "gu": "મા, હું શું કરું?",
+       "es": "Mamá, ¿qué hago?",
+       "audio": "audios/clase_1_1/dialogo_1_1_3_11.mp3",
+       "marcas": [[12, 16]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.2.1",
+   "bloques": [
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 7,
+       "gu": "એમ? મારા પતિ પણ!",
+       "es": "¿Ah, sí? ¡Mi esposo también!",
+       "audio": "audios/clase_1_1/dialogo_1_2_1_07.mp3",
+       "marcas": [[13, 15]]
+      }
+     ]
+    },
+    {
+     "id": "are",
+     "bloque": "અરે, …",
+     "que": "¡oye!, ¡ah!, ¡ay!",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 8,
+       "gu": "અરે, શું વાત છે!",
+       "es": "¡Vaya, qué coincidencia!",
+       "audio": "audios/clase_1_1/dialogo_1_2_1_08.mp3",
+       "marcas": [[0, 3]]
+      }
+     ]
+    },
+    {
+     "id": "to",
+     "bloque": "તો",
+     "que": "entonces, ahora sí, solo así",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 12,
+       "gu": "ના, હમણાં તો નહીં. પછી વાત કરીશું.",
+       "es": "No, ahora no. Hablamos después.",
+       "audio": "audios/clase_1_1/dialogo_1_2_1_12.mp3",
+       "marcas": [[10, 12]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.2.2",
+   "bloques": [
+    {
+     "id": "sathe-dur",
+     "bloque": "X ની સાથે · X થી દૂર · X ની સામે",
+     "que": "con X · lejos de X · frente a X",
+     "lee": "1.4.1",
+     "lineas": [
+      {
+       "n": 3,
+       "gu": "આજે અમારી સાથે જમવા આવો ને.",
+       "es": "Vengan hoy a comer con nosotros.",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_03.mp3",
+       "marcas": [[10, 14]]
+      }
+     ]
+    },
+    {
+     "id": "va-mate",
+     "bloque": "…વા માટે",
+     "que": "para + verbo",
+     "lee": "1.3.2",
+     "lineas": [
+      {
+       "n": 3,
+       "gu": "આજે અમારી સાથે જમવા આવો ને.",
+       "es": "Vengan hoy a comer con nosotros.",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_03.mp3",
+       "marcas": [[15, 19]]
+      }
+     ]
+    },
+    {
+     "id": "to",
+     "bloque": "તો",
+     "que": "entonces, ahora sí, solo así",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 4,
+       "gu": "આજે? આજે તો સમય નથી.",
+       "es": "¿Hoy? Hoy no hay tiempo.",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_04.mp3",
+       "marcas": [[9, 11]]
+      },
+      {
+       "n": 7,
+       "gu": "હું સમજી શકું છું. તો રવિવારે?",
+       "es": "Lo entiendo. ¿Entonces el domingo?",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_07.mp3",
+       "marcas": [[19, 21]]
+      },
+      {
+       "n": 11,
+       "gu": "હું તો તૈયાર છું!",
+       "es": "¡Yo ya estoy lista!",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_11.mp3",
+       "marcas": [[4, 6]]
+      }
+     ]
+    },
+    {
+     "id": "vu-joie",
+     "bloque": "…વું જોઈએ",
+     "que": "hay que, debería",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "મારે કામ પર જવું જોઈએ.",
+       "es": "Tengo que ir al trabajo.",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_06.mp3",
+       "marcas": [[12, 21]]
+      }
+     ]
+    },
+    {
+     "id": "shakvu",
+     "bloque": "…ી શકવું",
+     "que": "poder",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 7,
+       "gu": "હું સમજી શકું છું. તો રવિવારે?",
+       "es": "Lo entiendo. ¿Entonces el domingo?",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_07.mp3",
+       "marcas": [[4, 13]]
+      }
+     ]
+    },
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 9,
+       "gu": "મા, હું પણ આવું?",
+       "es": "Mamá, ¿yo también voy?",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_09.mp3",
+       "marcas": [[8, 10]]
+      },
+      {
+       "n": 10,
+       "gu": "હા, હા! તું પણ આવજે.",
+       "es": "¡Sí, sí! Tú también ven.",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_10.mp3",
+       "marcas": [[12, 14]]
+      }
+     ]
+    },
+    {
+     "id": "shu-karu",
+     "bloque": "હું શું કરું?",
+     "que": "¿qué hago?, ¿le digo?",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 9,
+       "gu": "મા, હું પણ આવું?",
+       "es": "Mamá, ¿yo también voy?",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_09.mp3",
+       "marcas": [[11, 15]]
+      }
+     ]
+    },
+    {
+     "id": "imper-jo",
+     "bloque": "…જો",
+     "que": "pedido amable o para después",
+     "lee": "1.2.2",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "હું રાહ જોઈશ. આવજો!",
+       "es": "Los espero. ¡Hasta luego!",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_13.mp3",
+       "marcas": [[14, 18]]
+      }
+     ]
+    },
+    {
+     "id": "raah-jovi",
+     "bloque": "X ની રાહ જોવી",
+     "que": "esperar a X",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "હું રાહ જોઈશ. આવજો!",
+       "es": "Los espero. ¡Hasta luego!",
+       "audio": "audios/clase_1_1/dialogo_1_2_2_13.mp3",
+       "marcas": [[4, 12]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.2.3",
+   "bloques": [
+    {
+     "id": "madad-karvi",
+     "bloque": "X ને મદદ કરવી · …વા મદદ કરવી",
+     "que": "ayudar a X · ayudar a + verbo",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 11,
+       "gu": "મનિષા, હું શું મદદ કરું?",
+       "es": "Manisha, ¿en qué te ayudo?",
+       "audio": "audios/clase_1_1/dialogo_1_2_3_11.mp3",
+       "marcas": [[15, 23]]
+      }
+     ]
+    },
+    {
+     "id": "shu-karu",
+     "bloque": "હું શું કરું?",
+     "que": "¿qué hago?, ¿le digo?",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 11,
+       "gu": "મનિષા, હું શું મદદ કરું?",
+       "es": "Manisha, ¿en qué te ayudo?",
+       "audio": "audios/clase_1_1/dialogo_1_2_3_11.mp3",
+       "marcas": [[19, 23]]
+      }
+     ]
+    },
+    {
+     "id": "va-mate",
+     "bloque": "…વા માટે",
+     "que": "para + verbo",
+     "lee": "1.3.2",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "બધા જમવા આવો!",
+       "es": "¡Todos a comer!",
+       "audio": "audios/clase_1_1/dialogo_1_2_3_13.mp3",
+       "marcas": [[4, 8]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.3.1",
+   "bloques": [
+    {
+     "id": "ine",
+     "bloque": "…ીને",
+     "que": "después de…; … y luego…",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 5,
+       "gu": "એ જાણીને હું ખૂબ ખુશ છું.",
+       "es": "Me alegra mucho saberlo.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_05.mp3",
+       "marcas": [[2, 8]]
+      },
+      {
+       "n": 8,
+       "gu": "સરસ સવાલ! કૃપા કરીને આ કલમ વાંચો.",
+       "es": "¡Buena pregunta! Por favor, lea este versículo.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_08.mp3",
+       "marcas": [[15, 20]]
+      },
+      {
+       "n": 14,
+       "gu": "હું તેમને પૂછીને તમને કહીશ.",
+       "es": "Le pregunto y le aviso.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_14.mp3",
+       "marcas": [[10, 16]]
+      }
+     ]
+    },
+    {
+     "id": "khabar",
+     "bloque": "મને ખબર છે · ખબર નથી",
+     "que": "sé · no sé",
+     "lee": "1.3.1",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "પણ મને એક વાતની ખબર નથી.",
+       "es": "Pero hay algo que no sé.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_06.mp3",
+       "marcas": [[16, 23]]
+      },
+      {
+       "n": 11,
+       "gu": "સાચું કહું તો, ખબર નથી. દુનિયામાં ખૂબ દુઃખ છે.",
+       "es": "Para serle sincera, no sé. Hay mucho sufrimiento en el mundo.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_11.mp3",
+       "marcas": [[15, 22]]
+      }
+     ]
+    },
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "પણ મને એક વાતની ખબર નથી.",
+       "es": "Pero hay algo que no sé.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_06.mp3",
+       "marcas": [[0, 2]]
+      }
+     ]
+    },
+    {
+     "id": "lage-chhe",
+     "bloque": "મને લાગે છે કે …",
+     "que": "me parece que, creo que",
+     "lee": "1.3.1",
+     "lineas": [
+      {
+       "n": 10,
+       "gu": "હા. તમને શું લાગે છે, શું ઈશ્વરને આપણી ચિંતા છે?",
+       "es": "Sí. Y usted, ¿qué cree? ¿Le importamos a Dios?",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_10.mp3",
+       "marcas": [[4, 20]]
+      }
+     ]
+    },
+    {
+     "id": "jo-to",
+     "bloque": "જો …, તો …",
+     "que": "si…, (entonces)…",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 11,
+       "gu": "સાચું કહું તો, ખબર નથી. દુનિયામાં ખૂબ દુઃખ છે.",
+       "es": "Para serle sincera, no sé. Hay mucho sufrimiento en el mundo.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_11.mp3",
+       "marcas": [[11, 13]]
+      }
+     ]
+    },
+    {
+     "id": "manthi",
+     "bloque": "X માંથી",
+     "que": "de entre X; de (sacado de) X",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 12,
+       "gu": "મનિષાબેન તમને બાઇબલમાંથી આ વિશે શીખવી શકે.",
+       "es": "Manisha le puede enseñar sobre esto con la Biblia.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_12.mp3",
+       "marcas": [[14, 24]]
+      }
+     ]
+    },
+    {
+     "id": "shakvu",
+     "bloque": "…ી શકવું",
+     "que": "poder",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 12,
+       "gu": "મનિષાબેન તમને બાઇબલમાંથી આ વિશે શીખવી શકે.",
+       "es": "Manisha le puede enseñar sobre esto con la Biblia.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_12.mp3",
+       "marcas": [[32, 41]]
+      }
+     ]
+    },
+    {
+     "id": "vishe",
+     "bloque": "X વિશે",
+     "que": "acerca de X, sobre X",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 12,
+       "gu": "મનિષાબેન તમને બાઇબલમાંથી આ વિશે શીખવી શકે.",
+       "es": "Manisha le puede enseñar sobre esto con la Biblia.",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_12.mp3",
+       "marcas": [[27, 31]]
+      }
+     ]
+    },
+    {
+     "id": "pase",
+     "bloque": "X પાસે",
+     "que": "X tiene · junto a X",
+     "lee": "1.4.1",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "મને ગમશે! તેમની પાસે ક્યારે સમય છે?",
+       "es": "¡Me gustaría! ¿Cuándo tiene tiempo ella?",
+       "audio": "audios/clase_1_1/dialogo_1_3_1_13.mp3",
+       "marcas": [[16, 20]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.3.2",
+   "bloques": [
+    {
+     "id": "mare-vanu",
+     "bloque": "મારે … વાનું છે",
+     "que": "tengo que…",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 1,
+       "gu": "નમસ્તે સીમાબેન! વીણાબેન કહે છે કે તમારે બાઇબલ વિશે શીખવું છે.",
+       "es": "¡Hola, Seema! Vina dice que usted quiere aprender sobre la Biblia.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_01.mp3",
+       "marcas": [[51, 60]]
+      },
+      {
+       "n": 2,
+       "gu": "આવો, મનિષાબેન! હા, મારે બધું જાણવું છે.",
+       "es": "¡Pase, Manisha! Sí, quiero saberlo todo.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_02.mp3",
+       "marcas": [[29, 38]]
+      }
+     ]
+    },
+    {
+     "id": "vishe",
+     "bloque": "X વિશે",
+     "que": "acerca de X, sobre X",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 1,
+       "gu": "નમસ્તે સીમાબેન! વીણાબેન કહે છે કે તમારે બાઇબલ વિશે શીખવું છે.",
+       "es": "¡Hola, Seema! Vina dice que usted quiere aprender sobre la Biblia.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_01.mp3",
+       "marcas": [[46, 50]]
+      }
+     ]
+    },
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 9,
+       "gu": "વાહ! હું તમને એક ટૂંકો વીડિયો પણ બતાવીશ.",
+       "es": "¡Qué rico! Y también le voy a mostrar un video corto.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_09.mp3",
+       "marcas": [[30, 32]]
+      },
+      {
+       "n": 10,
+       "gu": "વીડિયો? પણ મારી પાસે ટીવી નથી.",
+       "es": "¿Un video? Pero yo no tengo televisor.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_10.mp3",
+       "marcas": [[8, 10]]
+      },
+      {
+       "n": 13,
+       "gu": "હા, આ લો. હું પણ તમને મૅસેજ કરીશ.",
+       "es": "Sí, aquí tiene. Yo también le voy a mandar un mensaje.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_13.mp3",
+       "marcas": [[14, 16]]
+      }
+     ]
+    },
+    {
+     "id": "pase",
+     "bloque": "X પાસે",
+     "que": "X tiene · junto a X",
+     "lee": "1.4.1",
+     "lineas": [
+      {
+       "n": 10,
+       "gu": "વીડિયો? પણ મારી પાસે ટીવી નથી.",
+       "es": "¿Un video? Pero yo no tengo televisor.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_10.mp3",
+       "marcas": [[16, 20]]
+      }
+     ]
+    },
+    {
+     "id": "jo-to",
+     "bloque": "જો …, તો …",
+     "que": "si…, (entonces)…",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 12,
+       "gu": "તમારો નંબર આપશો? જરૂર પડે તો હું તમને કૉલ કરીશ.",
+       "es": "¿Me da su número? Si hace falta, la llamo.",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_12.mp3",
+       "marcas": [[26, 28]]
+      }
+     ]
+    },
+    {
+     "id": "va-mate",
+     "bloque": "…વા માટે",
+     "que": "para + verbo",
+     "lee": "1.3.2",
+     "lineas": [
+      {
+       "n": 14,
+       "gu": "અને આ રવિવારે અમારે ત્યાં જમવા આવશો ને?",
+       "es": "Y este domingo viene a comer a nuestra casa, ¿verdad?",
+       "audio": "audios/clase_1_1/dialogo_1_3_2_14.mp3",
+       "marcas": [[26, 30]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.3.3",
+   "bloques": [
+    {
+     "id": "are",
+     "bloque": "અરે, …",
+     "que": "¡oye!, ¡ah!, ¡ay!",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 1,
+       "gu": "અરે, સીમાબેન! તમે અહીં?",
+       "es": "¡Ay, Seema! ¿Usted por aquí?",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_01.mp3",
+       "marcas": [[0, 3]]
+      }
+     ]
+    },
+    {
+     "id": "vishe",
+     "bloque": "X વિશે",
+     "que": "acerca de X, sobre X",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 5,
+       "gu": "અભ્યાસ શાના વિશે હતો?",
+       "es": "¿De qué se trató?",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_05.mp3",
+       "marcas": [[12, 16]]
+      },
+      {
+       "n": 6,
+       "gu": "ઈશ્વરના નામ વિશે. એક ટૂંકો વીડિયો પણ હતો.",
+       "es": "Del nombre de Dios. También hubo un video corto.",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_06.mp3",
+       "marcas": [[12, 16]]
+      }
+     ]
+    },
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "ઈશ્વરના નામ વિશે. એક ટૂંકો વીડિયો પણ હતો.",
+       "es": "Del nombre de Dios. También hubo un video corto.",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_06.mp3",
+       "marcas": [[34, 36]]
+      },
+      {
+       "n": 9,
+       "gu": "તમારા પતિ પણ ત્યાં હતા?",
+       "es": "¿Su esposo también estaba allá?",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_09.mp3",
+       "marcas": [[10, 12]]
+      }
+     ]
+    },
+    {
+     "id": "mate",
+     "bloque": "X માટે · શા માટે?",
+     "que": "para X · ¿por qué?",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "આ ફળ તેમના માટે છે.",
+       "es": "Esta fruta es para ella.",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_13.mp3",
+       "marcas": [[11, 15]]
+      }
+     ]
+    },
+    {
+     "id": "fari-malishu",
+     "bloque": "ફરી મળીશું",
+     "que": "¡nos vemos!",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 15,
+       "gu": "આભાર! સારું, ફરી મળીશું!",
+       "es": "¡Gracias! Bueno, ¡nos vemos!",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_15.mp3",
+       "marcas": [[13, 23]]
+      },
+      {
+       "n": 16,
+       "gu": "હા, ફરી મળીશું. આવજો!",
+       "es": "Sí, nos vemos. ¡Hasta luego!",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_16.mp3",
+       "marcas": [[4, 14]]
+      }
+     ]
+    },
+    {
+     "id": "imper-jo",
+     "bloque": "…જો",
+     "que": "pedido amable o para después",
+     "lee": "1.2.2",
+     "lineas": [
+      {
+       "n": 16,
+       "gu": "હા, ફરી મળીશું. આવજો!",
+       "es": "Sí, nos vemos. ¡Hasta luego!",
+       "audio": "audios/clase_1_1/dialogo_1_3_3_16.mp3",
+       "marcas": [[16, 20]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.4.1",
+   "bloques": [
+    {
+     "id": "maaf",
+     "bloque": "X ને માફ કરવું",
+     "que": "perdonar a X",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 3,
+       "gu": "આવો, મનિષાબેન! માફ કરશો, હું હમણાં જ ઘરે આવી.",
+       "es": "¡Pase, Manisha! Disculpe, acabo de llegar a casa.",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_03.mp3",
+       "marcas": [[15, 23]]
+      }
+     ]
+    },
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 5,
+       "gu": "હું બજારમાં ગઈ, પણ બસ મોડી આવી. હું દોઢ કલાક ઊભી રહી!",
+       "es": "Fui al mercado, pero el bus llegó tarde. ¡Estuve parada hora y media!",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_05.mp3",
+       "marcas": [[16, 18]]
+      },
+      {
+       "n": 7,
+       "gu": "હા, ઠીક છું, પણ બહુ થાકી ગઈ.",
+       "es": "Sí, estoy bien, pero me cansé mucho.",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_07.mp3",
+       "marcas": [[13, 15]]
+      },
+      {
+       "n": 13,
+       "gu": "થોડો અઘરો લાગ્યો, પણ મને ગમ્યો.",
+       "es": "Me pareció un poco difícil, pero me gustó.",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_13.mp3",
+       "marcas": [[18, 20]]
+      }
+     ]
+    },
+    {
+     "id": "are",
+     "bloque": "અરે, …",
+     "que": "¡oye!, ¡ah!, ¡ay!",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "અરે! તમે ઠીક છો?",
+       "es": "¡Ay! ¿Está bien?",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_06.mp3",
+       "marcas": [[0, 3]]
+      }
+     ]
+    },
+    {
+     "id": "thik-chhe",
+     "bloque": "ઠીક છે",
+     "que": "está bien, de acuerdo",
+     "lee": "1.4.1",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "અરે! તમે ઠીક છો?",
+       "es": "¡Ay! ¿Está bien?",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_06.mp3",
+       "marcas": [[9, 15]]
+      },
+      {
+       "n": 7,
+       "gu": "હા, ઠીક છું, પણ બહુ થાકી ગઈ.",
+       "es": "Sí, estoy bien, pero me cansé mucho.",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_07.mp3",
+       "marcas": [[4, 11]]
+      },
+      {
+       "n": 16,
+       "gu": "હા, ઠીક છે!",
+       "es": "¡Sí, está bien!",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_16.mp3",
+       "marcas": [[4, 10]]
+      }
+     ]
+    },
+    {
+     "id": "to",
+     "bloque": "તો",
+     "que": "entonces, ahora sí, solo así",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 8,
+       "gu": "તો બેસો, આરામ કરો.",
+       "es": "Entonces siéntese y descanse.",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_08.mp3",
+       "marcas": [[0, 2]]
+      }
+     ]
+    },
+    {
+     "id": "aghru",
+     "bloque": "મને … અઘરું લાગે છે",
+     "que": "se me hace difícil…",
+     "lee": "1.4.1",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "થોડો અઘરો લાગ્યો, પણ મને ગમ્યો.",
+       "es": "Me pareció un poco difícil, pero me gustó.",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_13.mp3",
+       "marcas": [[5, 16]]
+      }
+     ]
+    },
+    {
+     "id": "chinta",
+     "bloque": "ચિંતા ન કરો",
+     "que": "no se preocupe",
+     "lee": "1.3.1",
+     "lineas": [
+      {
+       "n": 14,
+       "gu": "ચિંતા ન કરો. તમે ઝડપથી શીખો છો!",
+       "es": "No se preocupe. ¡Usted aprende rápido!",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_14.mp3",
+       "marcas": [[0, 11]]
+      }
+     ]
+    },
+    {
+     "id": "neg-imper",
+     "bloque": "ન કરો · …શો નહિ",
+     "que": "no + pedido amable",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 14,
+       "gu": "ચિંતા ન કરો. તમે ઝડપથી શીખો છો!",
+       "es": "No se preocupe. ¡Usted aprende rápido!",
+       "audio": "audios/clase_1_1/dialogo_1_4_1_14.mp3",
+       "marcas": [[6, 11]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.4.2",
+   "bloques": [
+    {
+     "id": "abhyas",
+     "bloque": "X નો અભ્યાસ કરવો",
+     "que": "estudiar X",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 1,
+       "gu": "હવે અભ્યાસ કરીશું? આજનો વિષય પ્રાર્થના છે.",
+       "es": "¿Ahora hacemos el estudio? El tema de hoy es la oración.",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_01.mp3",
+       "marcas": [[4, 17]]
+      }
+     ]
+    },
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 2,
+       "gu": "સરસ! મેં પાઠ બે વાર વાંચ્યો, પણ મને એક સવાલ થયો.",
+       "es": "¡Qué bien! Leí la lección dos veces, pero me surgió una pregunta.",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_02.mp3",
+       "marcas": [[29, 31]]
+      },
+      {
+       "n": 14,
+       "gu": "મને પણ. તમે શું વાંચ્યું?",
+       "es": "Igualmente. ¿Qué leyeron?",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_14.mp3",
+       "marcas": [[4, 6]]
+      },
+      {
+       "n": 16,
+       "gu": "એમ? હું પણ બેસું?",
+       "es": "¿Ah, sí? ¿Puedo sentarme yo también? (literal: ¿yo también me siento?)",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_16.mp3",
+       "marcas": [[8, 10]]
+      }
+     ]
+    },
+    {
+     "id": "khabar",
+     "bloque": "મને ખબર છે · ખબર નથી",
+     "que": "sé · no sé",
+     "lee": "1.3.1",
+     "lineas": [
+      {
+       "n": 4,
+       "gu": "પ્રાર્થનામાં હું શું કહું? મને ખબર નથી.",
+       "es": "¿Qué digo en la oración? No sé.",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_04.mp3",
+       "marcas": [[31, 38]]
+      }
+     ]
+    },
+    {
+     "id": "shu-karu",
+     "bloque": "હું શું કરું?",
+     "que": "¿qué hago?, ¿le digo?",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 4,
+       "gu": "પ્રાર્થનામાં હું શું કહું? મને ખબર નથી.",
+       "es": "¿Qué digo en la oración? No sé.",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_04.mp3",
+       "marcas": [[21, 25]]
+      },
+      {
+       "n": 16,
+       "gu": "એમ? હું પણ બેસું?",
+       "es": "¿Ah, sí? ¿Puedo sentarme yo también? (literal: ¿yo también me siento?)",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_16.mp3",
+       "marcas": [[11, 16]]
+      }
+     ]
+    },
+    {
+     "id": "saudhi",
+     "bloque": "સૌથી …",
+     "que": "el más…",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "ઓહ! ઈસુએ શિષ્યોને સૌથી પહેલાં ઈશ્વરના નામ વિશે કહ્યું.",
+       "es": "¡Ah! Antes que nada, Jesús les habló a los discípulos del nombre de Dios. (literal: Jesús a los discípulos antes que nada sobre el nombre de Dios les dijo)",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_06.mp3",
+       "marcas": [[18, 29]]
+      }
+     ]
+    },
+    {
+     "id": "vishe",
+     "bloque": "X વિશે",
+     "que": "acerca de X, sobre X",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "ઓહ! ઈસુએ શિષ્યોને સૌથી પહેલાં ઈશ્વરના નામ વિશે કહ્યું.",
+       "es": "¡Ah! Antes que nada, Jesús les habló a los discípulos del nombre de Dios. (literal: Jesús a los discípulos antes que nada sobre el nombre de Dios les dijo)",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_06.mp3",
+       "marcas": [[42, 46]]
+      },
+      {
+       "n": 15,
+       "gu": "અમે પ્રાર્થના વિશે વાંચ્યું. ઈસુએ બહુ સરસ વાત કહી!",
+       "es": "Leímos sobre la oración. ¡Jesús dijo algo muy bonito!",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_15.mp3",
+       "marcas": [[14, 18]]
+      }
+     ]
+    },
+    {
+     "id": "are",
+     "bloque": "અરે, …",
+     "que": "¡oye!, ¡ah!, ¡ay!",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 9,
+       "gu": "અરે, તમે આવી ગયા!",
+       "es": "¡Ay, ya llegaste! (તમે: muchas esposas le hablan de તમે a su esposo, por respeto)",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_09.mp3",
+       "marcas": [[0, 3]]
+      }
+     ]
+    },
+    {
+     "id": "ine",
+     "bloque": "…ીને",
+     "que": "después de…; … y luego…",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "નમસ્તે, ભરતભાઈ! તમને મળીને ઘણો આનંદ થયો.",
+       "es": "¡Hola, Bharat! Mucho gusto en conocerlo. (literal: al conocerlo me dio mucha alegría)",
+       "audio": "audios/clase_1_1/dialogo_1_4_2_13.mp3",
+       "marcas": [[21, 26]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.4.3",
+   "bloques": [
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 3,
+       "gu": "હા. મેં સાંભળ્યું કે ગુરુવારે તમે પણ અભ્યાસમાં બેઠા.",
+       "es": "Sí. Oí que el jueves usted también estuvo en el estudio. (literal: se sentó en el estudio)",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_03.mp3",
+       "marcas": [[34, 36]]
+      },
+      {
+       "n": 4,
+       "gu": "હા. પણ મને એક સવાલ છે.",
+       "es": "Sí. Pero tengo una pregunta.",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_04.mp3",
+       "marcas": [[4, 6]]
+      },
+      {
+       "n": 9,
+       "gu": "ઓહ! મને ખબર નહોતી કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+       "es": "¡Ah! No sabía que Jehová también escucha mi oración.",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_09.mp3",
+       "marcas": [[42, 44]]
+      },
+      {
+       "n": 11,
+       "gu": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
+       "es": "Creo que yo también voy a orar.",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_11.mp3",
+       "marcas": [[19, 21]]
+      },
+      {
+       "n": 14,
+       "gu": "પરેશભાઈ, તમારાં બાળકો પણ પ્રાર્થના કરે છે?",
+       "es": "Paresh, ¿sus hijos también oran?",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_14.mp3",
+       "marcas": [[22, 24]]
+      }
+     ]
+    },
+    {
+     "id": "chokkas",
+     "bloque": "ચોક્કસ",
+     "que": "¡claro!, sin duda",
+     "lee": "1.4.3",
+     "lineas": [
+      {
+       "n": 10,
+       "gu": "હા, ચોક્કસ! મને આ શબ્દો બહુ ગમે છે.",
+       "es": "¡Sí, claro! Me gustan mucho estas palabras.",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_10.mp3",
+       "marcas": [[4, 10]]
+      }
+     ]
+    },
+    {
+     "id": "game-chhe",
+     "bloque": "મને … ગમે છે",
+     "que": "me gusta…",
+     "lee": "1.3.1",
+     "lineas": [
+      {
+       "n": 10,
+       "gu": "હા, ચોક્કસ! મને આ શબ્દો બહુ ગમે છે.",
+       "es": "¡Sí, claro! Me gustan mucho estas palabras.",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_10.mp3",
+       "marcas": [[28, 34]]
+      }
+     ]
+    },
+    {
+     "id": "lage-chhe",
+     "bloque": "મને લાગે છે કે …",
+     "que": "me parece que, creo que",
+     "lee": "1.3.1",
+     "lineas": [
+      {
+       "n": 11,
+       "gu": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
+       "es": "Creo que yo también voy a orar.",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_11.mp3",
+       "marcas": [[0, 11]]
+      }
+     ]
+    },
+    {
+     "id": "prarthana",
+     "bloque": "X માટે પ્રાર્થના કરવી",
+     "que": "orar por X",
+     "lee": "1.4.2",
+     "lineas": [
+      {
+       "n": 11,
+       "gu": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
+       "es": "Creo que yo también voy a orar.",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_11.mp3",
+       "marcas": [[22, 36]]
+      },
+      {
+       "n": 14,
+       "gu": "પરેશભાઈ, તમારાં બાળકો પણ પ્રાર્થના કરે છે?",
+       "es": "Paresh, ¿sus hijos también oran?",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_14.mp3",
+       "marcas": [[25, 38]]
+      }
+     ]
+    },
+    {
+     "id": "ke-o",
+     "bloque": "કે",
+     "que": "o (para elegir)",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 12,
+       "gu": "ચા પીશો કે કૉફી?",
+       "es": "¿Toman té o café?",
+       "audio": "audios/clase_1_1/dialogo_1_4_3_12.mp3",
+       "marcas": [[8, 10]]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.4.R",
+   "bloques": [
+    {
+     "id": "ine",
+     "bloque": "…ીને",
+     "que": "después de…; … y luego…",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 2,
+       "gu": "નમસ્તે, ભરતભાઈ! તમને મળીને આનંદ થયો.",
+       "es": "¡Hola, Bharat! Mucho gusto en conocerlo.",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_02.mp3",
+       "marcas": [[21, 26]]
+      }
+     ]
+    },
+    {
+     "id": "are",
+     "bloque": "અરે, …",
+     "que": "¡oye!, ¡ah!, ¡ay!",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 3,
+       "gu": "અરે, તમને ગુજરાતી આવડે છે?",
+       "es": "¡Vaya! ¿Usted sabe gujarati?",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_03.mp3",
+       "marcas": [[0, 3]]
+      }
+     ]
+    },
+    {
+     "id": "yaad-karvu",
+     "bloque": "X ને યાદ કરવું",
+     "que": "acordarse de X, recordar X",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 6,
+       "gu": "સભામાં અને એક ઍપમાં. આજે મેં ત્રણ નવા શબ્દો યાદ કર્યા!",
+       "es": "En la reunión y en una aplicación. ¡Hoy me aprendí tres palabras nuevas!",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_06.mp3",
+       "marcas": [[44, 53]]
+      }
+     ]
+    },
+    {
+     "id": "maaf",
+     "bloque": "X ને માફ કરવું",
+     "que": "perdonar a X",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 8,
+       "gu": "માફ કરશો, મને સમજાયું નહિ. જરા ધીમે બોલશો?",
+       "es": "Perdón, no entendí. ¿Puede hablar un poco más despacio?",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_08.mp3",
+       "marcas": [[0, 8]]
+      }
+     ]
+    },
+    {
+     "id": "etle-ke",
+     "bloque": "એટલે કે",
+     "que": "es decir, o sea",
+     "lee": "1.3.2",
+     "lineas": [
+      {
+       "n": 10,
+       "gu": "હવે સમજાયું. પણ “વ્યક્તિ” એટલે શું?",
+       "es": "Ahora sí entendí. Pero ¿qué quiere decir «વ્યક્તિ»?",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_10.mp3",
+       "marcas": [[26, 34]]
+      },
+      {
+       "n": 11,
+       "gu": "વ્યક્તિ એટલે માણસ. પરેશભાઈએ મને કહ્યું કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+       "es": "વ્યક્તિ quiere decir «persona». Paresh me dijo que Jehová también escucha mi oración.",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_11.mp3",
+       "marcas": [[8, 12]]
+      }
+     ]
+    },
+    {
+     "id": "pan",
+     "bloque": "પણ",
+     "que": "«pero» o «también», según dónde va",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 10,
+       "gu": "હવે સમજાયું. પણ “વ્યક્તિ” એટલે શું?",
+       "es": "Ahora sí entendí. Pero ¿qué quiere decir «વ્યક્તિ»?",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_10.mp3",
+       "marcas": [[13, 15]]
+      },
+      {
+       "n": 11,
+       "gu": "વ્યક્તિ એટલે માણસ. પરેશભાઈએ મને કહ્યું કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+       "es": "વ્યક્તિ quiere decir «persona». Paresh me dijo que Jehová también escucha mi oración.",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_11.mp3",
+       "marcas": [[63, 65]]
+      }
+     ]
+    },
+    {
+     "id": "to",
+     "bloque": "તો",
+     "que": "entonces, ahora sí, solo así",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 13,
+       "gu": "તમે તો કેટલું સરસ ગુજરાતી બોલો છો!",
+       "es": "¡Pero qué bien habla usted gujarati!",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_13.mp3",
+       "marcas": [[4, 6]]
+      }
+     ]
+    },
+    {
+     "id": "kahevay",
+     "bloque": "… કહેવાય",
+     "que": "se considera; ¡qué…!",
+     "lee": "1.2.3",
+     "lineas": [
+      {
+       "n": 14,
+       "gu": "આભાર! હું ધીમે ધીમે શીખું છું. ગુજરાતીમાં આને શું કહેવાય?",
+       "es": "¡Gracias! Voy aprendiendo poco a poco. ¿Cómo se dice esto en gujarati? (señala el Salón)",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_14.mp3",
+       "marcas": [[50, 56]]
+      }
+     ]
+    },
+    {
+     "id": "fari-malishu",
+     "bloque": "ફરી મળીશું",
+     "que": "¡nos vemos!",
+     "lee": "1.3.3",
+     "lineas": [
+      {
+       "n": 15,
+       "gu": "પ્રાર્થનાઘર: પ્રાર્થના અને ઘર! આવતા રવિવારે ફરી મળીશું?",
+       "es": "પ્રાર્થનાઘર, el Salón del Reino: ¡oración y casa! ¿Nos vemos otra vez el próximo domingo?",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_15.mp3",
+       "marcas": [[44, 54]]
+      }
+     ]
+    },
+    {
+     "id": "chokkas",
+     "bloque": "ચોક્કસ",
+     "que": "¡claro!, sin duda",
+     "lee": "1.4.3",
+     "lineas": [
+      {
+       "n": 16,
+       "gu": "હા, ચોક્કસ! આવજો!",
+       "es": "¡Sí, claro! ¡Hasta luego!",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_16.mp3",
+       "marcas": [[4, 10]]
+      }
+     ]
+    },
+    {
+     "id": "imper-jo",
+     "bloque": "…જો",
+     "que": "pedido amable o para después",
+     "lee": "1.2.2",
+     "lineas": [
+      {
+       "n": 16,
+       "gu": "હા, ચોક્કસ! આવજો!",
+       "es": "¡Sí, claro! ¡Hasta luego!",
+       "audio": "audios/clase_1_1/dialogo_1_4_R_16.mp3",
+       "marcas": [[12, 16]]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

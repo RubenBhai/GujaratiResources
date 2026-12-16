@@ -5,10 +5,12 @@
    7-dic-2026: el selector común «Llegué hasta la lección…» (hasta_leccion.js) ordena y atenúa lo que todavía no se lee;
    la lista de clases maestras sale de data/transforma/clases.json.
    16-dic-2026: el bloque que explica conectores de «Para curiosos» (campo "conectores") enlaza la lista de los 100,
-   y la categoría «Para unir ideas» también. */
+   y la categoría «Para unir ideas» también.
+   16-dic-2026: «🎬 Aparece en las lecciones»: las líneas de los diálogos donde se usa el bloque, con enlace al diálogo
+   (data/bloques/en_lecciones.json, de recursos/bloques/bloques_en_lecciones.py; si no carga, la sección no sale). */
 (function () {
   'use strict';
-  var $app = document.getElementById('app'), D = null, CL = {}, player = new Audio(), sonando = null;
+  var $app = document.getElementById('app'), D = null, CL = {}, EN = {}, player = new Audio(), sonando = null;
   var HL = window.HastaLeccion;
 
   function leer(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
@@ -74,6 +76,15 @@
         '<div class="bq-nat"><span>Natural:</span> ' + E(e.natural) + '</div>' + (lejos ? HL.marca(e.lee) : '') + '</div>' +
         (e.audio ? '<button class="play" data-a="' + E(e.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
     });
+    if (EN[b.id]) {
+      h += '<h2>🎬 Aparece en las lecciones</h2>';
+      EN[b.id].forEach(function (x) {
+        var l = x.lineas[0];
+        h += '<a class="item bq-dlg' + (HL.puede(x.leccion) ? '' : ' hl-lejos') + '" href="video.html?leccion=' + encodeURIComponent(x.leccion) + '"><div class="tx">' +
+          '<div class="quien">Lección ' + E(x.leccion) + ' · Diálogo</div><div class="gu">' + marcar(l.gu, b.marca) + '</div><div class="es2">' + E(l.es) + '</div></div>' +
+          '<span class="n">→</span></a>';
+      });
+    }
     if (b.arma && b.arma.length) h += '<h2>🧩 Arma la frase</h2><div id="arma"></div>';
     if (b.cm) {
       var ok = !!(CL[b.cm] && CL[b.cm].listo);
@@ -121,9 +132,11 @@
   Promise.all([
     fetch('data/bloques/bloques.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }),
     fetch('data/transforma/clases.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : { clases: [] }; }).catch(function () { return { clases: [] }; }),
-    HL.cargar()])
+    HL.cargar(),
+    fetch('data/bloques/en_lecciones.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : { lecciones: [] }; }).catch(function () { return { lecciones: [] }; })])
     .then(function (x) {
       D = x[0]; x[1].clases.forEach(function (c) { CL[c.n] = c; });
+      (x[3].lecciones || []).forEach(function (l) { l.bloques.forEach(function (b) { (EN[b.id] = EN[b.id] || []).push({ leccion: l.leccion, lineas: b.lineas }); }); });
       HL.alCambiar(function () { if (!location.hash.replace('#', '')) lista(); });
       window.addEventListener('hashchange', ruta); ruta();
     })

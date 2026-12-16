@@ -129,3 +129,7 @@ body.claro .ejemplo { background:rgba(181,101,63,0.08); }
 .pz { font-family:'Noto Serif Gujarati',serif; font-size:1.2rem; background:var(--surface-light); color:var(--paper); border:1px solid var(--border); border-radius:10px; padding:8px 12px; cursor:pointer; }
 .pz.usada { opacity:.25; cursor:default; } .pz.puesta { background:#3B3329; border-color:var(--saffron); }
 .bq-nav { margin-top:20px; } .bq-nav .btn { font-family:'Noto Serif Gujarati','Source Sans 3',sans-serif; font-weight:600; }
+
+/* «🎬 Aparece en las lecciones» (Claude, 16-dic-2026) */
+.bq-dlg { text-decoration:none; color:var(--paper); } .bq-dlg:hover { border-color:var(--saffron); }
+.bq-dlg .quien { color:var(--saffron); } .bq-dlg .gu { line-height:1.5; } .bq-dlg .n { color:var(--saffron); font-weight:700; }

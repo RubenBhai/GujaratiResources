@@ -3,16 +3,82 @@ const _params     = new URLSearchParams(location.search);
 const _leccionRaw = _params.get('leccion') || '1.1.1';
 const _leccion    = _leccionRaw.replace(/\./g, '_');
 const JSON_URL    = 'data/' + _leccion + '/leccion_notas_' + _leccion + '.json';
+// 16-dic-2026 (Claude): «🧱 Bloques de esta lección» — las piezas del diálogo que tienen su «Bloque de construcción».
+// Datos: data/bloques/en_lecciones.json (recursos/bloques/bloques_en_lecciones.py). Si no se puede cargar, no hay pantalla.
+const BLOQUES_URL = 'data/bloques/en_lecciones.json';
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
 
 let TOTAL = 0;
+let S_BLOQUES = -1;   // número de la pantalla de bloques (-1: esta lección no tiene)
 
 function ir(n){
   document.querySelectorAll('.screen').forEach(function(s){ s.classList.remove('active'); });
   document.getElementById('s' + n).classList.add('active');
   document.getElementById('top-fill').style.width = Math.round((n / (TOTAL - 1)) * 100) + '%';
+  // En la pantalla de bloques la dirección lleva #bloques: al volver de un bloque («← Atrás») se abre aquí mismo.
+  var hash = (n === S_BLOQUES) ? '#bloques' : '';
+  if(location.hash !== hash){
+    try { history.replaceState(null, '', location.pathname + location.search + hash); } catch(e) {}
+  }
   window.scrollTo(0, 0);
+}
+
+function E(t){
+  return String(t == null ? '' : t).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; });
+}
+
+/* La línea del diálogo con el bloque resaltado (marcas: [inicio, fin] dentro de la línea) */
+function lineaMarcada(l){
+  var gu = l.gu || '', h = '', k = 0;
+  (l.marcas || []).forEach(function(m){
+    if(m[0] < k) return;
+    h += E(gu.slice(k, m[0])) + '<span class="bqn-m">' + E(gu.slice(m[0], m[1])) + '</span>';
+    k = m[1];
+  });
+  return h + E(gu.slice(k));
+}
+
+function pantallaBloques(n, lista){
+  var s = document.createElement('div');
+  s.className = 'screen';
+  s.id        = 's' + n;
+  var h = '<span class="badge">🧱 Bloques de construcción</span>' +
+          '<h1>Bloques de esta lección</h1>' +
+          '<p class="lead">En el diálogo usaste estas piezas. Cada una tiene su explicación y más ejemplos.</p>';
+  lista.forEach(function(b){
+    h += '<div class="bqn-card"><div class="gu bqn-gu">' + E(b.bloque) + '</div><div class="bqn-que">' + E(b.que) + '</div>';
+    (b.lineas || []).forEach(function(l){
+      h += '<div class="bqn-linea"><div class="tx"><div class="gu">' + lineaMarcada(l) + '</div><div class="bqn-es">' + E(l.es) + '</div></div>' +
+           (l.audio ? '<button type="button" class="bqn-play" data-a="' + E(l.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
+    });
+    h += '<a class="bqn-ir" href="bloques.html#' + encodeURIComponent(b.id) + '">🧱 Explicación y más ejemplos →</a></div>';
+  });
+  s.innerHTML = h;
+  s.querySelectorAll('.bqn-play').forEach(function(btn){
+    btn.onclick = function(){
+      if(!window._ejAudio) window._ejAudio = new Audio();
+      var a = window._ejAudio;
+      document.querySelectorAll('.bqn-play.sonando').forEach(function(x){ x.classList.remove('sonando'); });
+      a.pause(); a.src = btn.dataset.a; btn.classList.add('sonando');
+      a.onended = function(){ btn.classList.remove('sonando'); };
+      a.play().catch(function(){ btn.classList.remove('sonando'); });
+    };
+  });
+  var btnRow          = document.createElement('div');
+  btnRow.className    = 'btn-row';
+  var btnAtras        = document.createElement('button');
+  btnAtras.className  = 'btn-sec';
+  btnAtras.textContent = '← Atrás';
+  btnAtras.onclick    = function(){ ir(n - 1); };
+  var btnSig          = document.createElement('button');
+  btnSig.className    = 'btn-main';
+  btnSig.textContent  = 'Siguiente →';
+  btnSig.onclick      = function(){ ir(n + 1); };
+  btnRow.appendChild(btnAtras);
+  btnRow.appendChild(btnSig);
+  s.appendChild(btnRow);
+  return s;
 }
 
 /* Pinta una fila de elementos coloreados. color: 1, 2 o 3.
@@ -70,9 +136,17 @@ function crearBloqueNota(b){
   return nodos;
 }
 
-fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
-  .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); })
-  .then(function(data){
+Promise.all([
+  fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
+    .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); }),
+  fetch(BLOQUES_URL + '?t=' + Date.now(), { cache: 'no-store' })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .catch(function(){ return null; })
+])
+  .then(function(todo){
+    var data = todo[0];
+    var deLeccion = ((todo[1] && todo[1].lecciones) || []).filter(function(x){ return x.leccion === _leccionRaw; })[0];
+    var bloquesLeccion = (deLeccion && deLeccion.bloques) || [];
     document.getElementById('nav-salir').href    = data.salir;
     document.getElementById('nav-home').href     = data.home;
     document.getElementById('nav-terminar').href = data.terminar || ('leccion_pensarEnGUJ.html?leccion=' + _leccionRaw);
@@ -80,7 +154,8 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     var notas      = data.notas;
     var totalNotas = notas.length;
-    TOTAL = totalNotas + 2; // intro + notas + fin
+    S_BLOQUES = bloquesLeccion.length ? totalNotas + 1 : -1;
+    TOTAL = totalNotas + 2 + (bloquesLeccion.length ? 1 : 0); // intro + notas + (bloques) + fin
 
     var contenedor = document.getElementById('contenedor-pantallas');
 
@@ -151,10 +226,13 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       contenedor.appendChild(s);
     });
 
-    /* ── s(N+1): fin ── */
+    /* ── s(N+1): bloques de esta lección (si los hay) ── */
+    if(S_BLOQUES > 0) contenedor.appendChild(pantallaBloques(S_BLOQUES, bloquesLeccion));
+
+    /* ── último: fin ── */
     var sFin       = document.createElement('div');
     sFin.className = 'screen';
-    sFin.id        = 's' + (totalNotas + 1);
+    sFin.id        = 's' + (TOTAL - 1);
     sFin.innerHTML =
       '<span class="badge">¡Listo!</span>' +
       '<h1>' + data.fin_pantalla.titulo + '</h1>' +
@@ -175,6 +253,8 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     btnFin.textContent = data.fin_texto || 'A Pensar en GUJARATI →';
     sFin.appendChild(btnFin);
     contenedor.appendChild(sFin);
+
+    if(location.hash === '#bloques' && S_BLOQUES > 0) ir(S_BLOQUES);   // vuelve de un bloque
   })
   .catch(function(){
     document.body.innerHTML =

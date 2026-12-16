@@ -72,3 +72,19 @@ h1 { font-family:'Fraunces',serif; font-size:1.7rem; text-align:center; line-hei
 .corresp-el.c3 { color:#EBC96B; }   /* amarillo suave */
 .corresp-num { font-size:0.58em; font-weight:700; vertical-align:super;
   line-height:0; margin-left:2px; opacity:0.75; }
+
+/* ── BLOQUES DE ESTA LECCIÓN (Claude, 16-dic-2026): las piezas del diálogo con enlace a su «Bloque de construcción» ── */
+.bqn-card { width:100%; background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--saffron);
+  border-radius:var(--r-md); padding:16px 18px; }
+.bqn-gu { font-size:1.6rem; color:var(--saffron); line-height:1.35; }
+.bqn-que { color:var(--ink-soft); font-size:1rem; margin-top:2px; }
+.bqn-linea { display:flex; gap:10px; align-items:center; background:var(--surface-light); border-radius:12px; padding:10px 12px; margin-top:10px; }
+.bqn-linea .tx { flex:1; min-width:0; }
+.bqn-linea .gu { font-size:1.25rem; line-height:1.5; color:var(--paper); }
+.bqn-m { color:var(--saffron); font-weight:700; }
+.bqn-es { color:var(--ink-soft); font-size:.95rem; }
+.bqn-play { width:36px; height:36px; border-radius:50%; border:2px solid var(--ink-soft); background:transparent; color:var(--paper);
+  cursor:pointer; flex:0 0 auto; font-size:.9rem; font-family:inherit; }
+.bqn-play.sonando { border-color:var(--saffron); color:var(--saffron); }
+.bqn-ir { display:inline-block; margin-top:12px; color:var(--saffron); font-weight:700; text-decoration:none; font-size:1rem; }
+.bqn-ir:hover { text-decoration:underline; }
