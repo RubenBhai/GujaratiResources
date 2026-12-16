@@ -17,6 +17,16 @@ function setSpeed(s){
   document.getElementById('btn-slow').classList.toggle('active',   s === 0.75);
 }
 
+// Le pide al service worker que baje estos medios en segundo plano (ver
+// "PRECARGA" en sw.js). Sin service worker (o sin red) no hace nada.
+function precargar(urls){
+  try {
+    var sw = navigator.serviceWorker && navigator.serviceWorker.controller;
+    if(!sw) return;
+    sw.postMessage({ tipo: 'precargar', urls: urls.filter(Boolean).map(function(u){ return new URL(u, location.href).href; }) });
+  } catch(e) {}
+}
+
 function playVocab(btn, urlH, urlM){
   var useH = toggle === 'h';
   toggle   = useH ? 'm' : 'h';
@@ -80,6 +90,19 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     img.src    = actual.imagen;
     img.alt    = actual.gujarati;
     img.onclick = function(){ window.location.href = siguienteUrl; };
+
+    // Precarga: cuando esta imagen ya está (o a los 5 s), el SW baja en segundo
+    // plano la imagen y los audios de las 2 palabras siguientes. Al avanzar ya
+    // están en el teléfono, aunque la conexión se congele un rato.
+    var lanzado = false;
+    function lanzarPrecarga(){
+      if(lanzado) return; lanzado = true;
+      var urls = [];
+      palabras.slice(idx, idx + 2).forEach(function(p){ urls.push(p.imagen, p.audioM, p.audioH); });
+      precargar(urls);
+    }
+    img.addEventListener('load', function(){ setTimeout(lanzarPrecarga, 800); });
+    setTimeout(lanzarPrecarga, 5000);
 
     /* El icono ⛶ abre la imagen actual en modo 16:9, sin avanzar */
     document.getElementById('btn-ampliar').onclick = function(e){

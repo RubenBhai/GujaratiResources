@@ -1,6 +1,6 @@
 // sw.js — Service Worker de "Piensa en Gujarati"
 //
-// TRES cachés con propósitos distintos:
+// TRES cachés con propósitos distintos (más la de PRECARGA, pasajera: ver precargar):
 //  1. ESTRUCTURAL (piensa-en-gujarati-vN): HTML, JS, CSS, JSON vistos en línea.
 //     Red primero. Se versiona: al subir VERSION, se borra la vieja y todos
 //     reciben el código nuevo.
@@ -11,11 +11,16 @@
 //  3. MOTOR (gujarati-motor): el motor completo que baja main_loader.js.
 //     Tampoco se borra al versionar: main_loader lo mantiene al día.
 
-const CACHE_VERSION = 'v79';
+const CACHE_VERSION = 'v80';
 const CACHE_ESTRUCTURAL = 'piensa-en-gujarati-' + CACHE_VERSION;
 const CACHE_MEDIOS = 'gujarati-media';   // audios/imágenes descargados, estable
 const CACHE_MOTOR  = 'gujarati-motor';   // motor completo (main_loader.js), estable
 const CONSERVAR    = [CACHE_ESTRUCTURAL, CACHE_MEDIOS, CACHE_MOTOR];
+// Precarga en línea (ver precargar): lo que la app baja por adelantado para la
+// pantalla siguiente. NO está en CONSERVAR a propósito: cada versión nueva la
+// borra, así nunca se sirve una imagen o un audio que se cambió al publicar.
+const CACHE_PRECARGA = 'gujarati-precarga';
+const PRECARGA_MAX   = 60;   // archivos (unos 9 MB como mucho); se van los más viejos
 
 
 self.addEventListener('install', function (event) {
@@ -212,6 +217,55 @@ function traerVigilado(req, listo) {
   }).catch(function (e) { listo(); throw e; });
 }
 
+// PRECARGA (en línea): la página le pasa al SW los medios de la pantalla que
+// viene (p. ej. las dos palabras siguientes) y el SW los baja en segundo plano,
+// uno por uno y vigilados, a CACHE_PRECARGA. Al llegar a esa pantalla salen de
+// la caché al instante (el fetch de medios mira todas las cachés). Si el usuario
+// llega mientras se está bajando, espera a esa descarga en vez de pedirla otra vez.
+// Lo ya guardado (en cualquier caché) no se vuelve a bajar.
+var enPrecarga = {};                 // url → promesa de la descarga en curso
+var colaPrecarga = Promise.resolve();
+
+self.addEventListener('message', function (event) {
+  var d = event.data;
+  if (!d || d.tipo !== 'precargar' || !Array.isArray(d.urls)) return;
+  event.waitUntil(precargar(d.urls.slice(0, 8)));
+});
+
+function precargar(urls) {
+  colaPrecarga = colaPrecarga.then(function () {
+    return urls.reduce(function (p, u) {
+      return p.then(function () { return precargarUno(u); });
+    }, Promise.resolve());
+  }).then(recortarPrecarga).catch(function () {});
+  return colaPrecarga;
+}
+
+function precargarUno(u) {
+  var url;
+  try { url = new URL(u, self.registration.scope); } catch (e) { return Promise.resolve(); }
+  if (!esMultimedia(url) || enPrecarga[url.href]) return Promise.resolve();
+  var req = new Request(url.href, { credentials: 'same-origin' });
+  var p = caches.match(req).then(function (ya) {
+    if (ya) return;
+    return traerVigilado(req, function () {}).then(function (resp) {
+      if (!resp || resp.status !== 200) return;
+      return caches.open(CACHE_PRECARGA).then(function (c) { return c.put(req, resp); });
+    });
+  }).catch(function () {}).then(function () { delete enPrecarga[url.href]; });
+  enPrecarga[url.href] = p;
+  return p;
+}
+
+function recortarPrecarga() {
+  return caches.open(CACHE_PRECARGA).then(function (c) {
+    return c.keys().then(function (claves) {
+      var sobran = claves.length - PRECARGA_MAX;   // las claves vienen de la más vieja a la más nueva
+      return Promise.all(claves.slice(0, Math.max(0, sobran)).map(function (k) { return c.delete(k); }));
+    });
+  });
+}
+
 // Respaldo sin conexión: primero la estructural (lo último visto en línea),
 // luego el motor y por último medios (JSON de lección bajados por el loader).
 // Con caches.match() a secas ganaría la caché MÁS ANTIGUA, y tras subir
@@ -257,8 +311,14 @@ self.addEventListener('fetch', function (event) {
     var listo;
     var fin = new Promise(function (r) { listo = r; });
     event.waitUntil(fin);   // el SW sigue vivo mientras dure la descarga vigilada
+    // ¿La precarga lo está bajando ahora mismo? Se espera a esa descarga (hasta
+    // 6 s; si se alarga, la página lo pide por su cuenta).
+    var enCurso = enPrecarga[url.href];
+    var antes = enCurso
+      ? Promise.race([enCurso, new Promise(function (r) { setTimeout(r, 6000); })])
+      : Promise.resolve();
     event.respondWith(
-      caches.match(req).then(function (enCache) {
+      antes.then(function () { return caches.match(req); }).then(function (enCache) {
         if (enCache) { listo(); return conRango(req, enCache); }
         if (req.method !== 'GET' || req.headers.has('range')) { listo(); return fetch(req); }
         return traerVigilado(req, listo);   // en línea, sin cachear
