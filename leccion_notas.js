@@ -5,6 +5,7 @@ const _leccion    = _leccionRaw.replace(/\./g, '_');
 const JSON_URL    = 'data/' + _leccion + '/leccion_notas_' + _leccion + '.json';
 // 16-dic-2026 (Claude): «🧱 Bloques de esta lección» — las piezas del diálogo que tienen su «Bloque de construcción».
 // Datos: data/bloques/en_lecciones.json (recursos/bloques/bloques_en_lecciones.py). Si no se puede cargar, no hay pantalla.
+// v106: si el bloque tiene varios usos, cada línea dice cuál tiene («Aquí: …»).
 const BLOQUES_URL = 'data/bloques/en_lecciones.json';
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
@@ -49,7 +50,8 @@ function pantallaBloques(n, lista){
   lista.forEach(function(b){
     h += '<div class="bqn-card"><div class="gu bqn-gu">' + E(b.bloque) + '</div><div class="bqn-que">' + E(b.que) + '</div>';
     (b.lineas || []).forEach(function(l){
-      h += '<div class="bqn-linea"><div class="tx"><div class="gu">' + lineaMarcada(l) + '</div><div class="bqn-es">' + E(l.es) + '</div></div>' +
+      h += '<div class="bqn-linea"><div class="tx"><div class="gu">' + lineaMarcada(l) + '</div><div class="bqn-es">' + E(l.es) + '</div>' +
+           (l.uso_t ? '<div class="bqn-uso">Aquí: ' + E(l.uso_t) + '</div>' : '') + '</div>' +
            (l.audio ? '<button type="button" class="bqn-play" data-a="' + E(l.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
     });
     h += '<a class="bqn-ir" href="bloques.html#' + encodeURIComponent(b.id) + '">🧱 Explicación y más ejemplos →</a></div>';

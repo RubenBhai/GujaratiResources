@@ -133,3 +133,8 @@ body.claro .ejemplo { background:rgba(181,101,63,0.08); }
 /* «🎬 Aparece en las lecciones» (Claude, 16-dic-2026) */
 .bq-dlg { text-decoration:none; color:var(--paper); } .bq-dlg:hover { border-color:var(--saffron); }
 .bq-dlg .quien { color:var(--saffron); } .bq-dlg .gu { line-height:1.5; } .bq-dlg .n { color:var(--saffron); font-weight:700; }
+/* los usos de un bloque, uno a uno (Claude, 16-dic-2026, v106) */
+.bq-uso { display:flex; align-items:center; gap:10px; margin-top:30px; }
+.bq-uso-n { flex:0 0 auto; width:30px; height:30px; border-radius:50%; background:var(--saffron); color:var(--bg); display:inline-flex; align-items:center; justify-content:center; font-family:'Source Sans 3',sans-serif; font-size:1rem; font-weight:700; }
+.bq-uso-d { border-left-color:var(--saffron); }
+.bq-dlg-tit { color:var(--saffron); font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; margin:14px 0 8px; }

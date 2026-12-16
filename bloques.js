@@ -7,7 +7,10 @@
    16-dic-2026: el bloque que explica conectores de «Para curiosos» (campo "conectores") enlaza la lista de los 100,
    y la categoría «Para unir ideas» también.
    16-dic-2026: «🎬 Aparece en las lecciones»: las líneas de los diálogos donde se usa el bloque, con enlace al diálogo
-   (data/bloques/en_lecciones.json, de recursos/bloques/bloques_en_lecciones.py; si no carga, la sección no sale). */
+   (data/bloques/en_lecciones.json, de recursos/bloques/bloques_en_lecciones.py; si no carga, la sección no sale).
+   16-dic-2026 (v106): un bloque con varios usos (campo "usos"; cada ejemplo y cada línea de lección dice el suyo) los muestra
+   uno a uno: el uso, su explicación, sus ejemplos y las líneas de los diálogos con ese uso (Rubén: «señalar uno de sus usos
+   o significados y a continuación mostrar ejemplos con ese uso»). */
 (function () {
   'use strict';
   var $app = document.getElementById('app'), D = null, CL = {}, EN = {}, player = new Audio(), sonando = null;
@@ -47,7 +50,7 @@
     if (cat === 'unir') h += opcionConectores('Los 100 conectores que más se usan', '', 'Para curiosos · con un ejemplo cada uno');
     vis.forEach(function (b) {
       h += '<a class="opcion bq' + (HL.puede(b.lee) ? '' : ' hl-lejos') + '" href="#' + b.id + '"><span class="bq-gu gu">' + E(b.bloque) + '</span><div><div class="t">' + E(b.que) + '</div>' +
-        '<div class="d">' + E((D.categorias.filter(function (c) { return c.id === b.cat; })[0] || {}).titulo || '') + ' · ' + b.ejemplos.length + ' ejemplos</div>' +
+        '<div class="d">' + E((D.categorias.filter(function (c) { return c.id === b.cat; })[0] || {}).titulo || '') + ' · ' + (b.usos ? b.usos.length + ' usos · ' : '') + b.ejemplos.length + ' ejemplos</div>' +
         HL.marca(b.lee) + '</div><span class="n">→</span></a>';
     });
     h += '<p class="sub nota">Se irán sumando bloques a medida que los encontremos en las publicaciones y las reuniones.</p>';
@@ -67,23 +70,37 @@
     document.getElementById('nav-atras').href = '#';
     var i = D.bloques.indexOf(b), cat = (D.categorias.filter(function (c) { return c.id === b.cat; })[0] || {}).titulo || '';
     var h = '<span class="badge">' + E(cat) + '</span><h1 class="gu bq-tit">' + E(b.bloque) + '</h1><p class="sub bq-que">' + E(b.que) + '</p>' +
-      '<div class="bq-caja">' + b.explica + '</div>' + (b.ojo ? '<div class="bq-caja ojo">👀 ' + b.ojo + '</div>' : '') +
-      '<h2>Ejemplos</h2>';
-    b.ejemplos.forEach(function (e) {
+      '<div class="bq-caja">' + b.explica + '</div>' + (b.ojo ? '<div class="bq-caja ojo">👀 ' + b.ojo + '</div>' : '');
+    function ejemplo(e) {
       var lejos = e.lee && !HL.puede(e.lee);   // un ejemplo «de más adelante» trae su propio «lee»
-      h += '<div class="item bq-ej' + (lejos ? ' hl-lejos' : '') + '"><div class="tx"><div class="gu">' + marcar(e.gu, b.marca) + '</div>' +
+      return '<div class="item bq-ej' + (lejos ? ' hl-lejos' : '') + '"><div class="tx"><div class="gu">' + marcar(e.gu, b.marca) + '</div>' +
         '<div class="bq-lit"><span>Literal:</span> ' + E(e.literal) + '</div>' +
         '<div class="bq-nat"><span>Natural:</span> ' + E(e.natural) + '</div>' + (lejos ? HL.marca(e.lee) : '') + '</div>' +
         (e.audio ? '<button class="play" data-a="' + E(e.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
-    });
-    if (EN[b.id]) {
-      h += '<h2>🎬 Aparece en las lecciones</h2>';
-      EN[b.id].forEach(function (x) {
-        var l = x.lineas[0];
-        h += '<a class="item bq-dlg' + (HL.puede(x.leccion) ? '' : ' hl-lejos') + '" href="video.html?leccion=' + encodeURIComponent(x.leccion) + '"><div class="tx">' +
+    }
+    function dialogos(uso) {      // una fila por lección: la primera línea con este bloque (y con este uso, si se pide)
+      var s = '';
+      (EN[b.id] || []).forEach(function (x) {
+        var l = x.lineas.filter(function (y) { return !uso || y.uso === uso; })[0];
+        if (!l) return;
+        s += '<a class="item bq-dlg' + (HL.puede(x.leccion) ? '' : ' hl-lejos') + '" href="video.html?leccion=' + encodeURIComponent(x.leccion) + '"><div class="tx">' +
           '<div class="quien">Lección ' + E(x.leccion) + ' · Diálogo</div><div class="gu">' + marcar(l.gu, b.marca) + '</div><div class="es2">' + E(l.es) + '</div></div>' +
           '<span class="n">→</span></a>';
       });
+      return s;
+    }
+    if (b.usos && b.usos.length) {
+      b.usos.forEach(function (u, k) {
+        h += '<h2 class="bq-uso" id="uso-' + E(u.id) + '"><span class="bq-uso-n">' + (k + 1) + '</span><span>' + E(u.t) + '</span></h2>' +
+          (u.d ? '<div class="bq-caja bq-uso-d">' + u.d + '</div>' : '');
+        b.ejemplos.filter(function (e) { return e.uso === u.id; }).forEach(function (e) { h += ejemplo(e); });
+        var dl = dialogos(u.id);
+        if (dl) h += '<div class="bq-dlg-tit">🎬 Con este uso en los diálogos</div>' + dl;
+      });
+    } else {
+      h += '<h2>Ejemplos</h2>';
+      b.ejemplos.forEach(function (e) { h += ejemplo(e); });
+      if (EN[b.id]) h += '<h2>🎬 Aparece en las lecciones</h2>' + dialogos(null);
     }
     if (b.arma && b.arma.length) h += '<h2>🧩 Arma la frase</h2><div id="arma"></div>';
     if (b.cm) {

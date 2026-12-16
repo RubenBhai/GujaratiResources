@@ -35,7 +35,9 @@
        "gu": "એમ? મારા પતિ પણ!",
        "es": "¿Ah, sí? ¡Mi esposo también!",
        "audio": "audios/clase_1_1/dialogo_1_2_1_07.mp3",
-       "marcas": [[13, 15]]
+       "marcas": [[13, 15]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       }
      ]
     },
@@ -57,7 +59,7 @@
     {
      "id": "to",
      "bloque": "તો",
-     "que": "entonces, ahora sí, solo así",
+     "que": "destaca algo · entonces · solo así",
      "lee": "1.3.3",
      "lineas": [
       {
@@ -65,7 +67,9 @@
        "gu": "ના, હમણાં તો નહીં. પછી વાત કરીશું.",
        "es": "No, ahora no. Hablamos después.",
        "audio": "audios/clase_1_1/dialogo_1_2_1_12.mp3",
-       "marcas": [[10, 12]]
+       "marcas": [[10, 12]],
+       "uso": "destacar",
+       "uso_t": "Después de una palabra: la destaca"
       }
      ]
     }
@@ -107,7 +111,7 @@
     {
      "id": "to",
      "bloque": "તો",
-     "que": "entonces, ahora sí, solo así",
+     "que": "destaca algo · entonces · solo así",
      "lee": "1.3.3",
      "lineas": [
       {
@@ -115,21 +119,27 @@
        "gu": "આજે? આજે તો સમય નથી.",
        "es": "¿Hoy? Hoy no hay tiempo.",
        "audio": "audios/clase_1_1/dialogo_1_2_2_04.mp3",
-       "marcas": [[9, 11]]
+       "marcas": [[9, 11]],
+       "uso": "destacar",
+       "uso_t": "Después de una palabra: la destaca"
       },
       {
        "n": 7,
        "gu": "હું સમજી શકું છું. તો રવિવારે?",
        "es": "Lo entiendo. ¿Entonces el domingo?",
        "audio": "audios/clase_1_1/dialogo_1_2_2_07.mp3",
-       "marcas": [[19, 21]]
+       "marcas": [[19, 21]],
+       "uso": "concluir",
+       "uso_t": "Al empezar la frase: «entonces»"
       },
       {
        "n": 11,
        "gu": "હું તો તૈયાર છું!",
        "es": "¡Yo ya estoy lista!",
        "audio": "audios/clase_1_1/dialogo_1_2_2_11.mp3",
-       "marcas": [[4, 6]]
+       "marcas": [[4, 6]],
+       "uso": "destacar",
+       "uso_t": "Después de una palabra: la destaca"
       }
      ]
     },
@@ -174,14 +184,18 @@
        "gu": "મા, હું પણ આવું?",
        "es": "Mamá, ¿yo también voy?",
        "audio": "audios/clase_1_1/dialogo_1_2_2_09.mp3",
-       "marcas": [[8, 10]]
+       "marcas": [[8, 10]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       },
       {
        "n": 10,
        "gu": "હા, હા! તું પણ આવજે.",
        "es": "¡Sí, sí! Tú también ven.",
        "audio": "audios/clase_1_1/dialogo_1_2_2_10.mp3",
-       "marcas": [[12, 14]]
+       "marcas": [[12, 14]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       }
      ]
     },
@@ -347,7 +361,9 @@
        "gu": "પણ મને એક વાતની ખબર નથી.",
        "es": "Pero hay algo que no sé.",
        "audio": "audios/clase_1_1/dialogo_1_3_1_06.mp3",
-       "marcas": [[0, 2]]
+       "marcas": [[0, 2]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       }
      ]
     },
@@ -392,7 +408,9 @@
        "gu": "મનિષાબેન તમને બાઇબલમાંથી આ વિશે શીખવી શકે.",
        "es": "Manisha le puede enseñar sobre esto con la Biblia.",
        "audio": "audios/clase_1_1/dialogo_1_3_1_12.mp3",
-       "marcas": [[14, 24]]
+       "marcas": [[14, 24]],
+       "uso": "de",
+       "uso_t": "Con una cosa o un lugar: «de», «desde adentro»"
       }
      ]
     },
@@ -437,7 +455,9 @@
        "gu": "મને ગમશે! તેમની પાસે ક્યારે સમય છે?",
        "es": "¡Me gustaría! ¿Cuándo tiene tiempo ella?",
        "audio": "audios/clase_1_1/dialogo_1_3_1_13.mp3",
-       "marcas": [[16, 20]]
+       "marcas": [[16, 20]],
+       "uso": "tener",
+       "uso_t": "Con una persona: lo que tiene"
       }
      ]
     }
@@ -448,8 +468,8 @@
    "bloques": [
     {
      "id": "mare-vanu",
-     "bloque": "મારે … વાનું છે",
-     "que": "tengo que…",
+     "bloque": "મારે …વાનું છે · …વું છે",
+     "que": "tengo que… · quiero…",
      "lee": "1.2.3",
      "lineas": [
       {
@@ -457,14 +477,18 @@
        "gu": "નમસ્તે સીમાબેન! વીણાબેન કહે છે કે તમારે બાઇબલ વિશે શીખવું છે.",
        "es": "¡Hola, Seema! Vina dice que usted quiere aprender sobre la Biblia.",
        "audio": "audios/clase_1_1/dialogo_1_3_2_01.mp3",
-       "marcas": [[51, 60]]
+       "marcas": [[51, 60]],
+       "uso": "quiero",
+       "uso_t": "Con -વું છે: «quiero»"
       },
       {
        "n": 2,
        "gu": "આવો, મનિષાબેન! હા, મારે બધું જાણવું છે.",
        "es": "¡Pase, Manisha! Sí, quiero saberlo todo.",
        "audio": "audios/clase_1_1/dialogo_1_3_2_02.mp3",
-       "marcas": [[29, 38]]
+       "marcas": [[29, 38]],
+       "uso": "quiero",
+       "uso_t": "Con -વું છે: «quiero»"
       }
      ]
     },
@@ -494,21 +518,27 @@
        "gu": "વાહ! હું તમને એક ટૂંકો વીડિયો પણ બતાવીશ.",
        "es": "¡Qué rico! Y también le voy a mostrar un video corto.",
        "audio": "audios/clase_1_1/dialogo_1_3_2_09.mp3",
-       "marcas": [[30, 32]]
+       "marcas": [[30, 32]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       },
       {
        "n": 10,
        "gu": "વીડિયો? પણ મારી પાસે ટીવી નથી.",
        "es": "¿Un video? Pero yo no tengo televisor.",
        "audio": "audios/clase_1_1/dialogo_1_3_2_10.mp3",
-       "marcas": [[8, 10]]
+       "marcas": [[8, 10]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       },
       {
        "n": 13,
        "gu": "હા, આ લો. હું પણ તમને મૅસેજ કરીશ.",
        "es": "Sí, aquí tiene. Yo también le voy a mandar un mensaje.",
        "audio": "audios/clase_1_1/dialogo_1_3_2_13.mp3",
-       "marcas": [[14, 16]]
+       "marcas": [[14, 16]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       }
      ]
     },
@@ -523,7 +553,9 @@
        "gu": "વીડિયો? પણ મારી પાસે ટીવી નથી.",
        "es": "¿Un video? Pero yo no tengo televisor.",
        "audio": "audios/clase_1_1/dialogo_1_3_2_10.mp3",
-       "marcas": [[16, 20]]
+       "marcas": [[16, 20]],
+       "uso": "tener",
+       "uso_t": "Con una persona: lo que tiene"
       }
      ]
     },
@@ -610,14 +642,18 @@
        "gu": "ઈશ્વરના નામ વિશે. એક ટૂંકો વીડિયો પણ હતો.",
        "es": "Del nombre de Dios. También hubo un video corto.",
        "audio": "audios/clase_1_1/dialogo_1_3_3_06.mp3",
-       "marcas": [[34, 36]]
+       "marcas": [[34, 36]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       },
       {
        "n": 9,
        "gu": "તમારા પતિ પણ ત્યાં હતા?",
        "es": "¿Su esposo también estaba allá?",
        "audio": "audios/clase_1_1/dialogo_1_3_3_09.mp3",
-       "marcas": [[10, 12]]
+       "marcas": [[10, 12]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       }
      ]
     },
@@ -632,7 +668,9 @@
        "gu": "આ ફળ તેમના માટે છે.",
        "es": "Esta fruta es para ella.",
        "audio": "audios/clase_1_1/dialogo_1_3_3_13.mp3",
-       "marcas": [[11, 15]]
+       "marcas": [[11, 15]],
+       "uso": "para",
+       "uso_t": "Después de una persona o cosa: «para»"
       }
      ]
     },
@@ -704,21 +742,27 @@
        "gu": "હું બજારમાં ગઈ, પણ બસ મોડી આવી. હું દોઢ કલાક ઊભી રહી!",
        "es": "Fui al mercado, pero el bus llegó tarde. ¡Estuve parada hora y media!",
        "audio": "audios/clase_1_1/dialogo_1_4_1_05.mp3",
-       "marcas": [[16, 18]]
+       "marcas": [[16, 18]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       },
       {
        "n": 7,
        "gu": "હા, ઠીક છું, પણ બહુ થાકી ગઈ.",
        "es": "Sí, estoy bien, pero me cansé mucho.",
        "audio": "audios/clase_1_1/dialogo_1_4_1_07.mp3",
-       "marcas": [[13, 15]]
+       "marcas": [[13, 15]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       },
       {
        "n": 13,
        "gu": "થોડો અઘરો લાગ્યો, પણ મને ગમ્યો.",
        "es": "Me pareció un poco difícil, pero me gustó.",
        "audio": "audios/clase_1_1/dialogo_1_4_1_13.mp3",
-       "marcas": [[18, 20]]
+       "marcas": [[18, 20]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       }
      ]
     },
@@ -769,7 +813,7 @@
     {
      "id": "to",
      "bloque": "તો",
-     "que": "entonces, ahora sí, solo así",
+     "que": "destaca algo · entonces · solo así",
      "lee": "1.3.3",
      "lineas": [
       {
@@ -777,7 +821,9 @@
        "gu": "તો બેસો, આરામ કરો.",
        "es": "Entonces siéntese y descanse.",
        "audio": "audios/clase_1_1/dialogo_1_4_1_08.mp3",
-       "marcas": [[0, 2]]
+       "marcas": [[0, 2]],
+       "uso": "concluir",
+       "uso_t": "Al empezar la frase: «entonces»"
       }
      ]
     },
@@ -857,21 +903,27 @@
        "gu": "સરસ! મેં પાઠ બે વાર વાંચ્યો, પણ મને એક સવાલ થયો.",
        "es": "¡Qué bien! Leí la lección dos veces, pero me surgió una pregunta.",
        "audio": "audios/clase_1_1/dialogo_1_4_2_02.mp3",
-       "marcas": [[29, 31]]
+       "marcas": [[29, 31]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       },
       {
        "n": 14,
        "gu": "મને પણ. તમે શું વાંચ્યું?",
        "es": "Igualmente. ¿Qué leyeron?",
        "audio": "audios/clase_1_1/dialogo_1_4_2_14.mp3",
-       "marcas": [[4, 6]]
+       "marcas": [[4, 6]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       },
       {
        "n": 16,
        "gu": "એમ? હું પણ બેસું?",
        "es": "¿Ah, sí? ¿Puedo sentarme yo también? (literal: ¿yo también me siento?)",
        "audio": "audios/clase_1_1/dialogo_1_4_2_16.mp3",
-       "marcas": [[8, 10]]
+       "marcas": [[8, 10]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       }
      ]
     },
@@ -995,35 +1047,45 @@
        "gu": "હા. મેં સાંભળ્યું કે ગુરુવારે તમે પણ અભ્યાસમાં બેઠા.",
        "es": "Sí. Oí que el jueves usted también estuvo en el estudio. (literal: se sentó en el estudio)",
        "audio": "audios/clase_1_1/dialogo_1_4_3_03.mp3",
-       "marcas": [[34, 36]]
+       "marcas": [[34, 36]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       },
       {
        "n": 4,
        "gu": "હા. પણ મને એક સવાલ છે.",
        "es": "Sí. Pero tengo una pregunta.",
        "audio": "audios/clase_1_1/dialogo_1_4_3_04.mp3",
-       "marcas": [[4, 6]]
+       "marcas": [[4, 6]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       },
       {
        "n": 9,
        "gu": "ઓહ! મને ખબર નહોતી કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
        "es": "¡Ah! No sabía que Jehová también escucha mi oración.",
        "audio": "audios/clase_1_1/dialogo_1_4_3_09.mp3",
-       "marcas": [[42, 44]]
+       "marcas": [[42, 44]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       },
       {
        "n": 11,
        "gu": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
        "es": "Creo que yo también voy a orar.",
        "audio": "audios/clase_1_1/dialogo_1_4_3_11.mp3",
-       "marcas": [[19, 21]]
+       "marcas": [[19, 21]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       },
       {
        "n": 14,
        "gu": "પરેશભાઈ, તમારાં બાળકો પણ પ્રાર્થના કરે છે?",
        "es": "Paresh, ¿sus hijos también oran?",
        "audio": "audios/clase_1_1/dialogo_1_4_3_14.mp3",
-       "marcas": [[22, 24]]
+       "marcas": [[22, 24]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       }
      ]
     },
@@ -1038,7 +1100,9 @@
        "gu": "હા, ચોક્કસ! મને આ શબ્દો બહુ ગમે છે.",
        "es": "¡Sí, claro! Me gustan mucho estas palabras.",
        "audio": "audios/clase_1_1/dialogo_1_4_3_10.mp3",
-       "marcas": [[4, 10]]
+       "marcas": [[4, 10]],
+       "uso": "claro",
+       "uso_t": "Sola, para responder: «¡claro!»"
       }
      ]
     },
@@ -1185,14 +1249,18 @@
        "gu": "હવે સમજાયું. પણ “વ્યક્તિ” એટલે શું?",
        "es": "Ahora sí entendí. Pero ¿qué quiere decir «વ્યક્તિ»?",
        "audio": "audios/clase_1_1/dialogo_1_4_R_10.mp3",
-       "marcas": [[26, 34]]
+       "marcas": [[26, 34]],
+       "uso": "que-es",
+       "uso_t": "X એટલે …: «X quiere decir…»"
       },
       {
        "n": 11,
        "gu": "વ્યક્તિ એટલે માણસ. પરેશભાઈએ મને કહ્યું કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
        "es": "વ્યક્તિ quiere decir «persona». Paresh me dijo que Jehová también escucha mi oración.",
        "audio": "audios/clase_1_1/dialogo_1_4_R_11.mp3",
-       "marcas": [[8, 12]]
+       "marcas": [[8, 12]],
+       "uso": "que-es",
+       "uso_t": "X એટલે …: «X quiere decir…»"
       }
      ]
     },
@@ -1207,21 +1275,25 @@
        "gu": "હવે સમજાયું. પણ “વ્યક્તિ” એટલે શું?",
        "es": "Ahora sí entendí. Pero ¿qué quiere decir «વ્યક્તિ»?",
        "audio": "audios/clase_1_1/dialogo_1_4_R_10.mp3",
-       "marcas": [[13, 15]]
+       "marcas": [[13, 15]],
+       "uso": "pero",
+       "uso_t": "Al empezar la segunda idea: «pero»"
       },
       {
        "n": 11,
        "gu": "વ્યક્તિ એટલે માણસ. પરેશભાઈએ મને કહ્યું કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
        "es": "વ્યક્તિ quiere decir «persona». Paresh me dijo que Jehová también escucha mi oración.",
        "audio": "audios/clase_1_1/dialogo_1_4_R_11.mp3",
-       "marcas": [[63, 65]]
+       "marcas": [[63, 65]],
+       "uso": "tambien",
+       "uso_t": "Después de una palabra: «también»"
       }
      ]
     },
     {
      "id": "to",
      "bloque": "તો",
-     "que": "entonces, ahora sí, solo así",
+     "que": "destaca algo · entonces · solo así",
      "lee": "1.3.3",
      "lineas": [
       {
@@ -1229,7 +1301,9 @@
        "gu": "તમે તો કેટલું સરસ ગુજરાતી બોલો છો!",
        "es": "¡Pero qué bien habla usted gujarati!",
        "audio": "audios/clase_1_1/dialogo_1_4_R_13.mp3",
-       "marcas": [[4, 6]]
+       "marcas": [[4, 6]],
+       "uso": "destacar",
+       "uso_t": "Después de una palabra: la destaca"
       }
      ]
     },
@@ -1244,7 +1318,9 @@
        "gu": "આભાર! હું ધીમે ધીમે શીખું છું. ગુજરાતીમાં આને શું કહેવાય?",
        "es": "¡Gracias! Voy aprendiendo poco a poco. ¿Cómo se dice esto en gujarati? (señala el Salón)",
        "audio": "audios/clase_1_1/dialogo_1_4_R_14.mp3",
-       "marcas": [[50, 56]]
+       "marcas": [[50, 56]],
+       "uso": "nombre",
+       "uso_t": "Para preguntar cómo se llama algo"
       }
      ]
     },
@@ -1274,7 +1350,9 @@
        "gu": "હા, ચોક્કસ! આવજો!",
        "es": "¡Sí, claro! ¡Hasta luego!",
        "audio": "audios/clase_1_1/dialogo_1_4_R_16.mp3",
-       "marcas": [[4, 10]]
+       "marcas": [[4, 10]],
+       "uso": "claro",
+       "uso_t": "Sola, para responder: «¡claro!»"
       }
      ]
     },
