@@ -3,7 +3,9 @@
    bloques.html#<id>     → un bloque: qué hace, ojo, ejemplos (gujarati · literal · natural, audio donde importa) y «Arma la frase»
    Datos: data/bloques/bloques.json (recursos/bloques/construir_bloques.py). Sin romanización. Estilos: tema-pfd.css.
    7-dic-2026: el selector común «Llegué hasta la lección…» (hasta_leccion.js) ordena y atenúa lo que todavía no se lee;
-   la lista de clases maestras sale de data/transforma/clases.json. */
+   la lista de clases maestras sale de data/transforma/clases.json.
+   16-dic-2026: el bloque que explica conectores de «Para curiosos» (campo "conectores") enlaza la lista de los 100,
+   y la categoría «Para unir ideas» también. */
 (function () {
   'use strict';
   var $app = document.getElementById('app'), D = null, CL = {}, player = new Audio(), sonando = null;
@@ -40,6 +42,7 @@
       '<div id="hl"></div>' + (HL.valor() !== null ? '<p class="sub bq-cuenta">Lees ' + leo + ' de ' + D.bloques.length + ' bloques.</p>' : '') +
       '<div class="filtro">' + [{ id: 'todos', titulo: 'Todos' }].concat(cats).map(function (c) {
         return '<button class="chip' + (c.id === cat ? ' on' : '') + '" data-c="' + c.id + '">' + E(c.titulo) + '</button>'; }).join('') + '</div>';
+    if (cat === 'unir') h += opcionConectores('Los 100 conectores que más se usan', '', 'Para curiosos · con un ejemplo cada uno');
     vis.forEach(function (b) {
       h += '<a class="opcion bq' + (HL.puede(b.lee) ? '' : ' hl-lejos') + '" href="#' + b.id + '"><span class="bq-gu gu">' + E(b.bloque) + '</span><div><div class="t">' + E(b.que) + '</div>' +
         '<div class="d">' + E((D.categorias.filter(function (c) { return c.id === b.cat; })[0] || {}).titulo || '') + ' · ' + b.ejemplos.length + ' ejemplos</div>' +
@@ -49,6 +52,11 @@
     $app.innerHTML = h;
     HL.barra('hl');
     $app.querySelectorAll('.chip[data-c]').forEach(function (c) { c.onclick = function () { guardar('bloques_cat', c.dataset.c); lista(); }; });
+  }
+
+  function opcionConectores(t, gu, d) {
+    return '<a class="opcion" href="curiosos.html#conectores"><span class="ico">🪢</span><div><div class="t">' + E(t) + '</div>' +
+      '<div class="d">' + (gu ? '<span class="gu">' + E(gu) + '</span> · ' : '') + E(d) + '</div></div><span class="n">→</span></a>';
   }
 
   /* ── un bloque ── */
@@ -72,6 +80,8 @@
       h += '<a class="opcion" ' + (ok ? 'href="transforma.html?clase=' + b.cm + '"' : 'data-pronto="1" style="opacity:.55"') + '><span class="ico">🎛️</span><div><div class="t">Practícalo tocando fichas</div>' +
         '<div class="d">Clase maestra ' + b.cm + (ok ? '' : ' · muy pronto') + '</div></div><span class="n">' + (ok ? '→' : '') + '</span></a>';
     }
+    if (b.conectores && b.conectores.length)
+      h += opcionConectores('Está entre los 100 conectores que más se usan', b.conectores.join(' · '), 'Para curiosos');
     h += '<div class="botones bq-nav">' + (i > 0 ? '<a class="btn sec" href="#' + D.bloques[i - 1].id + '">← ' + E(D.bloques[i - 1].bloque) + '</a>' : '<span></span>') +
       (i < D.bloques.length - 1 ? '<a class="btn sec" href="#' + D.bloques[i + 1].id + '">' + E(D.bloques[i + 1].bloque) + ' →</a>' : '<a class="btn sec" href="#">Todos los bloques</a>') + '</div>';
     $app.innerHTML = h;

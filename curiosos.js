@@ -2,10 +2,12 @@
    que usamos para enseñar y en los videos: palabras, verbos compuestos, frases cortas y conectores.
    Datos: data/curiosos.json (lo arma _claude\frecuencias\curiosos\datos_app.py). Rubén aprobó los significados el 4-dic.
    Por R8 no lleva oraciones de los libros ni de los videos. Vistas por #hash para que «← Atrás» vuelva al menú.
-   Versión 66 (4-dic-2026): junta los cambios que Rubén hace en el traductor (/api/curiosos). */
+   Versión 66 (4-dic-2026): junta los cambios que Rubén hace en el traductor (/api/curiosos).
+   16-dic-2026: cada conector que tiene su bloque en «Bloques de construcción» (campo "conectores" de
+   data/bloques/bloques.json, recursos\bloques\conectores_bloques.py) enlaza a su explicación completa. */
 (function () {
   'use strict';
-  var app = document.getElementById('app'), D = null, q = '';
+  var app = document.getElementById('app'), D = null, q = '', BQ = {};
   var modo = 'c';
   try { modo = localStorage.getItem('curiosos_modo') === 't' ? 't' : 'c'; } catch (e) {}
 
@@ -26,7 +28,8 @@
       caja: '<p>Frases que se repiten tal cual. Muchas son instrucciones del libro (<b>વીડિયો જુઓ</b> = vean el video) y otras, cosas que se dicen al conversar (<b>કેમ છો?</b>).</p>' },
     conectores: { ico: '🪢', t: 'Conectores', d: 'Las que unen una idea con otra: કેમ કે, X ને લીધે…',
       caja: '<p>Unen una idea con otra. «X» es cualquier palabra: <b>X ને લીધે</b> cuenta પાપને લીધે, તેને લીધે…</p>' +
-        '<p>«-યા પછી» cuenta કર્યા પછી, ગયા પછી…</p>' }
+        '<p>«-યા પછી» cuenta કર્યા પછી, ગયા પછી…</p>' +
+        '<p>Los que llevan 🧱 tienen su explicación completa, con más ejemplos, en <b>Bloques de construcción</b>.</p>' }
   };
 
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -64,6 +67,7 @@
         '<div class="cu-es">' + E(w.es) + '</div>' +
         (w.f && w.f.length ? '<div class="cu-f">También: <span>' + w.f.map(E).join(', ') + '</span></div>' : '') +
         (w.ej ? '<div class="cu-ej"><span class="gu">' + resaltar(w.ej, w.ek) + '</span><span class="cu-et">' + E(w.et) + '</span></div>' : '') +
+        (k === 'conectores' && BQ[w.gu] ? '<a class="cu-bq" href="bloques.html#' + E(BQ[w.gu]) + '">🧱 Explicación y más ejemplos →</a>' : '') +
         '</div><div class="cu-barras" title="En los libros ' + w.l + ' · al hablar ' + w.h + ' (por cada 10 000 palabras)">' +
         '<div class="bl"><i style="width:' + ancho(w.l) + '"></i></div><div class="bh"><i style="width:' + ancho(w.h) + '"></i></div></div></div>';
     }).join('');
@@ -128,12 +132,22 @@
       })
       .catch(function () { clearTimeout(t); });
   }
+  // Conector → bloque que lo explica. Si no carga (sin internet y sin guardar), la lista sale igual, sin los 🧱.
+  function traerBloques() {
+    fetch('data/bloques/bloques.json', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (b) {
+        (b.bloques || []).forEach(function (x) { (x.conectores || []).forEach(function (g) { BQ[g] = x.id; }); });
+        if (location.hash === '#conectores') document.getElementById('filas').innerHTML = filas('conectores');
+      })
+      .catch(function () {});
+  }
   fetch('data/curiosos.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) {
       D = d;
       try { if (guardados) aplicar(JSON.parse(guardados)); } catch (e) {}
-      mostrar(); window.addEventListener('hashchange', mostrar); traerCambios();
+      mostrar(); window.addEventListener('hashchange', mostrar); traerCambios(); traerBloques();
     })
     .catch(function () { app.innerHTML = '<p class="cargando">No se pudo cargar. Revisa tu conexión y vuelve a intentarlo.</p>'; });
 })();
