@@ -35,6 +35,10 @@
    ]
   },
   {
+   "tipo": "sec",
+   "t": "1. Cosas: મારી પાસે"
+  },
+  {
    "tipo": "p",
    "t": "<g>પાસે</g> quiere decir «cerca de»: <g>મારી પાસે બાઇબલ છે</g> es, palabra por palabra, «cerca de mí hay una Biblia»."
   },
@@ -47,11 +51,6 @@
      "es": "Tengo un tratado para usted."
     },
     {
-     "gu": "તમારે કેટલાં બાળકો છે?",
-     "lit": "a usted · cuántos · niños · hay",
-     "es": "¿Cuántos hijos tiene?"
-    },
-    {
      "gu": "મારી પાસે અત્યારે સમય નથી.",
      "lit": "mi · cerca · ahora · tiempo · no hay",
      "es": "Ahora no tengo tiempo."
@@ -59,8 +58,54 @@
    ]
   },
   {
+   "tipo": "sec",
+   "t": "2. La familia: મારે"
+  },
+  {
+   "tipo": "p",
+   "t": "Para la familia, la persona va en <g>-એ</g>: <g>મારે</g>, <g>તમારે</g>, <g>અમારે</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમારે કેટલાં બાળકો છે?",
+     "lit": "a usted · cuántos · niños · hay",
+     "es": "¿Cuántos hijos tiene?"
+    },
+    {
+     "gu": "મારે એક દીકરો અને બે દીકરીઓ છે.",
+     "lit": "a mí · un · hijo · y · dos · hijas · hay",
+     "es": "Tengo un hijo y dos hijas."
+    }
+   ]
+  },
+  {
    "tipo": "ojo",
    "t": "Con la familia también se oye <g>મને</g>: <g>મને બે દીકરા છે</g>. Las dos formas son normales."
+  },
+  {
+   "tipo": "sec",
+   "t": "3. Lo que se siente: મને"
+  },
+  {
+   "tipo": "p",
+   "t": "Para la fiebre, un dolor o el hambre, la persona va con <g>-ને</g>, como en <g>મને ગમે છે</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "મને તાવ છે.",
+     "lit": "a mí · fiebre · hay",
+     "es": "Tengo fiebre."
+    },
+    {
+     "gu": "મને માથામાં દુખાવો છે.",
+     "lit": "a mí · cabeza-en · dolor · hay",
+     "es": "Tengo dolor de cabeza."
+    }
+   ]
   },
   {
    "tipo": "clave",

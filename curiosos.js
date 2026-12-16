@@ -4,7 +4,9 @@
    Por R8 no lleva oraciones de los libros ni de los videos. Vistas por #hash para que «← Atrás» vuelva al menú.
    Versión 66 (4-dic-2026): junta los cambios que Rubén hace en el traductor (/api/curiosos).
    16-dic-2026: cada conector que tiene su bloque en «Bloques de construcción» (campo "conectores" de
-   data/bloques/bloques.json, recursos\bloques\conectores_bloques.py) enlaza a su explicación completa. */
+   data/bloques/bloques.json, recursos\bloques\conectores_bloques.py) enlaza a su explicación completa.
+   16-dic-2026: lo que tiene varios sentidos («que; o») trae «sentidos», cada uno con su ejemplo
+   (_claude\frecuencias\curiosos\sentidos_app.py); se muestra cada sentido con el suyo. */
 (function () {
   'use strict';
   var app = document.getElementById('app'), D = null, q = '', BQ = {};
@@ -66,7 +68,9 @@
         '<div class="cu-gu">' + E(w.gu) + (w.nv === 3 ? '<small>3 verbos</small>' : '') + '</div>' +
         '<div class="cu-es">' + E(w.es) + '</div>' +
         (w.f && w.f.length ? '<div class="cu-f">También: <span>' + w.f.map(E).join(', ') + '</span></div>' : '') +
-        (w.ej ? '<div class="cu-ej"><span class="gu">' + resaltar(w.ej, w.ek) + '</span><span class="cu-et">' + E(w.et) + '</span></div>' : '') +
+        (w.sentidos && w.sentidos.length ? w.sentidos.map(function (s, i) {
+          return '<div class="cu-ej"><span class="cu-s">' + (i + 1) + ' · ' + E(s.s) + '</span><span class="gu">' + resaltar(s.ej, s.ek) + '</span><span class="cu-et">' + E(s.et) + '</span></div>';
+        }).join('') : (w.ej ? '<div class="cu-ej"><span class="gu">' + resaltar(w.ej, w.ek) + '</span><span class="cu-et">' + E(w.et) + '</span></div>' : '')) +
         (k === 'conectores' && BQ[w.gu] ? '<a class="cu-bq" href="bloques.html#' + E(BQ[w.gu]) + '">🧱 Explicación y más ejemplos →</a>' : '') +
         '</div><div class="cu-barras" title="En los libros ' + w.l + ' · al hablar ' + w.h + ' (por cada 10 000 palabras)">' +
         '<div class="bl"><i style="width:' + ancho(w.l) + '"></i></div><div class="bh"><i style="width:' + ancho(w.h) + '"></i></div></div></div>';
@@ -112,8 +116,10 @@
       (D[lista] || []).forEach(function (w) {
         if (w.gu !== gu) return;
         if (x.es) w.es = x.es;
+        var s = (w.sentidos || []).filter(function (y) { return y.ej === w.ej; })[0];   // el sentido que usa el ejemplo de siempre
         if (x.ej) { w.ek = x.ek || (w.ek && x.ej.indexOf(w.ek) >= 0 ? w.ek : ''); w.ej = x.ej; }
         if (x.et) w.et = x.et;
+        if (s) { s.ej = w.ej; s.et = w.et; s.ek = w.ek; }
       });
     });
   }

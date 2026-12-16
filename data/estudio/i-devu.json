@@ -7,7 +7,30 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "Con <g>દેવું</g> (dar) detrás, la acción va hacia otra persona, o se hace de una vez, sin dudar. El pasado de <g>દેવું</g> es <g>દીધું</g>, y como es un verbo con objeto, el sujeto lleva <g>-એ</g>: <g>મેં</g>, <g>તેણે</g>."
+   "t": "Con <g>દેવું</g> (dar) detrás, la acción toma uno de dos matices. El pasado de <g>દેવું</g> es <g>દીધું</g>, y como es un verbo con objeto, el sujeto lleva <g>-એ</g>: <g>મેં</g>, <g>તેણે</g>."
+  },
+  {
+   "tipo": "sec",
+   "t": "1. Hacia otra persona"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ પત્રિકા તમારા પડોશીને પણ આપી દેજો.",
+     "lit": "este · tratado · su · vecino-a · también · dado · dé (después)",
+     "es": "Dele este tratado también a su vecino."
+    },
+    {
+     "gu": "મેં તેને મારું સરનામું લખી દીધું.",
+     "lit": "yo · a él · mi · dirección · escrito · di",
+     "es": "Le escribí mi dirección."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "2. De una vez, sin dudar"
   },
   {
    "tipo": "ej",
@@ -16,11 +39,6 @@
      "gu": "મેં તેને બધું કહી દીધું.",
      "lit": "yo · a él · todo · dicho · di",
      "es": "Se lo dije todo."
-    },
-    {
-     "gu": "આ પત્રિકા તમારા પડોશીને પણ આપી દેજો.",
-     "lit": "este · tratado · su · vecino-a · también · dado · dé (después)",
-     "es": "Dele este tratado también a su vecino."
     },
     {
      "gu": "ચિંતા છોડી દો.",

@@ -6,7 +6,9 @@
    pfd_repaso.html#dialogos   → los diálogos: video, «tu turno», lectura y el texto con audio por línea
    Sin romanización en palabras, frases ni diálogos (pedido de Rubén, 20-nov-2026).
    Solo muestra las lecciones que el alumno ya terminó (localStorage «leccion_X_Y_Z» = «completada»).
-   pfd_repaso.html?todo=1 abre todas (para revisar). Datos: data/pfd/pfd.json (recursos/pfd/construir_pfd.py). */
+   pfd_repaso.html?todo=1 abre todas (para revisar). Datos: data/pfd/pfd.json (recursos/pfd/construir_pfd.py).
+   16-dic-2026: una palabra con varios sentidos («necesidad; ¡claro!») trae «sentidos», cada uno con su ejemplo
+   (recursos/pfd/sentidos_pfd.py); la tarjeta muestra cada sentido con el suyo. */
 (function () {
   'use strict';
   var $app = document.getElementById('app');
@@ -113,9 +115,12 @@
       '<div class="pista">¿Qué significa? Toca la tarjeta para voltearla</div></div>' +
       '<div class="cara atras">' + (p.img ? '<img src="' + E(p.img) + '" alt="" onerror="this.style.display=\'none\'">' : '') +
       '<div class="grande gu" style="font-size:2rem">' + E(p.gu) + '</div><div class="es">' + E(p.es) + '</div>' +
-      (ej ? '<div class="ejemplo">' + (ej.quien ? '<div class="quien">' + E(ej.quien) + '</div>' : '') +
-        '<div style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="gu">' + marcarGu(ej.gu, p.gu) + '</div><div class="es2">' + E(ej.es) + '</div></div>' +
-        (ej.audio ? '<button class="play" data-a="' + E(ej.audio) + '" aria-label="Escuchar la frase">▶</button>' : '') + '</div></div>' : '') +
+      (p.sentidos && p.sentidos.length ? p.sentidos : (ej ? [ej] : [])).map(function (x, i) {
+        var et = (x.s ? (i + 1) + ' · ' + x.s : '') + (x.s && x.quien ? ' — ' : '') + (x.quien || '');
+        return '<div class="ejemplo">' + (et ? '<div class="quien">' + E(et) + '</div>' : '') +
+          '<div style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="gu">' + marcarGu(x.gu, p.gu) + '</div><div class="es2">' + E(x.es) + '</div></div>' +
+          (x.audio ? '<button class="play" data-a="' + E(x.audio) + '" aria-label="Escuchar la frase">▶</button>' : '') + '</div></div>';
+      }).join('') +
       '</div></div></div>' +
       '<div class="botones"><button class="btn otra" id="b-otra">Otra vez</button><button class="btn sabe" id="b-sabe">¡La sé!</button></div>';
     $app.innerHTML = h; enlazarFiltro(palabras); enlazarPlays($app);

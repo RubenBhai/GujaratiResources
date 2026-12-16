@@ -35,6 +35,10 @@
    ]
   },
   {
+   "tipo": "sec",
+   "t": "1. -માં: «en»"
+  },
+  {
    "tipo": "ej",
    "items": [
     {
@@ -43,14 +47,47 @@
      "es": "Nos reunimos en el Salón del Reino."
     },
     {
+     "gu": "મારી બહેન મુંબઈમાં રહે છે.",
+     "lit": "mi · hermana · Mumbai-en · vive · está",
+     "es": "Mi hermana vive en Mumbai."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "2. -થી: «desde», «de»"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
      "gu": "તે મુંબઈથી આવ્યો.",
      "lit": "él · Mumbai-desde · vino",
      "es": "Vino de Mumbai."
     },
     {
+     "gu": "તે સવારથી કામ કરે છે.",
+     "lit": "él · mañana-desde · trabajo · hace · está",
+     "es": "Trabaja desde la mañana."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "3. -થી: «con» (de qué manera)"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
      "gu": "યહોવા આપણને પ્રેમથી શીખવે છે.",
      "lit": "Jehová · a nosotros · amor-con · enseña · está",
      "es": "Jehová nos enseña con amor."
+    },
+    {
+     "gu": "તે ધીરજથી સમજાવે છે.",
+     "lit": "él · paciencia-con · explica · está",
+     "es": "Explica con paciencia."
     }
    ]
   },

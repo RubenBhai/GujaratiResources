@@ -6,12 +6,12 @@
  ],
  "bloques": [
   {
-   "tipo": "p",
-   "t": "Para hablar sin decir quién hace la acción, se agrega <g>-ાય</g> a la raíz: <g>કર-</g> → <g>કરાય</g> (se hace). Si la raíz termina en vocal, va <g>-વાય</g>: <g>કહે-</g> → <g>કહેવાય</g> (se dice)."
+   "tipo": "sec",
+   "t": "1. Sin decir quién: «se hace», «se dice»"
   },
   {
    "tipo": "p",
-   "t": "Con <g>શકવું</g> queda «se puede»: <g>બેસી શકાય</g>."
+   "t": "Para hablar sin decir quién hace la acción, se agrega <g>-ાય</g> a la raíz: <g>કર-</g> → <g>કરાય</g> (se hace). Si la raíz termina en vocal, va <g>-વાય</g>: <g>કહે-</g> → <g>કહેવાય</g> (se dice)."
   },
   {
    "tipo": "ej",
@@ -23,14 +23,32 @@
      "nota": "Muy útil para aprender."
     },
     {
+     "gu": "આવું ન કરાય.",
+     "lit": "así · no · se hace",
+     "es": "Eso no se hace."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "2. Con શકવું: «se puede»"
+  },
+  {
+   "tipo": "p",
+   "t": "Con <g>શકવું</g> queda «se puede»: <g>બેસી શકાય</g>."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
      "gu": "અહીં બેસી શકાય?",
      "lit": "aquí · sentado · se puede",
      "es": "¿Se puede uno sentar aquí?"
     },
     {
-     "gu": "આવું ન કરાય.",
-     "lit": "así · no · se hace",
-     "es": "Eso no se hace."
+     "gu": "આ પુસ્તક મફત લઈ શકાય.",
+     "lit": "este · libro · gratis · tomado · se puede",
+     "es": "Este libro se puede llevar gratis."
     }
    ]
   },

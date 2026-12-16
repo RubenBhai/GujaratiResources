@@ -7,7 +7,15 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "Para contar lo que se hacía o pasaba antes (el «iba», «vivía» del español) se usa la forma en <g>-તો</g> + <g>હતો</g>. Las dos partes concuerdan con quien hace la acción:"
+   "t": "La forma en <g>-તો</g> + <g>હતો</g> tiene dos usos. Las dos partes concuerdan con quien hace la acción."
+  },
+  {
+   "tipo": "sec",
+   "t": "1. Lo que se hacía antes: «iba», «vivía»"
+  },
+  {
+   "tipo": "p",
+   "t": "Una costumbre del pasado, el «iba», «vivía» del español:"
   },
   {
    "tipo": "ej",
@@ -22,11 +30,29 @@
      "gu": "તે સમયે અમે મુંબઈમાં રહેતા હતા.",
      "lit": "ese · tiempo-en · nosotros · Mumbai-en · vivíamos",
      "es": "En ese tiempo vivíamos en Mumbai."
-    },
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "2. Lo que estaba pasando: «estaba leyendo»"
+  },
+  {
+   "tipo": "p",
+   "t": "Lo que estaba pasando en un momento, muchas veces cuando pasó otra cosa (con <g>ત્યારે</g>):"
+  },
+  {
+   "tipo": "ej",
+   "items": [
     {
      "gu": "તમે આવ્યા ત્યારે હું બાઇબલ વાંચતી હતી.",
      "lit": "usted · vino · entonces · yo · Biblia · leía",
      "es": "Cuando usted llegó, yo estaba leyendo la Biblia."
+    },
+    {
+     "gu": "તમે ફોન કર્યો ત્યારે અમે જમતા હતા.",
+     "lit": "usted · teléfono · hizo · entonces · nosotros · comíamos",
+     "es": "Cuando usted llamó, estábamos comiendo."
     }
    ]
   },

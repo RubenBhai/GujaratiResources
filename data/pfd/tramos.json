@@ -2033,7 +2033,21 @@
       "gu": "અમે યહોવાના સાક્ષીઓ છીએ.",
       "es": "Somos testigos de Jehová.",
       "audio": ""
-     }
+     },
+     "sentidos": [
+      {
+       "s": "testigo",
+       "gu": "મેં બધું જોયું, હું સાક્ષી છું.",
+       "es": "Yo lo vi todo: soy testigo.",
+       "audio": ""
+      },
+      {
+       "gu": "અમે યહોવાના સાક્ષીઓ છીએ.",
+       "es": "Somos testigos de Jehová.",
+       "audio": "",
+       "s": "Testigo de Jehová"
+      }
+     ]
     },
     {
      "gu": "પૃથ્વી",

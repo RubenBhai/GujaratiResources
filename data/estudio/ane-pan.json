@@ -7,7 +7,11 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "<g>અને</g> es «y». <g>પણ</g> tiene dos usos: al comienzo de la segunda parte es «pero»; después de una palabra es «también»."
+   "t": "<g>અને</g> es «y». <g>પણ</g> tiene dos usos, y el lugar donde va dice cuál es."
+  },
+  {
+   "tipo": "sec",
+   "t": "1. અને: «y»"
   },
   {
    "tipo": "ej",
@@ -18,14 +22,47 @@
      "es": "Esta es mi esposa y este es mi hijo."
     },
     {
+     "gu": "રોહન અને તેની મમ્મી આવ્યાં.",
+     "lit": "Rohan · y · su · mamá · vinieron",
+     "es": "Vinieron Rohan y su mamá."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "2. પણ al comienzo de la segunda parte: «pero»"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
      "gu": "હું ગુજરાતી વાંચું છું, પણ હજી બરાબર બોલી શકતો નથી.",
      "lit": "yo · gujarati · leo · estoy, · pero · todavía · bien · hablado · pudiendo · no estoy",
      "es": "Leo gujarati, pero todavía no lo hablo bien."
     },
     {
+     "gu": "મને ચા ગમે છે, પણ આજે નહિ પીઉં.",
+     "lit": "a mí · té · gusta · es, · pero · hoy · no · beberé",
+     "es": "Me gusta el té, pero hoy no voy a tomar."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "3. પણ después de una palabra: «también»"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
      "gu": "તે પણ આવશે.",
      "lit": "él · también · vendrá",
      "es": "Él también va a venir."
+    },
+    {
+     "gu": "મારી પત્ની પણ ગુજરાતી શીખે છે.",
+     "lit": "mi · esposa · también · gujarati · aprende · está",
+     "es": "Mi esposa también aprende gujarati."
     }
    ]
   },

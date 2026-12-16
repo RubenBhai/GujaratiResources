@@ -156,6 +156,12 @@
      "listo": true
     },
     {
+     "id": "pote",
+     "titulo": "Él mismo y su propio: પોતે, પોતાનું",
+     "desc": "<g>ઈશ્વર પોતે</g>, <g>પોતાનું ઘર</g>, y no <g>તેનું</g>.",
+     "listo": true
+    },
+    {
      "id": "tame-tu",
      "titulo": "Usted y tú: તમે y તું",
      "desc": "A quién se le habla de cada manera.",

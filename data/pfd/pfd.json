@@ -855,7 +855,23 @@
     "audio": "audios/clase_1_1/dialogo_1_2_2_08.mp3",
     "quien": "વીણા",
     "leccion": "1.2.2"
-   }
+   },
+   "sentidos": [
+    {
+     "s": "necesidad",
+     "gu": "મને પાણીની જરૂર છે.",
+     "es": "Necesito agua.",
+     "audio": ""
+    },
+    {
+     "gu": "હા, જરૂર!",
+     "es": "¡Sí, claro!",
+     "audio": "audios/clase_1_1/dialogo_1_2_2_08.mp3",
+     "quien": "વીણા",
+     "leccion": "1.2.2",
+     "s": "¡claro!"
+    }
+   ]
   },
   {
    "leccion": "1.2.2",

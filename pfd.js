@@ -9,6 +9,8 @@
    pfd.html#dialogos   → los diálogos con audio por línea y «escuchar todo»
    pfd.html#numeros    → los números que ya se leen (ordenados) y los ordinales («primero, segundo…»)
    El repaso de final de lección (con candados) es pfd_repaso.html.
+   16-dic-2026: una palabra con varios sentidos («testigo; Testigo de Jehová») trae «sentidos», cada uno con su ejemplo
+   (recursos/pfd/sentidos_pfd.py); la tarjeta y la lista de frases muestran cada sentido con el suyo.
    7-dic-2026: cada palabra y cada diálogo traen «lee»; el selector común «Llegué hasta la lección…» (hasta_leccion.js)
    elige el tramo por defecto y atenúa lo que todavía no se lee. Las clases maestras viven en clases.html.
    8-dic-2026: números del 1 al 100, 200, 300, mil, diez mil, cien mil y un millón, y los ordinales del 1 al 20 (recursos/pfd/numeros.py). */
@@ -107,6 +109,8 @@
   /* ── palabras ── */
   function srs() { try { return JSON.parse(leer('pfdm_srs', '{}')) || {}; } catch (e) { return {}; } }
   function hoy() { return Math.floor(Date.now() / 86400000); }
+  /* los ejemplos de una palabra: uno por sentido si los tiene, con el sentido a la vista */
+  function ejemplosDe(p) { return p.sentidos && p.sentidos.length ? p.sentidos : (p.ejemplo ? [p.ejemplo] : []); }
   function marcarGu(frase, palabra) {
     var t = palabra.replace(/[.?!…]/g, '').trim(), h = E(frase);
     return t ? h.split(E(t)).join('<mark>' + E(t) + '</mark>') : h;
@@ -139,8 +143,11 @@
       '<div class="cara"><div class="grande gu">' + E(p.gu) + '</div>' +
       '<div class="pista">¿Qué significa? Toca la tarjeta para voltearla</div>' + (HL.puede(p.lee) ? '' : HL.marca(p.lee)) + '</div>' +
       '<div class="cara atras"><div class="grande gu" style="font-size:2.2rem">' + E(p.gu) + '</div><div class="es">' + E(p.es) + '</div>' +
-      (ej ? '<div class="ejemplo"><div style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="gu">' + marcarGu(ej.gu, p.gu) + '</div><div class="es2">' + E(ej.es) + '</div></div>' +
-        (ej.audio ? '<button class="play" data-a="' + E(ej.audio) + '" aria-label="Escuchar la frase">▶</button>' : '') + '</div></div>' : '') +
+      ejemplosDe(p).map(function (ej, i) {
+        return '<div class="ejemplo">' + (ej.s ? '<div class="quien">' + (i + 1) + ' · ' + E(ej.s) + '</div>' : '') +
+          '<div style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="gu">' + marcarGu(ej.gu, p.gu) + '</div><div class="es2">' + E(ej.es) + '</div></div>' +
+          (ej.audio ? '<button class="play" data-a="' + E(ej.audio) + '" aria-label="Escuchar la frase">▶</button>' : '') + '</div></div>';
+      }).join('') +
       '</div></div></div>' +
       '<div class="botones"><button class="btn otra" id="b-otra">Otra vez</button><button class="btn sabe" id="b-sabe">¡La sé!</button></div>';
     $app.innerHTML = h; enlazarFiltros(palabras); enlazarPlays($app);
@@ -171,9 +178,11 @@
       h += '<div class="lec-titulo">' + E(D.situaciones[k]) + '</div>';
       g.forEach(function (p) {
         var lejos = !HL.puede(p.lee);
-        h += '<div class="item' + (lejos ? ' hl-lejos' : '') + '"><div class="tx"><div class="pal"><span class="gu">' + E(p.gu) + '</span> · ' + E(p.es) + '</div>' +
-          '<div class="gu">' + marcarGu(p.ejemplo.gu, p.gu) + '</div><div class="es2">' + E(p.ejemplo.es) + '</div>' + (lejos ? HL.marca(p.lee) : '') + '</div>' +
-          (p.ejemplo.audio ? '<button class="play" data-a="' + E(p.ejemplo.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
+        ejemplosDe(p).forEach(function (ej) {      // una fila por sentido: «palabra · sentido» y su ejemplo
+          h += '<div class="item' + (lejos ? ' hl-lejos' : '') + '"><div class="tx"><div class="pal"><span class="gu">' + E(p.gu) + '</span> · ' + E(ej.s || p.es) + '</div>' +
+            '<div class="gu">' + marcarGu(ej.gu, p.gu) + '</div><div class="es2">' + E(ej.es) + '</div>' + (lejos ? HL.marca(p.lee) : '') + '</div>' +
+            (ej.audio ? '<button class="play" data-a="' + E(ej.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
+        });
       });
     });
     h += '<p class="sub nota">▶ = la frase sale en un diálogo; ahí la escuchas completa.</p>';

@@ -7,7 +7,30 @@
  "bloques": [
   {
    "tipo": "p",
-   "t": "Con <g>લેવું</g> (tomar) detrás, la acción queda para el que la hace, o se aprovecha el momento. Es la pareja de <g>દેવું</g>."
+   "t": "Con <g>લેવું</g> (tomar) detrás, la acción toma uno de dos matices. Es la pareja de <g>દેવું</g>."
+  },
+  {
+   "tipo": "sec",
+   "t": "1. Para uno mismo"
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ કલમ લખી લો.",
+     "lit": "este · versículo · escrito · tome",
+     "es": "Anote este versículo."
+    },
+    {
+     "gu": "મેં ગુજરાતી મૂળાક્ષરો શીખી લીધા.",
+     "lit": "yo · gujarati · letras · aprendido · tomé",
+     "es": "Ya me aprendí las letras gujaratis."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "2. Aprovechar el momento"
   },
   {
    "tipo": "ej",
@@ -18,14 +41,9 @@
      "es": "Coma primero; después conversamos."
     },
     {
-     "gu": "આ કલમ લખી લો.",
-     "lit": "este · versículo · escrito · tome",
-     "es": "Anote este versículo."
-    },
-    {
-     "gu": "મેં ગુજરાતી મૂળાક્ષરો શીખી લીધા.",
-     "lit": "yo · gujarati · letras · aprendido · tomé",
-     "es": "Ya me aprendí las letras gujaratis."
+     "gu": "ચા ગરમ છે ત્યાં સુધી પી લો.",
+     "lit": "té · caliente · está · allí · hasta · bebido · tome",
+     "es": "Tómese el té mientras está caliente."
     }
    ]
   },

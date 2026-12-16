@@ -1,0 +1,157 @@
+{
+ "id": "pote",
+ "titulo": "Él mismo y su propio: પોતે, પોતાનું",
+ "objetivos": [
+  "Decir «él mismo» con <g>પોતે</g>.",
+  "Decir «su propio» con <g>પોતાનું</g> y no confundirlo con <g>તેનું</g>."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Hay dos palabras que vuelven a la misma persona que hace la acción: <g>પોતે</g>, «él mismo», y <g>પોતાનું</g>, «su propio». Sirven para cualquier persona: yo, usted, él, nosotros."
+  },
+  {
+   "tipo": "sec",
+   "t": "1. પોતે: «él mismo», «yo mismo»"
+  },
+  {
+   "tipo": "p",
+   "t": "<g>પોતે</g> va después de la persona y la resalta, como «mismo» en español. No cambia nunca."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "યહોવા પોતે આપણને શીખવે છે.",
+     "lit": "Jehová · mismo · a nosotros · enseña · está",
+     "es": "Jehová mismo nos enseña."
+    },
+    {
+     "gu": "મેં પોતે જોયું.",
+     "lit": "yo-(por) · mismo · visto",
+     "es": "Lo vi yo mismo.",
+     "nota": "En el pasado <g>હું</g> pasa a <g>મેં</g>; <g>પોતે</g> queda igual."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "2. પોતાનું: «su propio»"
+  },
+  {
+   "tipo": "p",
+   "t": "<g>પોતાનું</g> dice que algo es de la misma persona que hace la acción. Cambia como <g>મારું</g> o <g>તમારું</g>, según lo que se tiene:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Lo que se tiene",
+    "Se dice",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "masculino",
+     "<g>પોતાનો</g>",
+     "<g>પોતાનો દીકરો</g> — su propio hijo"
+    ],
+    [
+     "femenino",
+     "<g>પોતાની</g>",
+     "<g>પોતાની દીકરી</g> — su propia hija"
+    ],
+    [
+     "neutro",
+     "<g>પોતાનું</g>",
+     "<g>પોતાનું ઘર</g> — su propia casa"
+    ],
+    [
+     "antes de <g>-ને</g>, <g>-માં</g>…",
+     "<g>પોતાના</g>",
+     "<g>પોતાના ઘરમાં</g> — en su propia casa"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "વીણા પોતાની દીકરી સાથે પ્રચારમાં જાય છે.",
+     "lit": "Vina · su-propia · hija · con · predicación-en · va · está",
+     "es": "Vina sale a predicar con su hija."
+    },
+    {
+     "gu": "યહોવાએ પોતાના દીકરાને પૃથ્વી પર મોકલ્યો.",
+     "lit": "Jehová-(por) · su-propio · hijo-a · tierra · sobre · enviado",
+     "es": "Jehová envió a su Hijo a la tierra.",
+     "nota": "<g>પોતાના</g> y no <g>પોતાનો</g>: va antes de <g>-ને</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "3. પોતાનું y તેનું no son lo mismo"
+  },
+  {
+   "tipo": "p",
+   "t": "En español «su» puede ser de cualquiera. En gujarati no: <g>પોતાનું</g> es de la persona que hace la acción, y <g>તેનું</g> (o <g>તેમનું</g>, con respeto) es de otra persona."
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "પરેશ પોતાનું બાઇબલ વાંચે છે.",
+     "lit": "Paresh · su-propia · Biblia · lee · está",
+     "es": "Paresh lee su Biblia (la suya)."
+    },
+    {
+     "gu": "પરેશ તેનું બાઇબલ વાંચે છે.",
+     "lit": "Paresh · de él · Biblia · lee · está",
+     "es": "Paresh lee la Biblia de él (de otro)."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "<g>પોતે</g> = él mismo, y no cambia. <g>પોતાનું</g> = su propio, de la misma persona que hace la acción; cambia como <g>મારું</g>. <g>તેનું</g> = de otra persona."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "«Jehová mismo nos enseña»:",
+   "ops": [
+    "યહોવા પોતે આપણને શીખવે છે.",
+    "યહોવા પોતાનું આપણને શીખવે છે."
+   ],
+   "ok": 0,
+   "exp": ""
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>વીણા ___ દીકરી સાથે આવી.</g> (con su propia hija)",
+   "ops": [
+    "પોતાનો",
+    "પોતાની",
+    "પોતાનું"
+   ],
+   "ok": 1,
+   "exp": "<g>દીકરી</g> es femenino."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Paresh lee su Biblia» (la de él mismo):",
+   "ops": [
+    "પરેશ પોતાનું બાઇબલ વાંચે છે.",
+    "પરેશ તેનું બાઇબલ વાંચે છે."
+   ],
+   "ok": 0,
+   "exp": "La Biblia es del mismo que lee: <g>પોતાનું</g>."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Lo vi yo mismo.",
+   "gu": "મેં પોતે જોયું."
+  }
+ ]
+}

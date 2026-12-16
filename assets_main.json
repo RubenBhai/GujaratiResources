@@ -83,8 +83,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1797346924390,
-      "size": 36245
+      "lastModified": 1797453128250,
+      "size": 36326
     },
     {
       "url": "contenido.js",
@@ -108,13 +108,13 @@
     },
     {
       "url": "curiosos.html",
-      "lastModified": 1797433287428,
-      "size": 3857
+      "lastModified": 1797453128251,
+      "size": 4024
     },
     {
       "url": "curiosos.js",
-      "lastModified": 1797433287429,
-      "size": 10525
+      "lastModified": 1797453128252,
+      "size": 11194
     },
     {
       "url": "descarga_offline.js",
@@ -528,8 +528,8 @@
     },
     {
       "url": "pfd.js",
-      "lastModified": 1796784751262,
-      "size": 19570
+      "lastModified": 1797453128265,
+      "size": 20269
     },
     {
       "url": "pfd_repaso.html",
@@ -538,8 +538,8 @@
     },
     {
       "url": "pfd_repaso.js",
-      "lastModified": 1795215387020,
-      "size": 13840
+      "lastModified": 1797453128266,
+      "size": 14241
     },
     {
       "url": "piensa.html",
@@ -1053,8 +1053,8 @@
     },
     {
       "url": "data/curiosos.json",
-      "lastModified": 1796435162856,
-      "size": 121273
+      "lastModified": 1797453128253,
+      "size": 132100
     },
     {
       "url": "data/destello.js",
