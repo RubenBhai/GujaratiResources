@@ -3,8 +3,8 @@
   "video": {
     "titulo": "Escucha esta conversación",
     "subtitulo": "Antes de empezar",
-    "intro": "Así suena el gujarati en una charla real. Al terminar la lección podrás reconocer y entender algunas letras y palabras de este diálogo!",
-    "audio": "videos/clase_1_1/leccion_1_1_1_video.mp3",
+    "intro": "En la asamblea regional, Manisha saluda a Shriya, la hija mayor de Vina, y conoce a sus dos tíos. Así suena el gujarati en una charla real.",
+    "audio": "videos/clase_1_1/leccion_1_1_1b_video.mp3",
     "altoPorDialogo": 175,
     "subtitulo_fin": "Al terminar la lección",
     "intro_fin": "Es el momento de probar tus conocimientos. ¿Cuántas palabras o frases puedes reconocer?",
@@ -12,11 +12,33 @@
     "titulo_desafio": "¿Te animas a conversar?",
     "intro_desafio": "Ya escuchaste el diálogo muchas veces. Ahora te toca a ti: vas a elegir un personaje y participar en la conversación. ¡Tú puedes!",
     "secuencias": [
-      { "dialogos": [1,2]},
-      { "dialogos": [3,4,5]},
-      { "dialogos": [6,7]},
-      { "dialogos": [8,9]}
-    ]
+      {
+        "dialogos": [
+          1,
+          2
+        ]
+      },
+      {
+        "dialogos": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "dialogos": [
+          6,
+          7
+        ]
+      },
+      {
+        "dialogos": [
+          8,
+          9
+        ]
+      }
+    ],
+    "vertical": "4:3"
   },
   "video_interactivo": {
     "titulo": "Practica la conversación",
@@ -24,14 +46,14 @@
     "intro": "Escoge un personaje. Cuando llegue su turno, te tocará hablar a ti en gujarati. ¡Vamos a practicar!"
   },
   "avatares": {
-    "rahul": {
-      "nombre": "રાહુલભાઈ",
-      "color": "#5F6E4F",
-      "imagen": "imagenes/Clase_1_1/avatar_rahul.jpg"
+    "manisha": {
+      "nombre": "મનિષાબેન",
+      "color": "#A8362A",
+      "imagen": "imagenes/Clase_1_1/avatar_manisha.jpg"
     },
     "shriya": {
       "nombre": "શ્રીયાબેન",
-      "color": "#A8362A",
+      "color": "#B0506A",
       "imagen": "imagenes/Clase_1_1/avatar_shriya.jpg"
     },
     "ritu": {
@@ -49,196 +71,317 @@
   "dialogos": [
     {
       "id": 1,
-      "avatar": "rahul",
-      "lado": "izq",
-      "gujarati": "કેમ છો શ્રીયાબેન?",
-      "espanol": "¿Cómo está Shriya?",
-      "avatarActivo": {
-        "x": 255,
-        "y": 60
-      },
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "કેમ છો, શ્રીયાબેન?",
+      "espanol": "¿Cómo está, Shriya?",
+      "ini": 0.3,
+      "fin": 1.53,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_01.mp3",
+      "imagenFondo": "imagenes/Clase_1_1/D14_Dialogo_Fondo_1.jpg",
       "Burbuja_Posicion": {
-        "x": 292,
-        "y": 344
+        "x": 310,
+        "y": 600,
+        "cola": 310
       },
-      "ini": 0.0,
-      "fin": 1.74,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_01.mp3",
-      "imagenFondo": "imagenes/Clase_1_1/Dialogo_Fondo_1.jpg"
+      "avatarActivo": {
+        "x": 310,
+        "y": 203
+      }
     },
     {
       "id": 2,
       "avatar": "shriya",
-      "lado": "izq",
-      "gujarati": "સારું છે. કેમ છો રાહુલભાઈ?",
-      "espanol": "Bien. ¿Cómo está Rajul?",
-      "avatarActivo": {
-        "x": 440,
-        "y": 112
-      },
+      "lado": "abajo",
+      "gujarati": "સારું છે. કેમ છો, મનિષાબેન?",
+      "espanol": "Bien. ¿Cómo está, Manisha?",
+      "ini": 2.03,
+      "fin": 4.66,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_02.mp3",
       "Burbuja_Posicion": {
-        "x": 499,
-        "y": 308
+        "x": 580,
+        "y": 600,
+        "cola": 580
       },
-      "ini": 1.81,
-      "fin": 4.69,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_02.mp3"
+      "avatarActivo": {
+        "x": 580,
+        "y": 228
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_2_1.png",
+          "x": 447,
+          "y": 424,
+          "ancho": 159,
+          "alto": 298
+        }
+      ]
     },
     {
       "id": 3,
-      "avatar": "rahul",
-      "lado": "izq",
+      "avatar": "manisha",
+      "lado": "abajo",
       "gujarati": "મજામાં. આ મામા છે?",
       "espanol": "Muy bien. ¿Este es tu tío materno?",
-      "avatarActivo": {
-        "x": 255,
-        "y": 60
-      },
+      "ini": 5.16,
+      "fin": 6.97,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3",
       "Burbuja_Posicion": {
-        "x": 292,
-        "y": 344
+        "x": 310,
+        "y": 600,
+        "cola": 310
       },
-      "ini": 4.72,
-      "fin": 6.57,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_03.mp3",
+      "avatarActivo": {
+        "x": 310,
+        "y": 203
+      },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_1.jpg",
-          "x": 118,
-          "y": 68
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_3_1.png",
+          "x": 340,
+          "y": 425,
+          "ancho": 265,
+          "alto": 297
         }
       ]
     },
     {
       "id": 4,
       "avatar": "shriya",
-      "lado": "izq",
+      "lado": "abajo",
       "gujarati": "હા, આ મામા છે, રીતુભાઈ.",
-      "espanol": "Sí, este es mi tío materno, Ritu.",
-      "avatarActivo": {
-        "x": 440,
-        "y": 112
-      },
+      "espanol": "Sí, este es mi tío materno, Ritu (el hermano de mi mamá).",
+      "ini": 7.47,
+      "fin": 9.78,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_04.mp3",
       "Burbuja_Posicion": {
-        "x": 499,
-        "y": 308
+        "x": 580,
+        "y": 600,
+        "cola": 580
       },
-      "burbuja": 4,
-      "ini": 6.67,
-      "fin": 9.319,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_04.mp3",
+      "avatarActivo": {
+        "x": 580,
+        "y": 228
+      },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_2.jpg",
-          "x": 136,
-          "y": 61
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_4_1.png",
+          "x": 340,
+          "y": 228,
+          "ancho": 455,
+          "alto": 540
         }
       ]
     },
     {
       "id": 5,
       "avatar": "shriya",
-      "lado": "izq",
+      "lado": "abajo",
       "gujarati": "અને એ કાકા છે, સોહાનભાઈ.",
-      "espanol": "Y ese es mi tío paterno, Sojan.",
-      "avatarActivo": {
-        "x": 440,
-        "y": 112
-      },
+      "espanol": "Y ese es mi tío paterno, Sohan (el hermano de mi papá).",
+      "ini": 10.28,
+      "fin": 12.71,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_05.mp3",
       "Burbuja_Posicion": {
-        "x": 499,
-        "y": 308
+        "x": 580,
+        "y": 600,
+        "cola": 580
       },
-      "burbuja": 4,
-      "ini": 9.445,
-      "fin": 11.8,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_05.mp3"
+      "avatarActivo": {
+        "x": 580,
+        "y": 228
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_5_1.png",
+          "x": 430,
+          "y": 228,
+          "ancho": 516,
+          "alto": 540
+        }
+      ]
     },
     {
       "id": 6,
-      "avatar": "rahul",
-      "lado": "izq",
-      "gujarati": "નમસ્તે રીતુભાઈ.",
-      "espanol": "Hola Ritu.",
-      "avatarActivo": {
-        "x": 255,
-        "y": 60
-      },
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "નમસ્તે, રીતુભાઈ.",
+      "espanol": "Hola, Ritu.",
+      "ini": 13.21,
+      "fin": 14.95,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_06.mp3",
       "Burbuja_Posicion": {
-        "x": 292,
-        "y": 344
+        "x": 310,
+        "y": 600,
+        "cola": 310
       },
-      "ini": 11.8,
-      "fin": 13.42,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_06.mp3",
+      "avatarActivo": {
+        "x": 310,
+        "y": 203
+      },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_3.jpg",
-          "x": 127,
-          "y": 55
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_6_1.png",
+          "x": 278,
+          "y": 205,
+          "ancho": 136,
+          "alto": 203
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_6_2.png",
+          "x": 430,
+          "y": 388,
+          "ancho": 516,
+          "alto": 358
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_6_3.png",
+          "x": 176,
+          "y": 397,
+          "ancho": 279,
+          "alto": 249
         }
       ]
     },
     {
       "id": 7,
       "avatar": "ritu",
-      "lado": "izq",
-      "gujarati": "નમસ્તે રાહુલભાઈ.",
-      "espanol": "Hola Rajul.",
-      "avatarActivo": {
-        "x": 440,
-        "y": 100
-      },
+      "lado": "abajo",
+      "gujarati": "નમસ્તે, મનિષાબેન.",
+      "espanol": "Hola, Manisha.",
+      "ini": 15.45,
+      "fin": 17.05,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_07.mp3",
       "Burbuja_Posicion": {
-        "x": 499,
-        "y": 308
+        "x": 822,
+        "y": 600,
+        "cola": 822
       },
-      "ini": 13.47,
-      "fin": 15.22,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_07.mp3"
+      "avatarActivo": {
+        "x": 822,
+        "y": 163
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_7_1.png",
+          "x": 746,
+          "y": 163,
+          "ancho": 145,
+          "alto": 92
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_7_2.png",
+          "x": 283,
+          "y": 206,
+          "ancho": 122,
+          "alto": 203
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_7_3.png",
+          "x": 675,
+          "y": 355,
+          "ancho": 299,
+          "alto": 385
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_7_4.png",
+          "x": 176,
+          "y": 397,
+          "ancho": 279,
+          "alto": 249
+        }
+      ]
     },
     {
       "id": 8,
-      "avatar": "rahul",
-      "lado": "izq",
-      "gujarati": "નમસ્તે સોહાનભાઈ.",
-      "espanol": "Hola Sojan.",
-      "avatarActivo": {
-        "x": 255,
-        "y": 60
-      },
+      "avatar": "manisha",
+      "lado": "abajo",
+      "gujarati": "નમસ્તે, સોહાનભાઈ.",
+      "espanol": "Hola, Sohan.",
+      "ini": 17.55,
+      "fin": 18.94,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_08.mp3",
       "Burbuja_Posicion": {
-        "x": 292,
-        "y": 344
+        "x": 310,
+        "y": 600,
+        "cola": 310
       },
-      "ini": 15.23,
-      "fin": 17.21,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_08.mp3",
+      "avatarActivo": {
+        "x": 310,
+        "y": 203
+      },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/Dialogo_Cambio_Escena_4.jpg",
-          "x": 354,
-          "y": 113
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_8_1.png",
+          "x": 748,
+          "y": 163,
+          "ancho": 138,
+          "alto": 85
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_8_2.png",
+          "x": 675,
+          "y": 355,
+          "ancho": 299,
+          "alto": 383
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_8_3.png",
+          "x": 177,
+          "y": 401,
+          "ancho": 275,
+          "alto": 245
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_8_4.png",
+          "x": 302,
+          "y": 273,
+          "ancho": 59,
+          "alto": 59
         }
       ]
     },
     {
       "id": 9,
       "avatar": "sohan",
-      "lado": "izq",
-      "gujarati": "નમસ્તે રાહુલભાઈ.",
-      "espanol": "Hola Rajul.",
-      "avatarActivo": {
-        "x": 440,
-        "y": 100
-      },
+      "lado": "abajo",
+      "gujarati": "નમસ્તે, મનિષાબેન.",
+      "espanol": "Hola, Manisha.",
+      "ini": 19.44,
+      "fin": 21.63,
+      "audio": "audios/clase_1_1/dialogo_1_1_1b_09.mp3",
       "Burbuja_Posicion": {
-        "x": 499,
-        "y": 308
+        "x": 1078,
+        "y": 600,
+        "cola": 1078
       },
-      "ini": 17.33,
-      "fin": 19.42,
-      "audio": "audios/clase_1_1/dialogo_1_1_1_09.mp3"
+      "avatarActivo": {
+        "x": 1078,
+        "y": 168
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_9_1.png",
+          "x": 996,
+          "y": 221,
+          "ancho": 132,
+          "alto": 127
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_9_2.png",
+          "x": 899,
+          "y": 366,
+          "ancho": 338,
+          "alto": 402
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D14_Dialogo_Cambio_Escena_9_3.png",
+          "x": 177,
+          "y": 401,
+          "ancho": 275,
+          "alto": 246
+        }
+      ]
     }
   ]
 }

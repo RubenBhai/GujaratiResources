@@ -42,10 +42,10 @@
    "audio": "audios/clase_1_1/audio_m_kem_chho.mp3",
    "audio2": "audios/clase_1_1/audio_h_kem_chho.mp3",
    "ejemplo": {
-    "gu": "કેમ છો શ્રીયાબેન?",
-    "es": "¿Cómo está Shriya?",
-    "audio": "audios/clase_1_1/dialogo_1_1_1_01.mp3",
-    "quien": "રાહુલભાઈ",
+    "gu": "કેમ છો, શ્રીયાબેન?",
+    "es": "¿Cómo está, Shriya?",
+    "audio": "audios/clase_1_1/dialogo_1_1_1b_01.mp3",
+    "quien": "મનિષાબેન",
     "leccion": "1.1.1"
    }
   },
@@ -118,8 +118,8 @@
    "ejemplo": {
     "gu": "મજામાં. આ મામા છે?",
     "es": "Muy bien. ¿Este es tu tío materno?",
-    "audio": "audios/clase_1_1/dialogo_1_1_1_03.mp3",
-    "quien": "રાહુલભાઈ",
+    "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3",
+    "quien": "મનિષાબેન",
     "leccion": "1.1.1"
    }
   },
@@ -133,8 +133,8 @@
    "audio2": "audios/clase_1_1/audio_h_kaakaa.mp3",
    "ejemplo": {
     "gu": "અને એ કાકા છે, સોહાનભાઈ.",
-    "es": "Y ese es mi tío paterno, Sojan.",
-    "audio": "audios/clase_1_1/dialogo_1_1_1_05.mp3",
+    "es": "Y ese es mi tío paterno, Sohan (el hermano de mi papá).",
+    "audio": "audios/clase_1_1/dialogo_1_1_1b_05.mp3",
     "quien": "શ્રીયાબેન",
     "leccion": "1.1.1"
    }
@@ -176,8 +176,8 @@
    "ejemplo": {
     "gu": "મજામાં. આ મામા છે?",
     "es": "Muy bien. ¿Este es tu tío materno?",
-    "audio": "audios/clase_1_1/dialogo_1_1_1_03.mp3",
-    "quien": "રાહુલભાઈ",
+    "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3",
+    "quien": "મનિષાબેન",
     "leccion": "1.1.1"
    }
   },
@@ -191,8 +191,8 @@
    "audio2": "audios/clase_1_1/audio_alfa_h_e.mp3",
    "ejemplo": {
     "gu": "અને એ કાકા છે, સોહાનભાઈ.",
-    "es": "Y ese es mi tío paterno, Sojan.",
-    "audio": "audios/clase_1_1/dialogo_1_1_1_05.mp3",
+    "es": "Y ese es mi tío paterno, Sohan (el hermano de mi papá).",
+    "audio": "audios/clase_1_1/dialogo_1_1_1b_05.mp3",
     "quien": "શ્રીયાબેન",
     "leccion": "1.1.1"
    }
@@ -208,8 +208,8 @@
    "ejemplo": {
     "gu": "મજામાં. આ મામા છે?",
     "es": "Muy bien. ¿Este es tu tío materno?",
-    "audio": "audios/clase_1_1/dialogo_1_1_1_03.mp3",
-    "quien": "રાહુલભાઈ",
+    "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3",
+    "quien": "મનિષાબેન",
     "leccion": "1.1.1"
    }
   },
@@ -332,9 +332,9 @@
    "audio": "audios/clase_1_1/audio_m_saaru(m)_chhe.mp3",
    "audio2": "audios/clase_1_1/audio_h_saaru(m)_chhe.mp3",
    "ejemplo": {
-    "gu": "સારું છે. કેમ છો રાહુલભાઈ?",
-    "es": "Bien. ¿Cómo está Rajul?",
-    "audio": "audios/clase_1_1/dialogo_1_1_1_02.mp3",
+    "gu": "સારું છે. કેમ છો, મનિષાબેન?",
+    "es": "Bien. ¿Cómo está, Manisha?",
+    "audio": "audios/clase_1_1/dialogo_1_1_1b_02.mp3",
     "quien": "શ્રીયાબેન",
     "leccion": "1.1.1"
    }
@@ -1163,17 +1163,17 @@
  "frases": [
   {
    "leccion": "1.1.1",
-   "gu": "કેમ છો શ્રીયાબેન?",
-   "es": "¿Cómo está Shriya?",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_01.mp3",
-   "quien": "રાહુલભાઈ",
+   "gu": "કેમ છો, શ્રીયાબેન?",
+   "es": "¿Cómo está, Shriya?",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_01.mp3",
+   "quien": "મનિષાબેન",
    "origen": "diálogo"
   },
   {
    "leccion": "1.1.1",
-   "gu": "સારું છે. કેમ છો રાહુલભાઈ?",
-   "es": "Bien. ¿Cómo está Rajul?",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_02.mp3",
+   "gu": "સારું છે. કેમ છો, મનિષાબેન?",
+   "es": "Bien. ¿Cómo está, Manisha?",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_02.mp3",
    "quien": "શ્રીયાબેન",
    "origen": "diálogo"
   },
@@ -1181,55 +1181,55 @@
    "leccion": "1.1.1",
    "gu": "મજામાં. આ મામા છે?",
    "es": "Muy bien. ¿Este es tu tío materno?",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_03.mp3",
-   "quien": "રાહુલભાઈ",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3",
+   "quien": "મનિષાબેન",
    "origen": "diálogo"
   },
   {
    "leccion": "1.1.1",
    "gu": "હા, આ મામા છે, રીતુભાઈ.",
-   "es": "Sí, este es mi tío materno, Ritu.",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_04.mp3",
+   "es": "Sí, este es mi tío materno, Ritu (el hermano de mi mamá).",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_04.mp3",
    "quien": "શ્રીયાબેન",
    "origen": "diálogo"
   },
   {
    "leccion": "1.1.1",
    "gu": "અને એ કાકા છે, સોહાનભાઈ.",
-   "es": "Y ese es mi tío paterno, Sojan.",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_05.mp3",
+   "es": "Y ese es mi tío paterno, Sohan (el hermano de mi papá).",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_05.mp3",
    "quien": "શ્રીયાબેન",
    "origen": "diálogo"
   },
   {
    "leccion": "1.1.1",
-   "gu": "નમસ્તે રીતુભાઈ.",
-   "es": "Hola Ritu.",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_06.mp3",
-   "quien": "રાહુલભાઈ",
+   "gu": "નમસ્તે, રીતુભાઈ.",
+   "es": "Hola, Ritu.",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_06.mp3",
+   "quien": "મનિષાબેન",
    "origen": "diálogo"
   },
   {
    "leccion": "1.1.1",
-   "gu": "નમસ્તે રાહુલભાઈ.",
-   "es": "Hola Rajul.",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_07.mp3",
+   "gu": "નમસ્તે, મનિષાબેન.",
+   "es": "Hola, Manisha.",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_07.mp3",
    "quien": "રીતુભાઈ",
    "origen": "diálogo"
   },
   {
    "leccion": "1.1.1",
-   "gu": "નમસ્તે સોહાનભાઈ.",
-   "es": "Hola Sojan.",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_08.mp3",
-   "quien": "રાહુલભાઈ",
+   "gu": "નમસ્તે, સોહાનભાઈ.",
+   "es": "Hola, Sohan.",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_08.mp3",
+   "quien": "મનિષાબેન",
    "origen": "diálogo"
   },
   {
    "leccion": "1.1.1",
-   "gu": "નમસ્તે રાહુલભાઈ.",
-   "es": "Hola Rajul.",
-   "audio": "audios/clase_1_1/dialogo_1_1_1_09.mp3",
+   "gu": "નમસ્તે, મનિષાબેન.",
+   "es": "Hola, Manisha.",
+   "audio": "audios/clase_1_1/dialogo_1_1_1b_09.mp3",
    "quien": "સોહાનભાઈ",
    "origen": "diálogo"
   },
@@ -1877,74 +1877,74 @@
  "dialogos": [
   {
    "leccion": "1.1.1",
-   "titulo": "Así suena el gujarati en una charla real. Al terminar la lección podrás reconocer y entender algunas letras y palabras de este diálogo!",
+   "titulo": "En la asamblea regional, Manisha saluda a Shriya, la hija mayor de Vina, y conoce a sus dos tíos. Así suena el gujarati en una charla real.",
    "lineas": [
     {
-     "quien": "રાહુલભાઈ",
-     "color": "#5F6E4F",
-     "gu": "કેમ છો શ્રીયાબેન?",
-     "es": "¿Cómo está Shriya?",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_01.mp3"
+     "quien": "મનિષાબેન",
+     "color": "#A8362A",
+     "gu": "કેમ છો, શ્રીયાબેન?",
+     "es": "¿Cómo está, Shriya?",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_01.mp3"
     },
     {
      "quien": "શ્રીયાબેન",
-     "color": "#A8362A",
-     "gu": "સારું છે. કેમ છો રાહુલભાઈ?",
-     "es": "Bien. ¿Cómo está Rajul?",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_02.mp3"
+     "color": "#B0506A",
+     "gu": "સારું છે. કેમ છો, મનિષાબેન?",
+     "es": "Bien. ¿Cómo está, Manisha?",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_02.mp3"
     },
     {
-     "quien": "રાહુલભાઈ",
-     "color": "#5F6E4F",
+     "quien": "મનિષાબેન",
+     "color": "#A8362A",
      "gu": "મજામાં. આ મામા છે?",
      "es": "Muy bien. ¿Este es tu tío materno?",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_03.mp3"
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3"
     },
     {
      "quien": "શ્રીયાબેન",
-     "color": "#A8362A",
+     "color": "#B0506A",
      "gu": "હા, આ મામા છે, રીતુભાઈ.",
-     "es": "Sí, este es mi tío materno, Ritu.",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_04.mp3"
+     "es": "Sí, este es mi tío materno, Ritu (el hermano de mi mamá).",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_04.mp3"
     },
     {
      "quien": "શ્રીયાબેન",
-     "color": "#A8362A",
+     "color": "#B0506A",
      "gu": "અને એ કાકા છે, સોહાનભાઈ.",
-     "es": "Y ese es mi tío paterno, Sojan.",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_05.mp3"
+     "es": "Y ese es mi tío paterno, Sohan (el hermano de mi papá).",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_05.mp3"
     },
     {
-     "quien": "રાહુલભાઈ",
-     "color": "#5F6E4F",
-     "gu": "નમસ્તે રીતુભાઈ.",
-     "es": "Hola Ritu.",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_06.mp3"
+     "quien": "મનિષાબેન",
+     "color": "#A8362A",
+     "gu": "નમસ્તે, રીતુભાઈ.",
+     "es": "Hola, Ritu.",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_06.mp3"
     },
     {
      "quien": "રીતુભાઈ",
      "color": "#B8863D",
-     "gu": "નમસ્તે રાહુલભાઈ.",
-     "es": "Hola Rajul.",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_07.mp3"
+     "gu": "નમસ્તે, મનિષાબેન.",
+     "es": "Hola, Manisha.",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_07.mp3"
     },
     {
-     "quien": "રાહુલભાઈ",
-     "color": "#5F6E4F",
-     "gu": "નમસ્તે સોહાનભાઈ.",
-     "es": "Hola Sojan.",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_08.mp3"
+     "quien": "મનિષાબેન",
+     "color": "#A8362A",
+     "gu": "નમસ્તે, સોહાનભાઈ.",
+     "es": "Hola, Sohan.",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_08.mp3"
     },
     {
      "quien": "સોહાનભાઈ",
      "color": "#4A6B8A",
-     "gu": "નમસ્તે રાહુલભાઈ.",
-     "es": "Hola Rajul.",
-     "audio": "audios/clase_1_1/dialogo_1_1_1_09.mp3"
+     "gu": "નમસ્તે, મનિષાબેન.",
+     "es": "Hola, Manisha.",
+     "audio": "audios/clase_1_1/dialogo_1_1_1b_09.mp3"
     }
    ],
    "avatares": [
-    "imagenes/Clase_1_1/avatar_rahul.jpg",
+    "imagenes/Clase_1_1/avatar_manisha.jpg",
     "imagenes/Clase_1_1/avatar_shriya.jpg",
     "imagenes/Clase_1_1/avatar_ritu.jpg",
     "imagenes/Clase_1_1/avatar_sohan.jpg"
