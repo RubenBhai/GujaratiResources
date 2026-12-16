@@ -1,0 +1,15 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.4.2",
+  "siguiente_leccion": "leccion_intro.html?leccion=1.4.3",
+  "letras": [
+    {
+      "consonante": "ષ",
+      "detalle": "Ya la conoces: es la de <span class=\"gu\">મનિષા</span>. Se escribe distinto, pero hoy se dice igual que la <span class=\"gu\">શ</span>: <strong class=\"det-p det-s\">sha</strong>. Sale sobre todo en palabras que vienen del sánscrito: <span class=\"gu\">ભાષા</span> (idioma), <span class=\"gu\">વર્ષ</span> (año), <span class=\"gu\">શિષ્ય</span> (discípulo)",
+      "audio": "audios/clase_1_1/audio_alfa_m_ssa.mp3",
+      "reto_flash_json": "Leccion_1_4_2_c1",
+      "plana": "leccion_plana.html?leccion=1.4.2&item=1"
+    }
+  ]
+}

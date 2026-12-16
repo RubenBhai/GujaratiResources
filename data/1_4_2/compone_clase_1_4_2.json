@@ -1,0 +1,224 @@
+{
+  "leccion": "1.4.2",
+  "boton_comprobar": "Comprobar",
+  "sonido_correcto": "audios/clase_1_1/Clase_1_1_Correcto.mp3",
+  "sonido_incorrecto": "audios/clase_1_1/Clase_1_1_Incorrecto.mp3",
+  "banco_palabras": [
+    {
+      "gujarati": "મેં",
+      "audio": "audios/clase_1_1/audio_m_me(m).mp3"
+    },
+    {
+      "gujarati": "પાઠ",
+      "audio": "audios/clase_1_1/audio_m_paatth.mp3"
+    },
+    {
+      "gujarati": "વાંચ્યો",
+      "audio": "audios/clase_1_1/audio_m_vaa(m)chyo.mp3"
+    },
+    {
+      "gujarati": "તમે",
+      "audio": "audios/clase_1_1/audio_m_tame.mp3"
+    },
+    {
+      "gujarati": "શું",
+      "audio": "audios/clase_1_1/audio_m_shu(m).mp3"
+    },
+    {
+      "gujarati": "વાંચ્યું",
+      "audio": "audios/clase_1_1/audio_m_vaa(m)chyu(m).mp3"
+    },
+    {
+      "gujarati": "ઈસુએ",
+      "audio": "audios/clase_1_1/audio_m_iisue.mp3"
+    },
+    {
+      "gujarati": "કહ્યું",
+      "audio": "audios/clase_1_1/audio_m_kahyu(m).mp3"
+    },
+    {
+      "gujarati": "મનિષાએ",
+      "audio": "audios/clase_1_1/audio_m_manissaae.mp3"
+    },
+    {
+      "gujarati": "કલમ",
+      "audio": "audios/clase_1_1/audio_m_kalam.mp3"
+    },
+    {
+      "gujarati": "બતાવી",
+      "audio": "audios/clase_1_1/audio_m_bataavii.mp3"
+    },
+    {
+      "gujarati": "ભરતે",
+      "audio": "audios/clase_1_1/audio_m_bharte.mp3"
+    },
+    {
+      "gujarati": "દરવાજો",
+      "audio": "audios/clase_1_1/audio_m_darvaajo.mp3"
+    },
+    {
+      "gujarati": "ખોલ્યો",
+      "audio": "audios/clase_1_1/audio_m_kholyo.mp3"
+    },
+    {
+      "gujarati": "આપણે",
+      "audio": "audios/clase_1_1/audio_m_aapne.mp3"
+    },
+    {
+      "gujarati": "ચા",
+      "audio": "audios/clase_1_1/audio_m_chaa.mp3"
+    },
+    {
+      "gujarati": "પીધી",
+      "audio": "audios/clase_1_1/audio_m_piidhii.mp3"
+    },
+    {
+      "gujarati": "સીમાએ",
+      "audio": "audios/clase_1_1/audio_m_siimaae.mp3"
+    },
+    {
+      "gujarati": "એક",
+      "audio": "audios/clase_1_1/audio_m_ek.mp3"
+    },
+    {
+      "gujarati": "સવાલ",
+      "audio": "audios/clase_1_1/audio_m_savaal.mp3"
+    },
+    {
+      "gujarati": "પૂછ્યો",
+      "audio": "audios/clase_1_1/audio_m_puuchhyo.mp3"
+    },
+    {
+      "gujarati": "અમે",
+      "audio": "audios/clase_1_1/audio_m_ame.mp3"
+    },
+    {
+      "gujarati": "પ્રાર્થના",
+      "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3"
+    },
+    {
+      "gujarati": "વિશે",
+      "audio": "audios/clase_1_1/audio_m_vishe.mp3"
+    },
+    {
+      "gujarati": "તેને",
+      "audio": "audios/clase_1_1/audio_m_tene.mp3"
+    },
+    {
+      "gujarati": "ફોન",
+      "audio": "audios/clase_1_1/audio_m_fon.mp3"
+    },
+    {
+      "gujarati": "કર્યો",
+      "audio": "audios/clase_1_1/audio_m_karyo.mp3"
+    },
+    {
+      "gujarati": "આનો",
+      "audio": "audios/clase_1_1/audio_m_aano.mp3"
+    },
+    {
+      "gujarati": "અર્થ",
+      "audio": "audios/clase_1_1/audio_m_arth.mp3"
+    },
+    {
+      "gujarati": "થાય",
+      "audio": "audios/clase_1_1/audio_m_thaay.mp3"
+    }
+  ],
+  "oraciones": [
+    {
+      "id": "1",
+      "palabras": [
+        "મેં",
+        "પાઠ",
+        "વાંચ્યો"
+      ],
+      "espanol": "leí la lección"
+    },
+    {
+      "id": "2",
+      "palabras": [
+        "તમે",
+        "શું",
+        "વાંચ્યું"
+      ],
+      "espanol": "¿qué leyó?"
+    },
+    {
+      "id": "3",
+      "palabras": [
+        "ઈસુએ",
+        "શું",
+        "કહ્યું"
+      ],
+      "espanol": "¿qué dijo Jesús?"
+    },
+    {
+      "id": "4",
+      "palabras": [
+        "મનિષાએ",
+        "કલમ",
+        "બતાવી"
+      ],
+      "espanol": "Manisha mostró el versículo"
+    },
+    {
+      "id": "5",
+      "palabras": [
+        "ભરતે",
+        "દરવાજો",
+        "ખોલ્યો"
+      ],
+      "espanol": "Bharat abrió la puerta"
+    },
+    {
+      "id": "6",
+      "palabras": [
+        "આપણે",
+        "ચા",
+        "પીધી"
+      ],
+      "espanol": "nos tomamos el té"
+    },
+    {
+      "id": "7",
+      "palabras": [
+        "સીમાએ",
+        "એક",
+        "સવાલ",
+        "પૂછ્યો"
+      ],
+      "espanol": "Seema hizo una pregunta"
+    },
+    {
+      "id": "8",
+      "palabras": [
+        "અમે",
+        "પ્રાર્થના",
+        "વિશે",
+        "વાંચ્યું"
+      ],
+      "espanol": "leímos sobre la oración"
+    },
+    {
+      "id": "9",
+      "palabras": [
+        "મેં",
+        "તેને",
+        "ફોન",
+        "કર્યો"
+      ],
+      "espanol": "lo (o la) llamé por teléfono"
+    },
+    {
+      "id": "10",
+      "palabras": [
+        "આનો",
+        "અર્થ",
+        "શું",
+        "થાય"
+      ],
+      "espanol": "¿qué significa esto?"
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+ "leccion": "1.4.R",
+ "video": {
+  "titulo": "Escucha esta conversación",
+  "subtitulo": "Antes de empezar",
+  "intro": "Al salir de la reunión, Bharat conoce a alguien que va desde hace poco y está aprendiendo gujarati: eres tú. Todo lo que dicen ya lo sabes leer.",
+  "audio": "videos/clase_1_1/leccion_1_4_R_video.mp3",
+  "altoPorDialogo": 175,
+  "subtitulo_fin": "Al terminar la lección",
+  "intro_fin": "Es el momento de probar tus conocimientos. ¿Cuántas palabras o frases puedes reconocer?",
+  "subtitulo_desafio": "El desafío final",
+  "titulo_desafio": "¿Te animas a conversar?",
+  "intro_desafio": "Ya escuchaste el diálogo muchas veces. Ahora te toca a ti: elige un personaje y participa en la conversación.",
+  "secuencias": [
+   {
+    "dialogos": [
+     1,
+     2
+    ]
+   },
+   {
+    "dialogos": [
+     3,
+     4
+    ]
+   },
+   {
+    "dialogos": [
+     5,
+     6
+    ]
+   },
+   {
+    "dialogos": [
+     7,
+     8
+    ]
+   },
+   {
+    "dialogos": [
+     9,
+     10
+    ]
+   },
+   {
+    "dialogos": [
+     11,
+     12
+    ]
+   },
+   {
+    "dialogos": [
+     13,
+     14
+    ]
+   },
+   {
+    "dialogos": [
+     15,
+     16
+    ]
+   }
+  ],
+  "vertical": "4:3"
+ },
+ "video_interactivo": {
+  "titulo": "Practica la conversación",
+  "subtitulo": "Tu turno de hablar",
+  "intro": "Escoge un personaje. Cuando llegue su turno, te tocará hablar a ti en gujarati. ¡Vamos a practicar!"
+ },
+ "avatares": {
+  "bharat": {
+   "nombre": "ભરતભાઈ",
+   "color": "#2F5D8A",
+   "imagen": "imagenes/Clase_1_1/avatar_bharat.jpg"
+  },
+  "tú": {
+   "nombre": "તું",
+   "color": "#7A4E9A",
+   "imagen": "imagenes/Clase_1_1/avatar_tu.jpg"
+  }
+ },
+ "imagenAvatarActivo": "imagenes/Clase_1_1/avatarActivo.jpg",
+ "dialogos": [
+  {
+   "id": 1,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "નમસ્તે! હું ભરત. આજે હું પહેલી વાર સભામાં આવ્યો.",
+   "espanol": "¡Hola! Soy Bharat. Hoy vine por primera vez a la reunión.",
+   "ini": 0.3,
+   "fin": 4.46,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_01.mp3",
+   "imagenFondo": "imagenes/Clase_1_1/D13_Dialogo_Fondo_1.jpg",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   }
+  },
+  {
+   "id": 2,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "નમસ્તે, ભરતભાઈ! તમને મળીને આનંદ થયો.",
+   "espanol": "¡Hola, Bharat! Mucho gusto en conocerlo.",
+   "ini": 4.96,
+   "fin": 8.82,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_02.mp3",
+   "Burbuja_Posicion": {
+    "x": 1050,
+    "y": 600,
+    "cola": 643
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_2_1.png",
+     "x": 318,
+     "y": 290,
+     "ancho": 618,
+     "alto": 478
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "અરે, તમને ગુજરાતી આવડે છે?",
+   "espanol": "¡Vaya! ¿Usted sabe gujarati?",
+   "ini": 9.32,
+   "fin": 11.65,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_03.mp3",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_3_1.png",
+     "x": 473,
+     "y": 187,
+     "ancho": 102,
+     "alto": 119
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_3_2.png",
+     "x": 309,
+     "y": 293,
+     "ancho": 626,
+     "alto": 475
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_3_3.png",
+     "x": 513,
+     "y": 134,
+     "ancho": 65,
+     "alto": 60
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "થોડું થોડું. હું હજી ગુજરાતી શીખું છું.",
+   "espanol": "Un poquito. Todavía estoy aprendiendo gujarati.",
+   "ini": 12.15,
+   "fin": 15.58,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_04.mp3",
+   "Burbuja_Posicion": {
+    "x": 1050,
+    "y": 600,
+    "cola": 191
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_4_1.png",
+     "x": 406,
+     "y": 64,
+     "ancho": 200,
+     "alto": 243
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_4_2.png",
+     "x": 0,
+     "y": 312,
+     "ancho": 483,
+     "alto": 456
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "વાહ! તમે ગુજરાતી ક્યાં શીખ્યા?",
+   "espanol": "¡Qué bien! ¿Dónde aprendió gujarati?",
+   "ini": 16.08,
+   "fin": 18.35,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_05.mp3",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_5_1.png",
+     "x": 406,
+     "y": 64,
+     "ancho": 200,
+     "alto": 242
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_5_2.png",
+     "x": 0,
+     "y": 364,
+     "ancho": 487,
+     "alto": 404
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "સભામાં અને એક ઍપમાં. આજે મેં ત્રણ નવા શબ્દો યાદ કર્યા!",
+   "espanol": "En la reunión y en una aplicación. ¡Hoy me aprendí tres palabras nuevas!",
+   "ini": 18.85,
+   "fin": 23.9,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_06.mp3",
+   "Burbuja_Posicion": {
+    "x": 1050,
+    "y": 600,
+    "cola": 317
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_6_1.png",
+     "x": 111,
+     "y": 337,
+     "ancho": 476,
+     "alto": 431
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "સરસ! જુઓ, તે પરેશભાઈ છે. શનિવારે તે અમારા ઘરે આવ્યા. તે બહુ સારી વ્યક્તિ છે.",
+   "espanol": "¡Qué bien! Mire, ese es Paresh. El sábado vino a nuestra casa. Es una persona muy buena.",
+   "ini": 24.4,
+   "fin": 31.77,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_07.mp3",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_7_1.png",
+     "x": 112,
+     "y": 64,
+     "ancho": 588,
+     "alto": 704
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "માફ કરશો, મને સમજાયું નહિ. જરા ધીમે બોલશો?",
+   "espanol": "Perdón, no entendí. ¿Puede hablar un poco más despacio?",
+   "ini": 32.27,
+   "fin": 36.48,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_08.mp3",
+   "Burbuja_Posicion": {
+    "x": 1050,
+    "y": 600,
+    "cola": 216
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_8_1.png",
+     "x": 0,
+     "y": 65,
+     "ancho": 699,
+     "alto": 703
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "હા, જરૂર. જુઓ… તે પરેશભાઈ છે. શનિવારે… તે અમારા ઘરે… આવ્યા. તે… બહુ સારી… વ્યક્તિ છે.",
+   "espanol": "Sí, claro. Mire… ese es Paresh. El sábado… vino… a nuestra casa. Es… una persona… muy buena.",
+   "ini": 36.98,
+   "fin": 44.17,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_09.mp3",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_9_1.png",
+     "x": 0,
+     "y": 345,
+     "ancho": 607,
+     "alto": 423
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "હવે સમજાયું. પણ “વ્યક્તિ” એટલે શું?",
+   "espanol": "Ahora sí entendí. Pero ¿qué quiere decir «વ્યક્તિ»?",
+   "ini": 44.67,
+   "fin": 47.39,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_10.mp3",
+   "Burbuja_Posicion": {
+    "x": 1050,
+    "y": 600,
+    "cola": 241
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_10_1.png",
+     "x": 38,
+     "y": 186,
+     "ancho": 537,
+     "alto": 582
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "વ્યક્તિ એટલે માણસ. પરેશભાઈએ મને કહ્યું કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+   "espanol": "વ્યક્તિ quiere decir «persona». Paresh me dijo que Jehová también escucha mi oración.",
+   "ini": 47.89,
+   "fin": 54.7,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_11.mp3",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_11_1.png",
+     "x": 39,
+     "y": 185,
+     "ancho": 664,
+     "alto": 583
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "હા, એ સાચી વાત છે!",
+   "espanol": "¡Sí, es verdad!",
+   "ini": 55.2,
+   "fin": 57.33,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_12.mp3",
+   "Burbuja_Posicion": {
+    "x": 1050,
+    "y": 600,
+    "cola": 156
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_12_1.png",
+     "x": 0,
+     "y": 299,
+     "ancho": 703,
+     "alto": 469
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "તમે તો કેટલું સરસ ગુજરાતી બોલો છો!",
+   "espanol": "¡Pero qué bien habla usted gujarati!",
+   "ini": 57.83,
+   "fin": 60.73,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_13.mp3",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_13_1.png",
+     "x": 452,
+     "y": 135,
+     "ancho": 132,
+     "alto": 126
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_13_2.png",
+     "x": 0,
+     "y": 315,
+     "ancho": 490,
+     "alto": 453
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "આભાર! હું ધીમે ધીમે શીખું છું. ગુજરાતીમાં આને શું કહેવાય?",
+   "espanol": "¡Gracias! Voy aprendiendo poco a poco. ¿Cómo se dice esto en gujarati? (señala el Salón)",
+   "ini": 61.23,
+   "fin": 66.28,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_14.mp3",
+   "Burbuja_Posicion": {
+    "x": 400,
+    "y": 600,
+    "cola": 1124
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_14_1.png",
+     "x": 378,
+     "y": 64,
+     "ancho": 241,
+     "alto": 287
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_14_2.png",
+     "x": 309,
+     "y": 313,
+     "ancho": 181,
+     "alto": 453
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_14_3.png",
+     "x": 817,
+     "y": 364,
+     "ancho": 544,
+     "alto": 404
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "avatar": "bharat",
+   "lado": "abajo",
+   "gujarati": "પ્રાર્થનાઘર: પ્રાર્થના અને ઘર! આવતા રવિવારે ફરી મળીશું?",
+   "espanol": "પ્રાર્થનાઘર, el Salón del Reino: ¡oración y casa! ¿Nos vemos otra vez el próximo domingo?",
+   "ini": 66.78,
+   "fin": 71.48,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_15.mp3",
+   "Burbuja_Posicion": {
+    "x": 515,
+    "y": 600,
+    "cola": 515
+   },
+   "avatarActivo": {
+    "x": 515,
+    "y": 65
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_15_1.png",
+     "x": 422,
+     "y": 65,
+     "ancho": 197,
+     "alto": 269
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_15_2.png",
+     "x": 152,
+     "y": 304,
+     "ancho": 290,
+     "alto": 462
+    },
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_15_3.png",
+     "x": 817,
+     "y": 365,
+     "ancho": 544,
+     "alto": 403
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "avatar": "tú",
+   "lado": "abajo",
+   "gujarati": "હા, ચોક્કસ! આવજો!",
+   "espanol": "¡Sí, claro! ¡Hasta luego!",
+   "ini": 71.98,
+   "fin": 74.44,
+   "audio": "audios/clase_1_1/dialogo_1_4_R_16.mp3",
+   "Burbuja_Posicion": {
+    "x": 1050,
+    "y": 600,
+    "cola": 178
+   },
+   "coordenada_escena": [
+    {
+     "imagen": "imagenes/Clase_1_1/D13_Dialogo_Cambio_Escena_16_1.png",
+     "x": 0,
+     "y": 203,
+     "ancho": 438,
+     "alto": 565
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+  "leccion": "1.4.3",
+  "anterior": "contenido_modulo.html?modulo=1.4",
+  "home": "contenido_modulo.html?modulo=1.4",
+  "empezar": "leccion_letra.html?leccion=1.4.3&item=1",
+  "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+  "pantallas": [
+    {
+      "badge": "Lección 3 · Módulo 4",
+      "titulo": "Está escrito que…",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">બાઇબલમાં લખ્યું છે કે…</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">En la Biblia está escrito que…</span></p>"
+        },
+        {
+          "tipo": "info-box",
+          "html": "<p>En esta lección aprenderás las letras dobles, <strong>ક્ષ</strong>, <strong>જ્ઞ</strong> y cualquier unión de letras: <strong>desde hoy puedes leer todo</strong>. Con <strong>કે</strong> podrás <strong>contar lo que te dijeron</strong>, lo que piensas y lo que no sabías.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "મ્મ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "mm"
+              },
+              {
+                "tipo": "texto",
+                "valor": "una consonante doble: se dice un poquito más larga: <span class=\"gu\">મમ્મી</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ક્ષ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "ksha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "ક + ષ, como una letra propia: <span class=\"gu\">સાક્ષી</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "જ્ઞ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "gna"
+              },
+              {
+                "tipo": "texto",
+                "valor": "જ + ઞ: en gujarati suena «gn»: <span class=\"gu\">આજ્ઞા</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ક્ત"
+              },
+              {
+                "tipo": "acento",
+                "valor": "kta"
+              },
+              {
+                "tipo": "texto",
+                "valor": "cualquier unión: casi siempre la primera queda a la mitad: <span class=\"gu\">વ્યક્તિ</span>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 2
+      },
+      "boton_secundario": {
+        "tipo": "href",
+        "texto": "⏭️ Siguiente lección",
+        "destino": "leccion_intro.html?leccion=1.4.R"
+      }
+    },
+    {
+      "badge": "Desde hoy lees todo",
+      "titulo": "Cualquier unión",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Casi siempre la primera letra pierde su palo y queda a la mitad, pegada a la siguiente, como la <span class=\"gu\">સ્ત</span> de <span class=\"gu\">નમસ્તે</span>. Las letras sin palo (<span class=\"gu\">દ ટ ઠ ડ</span>) se quedan enteras, y la siguiente va debajo o con la rayita <span class=\"gu\">દ્</span>. <span class=\"gu\">ત</span> + <span class=\"gu\">ત</span> tiene forma propia: <span class=\"gu\">ત્ત</span>. Si una no la reconoces, sepárala en sus dos letras.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Unión",
+            "Son",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ક્ત"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ક + ત"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ફક્ત</span> / <span class=\"gu\">વ્યક્તિ</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "બ્દ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "બ + દ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">શબ્દ</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "સ્વ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "સ + વ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">સ્વર્ગ</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ત્ન"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ત + ન"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">પત્ની</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "દ્વ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "દ + વ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">દ્વારા</span> (por medio de)"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "દ્ધ"
+              },
+              {
+                "tipo": "gu",
+                "valor": "દ + ધ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">શુદ્ધ</span> (puro)"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ત્ત"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ત + ત"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ઉત્તેજન</span> (ánimo)"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 3
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 1
+      }
+    },
+    {
+      "badge": "Resumen",
+      "titulo": "Las consonantes y sus matras",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Mira cómo se combinan ક્ષ y જ્ઞ con las matras que ya conoces:</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gujarati",
+            "Sonido",
+            "Matra",
+            "Letra+Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ક્ષ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ksha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ા"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ક્ષ + ા  =  ક્ષા (kshaa)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ક્ષ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ksha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ી"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ક્ષ + ી  =  ક્ષી (kshii)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "જ્ઞ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>gna</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ા"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>જ્ઞ + ા  =  જ્ઞા (gnaa)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "જ્ઞ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>gna</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ે"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>જ્ઞ + ે  =  જ્ઞે (gne)</strong>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "empezar_leccion",
+        "texto": "¡Empezar la lección! →"
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 2
+      }
+    }
+  ]
+}

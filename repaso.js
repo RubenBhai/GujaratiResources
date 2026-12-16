@@ -10,7 +10,10 @@
   var idx = 0, frase = false, turno = null;
 
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function marcar(fr, pal) { var h = E(fr), t = E(pal); return t ? h.split(t).join('<mark>' + t + '</mark>') : h; }
+  function marcar(fr, pal) {   // el resaltado sigue con los signos que se unen a la letra (matras, anusvara, virama + consonante): no parte la letra
+    var h = E(fr), t = E(pal); if (!t) return h;
+    return h.replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:\u0ACD[\u0A95-\u0AB9]|[\u0A81-\u0A83\u0ABC-\u0ACC])*', 'g'), function (m) { return '<mark>' + m + '</mark>'; });
+  }
   function parar() { cola = []; player.pause(); if (sonando) sonando.classList.remove('sonando'); sonando = null; $app.querySelectorAll('.item.activa').forEach(function (x) { x.classList.remove('activa'); }); }
   function oir(src, btn, fin) {
     if (!src) return;

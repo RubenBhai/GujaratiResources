@@ -4,7 +4,7 @@
   "home": "contenido.html",
   "badge": "Cuenta lo que pasó y lee todo",
   "titulo": "Lo que vas a aprender",
-  "subtitulo_html": "<span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ઘરે કોણ છે?</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">¿Quién está en casa?</span><br><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">લખ્યું છે</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">Está escrito</span><br><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ઈસુએ કહ્યું</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">Jesús dijo</span>",
+  "subtitulo_html": "<span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ઘરે કોણ છે?</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">¿Quién está en casa?</span><br><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ઈસુએ કહ્યું</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">Jesús dijo</span><br><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">લખ્યું છે</span> - <span style=\"color:var(--rojo-ladrillo);font-weight:600\">Está escrito</span>",
   "secciones": [
     {
       "tipo": "info_box",
@@ -27,21 +27,21 @@
           "numero": 2,
           "titulo": "ઈસુએ કહ્યું - Jesús dijo",
           "sub_html": "consonante: <strong>ષ</strong><br>la ર unida a otra letra: <strong>પ્ર ત્ર શ્ર</strong><br>el pasado con cosa: <strong>મેં કહ્યું</strong>",
-          "estado": "proxima",
+          "estado": "activa",
           "codigo_leccion": "1.4.2"
         },
         {
           "numero": 3,
           "titulo": "લખ્યું છે કે… - está escrito que…",
           "sub_html": "letras dobles: <strong>મમ્મી, પપ્પા</strong><br>y las últimas: <strong>ક્ષ જ્ઞ</strong><br><strong>કે</strong>, «que»",
-          "estado": "proxima",
+          "estado": "activa",
           "codigo_leccion": "1.4.3"
         },
         {
           "numero": 4,
-          "titulo": "Repaso: ya lees todo",
+          "titulo": "Repaso: tú, aprendiendo gujarati",
           "sub_html": "repasa el módulo 1.4<br>nota especial: <strong>lo que pasó y lo que hice (આવ્યો · મેં કહ્યું)</strong>",
-          "estado": "proxima",
+          "estado": "activa",
           "codigo_leccion": "1.4.R"
         }
       ]

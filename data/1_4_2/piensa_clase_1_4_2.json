@@ -1,0 +1,237 @@
+{
+  "leccion": "1.4.2",
+  "titulo": "¡A pensar!",
+  "intro": "Escucha, lee o mira, y responde. Entiende lo que pasa y elige la respuesta correcta.",
+  "actividades": [
+    {
+      "id": "a1",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "મેં પાઠ વાંચ્યો."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué dice?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Leí la lección.",
+              "correcta": true
+            },
+            {
+              "texto": "Voy a leer la lección."
+            },
+            {
+              "texto": "Estoy leyendo la lección."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_2_02.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Cuántas veces leyó Seema la lección?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Dos veces.",
+              "correcta": true
+            },
+            {
+              "texto": "Una vez."
+            },
+            {
+              "texto": "Tres veces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_2_06.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿De qué les habló Jesús primero a los discípulos?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Del nombre de Dios.",
+              "correcta": true
+            },
+            {
+              "texto": "De la comida."
+            },
+            {
+              "texto": "Del trabajo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_2_10.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Quién llegó temprano?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Bharat, el esposo de Seema.",
+              "correcta": true
+            },
+            {
+              "texto": "Manisha."
+            },
+            {
+              "texto": "Seema."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_praarthanaa_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_bhaassaa_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_mitra_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_mitra.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_mitra_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_shaastra_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_varss_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_2_15.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Ordena la segunda frase que escuchaste",
+          "modo": "ordenar",
+          "respuesta": [
+            "ઈસુએ",
+            "બહુ",
+            "સરસ",
+            "વાત",
+            "કહી"
+          ],
+          "distractores": [
+            "કહ્યો",
+            "ઈસુ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "dije (lo dice un hombre o una mujer)"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Elige la frase",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "મેં કહ્યું.",
+              "correcta": true
+            },
+            {
+              "texto": "હું કહ્યું."
+            },
+            {
+              "texto": "મને કહ્યું."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "તમે શું વાંચ્યું?"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "¿Qué leyó?",
+              "correcta": true
+            },
+            {
+              "texto": "¿Qué va a leer?"
+            },
+            {
+              "texto": "¿Qué está leyendo?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

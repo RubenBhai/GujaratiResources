@@ -1,0 +1,167 @@
+{
+ "leccion": "1.4.R",
+ "home": "leccion_intro.html?leccion=1.4.R",
+ "salir": "contenido_modulo.html?modulo=1.4",
+ "fin": "video.html?leccion=1.4.R&next=repaso.html%3Fleccion%3D1.4.R%23dialogo",
+ "terminar": "video.html?leccion=1.4.R&next=repaso.html%3Fleccion%3D1.4.R%23dialogo",
+ "terminar_texto": "Diálogo →",
+ "fin_texto": "Al diálogo →",
+ "intro": {
+  "titulo": "Nota especial: dos maneras de contar el pasado",
+  "texto": "Antes del diálogo, juntas lo del módulo: <strong>lo que pasó</strong> (<span class=\"gu\">હું આવ્યો</span>), <strong>lo que hice</strong> (<span class=\"gu\">મેં કહ્યું</span>) y <strong>lo que alguien dijo</strong> (<span class=\"gu\">… કહ્યું કે …</span>)."
+ },
+ "notas": [
+  {
+   "destacado": true,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "Ya sabes contar el pasado de dos maneras. <strong>Lo que pasó</strong> (sin cosa, 1.4.1): el verbo va con la persona, <span class=\"gu\">હું આવ્યો · હું આવી · પરેશભાઈ આવ્યા</span>. <strong>Lo que hice</strong> (con cosa, 1.4.2): la persona lleva <span class=\"gu\">-એ</span> y el verbo va con la cosa, <span class=\"gu\">મેં પાઠ વાંચ્યો · મેં વાત કહી</span>."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "હું સભામાં આવ્યો.",
+     "detalle": "sin cosa · va con હું (hombre)",
+     "significado": "vine a la reunión",
+     "audio": "audios/clase_1_1/nota_1_4_R_01.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "હું સભામાં આવી.",
+     "detalle": "sin cosa · va con હું (mujer)",
+     "significado": "vine a la reunión",
+     "audio": "audios/clase_1_1/nota_1_4_R_02.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "મેં પાઠ વાંચ્યો.",
+     "detalle": "con cosa · va con પાઠ",
+     "significado": "leí la lección (hombre o mujer)",
+     "audio": "audios/clase_1_1/nota_1_4_R_03.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "મેં કલમ વાંચી.",
+     "detalle": "con cosa · va con કલમ",
+     "significado": "leí el versículo (hombre o mujer)",
+     "audio": "audios/clase_1_1/nota_1_4_R_04.mp3"
+    }
+   ]
+  },
+  {
+   "destacado": true,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "Para contar <strong>lo que alguien dijo</strong> (1.4.3), después de <span class=\"gu\">કહ્યું</span> va <span class=\"gu\">કે</span>. El tiempo se queda como lo dijo: Seema dijo «vendrá» (<span class=\"gu\">આવશે</span>) y queda <span class=\"gu\">આવશે</span>; en español lo pasamos a «vendría»."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "સીમાએ કહ્યું કે પરેશભાઈ આવશે.",
+     "detalle": "Seema dijo: «Paresh vendrá» · queda આવશે",
+     "significado": "Seema dijo que Paresh vendría",
+     "audio": "audios/clase_1_1/nota_1_4_R_05.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "પરેશભાઈએ કહ્યું કે યહોવા પ્રાર્થના સાંભળે છે.",
+     "detalle": "Paresh dijo: «Jehová escucha la oración» · queda સાંભળે છે",
+     "significado": "Paresh dijo que Jehová escucha la oración",
+     "audio": "audios/clase_1_1/nota_1_4_R_06.mp3"
+    }
+   ]
+  },
+  {
+   "destacado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "Ojo con cuatro verbos: <span class=\"gu\">લાવવું</span> (traer), <span class=\"gu\">ભૂલવું</span> (olvidar), <span class=\"gu\">સમજવું</span> (entender) y <span class=\"gu\">શીખવું</span> (aprender) llevan cosa, pero van sin <span class=\"gu\">-એ</span>: el verbo va con la persona."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "હું ફળ લાવી.",
+     "detalle": "sin -એ · va con હું (mujer)",
+     "significado": "traje fruta",
+     "audio": "audios/clase_1_1/nota_1_4_R_07.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "હું ભૂલી ગયો.",
+     "detalle": "sin -એ · va con હું (hombre)",
+     "significado": "se me olvidó",
+     "audio": "audios/clase_1_1/nota_1_4_R_08.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "હવે હું સમજી ગઈ.",
+     "detalle": "sin -એ · va con હું (mujer)",
+     "significado": "ahora ya entendí",
+     "audio": "audios/clase_1_1/nota_1_4_R_09.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "ભરત ઘણું શીખ્યો.",
+     "detalle": "sin -એ · va con ભરત",
+     "significado": "Bharat aprendió mucho",
+     "audio": "audios/clase_1_1/nota_1_4_R_10.mp3"
+    }
+   ]
+  },
+  {
+   "destacado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "<strong>Para el que aprende:</strong> lo que más te van a preguntar y lo que vas a necesitar. Apréndelas como bloque (●): <span class=\"gu\">આવડે</span> va como <span class=\"gu\">ગમે</span>, con <span class=\"gu\">તમને</span>, y las formas <span class=\"gu\">સમજાયું</span> y <span class=\"gu\">કહેવાય</span> se explican en la 3.6.2."
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "તમને ગુજરાતી આવડે છે?",
+     "literal": "a-usted gujarati le-sale",
+     "significado": "¿usted sabe gujarati? · ●",
+     "audio": "audios/clase_1_1/nota_1_4_R_11.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "હું ગુજરાતી શીખું છું.",
+     "literal": "yo gujarati aprendo",
+     "significado": "estoy aprendiendo gujarati",
+     "audio": "audios/clase_1_1/nota_1_4_R_12.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "મને સમજાયું નહિ.",
+     "literal": "a-mí se-entendió no",
+     "significado": "no entendí · ●",
+     "audio": "audios/clase_1_1/nota_1_4_R_13.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "જરા ધીમે બોલશો?",
+     "literal": "un-poco despacio hablará",
+     "significado": "¿puede hablar un poco más despacio?",
+     "audio": "audios/clase_1_1/nota_1_4_R_14.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "“વ્યક્તિ” એટલે શું?",
+     "literal": "વ્યક્તિ es-decir qué",
+     "significado": "¿qué quiere decir «વ્યક્તિ»? · ●",
+     "audio": "audios/clase_1_1/nota_1_4_R_15.mp3"
+    },
+    {
+     "tipo": "ejemplo",
+     "gu": "ગુજરાતીમાં આને શું કહેવાય?",
+     "literal": "en-gujarati a-esto qué se-dice",
+     "significado": "¿cómo se dice esto en gujarati? · ●",
+     "audio": "audios/clase_1_1/nota_1_4_R_16.mp3"
+    }
+   ]
+  }
+ ],
+ "fin_pantalla": {
+  "titulo": "Ya sabes contar el pasado",
+  "texto": "Ahora escúchalo en el diálogo: esta vez hablas tú. Primero con escenas y después línea por línea, con «Tu turno».<br><br>La clase maestra 14 practica lo que hice, con -એ. Para comparar, la 12, «Vine», practica lo que pasó: las dos mitades de la nota. <a href=\"transforma.html?clase=14\" style=\"color:inherit;font-weight:700\">Clase maestra 14: Lo leí →</a>"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.4.2",
+  "siguiente_palabras": "leccion_vocal.html?leccion=1.4.2&item=1",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "planas": [
+    {
+      "roman": "ssa",
+      "pronuncia": "Sha",
+      "imagen": "imagenes/Clase_1_1/img_plana_ssa.jpg",
+      "audio": "audios/clase_1_1/audio_alfa_m_ssa.mp3"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "leccion": "1.4.3",
+  "items": [
+    {
+      "id": "palabra_1",
+      "categoria": "palabra",
+      "gujarati": "મમ્મી",
+      "significado": "mamá",
+      "audioM": "audios/clase_1_1/audio_m_mammii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_mammii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_2",
+      "categoria": "palabra",
+      "gujarati": "પપ્પા",
+      "significado": "papá",
+      "audioM": "audios/clase_1_1/audio_m_pappaa.mp3",
+      "imagen": "imagenes/Clase_1_1/img_pappaa_noinfo.jpg"
+    },
+    {
+      "id": "palabra_3",
+      "categoria": "palabra",
+      "gujarati": "સાક્ષી",
+      "significado": "testigo",
+      "audioM": "audios/clase_1_1/audio_m_saakssii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_saakssii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_4",
+      "categoria": "palabra",
+      "gujarati": "ચોક્કસ",
+      "significado": "claro, seguro",
+      "audioM": "audios/clase_1_1/audio_m_chokkas.mp3",
+      "imagen": "imagenes/Clase_1_1/img_chokkas_noinfo.jpg"
+    },
+    {
+      "id": "palabra_5",
+      "categoria": "palabra",
+      "gujarati": "પૃથ્વી",
+      "significado": "la Tierra",
+      "audioM": "audios/clase_1_1/audio_m_pruthvii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_pruthvii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_6",
+      "categoria": "palabra",
+      "gujarati": "વ્યક્તિ",
+      "significado": "persona",
+      "audioM": "audios/clase_1_1/audio_m_vyakti.mp3",
+      "imagen": "imagenes/Clase_1_1/img_vyakti_noinfo.jpg"
+    },
+    {
+      "id": "palabra_7",
+      "categoria": "palabra",
+      "gujarati": "ફક્ત",
+      "significado": "solo, solamente",
+      "audioM": "audios/clase_1_1/audio_m_fakt.mp3",
+      "imagen": "imagenes/Clase_1_1/img_fakt_noinfo.jpg"
+    },
+    {
+      "id": "palabra_8",
+      "categoria": "palabra",
+      "gujarati": "ભક્તિ",
+      "significado": "adoración, devoción",
+      "audioM": "audios/clase_1_1/audio_m_bhakti.mp3",
+      "imagen": "imagenes/Clase_1_1/img_bhakti_noinfo.jpg"
+    },
+    {
+      "id": "palabra_9",
+      "categoria": "palabra",
+      "gujarati": "મહત્વ",
+      "significado": "importancia",
+      "audioM": "audios/clase_1_1/audio_m_mahatv.mp3",
+      "imagen": "imagenes/Clase_1_1/img_mahatv_noinfo.jpg"
+    },
+    {
+      "id": "palabra_10",
+      "categoria": "palabra",
+      "gujarati": "પત્ની",
+      "significado": "esposa",
+      "audioM": "audios/clase_1_1/audio_m_patnii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_patnii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_11",
+      "categoria": "palabra",
+      "gujarati": "શબ્દ",
+      "significado": "palabra",
+      "audioM": "audios/clase_1_1/audio_m_shabd.mp3",
+      "imagen": "imagenes/Clase_1_1/img_shabd_noinfo.jpg"
+    },
+    {
+      "id": "palabra_12",
+      "categoria": "palabra",
+      "gujarati": "છેલ્લા",
+      "significado": "últimos",
+      "audioM": "audios/clase_1_1/audio_m_chhellaa.mp3",
+      "imagen": "imagenes/Clase_1_1/img_chhellaa_noinfo.jpg"
+    },
+    {
+      "id": "palabra_13",
+      "categoria": "palabra",
+      "gujarati": "મુશ્કેલી",
+      "significado": "problema, dificultad",
+      "audioM": "audios/clase_1_1/audio_m_mushkelii.mp3",
+      "imagen": "imagenes/Clase_1_1/img_mushkelii_noinfo.jpg"
+    },
+    {
+      "id": "palabra_14",
+      "categoria": "palabra",
+      "gujarati": "સ્વર્ગ",
+      "significado": "el cielo",
+      "audioM": "audios/clase_1_1/audio_m_svarg.mp3",
+      "imagen": "imagenes/Clase_1_1/img_svarg_noinfo.jpg"
+    },
+    {
+      "id": "palabra_15",
+      "categoria": "palabra",
+      "gujarati": "આજ્ઞા",
+      "significado": "mandato, mandamiento",
+      "audioM": "audios/clase_1_1/audio_m_aajnyaa.mp3",
+      "imagen": "imagenes/Clase_1_1/img_aajnyaa_noinfo.jpg"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "leccion": "1.4.2",
+  "lectura": {
+    "titulo": "Práctica de Echo Reading",
+    "subtitulo": "Lectura guiada",
+    "intro": "Sigue el texto en gujarati con el dedo y lee en voz baja sincronizado con el audio. Toca cualquier frase para repetirla.",
+    "audio": "audios/clase_1_1/lectura_1_4_2.mp3",
+    "subtitulo_fin": "¡Excelente lectura!",
+    "intro_fin": "Has completado la lectura guiada. Ahora estás listo para poner a prueba tu pronunciación."
+  },
+  "segmentos": [
+    {
+      "id": 1,
+      "gujarati": "ગુરુવારે ચા પછી મનિષા અને સીમાએ અભ્યાસ શરૂ કર્યો.",
+      "espanol": "El jueves, después del té, Manisha y Seema empezaron el estudio.",
+      "ini": 0.3,
+      "fin": 4.3
+    },
+    {
+      "id": 2,
+      "gujarati": "અભ્યાસનો વિષય પ્રાર્થના હતો, અને સીમાએ એક સવાલ પૂછ્યો.",
+      "espanol": "El tema del estudio era la oración, y Seema hizo una pregunta (literal: preguntó una pregunta).",
+      "ini": 5.0,
+      "fin": 9.4
+    },
+    {
+      "id": 3,
+      "gujarati": "મનિષાએ તેને એક કલમ બતાવી, અને સીમાએ તે મોટેથી વાંચી.",
+      "espanol": "Manisha le mostró un versículo, y Seema lo leyó en voz alta.",
+      "ini": 10.1,
+      "fin": 14.77
+    },
+    {
+      "id": 4,
+      "gujarati": "સીમાને ઈશ્વરનું નામ યાદ હતું: યહોવા!",
+      "espanol": "Seema se acordaba del nombre de Dios: ¡Jehová!",
+      "ini": 15.47,
+      "fin": 18.61
+    },
+    {
+      "id": 5,
+      "gujarati": "પછી ભરતે દરવાજો ખોલ્યો. તે વહેલો આવ્યો.",
+      "espanol": "Después Bharat abrió la puerta. Llegó temprano.",
+      "ini": 19.31,
+      "fin": 22.43
+    },
+    {
+      "id": 6,
+      "gujarati": "મનિષા અને ભરતની આ પહેલી મુલાકાત હતી.",
+      "espanol": "Era la primera vez que Manisha y Bharat se veían (literal: de Manisha y Bharat este era el primer encuentro).",
+      "ini": 23.13,
+      "fin": 25.91
+    },
+    {
+      "id": 7,
+      "gujarati": "રાત્રે સીમાએ મનિષાને ફોન કર્યો: “આભાર! અમને અભ્યાસ બહુ ગમ્યો.”",
+      "espanol": "En la noche, Seema llamó a Manisha (literal: le hizo teléfono): «¡Gracias! Nos gustó mucho el estudio.»",
+      "ini": 26.61,
+      "fin": 31.18
+    }
+  ]
+}

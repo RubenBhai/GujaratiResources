@@ -1,0 +1,117 @@
+{
+  "leccion": "1.4.2",
+  "titulo": "Reto relámpago de palabras",
+  "badge": "Palabras",
+  "unidad": "palabras",
+  "estilo": "palabras",
+  "columnas": 2,
+  "espera_ms": 2500,
+  "vueltas": 3,
+  "letters": [
+    {
+      "letter": "પ્રાર્થના",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+      "significado": "oración",
+      "audio_h": "audios/clase_1_1/audio_h_praarthanaa.mp3"
+    },
+    {
+      "letter": "મિત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mitra.mp3",
+      "significado": "amigo",
+      "audio_h": "audios/clase_1_1/audio_h_mitra.mp3"
+    },
+    {
+      "letter": "શાસ્ત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_shaastra.mp3",
+      "significado": "Escrituras",
+      "audio_h": "audios/clase_1_1/audio_h_shaastra.mp3"
+    },
+    {
+      "letter": "વર્ષ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_varss.mp3",
+      "significado": "año",
+      "audio_h": "audios/clase_1_1/audio_h_varss.mp3"
+    },
+    {
+      "letter": "નિર્ણય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_nirnay.mp3",
+      "significado": "decisión",
+      "audio_h": "audios/clase_1_1/audio_h_nirnay.mp3"
+    },
+    {
+      "letter": "પવિત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_pavitra.mp3",
+      "significado": "santo, sagrado",
+      "audio_h": "audios/clase_1_1/audio_h_pavitra.mp3"
+    },
+    {
+      "letter": "આમંત્રણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aama(m)tran.mp3",
+      "significado": "invitación",
+      "audio_h": "audios/clase_1_1/audio_h_aama(m)tran.mp3"
+    },
+    {
+      "letter": "ચર્ચા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_charchaa.mp3",
+      "significado": "conversación, análisis",
+      "audio_h": "audios/clase_1_1/audio_h_charchaa.mp3"
+    },
+    {
+      "letter": "વિષય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vissay.mp3",
+      "significado": "tema",
+      "audio_h": "audios/clase_1_1/audio_h_vissay.mp3"
+    },
+    {
+      "letter": "ત્રણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_tran.mp3",
+      "significado": "tres",
+      "audio_h": "audios/clase_1_1/audio_h_tran.mp3"
+    },
+    {
+      "letter": "ધર્મ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_dharm.mp3",
+      "significado": "religión",
+      "audio_h": "audios/clase_1_1/audio_h_dharm.mp3"
+    },
+    {
+      "letter": "શિષ્ય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_shissy.mp3",
+      "significado": "discípulo",
+      "audio_h": "audios/clase_1_1/audio_h_shissy.mp3"
+    },
+    {
+      "letter": "ભાષા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhaassaa.mp3",
+      "significado": "idioma",
+      "audio_h": "audios/clase_1_1/audio_h_bhaassaa.mp3"
+    },
+    {
+      "letter": "અર્થ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_arth.mp3",
+      "significado": "significado",
+      "audio_h": "audios/clase_1_1/audio_h_arth.mp3"
+    },
+    {
+      "letter": "ખ્રિસ્ત",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_khrist.mp3",
+      "significado": "Cristo",
+      "audio_h": "audios/clase_1_1/audio_h_khrist.mp3"
+    }
+  ]
+}

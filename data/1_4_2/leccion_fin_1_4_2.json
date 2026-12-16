@@ -1,0 +1,98 @@
+{
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "leccion": "1.4.2",
+  "resumen": {
+    "consonantes": 1,
+    "vocales": 0,
+    "palabras": 15,
+    "frase_ejemplo": "મેં પાઠ વાંચ્યો.",
+    "texto_html": "Aprendiste <strong>la ષ</strong>, <strong>cómo se une la ર</strong> a otras letras, <strong>el pasado de los verbos con cosa</strong> (con <span class=\"gu-inline\">-એ</span>) y <strong>15 palabras</strong> de verdad. Ya puedes contar lo que hiciste: <span class=\"gu-inline\">મેં પાઠ વાંચ્યો.</span>"
+  },
+  "letras_aprendidas": [
+    "ષ",
+    "ત્ર",
+    "ર્થ"
+  ],
+  "palabras_aprendidas": [
+    {
+      "gujarati": "પ્રાર્થના",
+      "significa": "oración"
+    },
+    {
+      "gujarati": "મિત્ર",
+      "significa": "amigo"
+    },
+    {
+      "gujarati": "શાસ્ત્ર",
+      "significa": "Escrituras"
+    },
+    {
+      "gujarati": "વર્ષ",
+      "significa": "año"
+    },
+    {
+      "gujarati": "નિર્ણય",
+      "significa": "decisión"
+    },
+    {
+      "gujarati": "પવિત્ર",
+      "significa": "santo, sagrado"
+    },
+    {
+      "gujarati": "આમંત્રણ",
+      "significa": "invitación"
+    },
+    {
+      "gujarati": "ચર્ચા",
+      "significa": "conversación, análisis"
+    },
+    {
+      "gujarati": "વિષય",
+      "significa": "tema"
+    },
+    {
+      "gujarati": "ત્રણ",
+      "significa": "tres"
+    },
+    {
+      "gujarati": "ધર્મ",
+      "significa": "religión"
+    },
+    {
+      "gujarati": "શિષ્ય",
+      "significa": "discípulo"
+    },
+    {
+      "gujarati": "ભાષા",
+      "significa": "idioma"
+    },
+    {
+      "gujarati": "અર્થ",
+      "significa": "significado"
+    },
+    {
+      "gujarati": "ખ્રિસ્ત",
+      "significa": "Cristo"
+    }
+  ],
+  "proxima_leccion": {
+    "cantidad_letras": 2,
+    "letras": [
+      "ક્ષ",
+      "જ્ઞ"
+    ],
+    "codigo": "1.4.3"
+  },
+  "kahevat": {
+    "numero": 28,
+    "gujarati": "ખોદ્યો ડુંગર, નીકળ્યો ઉંદર",
+    "literal": "Cavaron una montaña, y salió un ratón",
+    "significa": "Mucho esfuerzo para un resultado muy pequeño",
+    "equivalente": "Mucho ruido y pocas nueces / Parieron los montes y nació un ratón",
+    "cuando": "Se dice cuando algo prometía mucho y salió poquito. Tiene los dos pasados: ખોદ્યો es de ખોદવું (cavar, con cosa) y va con ડુંગર (montaña, masculino); નીકળ્યો es de નીકળવું (salir, sin cosa) y va con ઉંદર (ratón). No dice quién cavó, por eso no se ve ningún -એ: aun así, ખોદ્યો va con la cosa.",
+    "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌખગચઋૃઃટડધઍઑૅૉફભળઘઝઠઢષ્",
+    "audio_m": "audios/clase_1_1/kahevat_1_4_2_m.mp3",
+    "audio_h": "audios/clase_1_1/kahevat_1_4_2_h.mp3"
+  }
+}

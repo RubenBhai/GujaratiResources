@@ -1,0 +1,145 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "anterior_primera": "leccion_palabra_intro.html?leccion=1.4.2",
+  "practicar": "practica.html?modulo=1.4&leccion=2",
+  "siguiente_leccion": "leccion_intro.html?leccion=1.4.3",
+  "siguiente_final": "juego.html?leccion=1.4.2",
+  "palabras": [
+    {
+      "gujarati": "પ્રાર્થના",
+      "dictado": "પ્રાર્થના",
+      "significado": "oración",
+      "imagen": "imagenes/Clase_1_1/img_praarthanaa.jpg",
+      "pronunciacion": "પ્રા-ર્થ-ના<br>પ્રાર્થના કરવી = orar",
+      "audioH": "audios/clase_1_1/audio_h_praarthanaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_praarthanaa.mp3"
+    },
+    {
+      "gujarati": "મિત્ર",
+      "dictado": "મિત્ર",
+      "significado": "amigo",
+      "imagen": "imagenes/Clase_1_1/img_mitra.jpg",
+      "pronunciacion": "મિ-ત્ર<br>મિત્રો = amigos · al hablar se usa más દોસ્ત",
+      "audioH": "audios/clase_1_1/audio_h_mitra.mp3",
+      "audioM": "audios/clase_1_1/audio_m_mitra.mp3"
+    },
+    {
+      "gujarati": "શાસ્ત્ર",
+      "dictado": "શાસ્ત્ર",
+      "significado": "Escrituras",
+      "imagen": "imagenes/Clase_1_1/img_shaastra.jpg",
+      "pronunciacion": "શા-સ્ત્ર<br>પવિત્ર શાસ્ત્ર = las Santas Escrituras · શાસ્ત્રવચન = texto bíblico",
+      "audioH": "audios/clase_1_1/audio_h_shaastra.mp3",
+      "audioM": "audios/clase_1_1/audio_m_shaastra.mp3"
+    },
+    {
+      "gujarati": "વર્ષ",
+      "dictado": "વર્ષ",
+      "significado": "año",
+      "imagen": "imagenes/Clase_1_1/img_varss.jpg",
+      "pronunciacion": "વ-ર્ષ<br>ઘણાં વર્ષો = muchos años",
+      "audioH": "audios/clase_1_1/audio_h_varss.mp3",
+      "audioM": "audios/clase_1_1/audio_m_varss.mp3"
+    },
+    {
+      "gujarati": "નિર્ણય",
+      "dictado": "નિર્ણય",
+      "significado": "decisión",
+      "imagen": "imagenes/Clase_1_1/img_nirnay.jpg",
+      "pronunciacion": "નિ-ર્ણય<br>નિર્ણય લેવો = tomar una decisión",
+      "audioH": "audios/clase_1_1/audio_h_nirnay.mp3",
+      "audioM": "audios/clase_1_1/audio_m_nirnay.mp3"
+    },
+    {
+      "gujarati": "પવિત્ર",
+      "dictado": "પવિત્ર",
+      "significado": "santo, sagrado",
+      "imagen": "imagenes/Clase_1_1/img_pavitra.jpg",
+      "pronunciacion": "પ-વિ-ત્ર",
+      "audioH": "audios/clase_1_1/audio_h_pavitra.mp3",
+      "audioM": "audios/clase_1_1/audio_m_pavitra.mp3"
+    },
+    {
+      "gujarati": "આમંત્રણ",
+      "dictado": "આમંત્રણ",
+      "significado": "invitación",
+      "imagen": "imagenes/Clase_1_1/img_aama(m)tran.jpg",
+      "pronunciacion": "આ-મં-ત્રણ<br>આમંત્રણ આપવું = invitar",
+      "audioH": "audios/clase_1_1/audio_h_aama(m)tran.mp3",
+      "audioM": "audios/clase_1_1/audio_m_aama(m)tran.mp3"
+    },
+    {
+      "gujarati": "ચર્ચા",
+      "dictado": "ચર્ચા",
+      "significado": "conversación, análisis",
+      "imagen": "imagenes/Clase_1_1/img_charchaa.jpg",
+      "pronunciacion": "ચ-ર્ચા<br>ચર્ચા કરવી = conversar sobre algo",
+      "audioH": "audios/clase_1_1/audio_h_charchaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_charchaa.mp3"
+    },
+    {
+      "gujarati": "વિષય",
+      "dictado": "વિષય",
+      "significado": "tema",
+      "imagen": "imagenes/Clase_1_1/img_vissay.jpg",
+      "pronunciacion": "વિ-ષય<br>આજનો વિષય = el tema de hoy",
+      "audioH": "audios/clase_1_1/audio_h_vissay.mp3",
+      "audioM": "audios/clase_1_1/audio_m_vissay.mp3"
+    },
+    {
+      "gujarati": "ત્રણ",
+      "dictado": "ત્રણ",
+      "significado": "tres",
+      "imagen": "imagenes/Clase_1_1/img_tran.jpg",
+      "pronunciacion": "ત્રણ",
+      "audioH": "audios/clase_1_1/audio_h_tran.mp3",
+      "audioM": "audios/clase_1_1/audio_m_tran.mp3"
+    },
+    {
+      "gujarati": "ધર્મ",
+      "dictado": "ધર્મ",
+      "significado": "religión",
+      "imagen": "imagenes/Clase_1_1/img_dharm.jpg",
+      "pronunciacion": "ધ-ર્મ<br>મારો ધર્મ = mi religión",
+      "audioH": "audios/clase_1_1/audio_h_dharm.mp3",
+      "audioM": "audios/clase_1_1/audio_m_dharm.mp3"
+    },
+    {
+      "gujarati": "શિષ્ય",
+      "dictado": "શિષ્ય",
+      "significado": "discípulo",
+      "imagen": "imagenes/Clase_1_1/img_shissy.jpg",
+      "pronunciacion": "શિ-ષ્ય<br>ઈસુના શિષ્યો = los discípulos de Jesús",
+      "audioH": "audios/clase_1_1/audio_h_shissy.mp3",
+      "audioM": "audios/clase_1_1/audio_m_shissy.mp3"
+    },
+    {
+      "gujarati": "ભાષા",
+      "dictado": "ભાષા",
+      "significado": "idioma",
+      "imagen": "imagenes/Clase_1_1/img_bhaassaa.jpg",
+      "pronunciacion": "ભા-ષા<br>ગુજરાતી ભાષા = el idioma gujarati · ભાષાંતર = traducción",
+      "audioH": "audios/clase_1_1/audio_h_bhaassaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_bhaassaa.mp3"
+    },
+    {
+      "gujarati": "અર્થ",
+      "dictado": "અર્થ",
+      "significado": "significado",
+      "imagen": "imagenes/Clase_1_1/img_arth.jpg",
+      "pronunciacion": "અ-ર્થ<br>આનો અર્થ શું થાય? = ¿qué significa esto?",
+      "audioH": "audios/clase_1_1/audio_h_arth.mp3",
+      "audioM": "audios/clase_1_1/audio_m_arth.mp3"
+    },
+    {
+      "gujarati": "ખ્રિસ્ત",
+      "dictado": "ખ્રિસ્ત",
+      "significado": "Cristo",
+      "imagen": "imagenes/Clase_1_1/img_khrist.jpg",
+      "pronunciacion": "ખ્રિ-સ્ત<br>ઈસુ ખ્રિસ્ત = Jesucristo · ખ્રિસ્તી = cristiano",
+      "audioH": "audios/clase_1_1/audio_h_khrist.mp3",
+      "audioM": "audios/clase_1_1/audio_m_khrist.mp3"
+    }
+  ]
+}

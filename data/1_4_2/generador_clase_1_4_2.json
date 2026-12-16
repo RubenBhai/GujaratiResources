@@ -1,0 +1,157 @@
+{
+  "leccion": "1.4.2",
+  "titulo": "Arma tus propias oraciones",
+  "subtitulo": "Elige una opción de cada columna. Todas las combinaciones son correctas.",
+  "generadores": [
+    {
+      "nombre": "¿Quién leyó qué?",
+      "instruccion": "Con -એ, el verbo va con lo que se lee (તમે queda igual). પાઠ, લેખ, પત્ર y ફકરો son masculinos: વાંચ્યો. Un hombre y una mujer dicen igual.",
+      "columnas": [
+        {
+          "pregunta": "¿quién?",
+          "pregunta_gu": "કોણે?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "મેં",
+              "es": "yo (hombre o mujer)",
+              "audio": "audios/clase_1_1/audio_m_me(m).mp3"
+            },
+            {
+              "gu": "ભરતે",
+              "es": "Bharat",
+              "audio": "audios/clase_1_1/audio_m_bharte.mp3"
+            },
+            {
+              "gu": "સીમાએ",
+              "es": "Seema",
+              "audio": "audios/clase_1_1/audio_m_siimaae.mp3"
+            },
+            {
+              "gu": "તમે",
+              "es": "usted",
+              "audio": "audios/clase_1_1/audio_m_tame.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿qué?",
+          "pregunta_gu": "શું?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "પાઠ",
+              "es": "la lección",
+              "audio": "audios/clase_1_1/audio_m_paatth.mp3"
+            },
+            {
+              "gu": "લેખ",
+              "es": "el artículo",
+              "audio": "audios/clase_1_1/audio_m_lekh.mp3"
+            },
+            {
+              "gu": "પત્ર",
+              "es": "la carta",
+              "audio": "audios/clase_1_1/audio_m_patr.mp3"
+            },
+            {
+              "gu": "ફકરો",
+              "es": "el párrafo",
+              "audio": "audios/clase_1_1/audio_m_fakro.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "leyó",
+          "pregunta_gu": "વાંચ્યો",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "વાંચ્યો",
+              "es": "leyó · leí",
+              "audio": "audios/clase_1_1/audio_m_vaa(m)chyo.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "¿Quién dijo qué?",
+      "instruccion": "વાત y વાર્તા son femeninas: કહી. Sin cosa, o con algo neutro, es કહ્યું: મેં કહ્યું.",
+      "columnas": [
+        {
+          "pregunta": "¿quién?",
+          "pregunta_gu": "કોણે?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "મેં",
+              "es": "yo (hombre o mujer)",
+              "audio": "audios/clase_1_1/audio_m_me(m).mp3"
+            },
+            {
+              "gu": "ઈસુએ",
+              "es": "Jesús",
+              "audio": "audios/clase_1_1/audio_m_iisue.mp3"
+            },
+            {
+              "gu": "મનિષાએ",
+              "es": "Manisha",
+              "audio": "audios/clase_1_1/audio_m_manissaae.mp3"
+            },
+            {
+              "gu": "અમે",
+              "es": "nosotros",
+              "audio": "audios/clase_1_1/audio_m_ame.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿qué?",
+          "pregunta_gu": "શું?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "એક વાત",
+              "es": "una cosa",
+              "audio": "audios/clase_1_1/audio_m_ek_vaat.mp3"
+            },
+            {
+              "gu": "સરસ વાત",
+              "es": "algo bonito",
+              "audio": "audios/clase_1_1/audio_m_saras_vaat.mp3"
+            },
+            {
+              "gu": "સાચી વાત",
+              "es": "la verdad",
+              "audio": "audios/clase_1_1/audio_m_saachii_vaat.mp3"
+            },
+            {
+              "gu": "એક વાર્તા",
+              "es": "un cuento",
+              "audio": "audios/clase_1_1/audio_m_ek_vaartaa.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "dijo",
+          "pregunta_gu": "કહી",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "કહી",
+              "es": "dije · dijo · dijimos",
+              "audio": "audios/clase_1_1/audio_m_kahii.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

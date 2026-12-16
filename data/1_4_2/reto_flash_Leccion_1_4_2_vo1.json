@@ -1,0 +1,54 @@
+{
+  "leccion": "1.4.2",
+  "letters": [
+    {
+      "letter": "ત્ર",
+      "answer": "tra",
+      "audio": "audios/clase_1_1/audio_alfa_m_tra.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "પ્રાર્થના",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+      "significado": "oración"
+    },
+    {
+      "letter": "મિત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mitra.mp3",
+      "significado": "amigo"
+    },
+    {
+      "letter": "શાસ્ત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_shaastra.mp3",
+      "significado": "Escrituras"
+    },
+    {
+      "letter": "પવિત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_pavitra.mp3",
+      "significado": "santo, sagrado"
+    },
+    {
+      "letter": "આમંત્રણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aama(m)tran.mp3",
+      "significado": "invitación"
+    },
+    {
+      "letter": "ત્રણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_tran.mp3",
+      "significado": "tres"
+    },
+    {
+      "letter": "ખ્રિસ્ત",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_khrist.mp3",
+      "significado": "Cristo"
+    }
+  ]
+}

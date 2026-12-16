@@ -1,0 +1,69 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "empezar": "leccion_palabra.html?leccion=1.4.2&item=1",
+  "anterior": "leccion_vocal.html?leccion=1.4.2&item=4",
+  "frase_ejemplo": "મેં પાઠ વાંચ્યો.",
+  "palabras": [
+    {
+      "gujarati": "પ્રાર્થના",
+      "significa": "oración"
+    },
+    {
+      "gujarati": "મિત્ર",
+      "significa": "amigo"
+    },
+    {
+      "gujarati": "શાસ્ત્ર",
+      "significa": "Escrituras"
+    },
+    {
+      "gujarati": "વર્ષ",
+      "significa": "año"
+    },
+    {
+      "gujarati": "નિર્ણય",
+      "significa": "decisión"
+    },
+    {
+      "gujarati": "પવિત્ર",
+      "significa": "santo, sagrado"
+    },
+    {
+      "gujarati": "આમંત્રણ",
+      "significa": "invitación"
+    },
+    {
+      "gujarati": "ચર્ચા",
+      "significa": "conversación, análisis"
+    },
+    {
+      "gujarati": "વિષય",
+      "significa": "tema"
+    },
+    {
+      "gujarati": "ત્રણ",
+      "significa": "tres"
+    },
+    {
+      "gujarati": "ધર્મ",
+      "significa": "religión"
+    },
+    {
+      "gujarati": "શિષ્ય",
+      "significa": "discípulo"
+    },
+    {
+      "gujarati": "ભાષા",
+      "significa": "idioma"
+    },
+    {
+      "gujarati": "અર્થ",
+      "significa": "significado"
+    },
+    {
+      "gujarati": "ખ્રિસ્ત",
+      "significa": "Cristo"
+    }
+  ]
+}

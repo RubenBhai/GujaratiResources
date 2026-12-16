@@ -1,0 +1,48 @@
+{
+  "leccion": "1.4.2",
+  "letters": [
+    {
+      "letter": "ર્થ",
+      "answer": "rtha",
+      "audio": "audios/clase_1_1/audio_alfa_m_rtha.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "અર્થ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_arth.mp3",
+      "significado": "significado"
+    },
+    {
+      "letter": "ધર્મ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_dharm.mp3",
+      "significado": "religión"
+    },
+    {
+      "letter": "વર્ષ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_varss.mp3",
+      "significado": "año"
+    },
+    {
+      "letter": "ચર્ચા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_charchaa.mp3",
+      "significado": "conversación, análisis"
+    },
+    {
+      "letter": "નિર્ણય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_nirnay.mp3",
+      "significado": "decisión"
+    },
+    {
+      "letter": "પ્રાર્થના",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+      "significado": "oración"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+ "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+ "programa_efecto_victoria": "estrellas",
+ "leccion": "1.4.R",
+ "resumen": {
+  "consonantes": 0,
+  "vocales": 0,
+  "palabras": 15,
+  "frase_ejemplo": "હું ગુજરાતી શીખું છું.",
+  "texto_html": "¡Terminaste el módulo de lectura! Repasaste <strong>15 palabras</strong> en frases y juntaste las dos maneras de contar el pasado. <strong>Ya puedo…</strong><ul style=\"text-align:left;margin:.4em 0 .6em 1.1em;padding:0\"><li>Contar lo que pasó: a dónde fuiste y quién vino: <span class=\"gu-inline\">હું સભામાં આવ્યો · હું સભામાં આવી · પરેશભાઈ અમારા ઘરે આવ્યા</span></li><li>Contar lo que hiciste y lo que alguien dijo: <span class=\"gu-inline\">મેં પાઠ વાંચ્યો · ઈસુએ કહ્યું · સીમાએ કહ્યું કે પરેશભાઈ આવશે</span></li><li>Decir que aprendes gujarati y pedir ayuda cuando no entiendes: <span class=\"gu-inline\">હું ગુજરાતી શીખું છું · મને સમજાયું નહિ · જરા ધીમે બોલશો? · “વ્યક્તિ” એટલે શું?</span></li></ul><strong>Tu misión para esta semana:</strong> Esta semana, en la reunión, en la predicación o en un negocio, dile a alguien que habla gujarati «<span class=\"gu\">હું ગુજરાતી શીખું છું</span>». Señala algo que tengas a la mano y pregúntale «<span class=\"gu\">ગુજરાતીમાં આને શું કહેવાય</span>?». Si no le entiendes, dile «<span class=\"gu\">જરા ધીમે બોલશો</span>?». Anota la palabra nueva y repítela al día siguiente."
+ },
+ "letras_aprendidas": [
+  "આવ્યો",
+  "મેં કહ્યું",
+  "કહ્યું કે"
+ ],
+ "palabras_aprendidas": [
+  {
+   "gujarati": "ઘર",
+   "significa": "casa"
+  },
+  {
+   "gujarati": "અઘરું",
+   "significa": "difícil"
+  },
+  {
+   "gujarati": "અઠવાડિયું",
+   "significa": "semana"
+  },
+  {
+   "gujarati": "ઠીક",
+   "significa": "bien"
+  },
+  {
+   "gujarati": "ઝડપથી",
+   "significa": "rápido, deprisa"
+  },
+  {
+   "gujarati": "પ્રાર્થના",
+   "significa": "oración"
+  },
+  {
+   "gujarati": "મિત્ર",
+   "significa": "amigo"
+  },
+  {
+   "gujarati": "ભાષા",
+   "significa": "idioma"
+  },
+  {
+   "gujarati": "અર્થ",
+   "significa": "significado"
+  },
+  {
+   "gujarati": "વર્ષ",
+   "significa": "año"
+  },
+  {
+   "gujarati": "સાક્ષી",
+   "significa": "testigo"
+  },
+  {
+   "gujarati": "ચોક્કસ",
+   "significa": "claro, seguro"
+  },
+  {
+   "gujarati": "વ્યક્તિ",
+   "significa": "persona"
+  },
+  {
+   "gujarati": "શબ્દ",
+   "significa": "palabra"
+  },
+  {
+   "gujarati": "મુશ્કેલી",
+   "significa": "problema, dificultad"
+  }
+ ],
+ "proxima_leccion": {
+  "cantidad_letras": 0,
+  "letras": [],
+  "codigo": "2.1.1",
+  "href": "contenido.html",
+  "texto": "Ir al menú →"
+ },
+ "kahevat": {
+  "numero": 25,
+  "gujarati": "ઝાઝા હાથ રળિયામણા",
+  "literal": "Muchas manos (son) hermosas",
+  "significa": "Entre muchos, el trabajo se hace fácil y alegre",
+  "equivalente": "La unión hace la fuerza",
+  "cuando": "Se dice cuando muchos ayudan y el trabajo sale fácil y alegre. Así aprendes tú gujarati: con la reunión, la app y cada persona que te enseña una palabra. Y así ayudan Manisha, Vina y Paresh a Seema y a Bharat. Lleva ઝ, de la 1.4.1, y રળિયામણા va con હાથ (masculino plural), como સારા.",
+  "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌખગચઋૃઃટડધઍઑૅૉફભળઘઝઠઢષ્ઙઞઁ",
+  "audio_m": "audios/clase_1_1/kahevat_1_4_R_m.mp3",
+  "audio_h": "audios/clase_1_1/kahevat_1_4_R_h.mp3"
+ }
+}

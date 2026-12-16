@@ -1,0 +1,144 @@
+{
+  "leccion": "1.4.3",
+  "titulo": "Arma tus propias oraciones",
+  "subtitulo": "Elige una opción de cada columna. Todas las combinaciones son correctas.",
+  "generadores": [
+    {
+      "nombre": "¿Quién dijo qué?",
+      "instruccion": "Después de કહ્યું કે va lo que la persona dijo, con el tiempo que usó: આવશો, છે, સાંભળે છે.",
+      "columnas": [
+        {
+          "pregunta": "¿quién?",
+          "pregunta_gu": "કોણે?",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "સીમાએ",
+              "es": "Seema",
+              "audio": "audios/clase_1_1/audio_m_siimaae.mp3"
+            },
+            {
+              "gu": "ભરતે",
+              "es": "Bharat",
+              "audio": "audios/clase_1_1/audio_m_bharte.mp3"
+            },
+            {
+              "gu": "પરેશભાઈએ",
+              "es": "Paresh",
+              "audio": "audios/clase_1_1/audio_m_pareshabhaaiie.mp3"
+            },
+            {
+              "gu": "મનિષાએ",
+              "es": "Manisha",
+              "audio": "audios/clase_1_1/audio_m_manissaae.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "dijo que",
+          "pregunta_gu": "કહ્યું કે",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "કહ્યું કે",
+              "es": "dijo que",
+              "audio": "audios/clase_1_1/audio_m_kahyu(m)_ke.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿qué?",
+          "pregunta_gu": "શું?",
+          "obligatorio": "SI",
+          "orden": 3,
+          "opciones": [
+            {
+              "gu": "તમે આવશો",
+              "es": "usted vendría",
+              "audio": "audios/clase_1_1/audio_m_tame_aavsho.mp3"
+            },
+            {
+              "gu": "ચા તૈયાર છે",
+              "es": "el té está listo",
+              "audio": "audios/clase_1_1/audio_m_chaa_taiyaar_chhe.mp3"
+            },
+            {
+              "gu": "યહોવા પ્રાર્થના સાંભળે છે",
+              "es": "Jehová escucha la oración",
+              "audio": "audios/clase_1_1/audio_m_yahovaa_praarthanaa_saa(m)bhalle_chhe.mp3"
+            },
+            {
+              "gu": "અભ્યાસ ગુરુવારે છે",
+              "es": "el estudio es el jueves",
+              "audio": "audios/clase_1_1/audio_m_abhyaas_guruvaare_chhe.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "¿Qué piensas?",
+      "instruccion": "Lo mismo con lo que piensas, sabes u oíste: મને લાગે છે કે, મને ખબર છે કે, મને ખબર નહોતી કે, મેં સાંભળ્યું કે.",
+      "columnas": [
+        {
+          "pregunta": "yo…",
+          "pregunta_gu": "મને… / મેં…",
+          "obligatorio": "SI",
+          "orden": 1,
+          "opciones": [
+            {
+              "gu": "મને લાગે છે કે",
+              "es": "creo que",
+              "audio": "audios/clase_1_1/audio_m_mane_laage_chhe_ke.mp3"
+            },
+            {
+              "gu": "મને ખબર છે કે",
+              "es": "sé que",
+              "audio": "audios/clase_1_1/audio_m_mane_khabar_chhe_ke.mp3"
+            },
+            {
+              "gu": "મને ખબર નહોતી કે",
+              "es": "no sabía que",
+              "audio": "audios/clase_1_1/audio_m_mane_khabar_nahotii_ke.mp3"
+            },
+            {
+              "gu": "મેં સાંભળ્યું કે",
+              "es": "oí que",
+              "audio": "audios/clase_1_1/audio_m_me(m)_saa(m)bhallyu(m)_ke.mp3"
+            }
+          ]
+        },
+        {
+          "pregunta": "¿qué?",
+          "pregunta_gu": "શું?",
+          "obligatorio": "SI",
+          "orden": 2,
+          "opciones": [
+            {
+              "gu": "યહોવા પ્રાર્થના સાંભળે છે",
+              "es": "Jehová escucha la oración",
+              "audio": "audios/clase_1_1/audio_m_yahovaa_praarthanaa_saa(m)bhalle_chhe.mp3"
+            },
+            {
+              "gu": "ભરત અભ્યાસ કરશે",
+              "es": "Bharat va a estudiar",
+              "audio": "audios/clase_1_1/audio_m_bharat_abhyaas_karshe.mp3"
+            },
+            {
+              "gu": "પરેશભાઈ ફરી આવશે",
+              "es": "Paresh va a volver",
+              "audio": "audios/clase_1_1/audio_m_pareshabhaaii_farii_aavshe.mp3"
+            },
+            {
+              "gu": "બાળકો પ્રાર્થના કરે છે",
+              "es": "los niños oran",
+              "audio": "audios/clase_1_1/audio_m_baallko_praarthanaa_kare_chhe.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

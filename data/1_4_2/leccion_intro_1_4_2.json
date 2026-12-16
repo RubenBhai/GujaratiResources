@@ -1,0 +1,273 @@
+{
+  "leccion": "1.4.2",
+  "anterior": "contenido_modulo.html?modulo=1.4",
+  "home": "contenido_modulo.html?modulo=1.4",
+  "empezar": "leccion_letra.html?leccion=1.4.2&item=1",
+  "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+  "pantallas": [
+    {
+      "badge": "Lección 2 · Módulo 4",
+      "titulo": "Jesús dijo",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p style=\"text-align: center;\"><span style=\"font-family:'Noto Serif Gujarati',serif;color:var(--sindoor-azul);font-size:1.5rem;font-weight:600\">ઈસુએ કહ્યું</span><br><span style=\"color:var(--sindoor-azul);font-size:1.2rem;font-weight:600\">Jesús dijo</span></p>"
+        },
+        {
+          "tipo": "info-box",
+          "html": "<p>En esta lección conocerás bien la <strong>ષ</strong> (la de મનિષા) y cómo se une la <strong>ર</strong> a otras letras. Con ellas podrás <strong>contar lo que hiciste</strong>: lo que leíste, lo que dijiste y lo que dijo Jesús.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Letra Gujarati",
+            "Cómo suena",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ષ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "sha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "suena igual que la <strong>શ</strong>: <span class=\"gu\">ભાષા</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "પ્ર"
+              },
+              {
+                "tipo": "acento",
+                "valor": "pra"
+              },
+              {
+                "tipo": "texto",
+                "valor": "la <strong>ર</strong> después de otra letra: una rayita debajo: <span class=\"gu\">પ્રાર્થના</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ત્ર"
+              },
+              {
+                "tipo": "acento",
+                "valor": "tra"
+              },
+              {
+                "tipo": "texto",
+                "valor": "con <strong>ત</strong>, la letra cambia de forma: <span class=\"gu\">મિત્ર</span>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ર્થ"
+              },
+              {
+                "tipo": "acento",
+                "valor": "rtha"
+              },
+              {
+                "tipo": "texto",
+                "valor": "la <strong>ર</strong> antes de otra letra: un ganchito arriba: <span class=\"gu\">અર્થ</span>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 2
+      },
+      "boton_secundario": {
+        "tipo": "href",
+        "texto": "⏭️ Siguiente lección",
+        "destino": "leccion_intro.html?leccion=1.4.3"
+      }
+    },
+    {
+      "badge": "Para practicar",
+      "titulo": "La ર unida a otra letra",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p><span class=\"gu\">શ</span> y <span class=\"gu\">ષ</span> suenan igual: <span class=\"gu\">શિષ્ય</span> (discípulo) lleva las dos. Con la <span class=\"gu\">ર</span> suelta se oye una vocal en medio; unida, no: <span class=\"gu\">પરિવાર</span> / <span class=\"gu\">પ્રાર્થના</span>.</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Unión",
+            "Cómo se escribe",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "પ્ર"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">પ્ર ખ્ર ગ્ર દ્ર</span>: la <span class=\"gu\">ર</span> después de otra consonante: una rayita inclinada debajo (<span class=\"gu\">પ + ર = પ્ર</span>)"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">પ્રાર્થના</span> (oración), <span class=\"gu\">ખ્રિસ્ત</span> (Cristo), <span class=\"gu\">અંગ્રેજી</span> (inglés), <span class=\"gu\">સમુદ્ર</span> (mar)"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ત્ર"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ત્ર શ્ર ક્ર</span>: con <span class=\"gu\">ત</span>, <span class=\"gu\">શ</span> y <span class=\"gu\">ક</span> la letra cambia de forma; con dos letras juntas también: <span class=\"gu\">સ્ત + ર = સ્ત્ર</span>"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">મિત્ર</span> (amigo), <span class=\"gu\">શ્રીયા</span>, <span class=\"gu\">ક્રોધ</span> (enojo), <span class=\"gu\">શાસ્ત્ર</span> (Escrituras)"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ર્મ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ર્મ ર્ષ ર્થ</span>: la <span class=\"gu\">ર</span> antes de otra consonante: un ganchito arriba de la letra que sigue; si esa letra lleva <span class=\"gu\">ા</span>, el ganchito queda encima de la <span class=\"gu\">ા</span>"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<span class=\"gu\">ધર્મ</span> (religión), <span class=\"gu\">વર્ષ</span> (año), <span class=\"gu\">અર્થ</span> (significado), <span class=\"gu\">ચર્ચા</span> (conversación)"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "pantalla",
+        "texto": "Siguiente →",
+        "destino": 3
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 1
+      }
+    },
+    {
+      "badge": "Resumen",
+      "titulo": "Las consonantes y sus matras",
+      "bloques": [
+        {
+          "tipo": "info-box",
+          "html": "<p>Mira cómo se combina la letra nueva con las matras que ya conoces:</p>"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gujarati",
+            "Sonido",
+            "Matra",
+            "Letra+Matra"
+          ],
+          "filas": [
+            [
+              {
+                "tipo": "gu",
+                "valor": "ષ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>sha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ા"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ષ + ા  =  ષા (shaa)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ષ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>sha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ી"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ષ + ી  =  ષી (shii)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ષ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>sha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ુ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ષ + ુ  =  ષુ (shu)</strong>"
+              }
+            ],
+            [
+              {
+                "tipo": "gu",
+                "valor": "ષ"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>sha</strong>"
+              },
+              {
+                "tipo": "gu",
+                "valor": "ો"
+              },
+              {
+                "tipo": "texto",
+                "valor": "<strong>ષ + ો  =  ષો (sho)</strong>"
+              }
+            ]
+          ]
+        }
+      ],
+      "boton_principal": {
+        "tipo": "empezar_leccion",
+        "texto": "¡Empezar la lección! →"
+      },
+      "boton_secundario": {
+        "tipo": "pantalla",
+        "texto": "← Anterior",
+        "destino": 2
+      }
+    }
+  ]
+}

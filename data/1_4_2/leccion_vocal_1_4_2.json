@@ -1,0 +1,81 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "anterior_primera": "leccion_letra.html?leccion=1.4.2&item=1",
+  "siguiente_final": "leccion_palabra_intro.html?leccion=1.4.2",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.4.2",
+  "siguiente_leccion": "leccion_intro.html?leccion=1.4.3",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "repaso_final": true,
+  "pasos": [
+    {
+      "tipo": "matra",
+      "vocal": "conjuntiva",
+      "matra": "ત્ર",
+      "badge": "La ર después de otra consonante",
+      "imagen": "imagenes/Clase_1_1/img_alfa_conjuntiva_tra.jpg"
+    },
+    {
+      "tipo": "con_matra",
+      "vocal": "conjuntiva",
+      "matra": "ત્ર",
+      "badge": "consonante + ર: rayita o forma propia",
+      "audios_secuencia": [
+        "audios/clase_1_1/audio_alfa_m_tra.mp3",
+        "audios/clase_1_1/audio_m_praarthanaa.mp3",
+        "audios/clase_1_1/audio_m_mitra.mp3"
+      ],
+      "texto_boton": "Escucha la ર unida en las palabras",
+      "reto_flash_json": "Leccion_1_4_2_vo1",
+      "ecuaciones": [
+        {
+          "partes": "પ + ર",
+          "resultado": "પ્ર"
+        },
+        {
+          "partes": "ત + ર",
+          "resultado": "ત્ર"
+        },
+        {
+          "partes": "મિ + ત્ર",
+          "resultado": "મિત્ર"
+        }
+      ]
+    },
+    {
+      "tipo": "matra",
+      "vocal": "conjuntiva",
+      "matra": "ર્થ",
+      "badge": "La ર antes de otra consonante",
+      "imagen": "imagenes/Clase_1_1/img_alfa_conjuntiva_rtha.jpg"
+    },
+    {
+      "tipo": "con_matra",
+      "vocal": "conjuntiva",
+      "matra": "ર્થ",
+      "badge": "ર + consonante: el ganchito",
+      "audios_secuencia": [
+        "audios/clase_1_1/audio_alfa_m_rtha.mp3",
+        "audios/clase_1_1/audio_m_arth.mp3",
+        "audios/clase_1_1/audio_m_dharm.mp3"
+      ],
+      "texto_boton": "Escucha el ganchito en las palabras",
+      "reto_flash_json": "Leccion_1_4_2_vo2",
+      "ecuaciones": [
+        {
+          "partes": "ર + થ",
+          "resultado": "ર્થ"
+        },
+        {
+          "partes": "અ + ર્થ",
+          "resultado": "અર્થ"
+        },
+        {
+          "partes": "ધ + ર્મ",
+          "resultado": "ધર્મ"
+        }
+      ]
+    }
+  ]
+}

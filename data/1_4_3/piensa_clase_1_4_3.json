@@ -1,0 +1,240 @@
+{
+  "leccion": "1.4.3",
+  "titulo": "¡A pensar!",
+  "intro": "Escucha, lee o mira, y responde. Entiende lo que pasa y elige la respuesta correcta.",
+  "actividades": [
+    {
+      "id": "a1",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "મને લાગે છે કે તે સાચું છે."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué dice?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Creo que es cierto.",
+              "correcta": true
+            },
+            {
+              "texto": "Sé que es cierto."
+            },
+            {
+              "texto": "No sabía que era cierto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_3_02.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué le dijo Seema a Bharat?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Que Paresh iba a venir.",
+              "correcta": true
+            },
+            {
+              "texto": "Que Paresh no iba a venir."
+            },
+            {
+              "texto": "Que el té estaba listo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_3_09.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué no sabía Bharat?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Que Jehová también escucha su oración.",
+              "correcta": true
+            },
+            {
+              "texto": "Que Paresh tiene hijos."
+            },
+            {
+              "texto": "Que Seema hace té."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_3_12.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué les ofrece Seema?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "Té o café.",
+              "correcta": true
+            },
+            {
+              "texto": "Solo té."
+            },
+            {
+              "texto": "Agua."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_pruthvii.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_pruthvii_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_svarg_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_patnii_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_patnii.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es?",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_patnii_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_pruthvii_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_shabd_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_4_3_11.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Ordena lo que escuchaste",
+          "modo": "ordenar",
+          "respuesta": [
+            "મને",
+            "લાગે",
+            "છે",
+            "કે",
+            "હું",
+            "પણ",
+            "પ્રાર્થના",
+            "કરીશ"
+          ],
+          "distractores": [
+            "કરશે",
+            "છો"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "¿té o café?"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Elige la frase",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "ચા કે કૉફી?",
+              "correcta": true
+            },
+            {
+              "texto": "ચા અને કૉફી?"
+            },
+            {
+              "texto": "ચા પણ કૉફી?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "estimulo": {
+        "tipo": "texto",
+        "texto": "મને ખબર નહોતી."
+      },
+      "preguntas": [
+        {
+          "enunciado": "¿Qué significa?",
+          "modo": "opcion",
+          "opciones_idioma": "es",
+          "opciones": [
+            {
+              "texto": "No sabía.",
+              "correcta": true
+            },
+            {
+              "texto": "No sé."
+            },
+            {
+              "texto": "Ya sabía."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

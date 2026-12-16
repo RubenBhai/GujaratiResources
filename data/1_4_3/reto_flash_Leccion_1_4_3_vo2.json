@@ -1,0 +1,63 @@
+{
+  "leccion": "1.4.3",
+  "unidad": "palabras",
+  "estilo": "palabras",
+  "columnas": 2,
+  "letters": [
+    {
+      "letter": "વ્યક્તિ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vyakti.mp3",
+      "significado": "persona"
+    },
+    {
+      "letter": "ફક્ત",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_fakt.mp3",
+      "significado": "solo, solamente"
+    },
+    {
+      "letter": "ભક્તિ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhakti.mp3",
+      "significado": "adoración, devoción"
+    },
+    {
+      "letter": "શબ્દ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_shabd.mp3",
+      "significado": "palabra"
+    },
+    {
+      "letter": "સ્વર્ગ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_svarg.mp3",
+      "significado": "el cielo"
+    },
+    {
+      "letter": "પત્ની",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_patnii.mp3",
+      "significado": "esposa"
+    },
+    {
+      "letter": "મહત્વ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mahatv.mp3",
+      "significado": "importancia"
+    },
+    {
+      "letter": "પૃથ્વી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_pruthvii.mp3",
+      "significado": "la Tierra"
+    },
+    {
+      "letter": "મુશ્કેલી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mushkelii.mp3",
+      "significado": "problema, dificultad"
+    }
+  ],
+  "extras": []
+}

@@ -92,7 +92,7 @@
       "boton_secundario": {
         "tipo": "href",
         "texto": "⏭️ Siguiente lección",
-        "destino": "contenido_modulo.html?modulo=1.4"
+        "destino": "leccion_intro.html?leccion=1.4.2"
       }
     },
     {

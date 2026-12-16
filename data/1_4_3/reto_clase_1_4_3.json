@@ -1,0 +1,135 @@
+{
+  "leccion": "1.4.3",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "nivel1": {
+    "instruccion": "Lee el texto y toca cada etiqueta cada vez que encuentres ese elemento.",
+    "maxSesiones": 2,
+    "texto": "શનિવારે સવારે ભરત વહેલો ઊઠ્યો. સીમાએ તેને કહ્યું કે આજે પરેશભાઈ આવશે. પરેશભાઈ અને વીણાબેન યહોવાના સાક્ષીઓ છે. પરેશભાઈ આવ્યા, અને ભરતે પૂછ્યું કે શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે. પરેશભાઈએ તેને ગીતશાસ્ત્રમાંથી એક કલમ બતાવી. પછી પરેશભાઈએ કહ્યું કે રોહન અને રોશની પણ મમ્મી-પપ્પા સાથે રોજ પ્રાર્થના કરે છે. ભરતને લાગ્યું કે પરેશભાઈ બહુ સારી વ્યક્તિ છે.",
+    "elementos": [
+      "મ્મ",
+      "પ્પ",
+      "ક્ષ",
+      "ક્ત"
+    ]
+  },
+  "nivel2": {
+    "instruccion": "Escucha el audio y toca la etiqueta cada vez que escuches esa palabra.",
+    "sesiones": [
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_3_audio_1.mp3",
+        "elemento": "સાક્ષી",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_3_audio_2.mp3",
+        "elemento": "મમ્મી",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_3_audio_3.mp3",
+        "elemento": "શબ્દ",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_3_audio_4.mp3",
+        "elemento": "ફક્ત",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_3_audio_5.mp3",
+        "elemento": "ચોક્કસ",
+        "respuesta": 2
+      }
+    ]
+  },
+  "nivel3": {
+    "instruccion": "Pronuncia cada frase. Gemini evaluará tu pronunciación.",
+    "maxSesiones": 2,
+    "elementos": [
+      {
+        "gujarati": "બાઇબલમાં લખ્યું છે કે યહોવા પ્રાર્થના સાંભળે છે."
+      },
+      {
+        "gujarati": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ."
+      },
+      {
+        "gujarati": "મને ખબર નહોતી."
+      },
+      {
+        "gujarati": "ચા પીશો કે કૉફી?"
+      }
+    ]
+  },
+  "nivel4": {
+    "instruccion": "Escucha el audio y toca las palabras en Gujarati para completar la oración.",
+    "sesiones": [
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_3_02.mp3",
+        "oracion_completa": "આવો, પરેશભાઈ! સીમાએ મને કહ્યું કે તમે આવશો.",
+        "espanol": "¡Pase, Paresh! Seema me dijo que usted vendría."
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_3_06.mp3",
+        "oracion_completa": "સારો સવાલ! બાઇબલમાં લખ્યું છે કે યહોવા પ્રાર્થના સાંભળે છે.",
+        "espanol": "¡Buena pregunta! En la Biblia está escrito que Jehová escucha las oraciones."
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_3_09.mp3",
+        "oracion_completa": "ઓહ! મને ખબર નહોતી કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+        "espanol": "¡Ah! No sabía que Jehová también escucha mi oración."
+      }
+    ]
+  },
+  "nivel6": {
+    "instruccion": "Escucha cada parte y repítela en voz alta. La frase irá creciendo.",
+    "oraciones": [
+      {
+        "oracion_completa": "સીમાએ મને કહ્યું કે તમે આવશો",
+        "espanol": "Seema me dijo que usted vendría",
+        "fragmentos": [
+          {
+            "texto": "આવશો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_01_frag_1.mp3"
+          },
+          {
+            "texto": "તમે આવશો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_01_frag_2.mp3"
+          },
+          {
+            "texto": "કહ્યું કે તમે આવશો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_01_frag_3.mp3"
+          },
+          {
+            "texto": "સીમાએ મને કહ્યું કે તમે આવશો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_01_frag_4.mp3"
+          }
+        ]
+      },
+      {
+        "oracion_completa": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ",
+        "espanol": "Creo que yo también voy a orar",
+        "fragmentos": [
+          {
+            "texto": "કરીશ",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_02_frag_1.mp3"
+          },
+          {
+            "texto": "પ્રાર્થના કરીશ",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_02_frag_2.mp3"
+          },
+          {
+            "texto": "હું પણ પ્રાર્થના કરીશ",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_02_frag_3.mp3"
+          },
+          {
+            "texto": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_3_02_frag_4.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  "video_jw": true,
+  "cantar_jw": true
+}

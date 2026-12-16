@@ -1,0 +1,213 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "salir": "juego.html?leccion=1.4.2",
+  "fin": "leccion_pensarEnGUJ.html?leccion=1.4.2",
+  "intro": {
+    "titulo": "Algunas cosas curiosas del idioma",
+    "texto": "Antes de terminar, vamos a ver <strong>cómo se cuenta lo que hiciste</strong> en gujarati, las frases hechas del diálogo y cómo lo vas a oír en la calle."
+  },
+  "notas": [
+    {
+      "destacado": true,
+      "practica_flash": [
+        "1",
+        "4",
+        "5",
+        "7"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Con los verbos que llevan cosa (leer, decir, hacer…), el que lo hace lleva <span class=\"gu\">-એ</span>: <span class=\"gu\">હું</span> → <span class=\"gu\">મેં</span>, <span class=\"gu\">તે</span> → <span class=\"gu\">તેણે</span>, <span class=\"gu\">ઈસુ</span> → <span class=\"gu\">ઈસુએ</span>, <span class=\"gu\">ભરત</span> → <span class=\"gu\">ભરતે</span>. <span class=\"gu\">તમે</span>, <span class=\"gu\">અમે</span> y <span class=\"gu\">આપણે</span> no cambian. El verbo va con la cosa, no con la persona: por eso un hombre y una mujer dicen igual <span class=\"gu\">મેં વાંચ્યું</span>.",
+          "gu": "મેં"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મેં પાઠ વાંચ્યો.",
+          "literal": "yo-por lección leí",
+          "significado": "leí la lección · પાઠ es masculino"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મનિષાએ કલમ બતાવી.",
+          "literal": "Manisha-por versículo mostró",
+          "significado": "Manisha mostró el versículo · કલમ es femenina"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમે શું વાંચ્યું?",
+          "literal": "usted qué leyó",
+          "significado": "¿qué leyó? · sin cosa conocida, va en neutro"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ભરતે દરવાજો ખોલ્યો.",
+          "literal": "Bharat-por puerta abrió",
+          "significado": "Bharat abrió la puerta · દરવાજો es masculino"
+        }
+      ]
+    },
+    {
+      "destacado": true,
+      "practica_flash": [
+        "6",
+        "3"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Tres verbos muy usados cambian más: <span class=\"gu\">લેવું</span> → <span class=\"gu\">લીધું</span>, <span class=\"gu\">ખાવું</span> → <span class=\"gu\">ખાધું</span>, <span class=\"gu\">પીવું</span> → <span class=\"gu\">પીધું</span>. Y fíjate en dos: <span class=\"gu\">કહેવું</span> pierde la <span class=\"gu\">ે</span> (<span class=\"gu\">કહ્યું</span>), y en <span class=\"gu\">કર્યું</span> la <span class=\"gu\">ર</span> sube como ganchito.",
+          "gu": "લીધું"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મેં કહ્યું.",
+          "literal": "yo-por dije",
+          "significado": "dije (lo dice un hombre o una mujer)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આપણે ચા પીધી.",
+          "literal": "nosotros té bebimos",
+          "significado": "nos tomamos el té · ચા es femenina"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તેણે શું કર્યું?",
+          "literal": "él-por qué hizo",
+          "significado": "¿qué hizo?"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "9"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Compara con la 1.4.1: sin cosa no hay <span class=\"gu\">-એ</span>, y el verbo va con la persona. <span class=\"gu\">ભૂલવું</span> y <span class=\"gu\">સમજવું</span> también van sin <span class=\"gu\">-એ</span>. Lo practicas en la clase maestra 14, «Lo leí».",
+          "gu": "આવ્યો"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ભરત આવ્યો.",
+          "literal": "Bharat vino",
+          "significado": "Bharat llegó · sin cosa"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ભરતે કહ્યું.",
+          "literal": "Bharat-por dijo",
+          "significado": "Bharat dijo · con cosa"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું સમજી ગઈ.",
+          "literal": "yo entendiendo fui",
+          "significado": "ya entendí (mujer) · sin -એ"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "2",
+        "8",
+        "10"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Para la predicación:</strong> para preguntar si leyó lo que le dejaste y para abrir la Biblia."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમે પત્રિકા વાંચી?",
+          "literal": "usted tratado leyó",
+          "significado": "¿leyó el tratado? · પત્રિકા es femenina"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મેં ગયા અઠવાડિયે તમને એક પત્રિકા આપી હતી.",
+          "literal": "yo-por pasada semana a-usted un tratado di estaba",
+          "significado": "la semana pasada le di un tratado (para la revisita) · પત્રિકા es femenina: આપી · con હતી, como el આવ્યો હતો de la 1.4.1, se oye más natural para algo de hace días"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "જુઓ, ઈસુએ શું કહ્યું.",
+          "literal": "mire, Jesús-por qué dijo",
+          "significado": "mire lo que dijo Jesús"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આનો અર્થ શું થાય?",
+          "literal": "de-esto significado qué sucede",
+          "significado": "¿qué significa esto?"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Frases hechas del diálogo:"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આ મારા પતિ છે.",
+          "literal": "este mi esposo es",
+          "significado": "este es mi esposo"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમને મળીને ઘણો આનંદ થયો.",
+          "literal": "a-usted conociendo mucha alegría pasó",
+          "significado": "mucho gusto en conocerlo"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને પણ.",
+          "literal": "a-mí también",
+          "significado": "igualmente"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હા, જરૂર!",
+          "literal": "sí, seguro",
+          "significado": "¡sí, claro!"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> Al hablar, mucha gente dice <span class=\"gu\">કીધું</span> en vez de <span class=\"gu\">કહ્યું</span>. Ya lo viste en el refrán de la 1.3.3 (<span class=\"gu\">વૈદે કીધું</span>: <span class=\"gu\">વૈદે</span> lleva la -<span class=\"gu\">એ</span>, como <span class=\"gu\">ભરતે</span>). Tú puedes decir <span class=\"gu\">કહ્યું</span>: <span class=\"gu\">કીધું</span> es para que lo reconozcas."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મેં કીધું",
+          "significado": "dije · tú dices <span class=\"gu\">મેં કહ્યું</span>",
+          "audio": "audios/clase_1_1/audio_m_me(m)_kiidhu(m).mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
+    }
+  ],
+  "fin_pantalla": {
+    "titulo": "Ya sabes contar lo que hiciste",
+    "texto": "Con મેં વાંચ્યું, મેં કહ્યું e ઈસુએ કહ્યું puedes contar lo que leíste, lo que dijiste y lo que dijo Jesús. ¡Vamos a crear algunas oraciones!",
+    "boton_extra": {
+      "habilitado": true,
+      "caption": "🎉Vamos a crear oraciones🥳",
+      "pagina": "compone.html"
+    }
+  }
+}

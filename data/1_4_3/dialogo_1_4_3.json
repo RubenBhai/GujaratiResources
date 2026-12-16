@@ -1,0 +1,1229 @@
+{
+  "leccion": "1.4.3",
+  "video": {
+    "titulo": "Escucha esta conversación",
+    "subtitulo": "Antes de empezar",
+    "intro": "Es sábado. Paresh, el esposo de Vina, visita a Bharat: Seema le contó a Vina que Bharat también escuchó el estudio. Bharat tiene una pregunta sobre la oración. Al terminar la lección podrás leer y entender toda la conversación.",
+    "audio": "videos/clase_1_1/leccion_1_4_3_video.mp3",
+    "altoPorDialogo": 175,
+    "subtitulo_fin": "Al terminar la lección",
+    "intro_fin": "Es el momento de probar tus conocimientos. ¿Cuántas palabras o frases puedes reconocer?",
+    "subtitulo_desafio": "El desafío final",
+    "titulo_desafio": "¿Te animas a conversar?",
+    "intro_desafio": "Ya escuchaste el diálogo muchas veces. Ahora te toca a ti: elige un personaje y participa en la conversación.",
+    "secuencias": [
+      {
+        "dialogos": [
+          1,
+          2
+        ]
+      },
+      {
+        "dialogos": [
+          3,
+          4
+        ]
+      },
+      {
+        "dialogos": [
+          5,
+          6
+        ]
+      },
+      {
+        "dialogos": [
+          7,
+          8
+        ]
+      },
+      {
+        "dialogos": [
+          9,
+          10
+        ]
+      },
+      {
+        "dialogos": [
+          11,
+          12
+        ]
+      },
+      {
+        "dialogos": [
+          13,
+          14
+        ]
+      },
+      {
+        "dialogos": [
+          15,
+          16
+        ]
+      },
+      {
+        "dialogos": [
+          17
+        ]
+      }
+    ],
+    "vertical": "4:3"
+  },
+  "video_interactivo": {
+    "titulo": "Practica la conversación",
+    "subtitulo": "Tu turno de hablar",
+    "intro": "Escoge un personaje. Cuando llegue su turno, te tocará hablar a ti en gujarati. ¡Vamos a practicar!"
+  },
+  "avatares": {
+    "paresh": {
+      "nombre": "પરેશભાઈ",
+      "color": "#4A7A3A",
+      "imagen": "imagenes/Clase_1_1/avatar_paresh.jpg"
+    },
+    "bharat": {
+      "nombre": "ભરતભાઈ",
+      "color": "#2F5D8A",
+      "imagen": "imagenes/Clase_1_1/avatar_bharat.jpg"
+    },
+    "seema": {
+      "nombre": "સીમાબેન",
+      "color": "#C0703A",
+      "imagen": "imagenes/Clase_1_1/avatar_seema.jpg"
+    }
+  },
+  "imagenAvatarActivo": "imagenes/Clase_1_1/avatarActivo.jpg",
+  "dialogos": [
+    {
+      "id": 1,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "નમસ્તે, ભરતભાઈ! હું પરેશ. વીણા મારી પત્ની છે.",
+      "espanol": "¡Hola, Bharat! Soy Paresh. Vina es mi esposa.",
+      "ini": 0.3,
+      "fin": 4.37,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_01.mp3",
+      "imagenFondo": "imagenes/Clase_1_1/D12_Dialogo_Fondo_1.jpg",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      }
+    },
+    {
+      "id": 2,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "આવો, પરેશભાઈ! સીમાએ મને કહ્યું કે તમે આવશો.",
+      "espanol": "¡Pase, Paresh! Seema me dijo que usted vendría. (literal: Seema me dijo que usted vendrá)",
+      "ini": 4.87,
+      "fin": 8.6,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_02.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_2_1.png",
+          "x": 495,
+          "y": 247,
+          "ancho": 199,
+          "alto": 209
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_2_2.png",
+          "x": 637,
+          "y": 161,
+          "ancho": 100,
+          "alto": 338
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_2_3.png",
+          "x": 226,
+          "y": 187,
+          "ancho": 74,
+          "alto": 73
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_2_4.png",
+          "x": 676,
+          "y": 249,
+          "ancho": 135,
+          "alto": 220
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_2_5.png",
+          "x": 738,
+          "y": 426,
+          "ancho": 46,
+          "alto": 82
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "હા. મેં સાંભળ્યું કે ગુરુવારે તમે પણ અભ્યાસમાં બેઠા.",
+      "espanol": "Sí. Oí que el jueves usted también estuvo en el estudio. (literal: se sentó en el estudio)",
+      "ini": 9.1,
+      "fin": 13.74,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_03.mp3",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_1.png",
+          "x": 495,
+          "y": 248,
+          "ancho": 197,
+          "alto": 203
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_2.png",
+          "x": 263,
+          "y": 274,
+          "ancho": 120,
+          "alto": 173
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_3.png",
+          "x": 637,
+          "y": 162,
+          "ancho": 98,
+          "alto": 330
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_4.png",
+          "x": 228,
+          "y": 175,
+          "ancho": 74,
+          "alto": 101
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_5.png",
+          "x": 676,
+          "y": 249,
+          "ancho": 135,
+          "alto": 220
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_6.png",
+          "x": 330,
+          "y": 281,
+          "ancho": 90,
+          "alto": 78
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_7.png",
+          "x": 272,
+          "y": 419,
+          "ancho": 68,
+          "alto": 96
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_3_8.png",
+          "x": 738,
+          "y": 429,
+          "ancho": 46,
+          "alto": 74
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "હા. પણ મને એક સવાલ છે.",
+      "espanol": "Sí. Pero tengo una pregunta.",
+      "ini": 14.24,
+      "fin": 16.14,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_04.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_4_1.png",
+          "x": 535,
+          "y": 198,
+          "ancho": 272,
+          "alto": 276
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_4_2.png",
+          "x": 264,
+          "y": 279,
+          "ancho": 118,
+          "alto": 163
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_4_3.png",
+          "x": 642,
+          "y": 139,
+          "ancho": 91,
+          "alto": 91
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_4_4.png",
+          "x": 229,
+          "y": 189,
+          "ancho": 72,
+          "alto": 88
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_4_5.png",
+          "x": 330,
+          "y": 282,
+          "ancho": 90,
+          "alto": 77
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_4_6.png",
+          "x": 272,
+          "y": 415,
+          "ancho": 68,
+          "alto": 100
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે?",
+      "espanol": "¿De verdad Dios escucha las oraciones?",
+      "ini": 16.64,
+      "fin": 19.5,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_05.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_5_1.png",
+          "x": 533,
+          "y": 217,
+          "ancho": 275,
+          "alto": 252
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_5_2.png",
+          "x": 643,
+          "y": 136,
+          "ancho": 96,
+          "alto": 98
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_5_3.png",
+          "x": 219,
+          "y": 172,
+          "ancho": 83,
+          "alto": 105
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "સારો સવાલ! બાઇબલમાં લખ્યું છે કે યહોવા પ્રાર્થના સાંભળે છે.",
+      "espanol": "¡Buena pregunta! En la Biblia está escrito que Jehová escucha las oraciones.",
+      "ini": 20.0,
+      "fin": 26.06,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_06.mp3",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_6_1.png",
+          "x": 178,
+          "y": 135,
+          "ancho": 131,
+          "alto": 146
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_6_2.png",
+          "x": 620,
+          "y": 135,
+          "ancho": 142,
+          "alto": 173
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_6_3.png",
+          "x": 141,
+          "y": 265,
+          "ancho": 294,
+          "alto": 250
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_6_4.png",
+          "x": 533,
+          "y": 315,
+          "ancho": 153,
+          "alto": 207
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_6_5.png",
+          "x": 673,
+          "y": 319,
+          "ancho": 134,
+          "alto": 205
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_6_6.png",
+          "x": 629,
+          "y": 279,
+          "ancho": 54,
+          "alto": 78
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_6_7.png",
+          "x": 756,
+          "y": 299,
+          "ancho": 52,
+          "alto": 85
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "ક્યાં લખ્યું છે?",
+      "espanol": "¿Dónde está escrito?",
+      "ini": 26.56,
+      "fin": 27.61,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_07.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_7_1.png",
+          "x": 201,
+          "y": 136,
+          "ancho": 103,
+          "alto": 125
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_7_2.png",
+          "x": 559,
+          "y": 140,
+          "ancho": 248,
+          "alto": 443
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_7_3.png",
+          "x": 170,
+          "y": 283,
+          "ancho": 266,
+          "alto": 153
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_7_4.png",
+          "x": 152,
+          "y": 222,
+          "ancho": 159,
+          "alto": 134
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_7_5.png",
+          "x": 645,
+          "y": 531,
+          "ancho": 50,
+          "alto": 70
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_7_6.png",
+          "x": 692,
+          "y": 542,
+          "ancho": 68,
+          "alto": 168
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_7_7.png",
+          "x": 745,
+          "y": 561,
+          "ancho": 52,
+          "alto": 148
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "જુઓ, ગીતશાસ્ત્ર ૬૫:૨.",
+      "espanol": "Mire, Salmo 65:2.",
+      "ini": 28.11,
+      "fin": 31.13,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_08.mp3",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_1.png",
+          "x": 535,
+          "y": 135,
+          "ancho": 272,
+          "alto": 448
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_2.png",
+          "x": 183,
+          "y": 136,
+          "ancho": 130,
+          "alto": 174
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_3.png",
+          "x": 154,
+          "y": 279,
+          "ancho": 314,
+          "alto": 174
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_4.png",
+          "x": 263,
+          "y": 414,
+          "ancho": 50,
+          "alto": 72
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_5.png",
+          "x": 171,
+          "y": 434,
+          "ancho": 65,
+          "alto": 87
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_6.png",
+          "x": 264,
+          "y": 468,
+          "ancho": 48,
+          "alto": 88
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_7.png",
+          "x": 202,
+          "y": 518,
+          "ancho": 65,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_8.png",
+          "x": 645,
+          "y": 528,
+          "ancho": 50,
+          "alto": 70
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_9.png",
+          "x": 692,
+          "y": 546,
+          "ancho": 68,
+          "alto": 163
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_8_10.png",
+          "x": 745,
+          "y": 563,
+          "ancho": 52,
+          "alto": 146
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "ઓહ! મને ખબર નહોતી કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+      "espanol": "¡Ah! No sabía que Jehová también escucha mi oración.",
+      "ini": 31.63,
+      "fin": 36.65,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_09.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_9_1.png",
+          "x": 179,
+          "y": 135,
+          "ancho": 134,
+          "alto": 148
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_9_2.png",
+          "x": 635,
+          "y": 135,
+          "ancho": 126,
+          "alto": 150
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_9_3.png",
+          "x": 535,
+          "y": 271,
+          "ancho": 202,
+          "alto": 181
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_9_4.png",
+          "x": 152,
+          "y": 289,
+          "ancho": 315,
+          "alto": 166
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_9_5.png",
+          "x": 675,
+          "y": 330,
+          "ancho": 133,
+          "alto": 191
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_9_6.png",
+          "x": 264,
+          "y": 472,
+          "ancho": 48,
+          "alto": 82
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_9_7.png",
+          "x": 218,
+          "y": 519,
+          "ancho": 49,
+          "alto": 157
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "હા, ચોક્કસ! મને આ શબ્દો બહુ ગમે છે.",
+      "espanol": "¡Sí, claro! Me gustan mucho estas palabras.",
+      "ini": 37.15,
+      "fin": 40.26,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_10.mp3",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_1.png",
+          "x": 635,
+          "y": 135,
+          "ancho": 127,
+          "alto": 146
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_2.png",
+          "x": 146,
+          "y": 254,
+          "ancho": 261,
+          "alto": 203
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_3.png",
+          "x": 535,
+          "y": 271,
+          "ancho": 202,
+          "alto": 181
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_4.png",
+          "x": 676,
+          "y": 336,
+          "ancho": 132,
+          "alto": 185
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_5.png",
+          "x": 178,
+          "y": 141,
+          "ancho": 138,
+          "alto": 179
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_6.png",
+          "x": 151,
+          "y": 431,
+          "ancho": 79,
+          "alto": 295
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_7.png",
+          "x": 206,
+          "y": 524,
+          "ancho": 54,
+          "alto": 77
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_10_8.png",
+          "x": 190,
+          "y": 603,
+          "ancho": 50,
+          "alto": 69
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
+      "espanol": "Creo que yo también voy a orar.",
+      "ini": 40.76,
+      "fin": 43.84,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_11.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_1.png",
+          "x": 141,
+          "y": 260,
+          "ancho": 251,
+          "alto": 255
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_2.png",
+          "x": 535,
+          "y": 316,
+          "ancho": 266,
+          "alto": 155
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_3.png",
+          "x": 627,
+          "y": 138,
+          "ancho": 95,
+          "alto": 212
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_4.png",
+          "x": 178,
+          "y": 139,
+          "ancho": 124,
+          "alto": 179
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_5.png",
+          "x": 693,
+          "y": 151,
+          "ancho": 69,
+          "alto": 110
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_6.png",
+          "x": 151,
+          "y": 257,
+          "ancho": 69,
+          "alto": 68
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_7.png",
+          "x": 151,
+          "y": 448,
+          "ancho": 68,
+          "alto": 277
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_11_8.png",
+          "x": 204,
+          "y": 526,
+          "ancho": 56,
+          "alto": 81
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "avatar": "seema",
+      "lado": "abajo",
+      "gujarati": "ચા પીશો કે કૉફી?",
+      "espanol": "¿Toman té o café?",
+      "ini": 44.34,
+      "fin": 46.23,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_12.mp3",
+      "Burbuja_Posicion": {
+        "x": 1105,
+        "y": 600,
+        "cola": 1105
+      },
+      "avatarActivo": {
+        "x": 1105,
+        "y": 175
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_12_1.png",
+          "x": 637,
+          "y": 134,
+          "ancho": 123,
+          "alto": 148
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_12_2.png",
+          "x": 952,
+          "y": 175,
+          "ancho": 287,
+          "alto": 558
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_12_3.png",
+          "x": 536,
+          "y": 324,
+          "ancho": 264,
+          "alto": 147
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_12_4.png",
+          "x": 625,
+          "y": 272,
+          "ancho": 57,
+          "alto": 87
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "ચા! આભાર, સીમાબેન.",
+      "espanol": "¡Té! Gracias, Seema.",
+      "ini": 46.73,
+      "fin": 49.2,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_13.mp3",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_13_1.png",
+          "x": 141,
+          "y": 136,
+          "ancho": 205,
+          "alto": 379
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_13_2.png",
+          "x": 638,
+          "y": 138,
+          "ancho": 120,
+          "alto": 168
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_13_3.png",
+          "x": 1046,
+          "y": 180,
+          "ancho": 124,
+          "alto": 106
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_13_4.png",
+          "x": 674,
+          "y": 326,
+          "ancho": 133,
+          "alto": 194
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_13_5.png",
+          "x": 535,
+          "y": 329,
+          "ancho": 147,
+          "alto": 188
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_13_6.png",
+          "x": 1051,
+          "y": 241,
+          "ancho": 73,
+          "alto": 75
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_13_7.png",
+          "x": 628,
+          "y": 290,
+          "ancho": 50,
+          "alto": 71
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "પરેશભાઈ, તમારાં બાળકો પણ પ્રાર્થના કરે છે?",
+      "espanol": "Paresh, ¿sus hijos también oran?",
+      "ini": 49.7,
+      "fin": 53.13,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_14.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_1.png",
+          "x": 178,
+          "y": 136,
+          "ancho": 132,
+          "alto": 152
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_2.png",
+          "x": 636,
+          "y": 140,
+          "ancho": 121,
+          "alto": 140
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_3.png",
+          "x": 142,
+          "y": 266,
+          "ancho": 203,
+          "alto": 249
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_4.png",
+          "x": 509,
+          "y": 293,
+          "ancho": 173,
+          "alto": 224
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_5.png",
+          "x": 705,
+          "y": 303,
+          "ancho": 105,
+          "alto": 217
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_6.png",
+          "x": 1046,
+          "y": 183,
+          "ancho": 124,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_7.png",
+          "x": 630,
+          "y": 216,
+          "ancho": 171,
+          "alto": 126
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_14_8.png",
+          "x": 221,
+          "y": 232,
+          "ancho": 77,
+          "alto": 74
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "હા! રોહન રોજ કહે છે કે મમ્મી, પપ્પા, પહેલાં પ્રાર્થના!",
+      "espanol": "Sí. Rohan dice todos los días: «¡Mamá, papá, primero la oración!» (literal: Rohan cada día dice que mamá, papá, primero oración)",
+      "ini": 53.63,
+      "fin": 59.04,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_15.mp3",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_15_1.png",
+          "x": 179,
+          "y": 134,
+          "ancho": 122,
+          "alto": 148
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_15_2.png",
+          "x": 643,
+          "y": 138,
+          "ancho": 111,
+          "alto": 102
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_15_3.png",
+          "x": 709,
+          "y": 250,
+          "ancho": 104,
+          "alto": 188
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_15_4.png",
+          "x": 509,
+          "y": 295,
+          "ancho": 174,
+          "alto": 163
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_15_5.png",
+          "x": 629,
+          "y": 192,
+          "ancho": 123,
+          "alto": 226
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_15_6.png",
+          "x": 1059,
+          "y": 210,
+          "ancho": 68,
+          "alto": 89
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_15_7.png",
+          "x": 716,
+          "y": 388,
+          "ancho": 81,
+          "alto": 133
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "avatar": "bharat",
+      "lado": "abajo",
+      "gujarati": "સરસ! આવતા શનિવારે ફરી આવશો?",
+      "espanol": "¡Qué bien! ¿Vuelve el próximo sábado?",
+      "ini": 59.54,
+      "fin": 62.61,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_16.mp3",
+      "Burbuja_Posicion": {
+        "x": 700,
+        "y": 600,
+        "cola": 700
+      },
+      "avatarActivo": {
+        "x": 700,
+        "y": 138
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_16_1.png",
+          "x": 200,
+          "y": 145,
+          "ancho": 99,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_16_2.png",
+          "x": 501,
+          "y": 277,
+          "ancho": 181,
+          "alto": 181
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_16_3.png",
+          "x": 176,
+          "y": 139,
+          "ancho": 69,
+          "alto": 95
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_16_4.png",
+          "x": 632,
+          "y": 140,
+          "ancho": 124,
+          "alto": 190
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_16_5.png",
+          "x": 1061,
+          "y": 241,
+          "ancho": 65,
+          "alto": 55
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_16_6.png",
+          "x": 715,
+          "y": 270,
+          "ancho": 98,
+          "alto": 251
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "avatar": "paresh",
+      "lado": "abajo",
+      "gujarati": "હા, જરૂર આવીશ!",
+      "espanol": "¡Sí, claro que vengo!",
+      "ini": 63.11,
+      "fin": 64.87,
+      "audio": "audios/clase_1_1/dialogo_1_4_3_17.mp3",
+      "Burbuja_Posicion": {
+        "x": 240,
+        "y": 600,
+        "cola": 240
+      },
+      "avatarActivo": {
+        "x": 240,
+        "y": 133
+      },
+      "coordenada_escena": [
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_1.png",
+          "x": 178,
+          "y": 134,
+          "ancho": 128,
+          "alto": 148
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_2.png",
+          "x": 636,
+          "y": 138,
+          "ancho": 124,
+          "alto": 141
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_3.png",
+          "x": 500,
+          "y": 257,
+          "ancho": 192,
+          "alto": 200
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_4.png",
+          "x": 259,
+          "y": 261,
+          "ancho": 142,
+          "alto": 254
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_5.png",
+          "x": 674,
+          "y": 294,
+          "ancho": 141,
+          "alto": 225
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_6.png",
+          "x": 1062,
+          "y": 241,
+          "ancho": 64,
+          "alto": 55
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_7.png",
+          "x": 719,
+          "y": 250,
+          "ancho": 84,
+          "alto": 90
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_8.png",
+          "x": 142,
+          "y": 260,
+          "ancho": 66,
+          "alto": 136
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_9.png",
+          "x": 238,
+          "y": 298,
+          "ancho": 49,
+          "alto": 92
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D12_Dialogo_Cambio_Escena_17_10.png",
+          "x": 656,
+          "y": 299,
+          "ancho": 62,
+          "alto": 91
+        }
+      ]
+    }
+  ]
+}

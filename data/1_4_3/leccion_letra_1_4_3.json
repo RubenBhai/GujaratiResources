@@ -1,0 +1,22 @@
+{
+  "leccion": "1.4.3",
+  "home": "leccion_intro.html?leccion=1.4.3",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.4.3",
+  "siguiente_leccion": "leccion_intro.html?leccion=1.4.R",
+  "letras": [
+    {
+      "consonante": "ક્ષ",
+      "detalle": "Es <span class=\"gu\">ક</span> + <span class=\"gu\">ષ</span>, pero se escribe como una letra propia. Suena <strong class=\"det-p det-s\">ksh</strong>: <span class=\"gu\">સાક્ષી</span> (testigo), <span class=\"gu\">શિક્ષણ</span> (enseñanza)",
+      "audio": "audios/clase_1_1/audio_alfa_m_kssa.mp3",
+      "reto_flash_json": "Leccion_1_4_3_c1",
+      "plana": "leccion_plana.html?leccion=1.4.3&item=1"
+    },
+    {
+      "consonante": "જ્ઞ",
+      "detalle": "Es <span class=\"gu\">જ</span> + <span class=\"gu\">ઞ</span>, también como letra propia. En gujarati suena <strong class=\"det-p det-s\">gn</strong>, como en «ignorar»: <span class=\"gu\">આજ્ઞા</span> (mandato), <span class=\"gu\">જ્ઞાન</span> (conocimiento). En hindi suena distinto, «gy»; no lo mezcles",
+      "audio": "audios/clase_1_1/audio_alfa_m_jnya.mp3",
+      "reto_flash_json": "Leccion_1_4_3_c2",
+      "plana": "leccion_plana.html?leccion=1.4.3&item=2"
+    }
+  ]
+}

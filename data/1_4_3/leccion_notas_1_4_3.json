@@ -1,0 +1,192 @@
+{
+  "leccion": "1.4.3",
+  "home": "leccion_intro.html?leccion=1.4.3",
+  "salir": "juego.html?leccion=1.4.3",
+  "fin": "leccion_pensarEnGUJ.html?leccion=1.4.3",
+  "intro": {
+    "titulo": "Algunas cosas curiosas del idioma",
+    "texto": "Antes de terminar, vamos a ver <strong>cómo se cuenta lo que alguien dijo</strong> con <span class=\"gu\">કે</span>, las frases hechas del diálogo y cómo lo vas a oír en la calle."
+  },
+  "notas": [
+    {
+      "destacado": true,
+      "practica_flash": [
+        "1",
+        "2",
+        "6"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Para contar lo que alguien dijo, pensó o supo, va <span class=\"gu\">કે</span> («que») después de <span class=\"gu\">કહ્યું</span>, <span class=\"gu\">લાગે છે</span>, <span class=\"gu\">ખબર છે</span>, <span class=\"gu\">સાંભળ્યું</span> o <span class=\"gu\">લખ્યું છે</span>. Lo que viene después de <span class=\"gu\">કે</span> es una frase completa.",
+          "gu": "કે"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "સીમાએ મને કહ્યું કે તમે આવશો.",
+          "literal": "Seema-por a-mí dijo que usted vendrá",
+          "significado": "Seema me dijo que usted vendría"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
+          "literal": "a-mí parece que yo también oración haré",
+          "significado": "creo que yo también voy a orar"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને ખબર નહોતી કે યહોવા મારી પ્રાર્થના સાંભળે છે.",
+          "literal": "a-mí noticia no-estaba que Jehová mi oración escucha",
+          "significado": "no sabía que Jehová escucha mi oración"
+        }
+      ]
+    },
+    {
+      "destacado": true,
+      "practica_flash": [
+        "7"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Después de <span class=\"gu\">કે</span>, el tiempo se queda como se dijo. Bharat dijo «voy a orar» (<span class=\"gu\">કરીશ</span>): se cuenta con <span class=\"gu\">કરશે</span>, en futuro, y en español decimos «oraría». La persona cambia, como en español. A veces se repiten las palabras tal cual, como Rohan en la línea 15 (<span class=\"gu\">… કહે છે કે મમ્મી, પપ્પા…</span>); tú cuéntalo cambiando la persona. Lo mismo pasa con <span class=\"gu\">આજે</span>: Seema dijo «hoy», y en la lectura queda <span class=\"gu\">કે આજે પરેશભાઈ આવશે</span>.",
+          "gu": "કરશે"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ભરતે કહ્યું કે તે પ્રાર્થના કરશે.",
+          "literal": "Bharat-por dijo que él oración hará",
+          "significado": "Bharat dijo que oraría"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "પરેશભાઈએ કહ્યું કે તે શનિવારે ફરી આવશે.",
+          "literal": "Paresh-por dijo que él sábado otra-vez vendrá",
+          "significado": "Paresh dijo que volvería el sábado"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "5"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Entre dos cosas, <span class=\"gu\">કે</span> es «o». Y ojo: en una pregunta que se contesta con sí o no, <span class=\"gu\">શું</span> al principio no quiere decir «qué». Solo avisa que viene una pregunta, y se puede quitar (Bharat no lo usa en la línea 14). Por eso <span class=\"gu\">પૂછ્યું કે શું…</span> es «preguntó si…»."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ચા પીશો કે કૉફી?",
+          "literal": "té beberá o café",
+          "significado": "¿toma té o café?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આજે કે કાલે?",
+          "literal": "hoy o mañana",
+          "significado": "¿hoy o mañana?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે?",
+          "literal": "(pregunta) Dios de-verdad oración escucha",
+          "significado": "¿de verdad Dios escucha las oraciones?"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ભરતે પૂછ્યું કે શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે.",
+          "literal": "Bharat-por preguntó que (pregunta) Dios de-verdad oración escucha",
+          "significado": "Bharat preguntó si de verdad Dios escucha las oraciones · la pregunta también queda como se dijo"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "4"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Para la predicación:</strong> para presentar un versículo y para preguntar lo que la persona piensa."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "બાઇબલમાં લખ્યું છે કે…",
+          "literal": "Biblia-en escrito está que",
+          "significado": "en la Biblia está escrito que…"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તમને શું લાગે છે?",
+          "literal": "a-usted qué parece",
+          "significado": "¿qué le parece? (1.3.1)"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "શું તમને ખબર છે કે ઈશ્વરનું નામ યહોવા છે?",
+          "literal": "(pregunta) a-usted noticia está que de-Dios nombre Jehová es",
+          "significado": "¿sabe usted que el nombre de Dios es Jehová?"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [
+        "3"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Frases hechas del diálogo:"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને ખબર નહોતી.",
+          "literal": "a-mí noticia no-estaba",
+          "significado": "no sabía"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હા, ચોક્કસ!",
+          "literal": "sí, seguro",
+          "significado": "¡sí, claro!"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હા, જરૂર આવીશ!",
+          "literal": "sí, seguro vendré",
+          "significado": "¡sí, claro que vengo!"
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> Al hablar, mucha gente acorta <span class=\"gu\">નહોતી</span> y dice <span class=\"gu\">ન’તી</span> o <span class=\"gu\">નહતી</span>. Tú puedes decir <span class=\"gu\">નહોતી</span>: lo otro es para que lo reconozcas."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મને ખબર ન’તી",
+          "significado": "no sabía · tú dices <span class=\"gu\">મને ખબર નહોતી</span>",
+          "audio": "audios/clase_1_1/audio_m_mane_khabar_natii.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
+    }
+  ],
+  "fin_pantalla": {
+    "titulo": "Ya puedes contar lo que te dijeron",
+    "texto": "Con કે puedes contar lo que alguien dijo, lo que piensas y lo que no sabías. ¡Y desde hoy puedes leer cualquier texto en gujarati! ¡Vamos a crear algunas oraciones!",
+    "boton_extra": {
+      "habilitado": true,
+      "caption": "🎉Vamos a crear oraciones🥳",
+      "pagina": "compone.html"
+    }
+  }
+}

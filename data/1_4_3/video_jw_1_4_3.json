@@ -1,0 +1,71 @@
+{
+  "leccion": "1.4.3",
+  "home": "leccion_intro.html?leccion=1.4.3",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "શાંતિ",
+        "es": "paz · el tema de la conversación"
+      },
+      {
+        "gu": "શું કદી … અંત આવશે?",
+        "es": "¿algún día se acabarán…? · el શું de pregunta de sí o no, como Bharat en la línea 5"
+      },
+      {
+        "gu": "એવું કેમ લાગે છે?",
+        "es": "¿por qué le parece eso? · con લાગે, como મને લાગે છે કે"
+      },
+      {
+        "gu": "ગીતશાસ્ત્ર",
+        "es": "Salmos · como el Salmo 65:2 de Paresh"
+      },
+      {
+        "gu": "પૃથ્વી",
+        "es": "la Tierra · una de las 15 palabras"
+      },
+      {
+        "gu": "લખ્યું છે કે",
+        "es": "está escrito que · la frase de la lección"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 2 min 5 s",
+    "titulo": "Primera conversación: Buenas noticias (Sl 37:10, 11)",
+    "descripcion": "<span class=\"gu\">પહેલી મુલાકાત: ખુશખબર—ગી ૩૭:૧૦, ૧૧</span>. El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202111_4_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "¿De qué hablan al principio?",
+        "respuesta": "De la paz (શાંતિ): si algún día se acabarán la violencia y las guerras.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Qué texto leen?",
+        "respuesta": "Salmo 37:10, 11 (ગીતશાસ્ત્ર).",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Qué dice el publicador que está escrito?",
+        "respuesta": "લખ્યું છે કે દુષ્ટોનો નાશ થશે: que los malvados serán destruidos.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Qué van a ver la próxima vez (બીજી વખત)?",
+        "respuesta": "Qué promesa (વચન) hizo Dios: la van a buscar en las Escrituras.",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.4.3",
+  "continuar_caption": "Continuar →"
+}

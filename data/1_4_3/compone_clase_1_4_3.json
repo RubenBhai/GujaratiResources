@@ -1,0 +1,243 @@
+{
+  "leccion": "1.4.3",
+  "boton_comprobar": "Comprobar",
+  "sonido_correcto": "audios/clase_1_1/Clase_1_1_Correcto.mp3",
+  "sonido_incorrecto": "audios/clase_1_1/Clase_1_1_Incorrecto.mp3",
+  "banco_palabras": [
+    {
+      "gujarati": "સીમાએ",
+      "audio": "audios/clase_1_1/audio_m_siimaae.mp3"
+    },
+    {
+      "gujarati": "કહ્યું",
+      "audio": "audios/clase_1_1/audio_m_kahyu(m).mp3"
+    },
+    {
+      "gujarati": "કે",
+      "audio": "audios/clase_1_1/audio_m_ke.mp3"
+    },
+    {
+      "gujarati": "તમે",
+      "audio": "audios/clase_1_1/audio_m_tame.mp3"
+    },
+    {
+      "gujarati": "આવશો",
+      "audio": "audios/clase_1_1/audio_m_aavsho.mp3"
+    },
+    {
+      "gujarati": "મને",
+      "audio": "audios/clase_1_1/audio_m_mane.mp3"
+    },
+    {
+      "gujarati": "લાગે",
+      "audio": "audios/clase_1_1/audio_m_laage.mp3"
+    },
+    {
+      "gujarati": "છે",
+      "audio": "audios/clase_1_1/audio_m_chhe.mp3"
+    },
+    {
+      "gujarati": "તે",
+      "audio": "audios/clase_1_1/audio_m_te.mp3"
+    },
+    {
+      "gujarati": "સાચું",
+      "audio": "audios/clase_1_1/audio_m_saachu(m).mp3"
+    },
+    {
+      "gujarati": "ખબર",
+      "audio": "audios/clase_1_1/audio_m_khabar.mp3"
+    },
+    {
+      "gujarati": "નહોતી",
+      "audio": "audios/clase_1_1/audio_m_nahotii.mp3"
+    },
+    {
+      "gujarati": "બાઇબલમાં",
+      "audio": "audios/clase_1_1/audio_m_baaibalamaa(m).mp3"
+    },
+    {
+      "gujarati": "લખ્યું",
+      "audio": "audios/clase_1_1/audio_m_lakhyu(m).mp3"
+    },
+    {
+      "gujarati": "ચા",
+      "audio": "audios/clase_1_1/audio_m_chaa.mp3"
+    },
+    {
+      "gujarati": "પીશો",
+      "audio": "audios/clase_1_1/audio_m_piisho.mp3"
+    },
+    {
+      "gujarati": "કૉફી",
+      "audio": "audios/clase_1_1/audio_m_kofii.mp3"
+    },
+    {
+      "gujarati": "મેં",
+      "audio": "audios/clase_1_1/audio_m_me(m).mp3"
+    },
+    {
+      "gujarati": "સાંભળ્યું",
+      "audio": "audios/clase_1_1/audio_m_saa(m)bhallyu(m).mp3"
+    },
+    {
+      "gujarati": "આવ્યા",
+      "audio": "audios/clase_1_1/audio_m_aavyaa.mp3"
+    },
+    {
+      "gujarati": "ભરતે",
+      "audio": "audios/clase_1_1/audio_m_bharte.mp3"
+    },
+    {
+      "gujarati": "પ્રાર્થના",
+      "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3"
+    },
+    {
+      "gujarati": "કરશે",
+      "audio": "audios/clase_1_1/audio_m_karshe.mp3"
+    },
+    {
+      "gujarati": "મારાં",
+      "audio": "audios/clase_1_1/audio_m_maaraa(m).mp3"
+    },
+    {
+      "gujarati": "મમ્મી-પપ્પા",
+      "audio": "audios/clase_1_1/audio_m_mammiipappaa.mp3"
+    },
+    {
+      "gujarati": "ઘરે",
+      "audio": "audios/clase_1_1/audio_m_ghare.mp3"
+    },
+    {
+      "gujarati": "ફક્ત",
+      "audio": "audios/clase_1_1/audio_m_fakt.mp3"
+    },
+    {
+      "gujarati": "એક",
+      "audio": "audios/clase_1_1/audio_m_ek.mp3"
+    },
+    {
+      "gujarati": "સવાલ",
+      "audio": "audios/clase_1_1/audio_m_savaal.mp3"
+    },
+    {
+      "gujarati": "આ",
+      "audio": "audios/clase_1_1/audio_m_aa.mp3"
+    },
+    {
+      "gujarati": "શબ્દો",
+      "audio": "audios/clase_1_1/audio_m_shabdo.mp3"
+    },
+    {
+      "gujarati": "ગમે",
+      "audio": "audios/clase_1_1/audio_m_game.mp3"
+    }
+  ],
+  "oraciones": [
+    {
+      "id": "1",
+      "palabras": [
+        "સીમાએ",
+        "કહ્યું",
+        "કે",
+        "તમે",
+        "આવશો"
+      ],
+      "espanol": "Seema dijo que usted vendría"
+    },
+    {
+      "id": "2",
+      "palabras": [
+        "મને",
+        "લાગે",
+        "છે",
+        "કે",
+        "તે",
+        "સાચું",
+        "છે"
+      ],
+      "espanol": "creo que es cierto"
+    },
+    {
+      "id": "3",
+      "palabras": [
+        "મને",
+        "ખબર",
+        "નહોતી"
+      ],
+      "espanol": "no sabía"
+    },
+    {
+      "id": "4",
+      "palabras": [
+        "બાઇબલમાં",
+        "લખ્યું",
+        "છે"
+      ],
+      "espanol": "en la Biblia está escrito"
+    },
+    {
+      "id": "5",
+      "palabras": [
+        "ચા",
+        "પીશો",
+        "કે",
+        "કૉફી"
+      ],
+      "espanol": "¿toma té o café?"
+    },
+    {
+      "id": "6",
+      "palabras": [
+        "મેં",
+        "સાંભળ્યું",
+        "કે",
+        "તમે",
+        "આવ્યા"
+      ],
+      "espanol": "oí que usted vino"
+    },
+    {
+      "id": "7",
+      "palabras": [
+        "ભરતે",
+        "કહ્યું",
+        "કે",
+        "તે",
+        "પ્રાર્થના",
+        "કરશે"
+      ],
+      "espanol": "Bharat dijo que oraría"
+    },
+    {
+      "id": "8",
+      "palabras": [
+        "મારાં",
+        "મમ્મી-પપ્પા",
+        "ઘરે",
+        "છે"
+      ],
+      "espanol": "mis papás están en casa"
+    },
+    {
+      "id": "9",
+      "palabras": [
+        "ફક્ત",
+        "એક",
+        "સવાલ"
+      ],
+      "espanol": "solo una pregunta"
+    },
+    {
+      "id": "10",
+      "palabras": [
+        "મને",
+        "આ",
+        "શબ્દો",
+        "ગમે",
+        "છે"
+      ],
+      "espanol": "me gustan estas palabras"
+    }
+  ]
+}

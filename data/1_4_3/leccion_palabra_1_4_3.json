@@ -1,0 +1,145 @@
+{
+  "leccion": "1.4.3",
+  "home": "leccion_intro.html?leccion=1.4.3",
+  "anterior_primera": "leccion_palabra_intro.html?leccion=1.4.3",
+  "practicar": "practica.html?modulo=1.4&leccion=3",
+  "siguiente_leccion": "leccion_intro.html?leccion=1.4.R",
+  "siguiente_final": "juego.html?leccion=1.4.3",
+  "palabras": [
+    {
+      "gujarati": "મમ્મી",
+      "dictado": "મમ્મી",
+      "significado": "mamá",
+      "imagen": "imagenes/Clase_1_1/img_mammii.jpg",
+      "pronunciacion": "મ-મ્મી",
+      "audioH": "audios/clase_1_1/audio_h_mammii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_mammii.mp3"
+    },
+    {
+      "gujarati": "પપ્પા",
+      "dictado": "પપ્પા",
+      "significado": "papá",
+      "imagen": "imagenes/Clase_1_1/img_pappaa.jpg",
+      "pronunciacion": "પ-પ્પા",
+      "audioH": "audios/clase_1_1/audio_h_pappaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_pappaa.mp3"
+    },
+    {
+      "gujarati": "સાક્ષી",
+      "dictado": "સાક્ષી",
+      "significado": "testigo",
+      "imagen": "imagenes/Clase_1_1/img_saakssii.jpg",
+      "pronunciacion": "સા-ક્ષી<br>યહોવાના સાક્ષીઓ = los testigos de Jehová",
+      "audioH": "audios/clase_1_1/audio_h_saakssii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_saakssii.mp3"
+    },
+    {
+      "gujarati": "ચોક્કસ",
+      "dictado": "ચોક્કસ",
+      "significado": "claro, seguro",
+      "imagen": "imagenes/Clase_1_1/img_chokkas.jpg",
+      "pronunciacion": "ચો-ક્કસ",
+      "audioH": "audios/clase_1_1/audio_h_chokkas.mp3",
+      "audioM": "audios/clase_1_1/audio_m_chokkas.mp3"
+    },
+    {
+      "gujarati": "પૃથ્વી",
+      "dictado": "પૃથ્વી",
+      "significado": "la Tierra",
+      "imagen": "imagenes/Clase_1_1/img_pruthvii.jpg",
+      "pronunciacion": "પૃ-થ્વી<br>પૃથ્વી પર = en la Tierra",
+      "audioH": "audios/clase_1_1/audio_h_pruthvii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_pruthvii.mp3"
+    },
+    {
+      "gujarati": "વ્યક્તિ",
+      "dictado": "વ્યક્તિ",
+      "significado": "persona",
+      "imagen": "imagenes/Clase_1_1/img_vyakti.jpg",
+      "pronunciacion": "વ્ય-ક્તિ<br>es femenina aunque se hable de un hombre: સારી વ્યક્તિ",
+      "audioH": "audios/clase_1_1/audio_h_vyakti.mp3",
+      "audioM": "audios/clase_1_1/audio_m_vyakti.mp3"
+    },
+    {
+      "gujarati": "ફક્ત",
+      "dictado": "ફક્ત",
+      "significado": "solo, solamente",
+      "imagen": "imagenes/Clase_1_1/img_fakt.jpg",
+      "pronunciacion": "ફ-ક્ત",
+      "audioH": "audios/clase_1_1/audio_h_fakt.mp3",
+      "audioM": "audios/clase_1_1/audio_m_fakt.mp3"
+    },
+    {
+      "gujarati": "ભક્તિ",
+      "dictado": "ભક્તિ",
+      "significado": "adoración, devoción",
+      "imagen": "imagenes/Clase_1_1/img_bhakti.jpg",
+      "pronunciacion": "ભ-ક્તિ<br>યહોવાની ભક્તિ કરવી = adorar a Jehová",
+      "audioH": "audios/clase_1_1/audio_h_bhakti.mp3",
+      "audioM": "audios/clase_1_1/audio_m_bhakti.mp3"
+    },
+    {
+      "gujarati": "મહત્વ",
+      "dictado": "મહત્વ",
+      "significado": "importancia",
+      "imagen": "imagenes/Clase_1_1/img_mahatv.jpg",
+      "pronunciacion": "મ-હ-ત્વ<br>મહત્વનું = importante · en las publicaciones también se escribe મહત્ત્વ",
+      "audioH": "audios/clase_1_1/audio_h_mahatv.mp3",
+      "audioM": "audios/clase_1_1/audio_m_mahatv.mp3"
+    },
+    {
+      "gujarati": "પત્ની",
+      "dictado": "પત્ની",
+      "significado": "esposa",
+      "imagen": "imagenes/Clase_1_1/img_patnii.jpg",
+      "pronunciacion": "પ-ત્ની",
+      "audioH": "audios/clase_1_1/audio_h_patnii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_patnii.mp3"
+    },
+    {
+      "gujarati": "શબ્દ",
+      "dictado": "શબ્દ",
+      "significado": "palabra",
+      "imagen": "imagenes/Clase_1_1/img_shabd.jpg",
+      "pronunciacion": "શ-બ્દ<br>શબ્દો = palabras",
+      "audioH": "audios/clase_1_1/audio_h_shabd.mp3",
+      "audioM": "audios/clase_1_1/audio_m_shabd.mp3"
+    },
+    {
+      "gujarati": "છેલ્લા",
+      "dictado": "છેલ્લા",
+      "significado": "últimos",
+      "imagen": "imagenes/Clase_1_1/img_chhellaa.jpg",
+      "pronunciacion": "છે-લ્લા<br>છેલ્લા દિવસો = los últimos días",
+      "audioH": "audios/clase_1_1/audio_h_chhellaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_chhellaa.mp3"
+    },
+    {
+      "gujarati": "મુશ્કેલી",
+      "dictado": "મુશ્કેલી",
+      "significado": "problema, dificultad",
+      "imagen": "imagenes/Clase_1_1/img_mushkelii.jpg",
+      "pronunciacion": "મુ-શ્કે-લી<br>મુશ્કેલ = difícil (= અઘરું)",
+      "audioH": "audios/clase_1_1/audio_h_mushkelii.mp3",
+      "audioM": "audios/clase_1_1/audio_m_mushkelii.mp3"
+    },
+    {
+      "gujarati": "સ્વર્ગ",
+      "dictado": "સ્વર્ગ",
+      "significado": "el cielo",
+      "imagen": "imagenes/Clase_1_1/img_svarg.jpg",
+      "pronunciacion": "સ્વ-ર્ગ",
+      "audioH": "audios/clase_1_1/audio_h_svarg.mp3",
+      "audioM": "audios/clase_1_1/audio_m_svarg.mp3"
+    },
+    {
+      "gujarati": "આજ્ઞા",
+      "dictado": "આજ્ઞા",
+      "significado": "mandato, mandamiento",
+      "imagen": "imagenes/Clase_1_1/img_aajnyaa.jpg",
+      "pronunciacion": "આ-જ્ઞા<br>આજ્ઞા પાળવી = obedecer",
+      "audioH": "audios/clase_1_1/audio_h_aajnyaa.mp3",
+      "audioM": "audios/clase_1_1/audio_m_aajnyaa.mp3"
+    }
+  ]
+}

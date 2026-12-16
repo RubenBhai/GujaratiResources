@@ -1,0 +1,117 @@
+{
+  "leccion": "1.4.3",
+  "titulo": "Reto relámpago de palabras",
+  "badge": "Palabras",
+  "unidad": "palabras",
+  "estilo": "palabras",
+  "columnas": 2,
+  "espera_ms": 2500,
+  "vueltas": 3,
+  "letters": [
+    {
+      "letter": "મમ્મી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mammii.mp3",
+      "significado": "mamá",
+      "audio_h": "audios/clase_1_1/audio_h_mammii.mp3"
+    },
+    {
+      "letter": "પપ્પા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_pappaa.mp3",
+      "significado": "papá",
+      "audio_h": "audios/clase_1_1/audio_h_pappaa.mp3"
+    },
+    {
+      "letter": "સાક્ષી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_saakssii.mp3",
+      "significado": "testigo",
+      "audio_h": "audios/clase_1_1/audio_h_saakssii.mp3"
+    },
+    {
+      "letter": "ચોક્કસ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_chokkas.mp3",
+      "significado": "claro, seguro",
+      "audio_h": "audios/clase_1_1/audio_h_chokkas.mp3"
+    },
+    {
+      "letter": "પૃથ્વી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_pruthvii.mp3",
+      "significado": "la Tierra",
+      "audio_h": "audios/clase_1_1/audio_h_pruthvii.mp3"
+    },
+    {
+      "letter": "વ્યક્તિ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vyakti.mp3",
+      "significado": "persona",
+      "audio_h": "audios/clase_1_1/audio_h_vyakti.mp3"
+    },
+    {
+      "letter": "ફક્ત",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_fakt.mp3",
+      "significado": "solo, solamente",
+      "audio_h": "audios/clase_1_1/audio_h_fakt.mp3"
+    },
+    {
+      "letter": "ભક્તિ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhakti.mp3",
+      "significado": "adoración, devoción",
+      "audio_h": "audios/clase_1_1/audio_h_bhakti.mp3"
+    },
+    {
+      "letter": "મહત્વ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mahatv.mp3",
+      "significado": "importancia",
+      "audio_h": "audios/clase_1_1/audio_h_mahatv.mp3"
+    },
+    {
+      "letter": "પત્ની",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_patnii.mp3",
+      "significado": "esposa",
+      "audio_h": "audios/clase_1_1/audio_h_patnii.mp3"
+    },
+    {
+      "letter": "શબ્દ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_shabd.mp3",
+      "significado": "palabra",
+      "audio_h": "audios/clase_1_1/audio_h_shabd.mp3"
+    },
+    {
+      "letter": "છેલ્લા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_chhellaa.mp3",
+      "significado": "últimos",
+      "audio_h": "audios/clase_1_1/audio_h_chhellaa.mp3"
+    },
+    {
+      "letter": "મુશ્કેલી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mushkelii.mp3",
+      "significado": "problema, dificultad",
+      "audio_h": "audios/clase_1_1/audio_h_mushkelii.mp3"
+    },
+    {
+      "letter": "સ્વર્ગ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_svarg.mp3",
+      "significado": "el cielo",
+      "audio_h": "audios/clase_1_1/audio_h_svarg.mp3"
+    },
+    {
+      "letter": "આજ્ઞા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aajnyaa.mp3",
+      "significado": "mandato, mandamiento",
+      "audio_h": "audios/clase_1_1/audio_h_aajnyaa.mp3"
+    }
+  ]
+}

@@ -117,7 +117,9 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     // Próxima lección
     var prox = data.proxima_leccion;
-    document.getElementById('btn-siguiente-leccion').href = 'leccion_intro.html?leccion=' + prox.codigo;
+    // «href» manda (Claude, 15-dic-2026): al final de una etapa la próxima lección todavía no existe (1.4.R → menú)
+    document.getElementById('btn-siguiente-leccion').href = prox.href || ('leccion_intro.html?leccion=' + prox.codigo);
+    if (prox.texto) document.getElementById('btn-siguiente-leccion').textContent = prox.texto;   // p. ej. «Ir al menú →»
     // Próxima lección aún sin letras (p.ej. 1.1.4 en preparación): no mostrar "Aprenderás 0 letras nuevas"
     if(!prox.letras || !prox.letras.length){
       document.querySelector('.proxima-box').style.display = 'none';

@@ -1,0 +1,135 @@
+{
+  "leccion": "1.4.2",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "nivel1": {
+    "instruccion": "Lee el texto y toca cada etiqueta cada vez que encuentres ese elemento.",
+    "maxSesiones": 2,
+    "texto": "ગુરુવારે ચા પછી મનિષા અને સીમાએ અભ્યાસ શરૂ કર્યો. અભ્યાસનો વિષય પ્રાર્થના હતો. સીમાએ પાઠ બે વાર વાંચ્યો, પણ તેને એક સવાલ થયો. મનિષાએ તેને એક કલમ બતાવી. ત્યાં ઈસુએ શિષ્યોને ઈશ્વરના નામ વિશે શીખવ્યું. પછી ભરતે દરવાજો ખોલ્યો: તે વહેલો આવ્યો. મનિષાએ કહ્યું: “આપણે ત્રણેય સાથે વાંચીશું.” ભરતે પણ કલમ વાંચી અને કહ્યું: “આ તો બહુ સરસ વાત છે!”",
+    "elementos": [
+      "ષ",
+      "પ્ર",
+      "ત્ર",
+      "ર્થ"
+    ]
+  },
+  "nivel2": {
+    "instruccion": "Escucha el audio y toca la etiqueta cada vez que escuches esa palabra.",
+    "sesiones": [
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_2_audio_1.mp3",
+        "elemento": "પ્રાર્થના",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_2_audio_2.mp3",
+        "elemento": "મિત્ર",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_2_audio_3.mp3",
+        "elemento": "ભાષા",
+        "respuesta": 3
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_2_audio_4.mp3",
+        "elemento": "વર્ષ",
+        "respuesta": 2
+      },
+      {
+        "audio": "audios/clase_1_1/reto_leccion_1_4_2_audio_5.mp3",
+        "elemento": "ત્રણ",
+        "respuesta": 2
+      }
+    ]
+  },
+  "nivel3": {
+    "instruccion": "Pronuncia cada frase. Gemini evaluará tu pronunciación.",
+    "maxSesiones": 2,
+    "elementos": [
+      {
+        "gujarati": "મેં પાઠ વાંચ્યો."
+      },
+      {
+        "gujarati": "તમે શું વાંચ્યું?"
+      },
+      {
+        "gujarati": "જુઓ, ઈસુએ શું કહ્યું."
+      },
+      {
+        "gujarati": "આનો અર્થ શું થાય?"
+      }
+    ]
+  },
+  "nivel4": {
+    "instruccion": "Escucha el audio y toca las palabras en Gujarati para completar la oración.",
+    "sesiones": [
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_2_02.mp3",
+        "oracion_completa": "સરસ! મેં પાઠ બે વાર વાંચ્યો, પણ મને એક સવાલ થયો.",
+        "espanol": "¡Qué bien! Leí la lección dos veces, pero me surgió una pregunta."
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_2_05.mp3",
+        "oracion_completa": "સારો સવાલ! જુઓ, ઈસુએ શું કહ્યું. આ કલમ વાંચશો?",
+        "espanol": "¡Buena pregunta! Mire lo que dijo Jesús. ¿Lee este versículo?"
+      },
+      {
+        "audio_oracion_completa": "audios/clase_1_1/dialogo_1_4_2_15.mp3",
+        "oracion_completa": "અમે પ્રાર્થના વિશે વાંચ્યું. ઈસુએ બહુ સરસ વાત કહી!",
+        "espanol": "Leímos sobre la oración. ¡Jesús dijo algo muy bonito!"
+      }
+    ]
+  },
+  "nivel6": {
+    "instruccion": "Escucha cada parte y repítela en voz alta. La frase irá creciendo.",
+    "oraciones": [
+      {
+        "oracion_completa": "મેં પાઠ બે વાર વાંચ્યો",
+        "espanol": "Leí la lección dos veces",
+        "fragmentos": [
+          {
+            "texto": "વાંચ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_01_frag_1.mp3"
+          },
+          {
+            "texto": "પાઠ વાંચ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_01_frag_2.mp3"
+          },
+          {
+            "texto": "મેં પાઠ વાંચ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_01_frag_3.mp3"
+          },
+          {
+            "texto": "મેં પાઠ બે વાર વાંચ્યો",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_01_frag_4.mp3"
+          }
+        ]
+      },
+      {
+        "oracion_completa": "ઈસુએ બહુ સરસ વાત કહી",
+        "espanol": "Jesús dijo algo muy bonito",
+        "fragmentos": [
+          {
+            "texto": "કહી",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_02_frag_1.mp3"
+          },
+          {
+            "texto": "વાત કહી",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_02_frag_2.mp3"
+          },
+          {
+            "texto": "બહુ સરસ વાત કહી",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_02_frag_3.mp3"
+          },
+          {
+            "texto": "ઈસુએ બહુ સરસ વાત કહી",
+            "audio": "audios/clase_1_1/dictado_backwards_1_4_2_02_frag_4.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  "video_jw": true,
+  "cantar_jw": true
+}

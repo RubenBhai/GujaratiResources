@@ -1,0 +1,137 @@
+{
+  "leccion": "1.4.2",
+  "letters": [
+    {
+      "letter": "ષ",
+      "answer": "sha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ssa.mp3"
+    },
+    {
+      "letter": "ત્ર",
+      "answer": "tra",
+      "audio": "audios/clase_1_1/audio_alfa_m_tra.mp3"
+    },
+    {
+      "letter": "ર્થ",
+      "answer": "rtha",
+      "audio": "audios/clase_1_1/audio_alfa_m_rtha.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ષા",
+      "answer": "shaa",
+      "audio": "audios/clase_1_1/audio_m_ssaa.mp3"
+    },
+    {
+      "letter": "ષી",
+      "answer": "shii",
+      "audio": "audios/clase_1_1/audio_m_ssii.mp3"
+    },
+    {
+      "letter": "ષુ",
+      "answer": "shu",
+      "audio": "audios/clase_1_1/audio_m_ssu.mp3"
+    },
+    {
+      "letter": "ષે",
+      "answer": "she",
+      "audio": "audios/clase_1_1/audio_m_sse.mp3"
+    },
+    {
+      "letter": "ષો",
+      "answer": "sho",
+      "audio": "audios/clase_1_1/audio_m_sso.mp3"
+    },
+    {
+      "letter": "પ્રાર્થના",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+      "significado": "oración"
+    },
+    {
+      "letter": "મિત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mitra.mp3",
+      "significado": "amigo"
+    },
+    {
+      "letter": "શાસ્ત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_shaastra.mp3",
+      "significado": "Escrituras"
+    },
+    {
+      "letter": "વર્ષ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_varss.mp3",
+      "significado": "año"
+    },
+    {
+      "letter": "નિર્ણય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_nirnay.mp3",
+      "significado": "decisión"
+    },
+    {
+      "letter": "પવિત્ર",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_pavitra.mp3",
+      "significado": "santo, sagrado"
+    },
+    {
+      "letter": "આમંત્રણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_aama(m)tran.mp3",
+      "significado": "invitación"
+    },
+    {
+      "letter": "ચર્ચા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_charchaa.mp3",
+      "significado": "conversación, análisis"
+    },
+    {
+      "letter": "વિષય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_vissay.mp3",
+      "significado": "tema"
+    },
+    {
+      "letter": "ત્રણ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_tran.mp3",
+      "significado": "tres"
+    },
+    {
+      "letter": "ધર્મ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_dharm.mp3",
+      "significado": "religión"
+    },
+    {
+      "letter": "શિષ્ય",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_shissy.mp3",
+      "significado": "discípulo"
+    },
+    {
+      "letter": "ભાષા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_bhaassaa.mp3",
+      "significado": "idioma"
+    },
+    {
+      "letter": "અર્થ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_arth.mp3",
+      "significado": "significado"
+    },
+    {
+      "letter": "ખ્રિસ્ત",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_khrist.mp3",
+      "significado": "Cristo"
+    }
+  ]
+}

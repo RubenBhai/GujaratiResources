@@ -1,0 +1,42 @@
+{
+  "leccion": "1.4.2",
+  "letters": [
+    {
+      "letter": "ષ",
+      "answer": "sha",
+      "audio": "audios/clase_1_1/audio_alfa_m_ssa.mp3"
+    },
+    {
+      "letter": "શ",
+      "answer": "sha",
+      "audio": "audios/clase_1_1/audio_alfa_m_sha.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ષા",
+      "answer": "shaa",
+      "audio": "audios/clase_1_1/audio_m_ssaa.mp3"
+    },
+    {
+      "letter": "ષી",
+      "answer": "shii",
+      "audio": "audios/clase_1_1/audio_m_ssii.mp3"
+    },
+    {
+      "letter": "ષુ",
+      "answer": "shu",
+      "audio": "audios/clase_1_1/audio_m_ssu.mp3"
+    },
+    {
+      "letter": "ષે",
+      "answer": "she",
+      "audio": "audios/clase_1_1/audio_m_sse.mp3"
+    },
+    {
+      "letter": "ષો",
+      "answer": "sho",
+      "audio": "audios/clase_1_1/audio_m_sso.mp3"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+ "leccion": "1.4.R",
+ "anterior": "contenido_modulo.html?modulo=1.4",
+ "home": "contenido_modulo.html?modulo=1.4",
+ "empezar": "repaso.html?leccion=1.4.R",
+ "musica_ambiente": "audios/musica/Leccion_1_1_3_musica_ambiente.mp3",
+ "pantallas": [
+  {
+   "badge": "Repaso · Módulo 4",
+   "titulo": "Tú, aprendiendo gujarati",
+   "bloques": [
+    {
+     "tipo": "frase-destacada",
+     "gu": "હું ગુજરાતી શીખું છું.",
+     "traduccion": "Estoy aprendiendo gujarati."
+    },
+    {
+     "tipo": "info-box",
+     "html": "<p>Esta lección <strong>no trae letras nuevas</strong>: ¡ya puedes leer todo! Repasas el módulo 1.4 en tres pasos: <strong>Palabra → Frase → Diálogo</strong>. Juntas las dos maneras de contar el pasado, <strong>lo que pasó</strong> (<span class=\"gu\">હું આવ્યો</span> · <span class=\"gu\">હું આવી</span>) y <strong>lo que hice</strong> (<span class=\"gu\">મેં કહ્યું</span>), y en el diálogo <strong>hablas tú</strong>: alguien se sorprende de que estés aprendiendo gujarati.</p>"
+    }
+   ],
+   "boton_principal": {
+    "tipo": "pantalla",
+    "texto": "Siguiente →",
+    "destino": 2
+   },
+   "boton_secundario": {
+    "tipo": "href",
+    "texto": "🧭 Mapa de la lección",
+    "destino": "guia_navegacion.html?leccion=1.4.R"
+   }
+  },
+  {
+   "badge": "Lo que ya lees",
+   "titulo": "¡Ya lees todo!",
+   "bloques": [
+    {
+     "tipo": "info-box",
+     "html": "<p>Estas son las letras de las 12 lecciones. Con ellas ya puedes leer cualquier texto en gujarati.</p>"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Lección",
+      "Letras"
+     ],
+     "filas": [
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.1.1</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ક મ છ આ એ ઓ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.1.2</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">સ ર હ ઉ ુ ં</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.1.3</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ન ત શ ઇ ઈ િ ી સ્ત</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.2.1</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ણ પ વ ઊ ૂ શ્વ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.2.2</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">જ થ ય ઐ ૈ પ્ર</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.2.3</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">દ બ લ ઔ ૌ ત્ય ક્ય હ્ય</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.3.1</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ખ ગ ચ ઋ ૃ ઃ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.3.2</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ટ ડ ધ ઍ ઑ ૅ ૉ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.3.3</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ફ ભ ળ ર્ય</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.4.1</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ઘ ઝ ઠ ઢ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.4.2</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">ષ ત્ર ર્થ</span>"
+       }
+      ],
+      [
+       {
+        "tipo": "texto",
+        "valor": "<strong>1.4.3</strong>"
+       },
+       {
+        "tipo": "texto",
+        "valor": "<span class=\"gu\" style=\"font-size:1.5rem;letter-spacing:.12em\">મ્મ ક્ષ જ્ઞ ક્ત ઙ ઞ અઁ</span>"
+       }
+      ]
+     ]
+    }
+   ],
+   "boton_principal": {
+    "tipo": "empezar_leccion",
+    "texto": "¡Empezar el repaso! →"
+   },
+   "boton_secundario": {
+    "tipo": "pantalla",
+    "texto": "← Anterior",
+    "destino": 1
+   }
+  }
+ ]
+}

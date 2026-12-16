@@ -380,6 +380,82 @@
      ]
     }
    ]
+  },
+  {
+   "leccion": "1.4.2",
+   "preguntas": [
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+     "correcta": "પ્રાર્થના",
+     "opciones": [
+      "પ્રાર્થના",
+      "ભાષા",
+      "ચર્ચા"
+     ],
+     "significado": "oración"
+    },
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_bhaassaa.mp3",
+     "correcta": "ભાષા",
+     "opciones": [
+      "ભાષા",
+      "વર્ષ",
+      "ત્રણ"
+     ],
+     "significado": "idioma"
+    },
+    {
+     "tipo": "significa",
+     "gu": "ભરતે દરવાજો ખોલ્યો.",
+     "audio": "audios/clase_1_1/audio_m_bharte_darvaajo_kholyo.mp3",
+     "correcta": "Bharat abrió la puerta.",
+     "opciones": [
+      "Bharat abrió la puerta.",
+      "Bharat abre la puerta.",
+      "Bharat no abrió la puerta."
+     ]
+    }
+   ]
+  },
+  {
+   "leccion": "1.4.3",
+   "preguntas": [
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_saakssii.mp3",
+     "correcta": "સાક્ષી",
+     "opciones": [
+      "સાક્ષી",
+      "શબ્દ",
+      "પત્ની"
+     ],
+     "significado": "testigo"
+    },
+    {
+     "tipo": "oir",
+     "audio": "audios/clase_1_1/audio_m_chokkas.mp3",
+     "correcta": "ચોક્કસ",
+     "opciones": [
+      "ચોક્કસ",
+      "ફક્ત",
+      "મમ્મી"
+     ],
+     "significado": "claro, seguro"
+    },
+    {
+     "tipo": "significa",
+     "gu": "ભરતે કહ્યું કે તે પ્રાર્થના કરશે.",
+     "audio": "audios/clase_1_1/audio_m_bharte_kahyu(m)_ke_te_praarthanaa_karshe.mp3",
+     "correcta": "Bharat dijo que oraría.",
+     "opciones": [
+      "Bharat dijo que oraría.",
+      "Bharat dijo que oró.",
+      "Bharat no quiere orar."
+     ]
+    }
+   ]
   }
  ]
 }

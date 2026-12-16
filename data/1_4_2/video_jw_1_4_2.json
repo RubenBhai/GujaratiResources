@@ -1,0 +1,67 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "પ્રાર્થના",
+        "es": "oración"
+      },
+      {
+        "gu": "ઈસુએ શિષ્યોને … પ્રાર્થના શીખવી",
+        "es": "Jesús les enseñó una oración a los discípulos · શીખવી va con પ્રાર્થના, que es femenina · sale al principio"
+      },
+      {
+        "gu": "મેં … પ્રાર્થના કરી",
+        "es": "oré · el pasado con -એ: કરી, porque પ્રાર્થના es femenina"
+      },
+      {
+        "gu": "મેં ખોટું કર્યું",
+        "es": "hice mal"
+      },
+      {
+        "gu": "કંઈ વાંધો નહિ",
+        "es": "no hay problema · ya la conoces"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 3 min 29 s",
+    "titulo": "La alegría de hacer discípulos. Aceptemos la ayuda de Jehová: la oración",
+    "descripcion": "El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202111_7_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "Al principio, ¿qué oración les enseñó Jesús a los discípulos?",
+        "respuesta": "La de Mateo 6, la que dice «venga tu Reino».",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Qué hizo la hermana cuando no sabía qué hacer con su estudiante?",
+        "respuesta": "Se acordó de 1 Corintios 3:6 y oró a Jehová por ella: મેં … યહોવાને પ્રાર્થના કરી.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Al final, ¿qué le dice la estudiante?",
+        "respuesta": "Le pide perdón (oirás માફ, como en માફ કરશો) y reconoce: મેં ખોટું કર્યું (hice mal).",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Y qué le responde la hermana cuando le pide perdón?",
+        "respuesta": "કંઈ વાંધો નહિ: no hay problema. Después se ofrece a enseñarle a prepararse.",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.4.2",
+  "continuar_caption": "Continuar →"
+}

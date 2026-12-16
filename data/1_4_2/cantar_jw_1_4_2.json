@@ -1,0 +1,54 @@
+{
+  "leccion": "1.4.2",
+  "home": "leccion_intro.html?leccion=1.4.2",
+  "badge": "Canta en gujarati",
+  "titulo": "Aprende cantando",
+  "lead": "Canto 120: ઈસુ જેવા નમ્ર બનીએ — «Seamos apacibles y humildes como Cristo». Con lo que ya sabes puedes leer todas sus 71 palabras.",
+  "antes": {
+    "titulo": "Busca estas en la letra",
+    "palabras": [
+      {
+        "gu": "નમ્ર",
+        "es": "humilde, apacible · la ર va debajo de la મ, como en પ્ર"
+      },
+      {
+        "gu": "તેણે",
+        "es": "él · con -એ, como en la lección"
+      },
+      {
+        "gu": "લીધો",
+        "es": "tomó · de લેવું; va con una cosa masculina"
+      }
+    ]
+  },
+  "escuchar": {
+    "titulo": "Primero, lee con la música",
+    "descripcion": "Suena la música con la letra en pantalla. Esta vez no cantes: sigue la letra con la vista y busca las palabras de la lección.",
+    "boton": "📖 Leer con la música",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si leíste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૧૨૦-ઈસુ-જેવા-નમ્ર-બનીએ/?content=video"
+  },
+  "cantar": {
+    "titulo": "Ahora, canta tú",
+    "descripcion": "La misma música y la misma letra. Ahora te toca a ti: canta leyendo las palabras a tu propio ritmo.",
+    "boton": "🎤 Cantar",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "etiqueta": "Si cantaste",
+    "url": "https://www.jw.org/gu/લાઇબ્રેરી/સંગીત-ગીતો/ખુશીથી-ગાઓ/૧૨૦-ઈસુ-જેવા-નમ્ર-બનીએ/?content=video"
+  },
+  "despues": {
+    "titulo": "Después de cantar",
+    "escuchar": [
+      "El título dice «seamos humildes como Jesús»: <b class=\"gu\">નમ્ર</b> lleva la <b class=\"gu\">ર</b> unida debajo.",
+      "<b class=\"gu\">તેણે</b> y <b class=\"gu\">લીધો</b> van juntos: Jesús es el que lo hace (<b class=\"gu\">-એ</b>) y <b class=\"gu\">લીધો</b> va con lo que tomó, que es masculino.",
+      "Busca también <b class=\"gu\">બતાવ્યો</b> y <b class=\"gu\">આપ્યો</b>: el mismo pasado, con cosas masculinas. Ojo: <b class=\"gu\">આપ્યે</b>, con <b class=\"gu\">ે</b>, es otra forma."
+    ],
+    "cantar": [
+      "¿Encontraste <b class=\"gu\">નમ્ર</b>, <b class=\"gu\">તેણે</b> y <b class=\"gu\">લીધો</b>?",
+      "En <b class=\"gu\">નમ્ર</b> está la <b class=\"gu\">ર</b> de esta lección: una rayita debajo de la otra letra."
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.4.2",
+  "continuar_caption": "Continuar →"
+}

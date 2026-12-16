@@ -1,0 +1,33 @@
+{
+  "leccion": "1.4.3",
+  "unidad": "palabras",
+  "estilo": "palabras",
+  "columnas": 2,
+  "letters": [
+    {
+      "letter": "મમ્મી",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_mammii.mp3",
+      "significado": "mamá"
+    },
+    {
+      "letter": "પપ્પા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_pappaa.mp3",
+      "significado": "papá"
+    },
+    {
+      "letter": "ચોક્કસ",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_chokkas.mp3",
+      "significado": "claro, seguro"
+    },
+    {
+      "letter": "છેલ્લા",
+      "answer": "",
+      "audio": "audios/clase_1_1/audio_m_chhellaa.mp3",
+      "significado": "últimos"
+    }
+  ],
+  "extras": []
+}

@@ -1,0 +1,37 @@
+{
+  "leccion": "1.4.3",
+  "letters": [
+    {
+      "letter": "ક્ષ",
+      "answer": "ksha",
+      "audio": "audios/clase_1_1/audio_alfa_m_kssa.mp3"
+    }
+  ],
+  "extras": [
+    {
+      "letter": "ક્ષા",
+      "answer": "kshaa",
+      "audio": "audios/clase_1_1/audio_m_kssaa.mp3"
+    },
+    {
+      "letter": "ક્ષી",
+      "answer": "kshii",
+      "audio": "audios/clase_1_1/audio_m_kssii.mp3"
+    },
+    {
+      "letter": "ક્ષુ",
+      "answer": "kshu",
+      "audio": "audios/clase_1_1/audio_m_kssu.mp3"
+    },
+    {
+      "letter": "ક્ષે",
+      "answer": "kshe",
+      "audio": "audios/clase_1_1/audio_m_ksse.mp3"
+    },
+    {
+      "letter": "ક્ષો",
+      "answer": "ksho",
+      "audio": "audios/clase_1_1/audio_m_ksso.mp3"
+    }
+  ]
+}

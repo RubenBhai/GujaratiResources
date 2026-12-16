@@ -1,0 +1,125 @@
+{
+  "leccion": "1.4.2",
+  "items": [
+    {
+      "id": "palabra_1",
+      "categoria": "palabra",
+      "gujarati": "પ્રાર્થના",
+      "significado": "oración",
+      "audioM": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+      "imagen": "imagenes/Clase_1_1/img_praarthanaa_noinfo.jpg"
+    },
+    {
+      "id": "palabra_2",
+      "categoria": "palabra",
+      "gujarati": "મિત્ર",
+      "significado": "amigo",
+      "audioM": "audios/clase_1_1/audio_m_mitra.mp3",
+      "imagen": "imagenes/Clase_1_1/img_mitra_noinfo.jpg"
+    },
+    {
+      "id": "palabra_3",
+      "categoria": "palabra",
+      "gujarati": "શાસ્ત્ર",
+      "significado": "Escrituras",
+      "audioM": "audios/clase_1_1/audio_m_shaastra.mp3",
+      "imagen": "imagenes/Clase_1_1/img_shaastra_noinfo.jpg"
+    },
+    {
+      "id": "palabra_4",
+      "categoria": "palabra",
+      "gujarati": "વર્ષ",
+      "significado": "año",
+      "audioM": "audios/clase_1_1/audio_m_varss.mp3",
+      "imagen": "imagenes/Clase_1_1/img_varss_noinfo.jpg"
+    },
+    {
+      "id": "palabra_5",
+      "categoria": "palabra",
+      "gujarati": "નિર્ણય",
+      "significado": "decisión",
+      "audioM": "audios/clase_1_1/audio_m_nirnay.mp3",
+      "imagen": "imagenes/Clase_1_1/img_nirnay_noinfo.jpg"
+    },
+    {
+      "id": "palabra_6",
+      "categoria": "palabra",
+      "gujarati": "પવિત્ર",
+      "significado": "santo, sagrado",
+      "audioM": "audios/clase_1_1/audio_m_pavitra.mp3",
+      "imagen": "imagenes/Clase_1_1/img_pavitra_noinfo.jpg"
+    },
+    {
+      "id": "palabra_7",
+      "categoria": "palabra",
+      "gujarati": "આમંત્રણ",
+      "significado": "invitación",
+      "audioM": "audios/clase_1_1/audio_m_aama(m)tran.mp3",
+      "imagen": "imagenes/Clase_1_1/img_aama(m)tran_noinfo.jpg"
+    },
+    {
+      "id": "palabra_8",
+      "categoria": "palabra",
+      "gujarati": "ચર્ચા",
+      "significado": "conversación, análisis",
+      "audioM": "audios/clase_1_1/audio_m_charchaa.mp3",
+      "imagen": "imagenes/Clase_1_1/img_charchaa_noinfo.jpg"
+    },
+    {
+      "id": "palabra_9",
+      "categoria": "palabra",
+      "gujarati": "વિષય",
+      "significado": "tema",
+      "audioM": "audios/clase_1_1/audio_m_vissay.mp3",
+      "imagen": "imagenes/Clase_1_1/img_vissay_noinfo.jpg"
+    },
+    {
+      "id": "palabra_10",
+      "categoria": "palabra",
+      "gujarati": "ત્રણ",
+      "significado": "tres",
+      "audioM": "audios/clase_1_1/audio_m_tran.mp3",
+      "imagen": "imagenes/Clase_1_1/img_tran_noinfo.jpg"
+    },
+    {
+      "id": "palabra_11",
+      "categoria": "palabra",
+      "gujarati": "ધર્મ",
+      "significado": "religión",
+      "audioM": "audios/clase_1_1/audio_m_dharm.mp3",
+      "imagen": "imagenes/Clase_1_1/img_dharm_noinfo.jpg"
+    },
+    {
+      "id": "palabra_12",
+      "categoria": "palabra",
+      "gujarati": "શિષ્ય",
+      "significado": "discípulo",
+      "audioM": "audios/clase_1_1/audio_m_shissy.mp3",
+      "imagen": "imagenes/Clase_1_1/img_shissy_noinfo.jpg"
+    },
+    {
+      "id": "palabra_13",
+      "categoria": "palabra",
+      "gujarati": "ભાષા",
+      "significado": "idioma",
+      "audioM": "audios/clase_1_1/audio_m_bhaassaa.mp3",
+      "imagen": "imagenes/Clase_1_1/img_bhaassaa_noinfo.jpg"
+    },
+    {
+      "id": "palabra_14",
+      "categoria": "palabra",
+      "gujarati": "અર્થ",
+      "significado": "significado",
+      "audioM": "audios/clase_1_1/audio_m_arth.mp3",
+      "imagen": "imagenes/Clase_1_1/img_arth_noinfo.jpg"
+    },
+    {
+      "id": "palabra_15",
+      "categoria": "palabra",
+      "gujarati": "ખ્રિસ્ત",
+      "significado": "Cristo",
+      "audioM": "audios/clase_1_1/audio_m_khrist.mp3",
+      "imagen": "imagenes/Clase_1_1/img_khrist_noinfo.jpg"
+    }
+  ]
+}

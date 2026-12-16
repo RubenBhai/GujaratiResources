@@ -1,0 +1,115 @@
+{
+  "leccion": "1.4.3",
+  "home": "leccion_intro.html?leccion=1.4.3",
+  "anterior_primera": "leccion_letra.html?leccion=1.4.3&item=2",
+  "siguiente_final": "leccion_palabra_intro.html?leccion=1.4.3",
+  "ir_a_palabras": "leccion_palabra_intro.html?leccion=1.4.3",
+  "siguiente_leccion": "leccion_intro.html?leccion=1.4.R",
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "repaso_final": true,
+  "pasos": [
+    {
+      "tipo": "matra",
+      "vocal": "conjuntiva",
+      "matra": "મ્મ",
+      "badge": "Letras dobles",
+      "imagen": "imagenes/Clase_1_1/img_alfa_conjuntiva_doble.jpg"
+    },
+    {
+      "tipo": "con_matra",
+      "vocal": "conjuntiva",
+      "matra": "મ્મ",
+      "badge": "La misma letra dos veces: un poquito más larga",
+      "audios_secuencia": [
+        "audios/clase_1_1/audio_m_mammii.mp3",
+        "audios/clase_1_1/audio_m_pappaa.mp3",
+        "audios/clase_1_1/audio_m_chokkas.mp3"
+      ],
+      "texto_boton": "Escucha las letras dobles",
+      "reto_flash_json": "Leccion_1_4_3_vo1",
+      "ecuaciones": [
+        {
+          "partes": "મ + મ",
+          "resultado": "મ્મ"
+        },
+        {
+          "partes": "પ + પ",
+          "resultado": "પ્પ"
+        },
+        {
+          "partes": "ક + ક",
+          "resultado": "ક્ક"
+        }
+      ]
+    },
+    {
+      "tipo": "matra",
+      "vocal": "conjuntiva",
+      "matra": "ક્ત",
+      "badge": "Cualquier unión",
+      "imagen": "imagenes/Clase_1_1/img_alfa_conjuntiva_union.jpg"
+    },
+    {
+      "tipo": "con_matra",
+      "vocal": "conjuntiva",
+      "matra": "ક્ત",
+      "badge": "La primera, a la mitad: ક્ત બ્દ સ્વ ત્ન",
+      "audios_secuencia": [
+        "audios/clase_1_1/audio_m_vyakti.mp3",
+        "audios/clase_1_1/audio_m_shabd.mp3",
+        "audios/clase_1_1/audio_m_svarg.mp3"
+      ],
+      "texto_boton": "Escucha las uniones en las palabras",
+      "reto_flash_json": "Leccion_1_4_3_vo2",
+      "ecuaciones": [
+        {
+          "partes": "ક + ત",
+          "resultado": "ક્ત"
+        },
+        {
+          "partes": "બ + દ",
+          "resultado": "બ્દ"
+        },
+        {
+          "partes": "સ + વ",
+          "resultado": "સ્વ"
+        }
+      ]
+    },
+    {
+      "tipo": "matra",
+      "vocal": "conjuntiva",
+      "matra": "ઞ",
+      "badge": "Los signos que casi no se ven",
+      "imagen": "imagenes/Clase_1_1/img_alfa_conjuntiva_nasal.jpg"
+    },
+    {
+      "tipo": "con_matra",
+      "vocal": "conjuntiva",
+      "matra": "ઞ",
+      "badge": "ઙ ઞ: nasales unidas a otra letra",
+      "audios_secuencia": [
+        "audios/clase_1_1/audio_alfa_m_nga.mp3",
+        "audios/clase_1_1/audio_alfa_m_nya.mp3",
+        "audios/clase_1_1/audio_alfa_m_jnya.mp3"
+      ],
+      "texto_boton": "Escucha ઙ, ઞ y જ્ઞ",
+      "reto_flash_json": "Leccion_1_4_3_vo3",
+      "ecuaciones": [
+        {
+          "partes": "જ + ઞ",
+          "resultado": "જ્ઞ"
+        },
+        {
+          "partes": "આ + જ્ઞા",
+          "resultado": "આજ્ઞા"
+        },
+        {
+          "partes": "જ્ઞા + ન",
+          "resultado": "જ્ઞાન"
+        }
+      ]
+    }
+  ]
+}

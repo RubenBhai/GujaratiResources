@@ -1,0 +1,37 @@
+{
+ "leccion": "1.4.R",
+ "iconos": {
+  "alfabeto": "imagenes/Clase_1_1/guia_navegacion_alfabeto.jpg",
+  "juegos": "imagenes/Clase_1_1/guia_navegacion_juegos.jpg",
+  "practica": "imagenes/Clase_1_1/guia_navegacion_pronunciacion.jpg",
+  "pensar": "imagenes/Clase_1_1/guia_navegacion_pensarengujarati.jpg"
+ },
+ "botones": {},
+ "enlaces_titulo": "Repaso del módulo 1.4",
+ "enlaces": [
+  {
+   "texto": "🔤 Palabra → frase",
+   "href": "repaso.html?leccion=1.4.R"
+  },
+  {
+   "texto": "📝 Nota: dos maneras de contar el pasado",
+   "href": "leccion_notas.html?leccion=1.4.R"
+  },
+  {
+   "texto": "🎬 Diálogo con escenas «Tú, aprendiendo gujarati»",
+   "href": "video.html?leccion=1.4.R"
+  },
+  {
+   "texto": "🎭 Diálogo línea por línea (Tu turno)",
+   "href": "repaso.html?leccion=1.4.R#dialogo"
+  },
+  {
+   "texto": "🎛️ Clase maestra 14: Lo leí",
+   "href": "transforma.html?clase=14"
+  },
+  {
+   "texto": "🗂️ Repaso de lecciones (tarjetas)",
+   "href": "pfd_repaso.html"
+  }
+ ]
+}

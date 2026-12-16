@@ -1,0 +1,324 @@
+{
+ "leccion": "1.4.R",
+ "salir": "contenido_modulo.html?modulo=1.4",
+ "home": "contenido_modulo.html?modulo=1.4",
+ "anterior": "leccion_intro.html?leccion=1.4.R",
+ "despues_palabras": "leccion_notas.html?leccion=1.4.R",
+ "despues_dialogo": "leccion_fin.html?leccion=1.4.R",
+ "palabras": [
+  {
+   "gu": "ઘર",
+   "es": "casa · ઘરે = en casa, a casa",
+   "img": "imagenes/Clase_1_1/img_ghar.jpg",
+   "audioM": "audios/clase_1_1/audio_m_ghar.mp3",
+   "audioH": "audios/clase_1_1/audio_h_ghar.mp3",
+   "leccion": "1.4.1",
+   "frase": {
+    "gu": "સભા પછી ભરત અને સીમા સાથે ઘરે ગયા.",
+    "es": "Después de la reunión, Bharat y Seema se fueron juntos a casa.",
+    "audio": "audios/clase_1_1/frase_1_4_R_01.mp3",
+    "marca": "ઘરે"
+   }
+  },
+  {
+   "gu": "અઘરું",
+   "es": "difícil",
+   "img": "imagenes/Clase_1_1/img_aghru(m).jpg",
+   "audioM": "audios/clase_1_1/audio_m_aghru(m).mp3",
+   "audioH": "audios/clase_1_1/audio_h_aghru(m).mp3",
+   "leccion": "1.4.1",
+   "frase": {
+    "gu": "પહેલાં તો મને ગુજરાતી અઘરું લાગ્યું.",
+    "es": "Al principio, el gujarati me pareció difícil.",
+    "audio": "audios/clase_1_1/frase_1_4_R_02.mp3"
+   }
+  },
+  {
+   "gu": "અઠવાડિયું",
+   "es": "semana · ગયા અઠવાડિયે = la semana pasada",
+   "img": "imagenes/Clase_1_1/img_atthvaaddiyu(m).jpg",
+   "audioM": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3",
+   "audioH": "audios/clase_1_1/audio_h_atthvaaddiyu(m).mp3",
+   "leccion": "1.4.1",
+   "frase": {
+    "gu": "ગયા અઠવાડિયે અમે સાથે પ્રચારકાર્યમાં ભાગ લીધો.",
+    "es": "La semana pasada participamos juntos en la predicación (literal: en la obra de predicar tomamos parte).",
+    "audio": "audios/clase_1_1/frase_1_4_R_03.mp3",
+    "marca": "અઠવાડિયે"
+   }
+  },
+  {
+   "gu": "ઠીક",
+   "es": "bien · ઠીક છે = está bien",
+   "img": "imagenes/Clase_1_1/img_tthiik.jpg",
+   "audioM": "audios/clase_1_1/audio_m_tthiik.mp3",
+   "audioH": "audios/clase_1_1/audio_h_tthiik.mp3",
+   "leccion": "1.4.1",
+   "frase": {
+    "gu": "ચિંતા ન કરો, બધું ઠીક થઈ ગયું.",
+    "es": "No se preocupe, todo se arregló (literal: todo quedó bien).",
+    "audio": "audios/clase_1_1/frase_1_4_R_04.mp3"
+   }
+  },
+  {
+   "gu": "ઝડપથી",
+   "es": "rápido",
+   "img": "imagenes/Clase_1_1/img_jhaddapthii.jpg",
+   "audioM": "audios/clase_1_1/audio_m_jhaddapthii.mp3",
+   "audioH": "audios/clase_1_1/audio_h_jhaddapthii.mp3",
+   "leccion": "1.4.1",
+   "frase": {
+    "gu": "બાળકો બહુ ઝડપથી શીખે છે!",
+    "es": "¡Los niños aprenden muy rápido!",
+    "audio": "audios/clase_1_1/frase_1_4_R_05.mp3"
+   }
+  },
+  {
+   "gu": "પ્રાર્થના",
+   "es": "oración",
+   "img": "imagenes/Clase_1_1/img_praarthanaa.jpg",
+   "audioM": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+   "audioH": "audios/clase_1_1/audio_h_praarthanaa.mp3",
+   "leccion": "1.4.2",
+   "frase": {
+    "gu": "શનિવારે રાત્રે ભરતે પહેલી વાર યહોવાને પ્રાર્થના કરી.",
+    "es": "El sábado en la noche, Bharat le oró a Jehová por primera vez.",
+    "audio": "audios/clase_1_1/frase_1_4_R_06.mp3"
+   }
+  },
+  {
+   "gu": "મિત્ર",
+   "es": "amigo",
+   "img": "imagenes/Clase_1_1/img_mitra.jpg",
+   "audioM": "audios/clase_1_1/audio_m_mitra.mp3",
+   "audioH": "audios/clase_1_1/audio_h_mitra.mp3",
+   "leccion": "1.4.2",
+   "frase": {
+    "gu": "મેં મારા મિત્રને એક બાઇબલ ભેટ આપ્યું.",
+    "es": "Le regalé una Biblia a mi amigo (literal: le di una Biblia de regalo).",
+    "audio": "audios/clase_1_1/frase_1_4_R_07.mp3",
+    "marca": "મિત્રને"
+   }
+  },
+  {
+   "gu": "ભાષા",
+   "es": "idioma",
+   "img": "imagenes/Clase_1_1/img_bhaassaa.jpg",
+   "audioM": "audios/clase_1_1/audio_m_bhaassaa.mp3",
+   "audioH": "audios/clase_1_1/audio_h_bhaassaa.mp3",
+   "leccion": "1.4.2",
+   "frase": {
+    "gu": "ગુજરાતી બહુ મીઠી ભાષા છે.",
+    "es": "El gujarati es un idioma muy dulce.",
+    "audio": "audios/clase_1_1/frase_1_4_R_08.mp3"
+   }
+  },
+  {
+   "gu": "અર્થ",
+   "es": "significado",
+   "img": "imagenes/Clase_1_1/img_arth.jpg",
+   "audioM": "audios/clase_1_1/audio_m_arth.mp3",
+   "audioH": "audios/clase_1_1/audio_h_arth.mp3",
+   "leccion": "1.4.2",
+   "frase": {
+    "gu": "ભરતે સીમાને “બલિદાન” શબ્દનો અર્થ પૂછ્યો.",
+    "es": "Bharat le preguntó a Seema qué quiere decir «બલિદાન», sacrificio (literal: le preguntó el significado de la palabra «બલિદાન»).",
+    "audio": "audios/clase_1_1/frase_1_4_R_09.mp3"
+   }
+  },
+  {
+   "gu": "વર્ષ",
+   "es": "año",
+   "img": "imagenes/Clase_1_1/img_varss.jpg",
+   "audioM": "audios/clase_1_1/audio_m_varss.mp3",
+   "audioH": "audios/clase_1_1/audio_h_varss.mp3",
+   "leccion": "1.4.2",
+   "frase": {
+    "gu": "બે વર્ષ પહેલાં પરેશભાઈ સુરત આવ્યા.",
+    "es": "Paresh llegó a Surat hace dos años.",
+    "audio": "audios/clase_1_1/frase_1_4_R_10.mp3"
+   }
+  },
+  {
+   "gu": "સાક્ષી",
+   "es": "testigo",
+   "img": "imagenes/Clase_1_1/img_saakssii.jpg",
+   "audioM": "audios/clase_1_1/audio_m_saakssii.mp3",
+   "audioH": "audios/clase_1_1/audio_h_saakssii.mp3",
+   "leccion": "1.4.3",
+   "frase": {
+    "gu": "પરેશભાઈ અને વીણાબેન યહોવાના સાક્ષીઓ છે.",
+    "es": "Paresh y Vina son testigos de Jehová.",
+    "audio": "audios/clase_1_1/frase_1_4_R_11.mp3",
+    "marca": "સાક્ષીઓ"
+   }
+  },
+  {
+   "gu": "ચોક્કસ",
+   "es": "claro, seguro",
+   "img": "imagenes/Clase_1_1/img_chokkas.jpg",
+   "audioM": "audios/clase_1_1/audio_m_chokkas.mp3",
+   "audioH": "audios/clase_1_1/audio_h_chokkas.mp3",
+   "leccion": "1.4.3",
+   "frase": {
+    "gu": "આવતા રવિવારે હું ચોક્કસ આવીશ.",
+    "es": "El próximo domingo vengo sin falta.",
+    "audio": "audios/clase_1_1/frase_1_4_R_12.mp3"
+   }
+  },
+  {
+   "gu": "વ્યક્તિ",
+   "es": "persona",
+   "img": "imagenes/Clase_1_1/img_vyakti.jpg",
+   "audioM": "audios/clase_1_1/audio_m_vyakti.mp3",
+   "audioH": "audios/clase_1_1/audio_h_vyakti.mp3",
+   "leccion": "1.4.3",
+   "frase": {
+    "gu": "વીણાબેન બહુ પ્રેમાળ વ્યક્તિ છે.",
+    "es": "Vina es una persona muy cariñosa.",
+    "audio": "audios/clase_1_1/frase_1_4_R_13.mp3"
+   }
+  },
+  {
+   "gu": "શબ્દ",
+   "es": "palabra · શબ્દો = palabras",
+   "img": "imagenes/Clase_1_1/img_shabd.jpg",
+   "audioM": "audios/clase_1_1/audio_m_shabd.mp3",
+   "audioH": "audios/clase_1_1/audio_h_shabd.mp3",
+   "leccion": "1.4.3",
+   "frase": {
+    "gu": "ગીતશાસ્ત્ર ૬૫:૨ના શબ્દો ભરતને બહુ ગમ્યા.",
+    "es": "A Bharat le gustaron mucho las palabras del Salmo 65:2.",
+    "audio": "audios/clase_1_1/frase_1_4_R_14.mp3",
+    "marca": "શબ્દો"
+   }
+  },
+  {
+   "gu": "મુશ્કેલી",
+   "es": "problema, dificultad · મુશ્કેલ = difícil",
+   "img": "imagenes/Clase_1_1/img_mushkelii.jpg",
+   "audioM": "audios/clase_1_1/audio_m_mushkelii.mp3",
+   "audioH": "audios/clase_1_1/audio_h_mushkelii.mp3",
+   "leccion": "1.4.3",
+   "frase": {
+    "gu": "મેં યહોવાને મારી મુશ્કેલી કહી.",
+    "es": "Le conté mi problema a Jehová (literal: le dije a Jehová mi dificultad).",
+    "audio": "audios/clase_1_1/frase_1_4_R_15.mp3"
+   }
+  }
+ ],
+ "dialogo": {
+  "titulo": "Tú, aprendiendo gujarati",
+  "intro": "Al salir de la reunión, Bharat conoce a alguien que va desde hace poco y está aprendiendo gujarati: eres tú. Todo lo que dicen ya lo sabes leer. Practica tu parte con «Tu turno».",
+  "avatares": {
+   "bharat": {
+    "nombre": "ભરત",
+    "color": "#2F5D8A",
+    "img": "imagenes/Clase_1_1/avatar_bharat.jpg"
+   },
+   "tu": {
+    "nombre": "તું",
+    "color": "#7A4E9A",
+    "img": "imagenes/Clase_1_1/avatar_tu.jpg"
+   }
+  },
+  "lineas": [
+   {
+    "quien": "bharat",
+    "gu": "નમસ્તે! હું ભરત. આજે હું પહેલી વાર સભામાં આવ્યો.",
+    "es": "¡Hola! Soy Bharat. Hoy vine por primera vez a la reunión.",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_01.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "નમસ્તે, ભરતભાઈ! તમને મળીને આનંદ થયો.",
+    "es": "¡Hola, Bharat! Mucho gusto en conocerlo.",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_02.mp3"
+   },
+   {
+    "quien": "bharat",
+    "gu": "અરે, તમને ગુજરાતી આવડે છે?",
+    "es": "¡Vaya! ¿Usted sabe gujarati? (literal: ¿a usted le sale el gujarati?)",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_03.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "થોડું થોડું. હું હજી ગુજરાતી શીખું છું.",
+    "es": "Un poquito. Todavía estoy aprendiendo gujarati.",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_04.mp3"
+   },
+   {
+    "quien": "bharat",
+    "gu": "વાહ! તમે ગુજરાતી ક્યાં શીખ્યા?",
+    "es": "¡Qué bien! ¿Dónde aprendió gujarati?",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_05.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "સભામાં અને એક ઍપમાં. આજે મેં ત્રણ નવા શબ્દો યાદ કર્યા!",
+    "es": "En la reunión y en una aplicación. ¡Hoy me aprendí tres palabras nuevas! (literal: hoy memoricé tres palabras nuevas)",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_06.mp3"
+   },
+   {
+    "quien": "bharat",
+    "gu": "સરસ! જુઓ, તે પરેશભાઈ છે. શનિવારે તે અમારા ઘરે આવ્યા. તે બહુ સારી વ્યક્તિ છે.",
+    "es": "¡Qué bien! Mire, ese es Paresh. El sábado vino a nuestra casa. Es una persona muy buena.",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_07.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "માફ કરશો, મને સમજાયું નહિ. જરા ધીમે બોલશો?",
+    "es": "Perdón, no entendí. ¿Puede hablar un poco más despacio?",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_08.mp3"
+   },
+   {
+    "quien": "bharat",
+    "gu": "હા, જરૂર. જુઓ… તે પરેશભાઈ છે. શનિવારે… તે અમારા ઘરે… આવ્યા. તે… બહુ સારી… વ્યક્તિ છે.",
+    "es": "Sí, claro. Mire… ese es Paresh. El sábado… vino… a nuestra casa. Es… una persona… muy buena.",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_09.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "હવે સમજાયું. પણ “વ્યક્તિ” એટલે શું?",
+    "es": "Ahora sí entendí. Pero ¿qué quiere decir «વ્યક્તિ»?",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_10.mp3"
+   },
+   {
+    "quien": "bharat",
+    "gu": "વ્યક્તિ એટલે માણસ. પરેશભાઈએ મને કહ્યું કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+    "es": "વ્યક્તિ quiere decir «persona». Paresh me dijo que Jehová también escucha mi oración.",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_11.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "હા, એ સાચી વાત છે!",
+    "es": "¡Sí, es verdad!",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_12.mp3"
+   },
+   {
+    "quien": "bharat",
+    "gu": "તમે તો કેટલું સરસ ગુજરાતી બોલો છો!",
+    "es": "¡Pero qué bien habla usted gujarati!",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_13.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "આભાર! હું ધીમે ધીમે શીખું છું. ગુજરાતીમાં આને શું કહેવાય?",
+    "es": "¡Gracias! Voy aprendiendo poco a poco. ¿Cómo se dice esto en gujarati? (señala el Salón)",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_14.mp3"
+   },
+   {
+    "quien": "bharat",
+    "gu": "પ્રાર્થનાઘર: પ્રાર્થના અને ઘર! આવતા રવિવારે ફરી મળીશું?",
+    "es": "પ્રાર્થનાઘર, el Salón del Reino (literal: casa de oración): ¡oración y casa! ¿Nos vemos otra vez el próximo domingo?",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_15.mp3"
+   },
+   {
+    "quien": "tu",
+    "gu": "હા, ચોક્કસ! આવજો!",
+    "es": "¡Sí, claro! ¡Hasta luego!",
+    "audio": "audios/clase_1_1/dialogo_1_4_R_16.mp3"
+   }
+  ]
+ }
+}

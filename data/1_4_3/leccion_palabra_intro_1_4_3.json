@@ -1,0 +1,69 @@
+{
+  "leccion": "1.4.3",
+  "home": "leccion_intro.html?leccion=1.4.3",
+  "empezar": "leccion_palabra.html?leccion=1.4.3&item=1",
+  "anterior": "leccion_vocal.html?leccion=1.4.3&item=6",
+  "frase_ejemplo": "બાઇબલમાં લખ્યું છે કે યહોવા પ્રાર્થના સાંભળે છે.",
+  "palabras": [
+    {
+      "gujarati": "મમ્મી",
+      "significa": "mamá"
+    },
+    {
+      "gujarati": "પપ્પા",
+      "significa": "papá"
+    },
+    {
+      "gujarati": "સાક્ષી",
+      "significa": "testigo"
+    },
+    {
+      "gujarati": "ચોક્કસ",
+      "significa": "claro, seguro"
+    },
+    {
+      "gujarati": "પૃથ્વી",
+      "significa": "la Tierra"
+    },
+    {
+      "gujarati": "વ્યક્તિ",
+      "significa": "persona"
+    },
+    {
+      "gujarati": "ફક્ત",
+      "significa": "solo, solamente"
+    },
+    {
+      "gujarati": "ભક્તિ",
+      "significa": "adoración, devoción"
+    },
+    {
+      "gujarati": "મહત્વ",
+      "significa": "importancia"
+    },
+    {
+      "gujarati": "પત્ની",
+      "significa": "esposa"
+    },
+    {
+      "gujarati": "શબ્દ",
+      "significa": "palabra"
+    },
+    {
+      "gujarati": "છેલ્લા",
+      "significa": "últimos"
+    },
+    {
+      "gujarati": "મુશ્કેલી",
+      "significa": "problema, dificultad"
+    },
+    {
+      "gujarati": "સ્વર્ગ",
+      "significa": "el cielo"
+    },
+    {
+      "gujarati": "આજ્ઞા",
+      "significa": "mandato, mandamiento"
+    }
+  ]
+}

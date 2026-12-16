@@ -1,0 +1,242 @@
+{
+  "1.4-3": {
+    "titulo": "Lección 1.4.3 — Letras dobles, ક્ષ, જ્ઞ y કે",
+    "fuente": "Sesión 1.4",
+    "frases": [
+      {
+        "gujarati": "ક્ષ",
+        "espanol": "Letra ksha",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_kssa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_kssa.mp3"
+      },
+      {
+        "gujarati": "જ્ઞ",
+        "espanol": "Letra gna",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_jnya.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_jnya.mp3"
+      },
+      {
+        "gujarati": "ઙ",
+        "espanol": "Nasal ṅa",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_nga.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_nga.mp3"
+      },
+      {
+        "gujarati": "ઞ",
+        "espanol": "Nasal ña",
+        "audioClip": "audios/clase_1_1/audio_alfa_m_nya.mp3",
+        "audioClip2": "audios/clase_1_1/audio_alfa_h_nya.mp3"
+      },
+      {
+        "gujarati": "ક્ષા",
+        "espanol": "sílaba kshaa",
+        "audioClip": "audios/clase_1_1/audio_m_kssaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_kssaa.mp3"
+      },
+      {
+        "gujarati": "ક્ષી",
+        "espanol": "sílaba kshii",
+        "audioClip": "audios/clase_1_1/audio_m_kssii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_kssii.mp3"
+      },
+      {
+        "gujarati": "ક્ષુ",
+        "espanol": "sílaba kshu",
+        "audioClip": "audios/clase_1_1/audio_m_kssu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_kssu.mp3"
+      },
+      {
+        "gujarati": "ક્ષે",
+        "espanol": "sílaba kshe",
+        "audioClip": "audios/clase_1_1/audio_m_ksse.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ksse.mp3"
+      },
+      {
+        "gujarati": "ક્ષો",
+        "espanol": "sílaba ksho",
+        "audioClip": "audios/clase_1_1/audio_m_ksso.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_ksso.mp3"
+      },
+      {
+        "gujarati": "જ્ઞા",
+        "espanol": "sílaba gnaa",
+        "audioClip": "audios/clase_1_1/audio_m_jnyaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jnyaa.mp3"
+      },
+      {
+        "gujarati": "જ્ઞી",
+        "espanol": "sílaba gnii",
+        "audioClip": "audios/clase_1_1/audio_m_jnyii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jnyii.mp3"
+      },
+      {
+        "gujarati": "જ્ઞુ",
+        "espanol": "sílaba gnu",
+        "audioClip": "audios/clase_1_1/audio_m_jnyu.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jnyu.mp3"
+      },
+      {
+        "gujarati": "જ્ઞે",
+        "espanol": "sílaba gne",
+        "audioClip": "audios/clase_1_1/audio_m_jnye.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jnye.mp3"
+      },
+      {
+        "gujarati": "જ્ઞો",
+        "espanol": "sílaba gno",
+        "audioClip": "audios/clase_1_1/audio_m_jnyo.mp3",
+        "audioClip2": "audios/clase_1_1/audio_m_jnyo.mp3"
+      },
+      {
+        "gujarati": "મમ્મી",
+        "espanol": "mamá",
+        "audioClip": "audios/clase_1_1/audio_m_mammii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_mammii.mp3"
+      },
+      {
+        "gujarati": "પપ્પા",
+        "espanol": "papá",
+        "audioClip": "audios/clase_1_1/audio_m_pappaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_pappaa.mp3"
+      },
+      {
+        "gujarati": "સાક્ષી",
+        "espanol": "testigo",
+        "audioClip": "audios/clase_1_1/audio_m_saakssii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_saakssii.mp3"
+      },
+      {
+        "gujarati": "ચોક્કસ",
+        "espanol": "claro, seguro",
+        "audioClip": "audios/clase_1_1/audio_m_chokkas.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_chokkas.mp3"
+      },
+      {
+        "gujarati": "પૃથ્વી",
+        "espanol": "la Tierra",
+        "audioClip": "audios/clase_1_1/audio_m_pruthvii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_pruthvii.mp3"
+      },
+      {
+        "gujarati": "વ્યક્તિ",
+        "espanol": "persona",
+        "audioClip": "audios/clase_1_1/audio_m_vyakti.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_vyakti.mp3"
+      },
+      {
+        "gujarati": "ફક્ત",
+        "espanol": "solo, solamente",
+        "audioClip": "audios/clase_1_1/audio_m_fakt.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_fakt.mp3"
+      },
+      {
+        "gujarati": "ભક્તિ",
+        "espanol": "adoración, devoción",
+        "audioClip": "audios/clase_1_1/audio_m_bhakti.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_bhakti.mp3"
+      },
+      {
+        "gujarati": "મહત્વ",
+        "espanol": "importancia",
+        "audioClip": "audios/clase_1_1/audio_m_mahatv.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_mahatv.mp3"
+      },
+      {
+        "gujarati": "પત્ની",
+        "espanol": "esposa",
+        "audioClip": "audios/clase_1_1/audio_m_patnii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_patnii.mp3"
+      },
+      {
+        "gujarati": "શબ્દ",
+        "espanol": "palabra",
+        "audioClip": "audios/clase_1_1/audio_m_shabd.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_shabd.mp3"
+      },
+      {
+        "gujarati": "છેલ્લા",
+        "espanol": "últimos",
+        "audioClip": "audios/clase_1_1/audio_m_chhellaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_chhellaa.mp3"
+      },
+      {
+        "gujarati": "મુશ્કેલી",
+        "espanol": "problema, dificultad",
+        "audioClip": "audios/clase_1_1/audio_m_mushkelii.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_mushkelii.mp3"
+      },
+      {
+        "gujarati": "સ્વર્ગ",
+        "espanol": "el cielo",
+        "audioClip": "audios/clase_1_1/audio_m_svarg.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_svarg.mp3"
+      },
+      {
+        "gujarati": "આજ્ઞા",
+        "espanol": "mandato, mandamiento",
+        "audioClip": "audios/clase_1_1/audio_m_aajnyaa.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_aajnyaa.mp3"
+      },
+      {
+        "gujarati": "આવો, પરેશભાઈ! સીમાએ મને કહ્યું કે તમે આવશો.",
+        "espanol": "¡Pase, Paresh! Seema me dijo que usted vendría.",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_02.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_02.mp3"
+      },
+      {
+        "gujarati": "હા. મેં સાંભળ્યું કે ગુરુવારે તમે પણ અભ્યાસમાં બેઠા.",
+        "espanol": "Sí. Oí que el jueves usted también estuvo en el estudio.",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_03.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_03.mp3"
+      },
+      {
+        "gujarati": "શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે?",
+        "espanol": "¿De verdad Dios escucha las oraciones?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_05.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_05.mp3"
+      },
+      {
+        "gujarati": "સારો સવાલ! બાઇબલમાં લખ્યું છે કે યહોવા પ્રાર્થના સાંભળે છે.",
+        "espanol": "¡Buena pregunta! En la Biblia está escrito que Jehová escucha las oraciones.",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_06.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_06.mp3"
+      },
+      {
+        "gujarati": "ક્યાં લખ્યું છે?",
+        "espanol": "¿Dónde está escrito?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_07.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_07.mp3"
+      },
+      {
+        "gujarati": "ઓહ! મને ખબર નહોતી કે યહોવા મારી પ્રાર્થના પણ સાંભળે છે.",
+        "espanol": "¡Ah! No sabía que Jehová también escucha mi oración.",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_09.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_09.mp3"
+      },
+      {
+        "gujarati": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
+        "espanol": "Creo que yo también voy a orar.",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_11.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_11.mp3"
+      },
+      {
+        "gujarati": "ચા પીશો કે કૉફી?",
+        "espanol": "¿Toman té o café?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_12.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_12.mp3"
+      },
+      {
+        "gujarati": "સરસ! આવતા શનિવારે ફરી આવશો?",
+        "espanol": "¡Qué bien! ¿Vuelve el próximo sábado?",
+        "audioClip": "audios/clase_1_1/dialogo_1_4_3_16.mp3",
+        "audioClip2": "audios/clase_1_1/dialogo_1_4_3_16.mp3"
+      },
+      {
+        "gujarati": "બાઇબલમાં લખ્યું છે કે યહોવા પ્રાર્થના સાંભળે છે.",
+        "espanol": "en la Biblia está escrito que Jehová escucha las oraciones (para presentar un versículo)",
+        "audioClip": "audios/clase_1_1/audio_m_baaibalmaa(m)_lakhyu(m)_chhe.mp3",
+        "audioClip2": "audios/clase_1_1/audio_h_baaibalmaa(m)_lakhyu(m)_chhe.mp3"
+      }
+    ]
+  }
+}
