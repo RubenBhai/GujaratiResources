@@ -11,7 +11,7 @@
 //  3. MOTOR (gujarati-motor): el motor completo que baja main_loader.js.
 //     Tampoco se borra al versionar: main_loader lo mantiene al día.
 
-const CACHE_VERSION = 'v78';
+const CACHE_VERSION = 'v79';
 const CACHE_ESTRUCTURAL = 'piensa-en-gujarati-' + CACHE_VERSION;
 const CACHE_MEDIOS = 'gujarati-media';   // audios/imágenes descargados, estable
 const CACHE_MOTOR  = 'gujarati-motor';   // motor completo (main_loader.js), estable
@@ -86,6 +86,132 @@ function conRango(req, resp) {
   });
 }
 
+// Descarga VIGILADA de un medio en línea (sin "Range": imágenes, descargas del loader).
+// Si la conexión se traba a mitad (pasa TRABADA_MS sin llegar nada), el teléfono
+// esperaría sin fin y mostraría media imagen. Aquí se corta lo trabado y se pide
+// de nuevo SOLO lo que falta ("Range" + "If-Range", para no mezclar dos versiones
+// del archivo), hasta REINTENTOS veces: lo mismo que hace el usuario al retroceder
+// y volver, pero solo. El último intento ya no se vigila (espera como antes).
+// Todo va en flujo (sin juntar el archivo en memoria). "listo" avisa al fetch
+// cuando la descarga terminó, falló o la página ya no la quiere.
+var TRABADA_MS = 4000;
+var REINTENTOS = 3;
+
+function conPlazo(promesa, ms, alVencer) {
+  return new Promise(function (ok, mal) {
+    var reloj = setTimeout(function () { alVencer(); mal(new Error('trabada')); }, ms);
+    promesa.then(function (v) { clearTimeout(reloj); ok(v); },
+                 function (e) { clearTimeout(reloj); mal(e); });
+  });
+}
+
+// Lector que descarta los primeros n bytes (cuando el servidor ignora "Range"
+// y manda el archivo entero: lo ya entregado no se repite).
+function saltarBytes(lector, n) {
+  return {
+    read: function leer() {
+      return lector.read().then(function (r) {
+        if (r.done || n <= 0) return r;
+        if (r.value.byteLength <= n) { n -= r.value.byteLength; return leer(); }
+        var resto = r.value.subarray(n); n = 0;
+        return { done: false, value: resto };
+      });
+    }
+  };
+}
+
+function traerVigilado(req, listo) {
+  var url = req.url;
+  var recibidos = 0, total = 0, intentos = 0, validador = null;
+  var lector = null, ctl = null, cancelado = false;
+
+  function cortar() { try { ctl && ctl.abort(); } catch (e) {} }
+  if (req.signal) req.signal.addEventListener('abort', function () { cancelado = true; cortar(); listo(); });
+
+  function definitivo(msg) { var e = new Error(msg); e.definitivo = true; return e; }
+
+  function abrir() {
+    var c = ctl = new AbortController();
+    var h = {};
+    if (recibidos > 0) { h['Range'] = 'bytes=' + recibidos + '-'; if (validador) h['If-Range'] = validador; }
+    // El primer pedido respeta el modo de caché de la página (las descargas
+    // del loader piden 'reload'); los reintentos van siempre a la red.
+    var modo = intentos ? 'no-store' : (req.cache === 'only-if-cached' ? 'default' : req.cache);
+    var p = fetch(url, { headers: h, signal: c.signal, credentials: 'same-origin', cache: modo });
+    return intentos < REINTENTOS ? conPlazo(p, TRABADA_MS, function () { c.abort(); }) : p;
+  }
+
+  // La primera petición: si se traba antes de que llegue la respuesta, se repite.
+  function primera() {
+    return abrir().catch(function (e) {
+      if (cancelado || intentos >= REINTENTOS) throw e;
+      intentos++;
+      return primera();
+    });
+  }
+
+  // A mitad del archivo: corta lo trabado y pide desde el byte que falta.
+  function reanudar() {
+    intentos++;
+    cortar();
+    return abrir().then(function (r) {
+      if (r.status === 206 && r.body) {
+        var m = /^bytes (\d+)-/.exec(r.headers.get('Content-Range') || '');
+        if (!m || Number(m[1]) !== recibidos) throw definitivo('rango distinto');
+        lector = r.body.getReader();
+        return;
+      }
+      if (r.status === 200 && r.body) {
+        var v = r.headers.get('ETag') || r.headers.get('Last-Modified');
+        if (v !== validador) throw definitivo('el archivo cambió');   // no se mezclan versiones
+        lector = saltarBytes(r.body.getReader(), recibidos);
+        return;
+      }
+      throw new Error('estado ' + r.status);
+    }).catch(function (e) {
+      if (cancelado || e.definitivo || intentos >= REINTENTOS) throw e;
+      return reanudar();
+    });
+  }
+
+  function leerUno() {
+    var c = ctl;
+    var p = lector.read();
+    if (intentos < REINTENTOS) p = conPlazo(p, TRABADA_MS, function () { c.abort(); });
+    return p.then(function (r) {
+      // Terminó antes de tiempo (llegó menos de lo anunciado): falta un pedazo.
+      if (r.done && total && recibidos < total) {
+        if (cancelado || intentos >= REINTENTOS) throw new Error('incompleta');
+        return reanudar().then(leerUno);
+      }
+      return r;
+    }, function (e) {
+      if (cancelado || intentos >= REINTENTOS) throw e;
+      return reanudar().then(leerUno);
+    });
+  }
+
+  return primera().then(function (r) {
+    // Solo se vigila una respuesta 200 normal y sin comprimir (los "Range"
+    // cuentan bytes del archivo tal cual). Lo demás va como venga.
+    if (r.status !== 200 || !r.body || r.headers.get('Content-Encoding')) { listo(); return r; }
+    validador = r.headers.get('ETag') || r.headers.get('Last-Modified');
+    total = Number(r.headers.get('Content-Length')) || 0;
+    lector = r.body.getReader();
+    var cuerpo = new ReadableStream({
+      pull: function (salida) {
+        return leerUno().then(function (x) {
+          if (x.done) { salida.close(); listo(); return; }
+          recibidos += x.value.byteLength;
+          salida.enqueue(x.value);
+        }).catch(function (e) { salida.error(e); cortar(); listo(); });
+      },
+      cancel: function () { cancelado = true; cortar(); listo(); }
+    });
+    return new Response(cuerpo, { status: 200, statusText: 'OK', headers: r.headers });
+  }).catch(function (e) { listo(); throw e; });
+}
+
 // Respaldo sin conexión: primero la estructural (lo último visto en línea),
 // luego el motor y por último medios (JSON de lección bajados por el loader).
 // Con caches.match() a secas ganaría la caché MÁS ANTIGUA, y tras subir
@@ -124,12 +250,19 @@ self.addEventListener('fetch', function (event) {
   //    se trae de la red y se muestra SIN guardarlo (no ocupa espacio).
   //    OJO: sin ignoreSearch a propósito: la descarga "?v=" del loader debe ir
   //    a la red, no recibir la copia vieja de la caché.
+  //    En línea, lo que se pide entero (imágenes, descargas del loader) va
+  //    VIGILADO: si la conexión se traba a mitad, se pide de nuevo lo que falta
+  //    (ver traerVigilado). Lo que llega con "Range" (audio y vídeo) va directo.
   if (esMultimedia(url)) {
+    var listo;
+    var fin = new Promise(function (r) { listo = r; });
+    event.waitUntil(fin);   // el SW sigue vivo mientras dure la descarga vigilada
     event.respondWith(
       caches.match(req).then(function (enCache) {
-        if (enCache) return conRango(req, enCache);
-        return fetch(req);   // en línea, sin cachear
-      })
+        if (enCache) { listo(); return conRango(req, enCache); }
+        if (req.method !== 'GET' || req.headers.has('range')) { listo(); return fetch(req); }
+        return traerVigilado(req, listo);   // en línea, sin cachear
+      }).catch(function (e) { listo(); throw e; })
     );
     return;
   }
