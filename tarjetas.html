@@ -22,12 +22,22 @@
 
   <header class="cabecera">
     <span class="badge">Para la predicación</span>
-    <h1>Tarjetas rápidas</h1>
-    <p class="lead no-print">Lo que digo y lo que me pueden decir, en cada momento de una visita. Toca una frase para oírla.</p>
+    <h1 id="h1">Tarjetas rápidas</h1>
+    <p class="lead no-print" id="lead">Lo que digo y lo que me pueden decir, en cada momento de una visita.</p>
     <p class="lead solo-print">Lo que digo y lo que me pueden decir, en cada momento de una visita. Con audio en <b>piensaengujarati.com</b> → Tarjetas rápidas.</p>
   </header>
 
-  <div class="controles no-print">
+  <!-- MENÚ: las de la semana o toda la colección -->
+  <section id="vista-menu" class="no-print">
+    <a class="opcion" href="#semana"><span class="opcion-ico">🗓️</span><span><span class="opcion-tit">Tarjetas de la semana</span><span class="opcion-sub" id="op-semana-sub"></span></span><span class="opcion-ir" aria-hidden="true">›</span></a>
+    <a class="opcion" href="#todas"><span class="opcion-ico">🗂️</span><span><span class="opcion-tit">Toda la colección</span><span class="opcion-sub" id="op-todas-sub"></span></span><span class="opcion-ir" aria-hidden="true">›</span></a>
+  </section>
+
+  <div class="controles no-print" id="controles" hidden>
+    <div class="segmento" id="seg-rom" role="group" aria-label="Cómo se escribe la pronunciación" hidden>
+      <button class="seg-btn" data-rom="es">Español <span class="gu">જ</span> = ll</button>
+      <button class="seg-btn" data-rom="en">Inglés <span class="gu">જ</span> = j</button>
+    </div>
     <div class="segmento" role="group" aria-label="Voz">
       <button class="seg-btn" data-voz="m">👩 Mujer</button>
       <button class="seg-btn" data-voz="h">👨 Hombre</button>
@@ -38,7 +48,7 @@
   </div>
 
   <!-- LISTA DE MOMENTOS -->
-  <section id="vista-lista" class="no-print">
+  <section id="vista-lista" class="no-print" hidden>
     <div class="momentos" id="momentos"></div>
   </section>
 

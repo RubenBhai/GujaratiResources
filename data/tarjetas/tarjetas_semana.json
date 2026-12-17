@@ -1,0 +1,307 @@
+{
+ "_nota": "Tarjetas de la semana (Rubén, 17-dic-2026): orden = las tarjetas, en el orden de la semana; rom = cómo suena cada frase (en = estilo inglés, es = estilo español). Se genera con recursos/lotes_tarjetas/semana/generar_semana.py.",
+ "fuente": "Frases tomadas de los videos de predicación de jw.org y de JW Language.",
+ "orden": [
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "M6",
+  "M7",
+  "M8",
+  "M9",
+  "M10",
+  "M11"
+ ],
+ "rom": {
+  "tr_m01_d1": {
+   "en": "Namaste, kem chho?",
+   "es": "Namaste, kem cho?"
+  },
+  "tr_m01_d2": {
+   "en": "Maru nam Priti chhe. Tamaru nam jaNi shaku?",
+   "es": "Maru nam Priti che. Tamaru nam llani shaku?",
+   "en_h": "Maru nam Toni chhe. Tamaru nam jaNi shaku?",
+   "es_h": "Maru nam Toni che. Tamaru nam llani shaku?"
+  },
+  "tr_m01_r1": {
+   "en": "Majama.",
+   "es": "Mallama."
+  },
+  "tr_m01_r2": {
+   "en": "Ha, koN? Bolo.",
+   "es": "Ja, kon? Bolo."
+  },
+  "tr_m01_r3": {
+   "en": "Tame koN? OlkhaN na padi.",
+   "es": "Tame kon? Olkan na padi."
+  },
+  "tr_m01_r4": {
+   "en": "Maru nam Lata chhe.",
+   "es": "Maru nam Lata che.",
+   "en_h": "Maru nam Paresh.",
+   "es_h": "Maru nam Paresh."
+  },
+  "tr_m02_d1": {
+   "en": "Aaje ghaNa lokone potana bhavishyani chinta hoy chhe.",
+   "es": "Alle gana lokone potana bavishiani chinta joy che."
+  },
+  "tr_m02_d2": {
+   "en": "Bhavishya vishe tame shu vicharo chho?",
+   "es": "Bavishia vishe tame shu vicharo cho?"
+  },
+  "tr_m02_d3": {
+   "en": "Tamne shu lage chhe?",
+   "es": "Tamne shu lague che?"
+  },
+  "tr_m02_r1": {
+   "en": "Khabar nahi.",
+   "es": "Kabar naji."
+  },
+  "tr_m02_r2": {
+   "en": "Mane lage chhe ke…",
+   "es": "Mane lague che ke…"
+  },
+  "tr_m02_r3": {
+   "en": "Lage chhe duniya pahela karta vadhare bagdi gai chhe.",
+   "es": "Lague che dunia pajela karta vadare bagdi gai che."
+  },
+  "tr_m02_r4": {
+   "en": "Evu thay to saru, paN lagtu nathi evu thashe.",
+   "es": "Evu tay to saru, pan lagtu nati evu tashe."
+  },
+  "tr_m03_d1": {
+   "en": "Tame barabar kahyu.",
+   "es": "Tame barabar kajiu."
+  },
+  "tr_m03_d2": {
+   "en": "GhaNane evu lage chhe.",
+   "es": "Ganane evu lague che."
+  },
+  "tr_m03_d3": {
+   "en": "Hu samji shaku chhu.",
+   "es": "Ju samlli shaku chu."
+  },
+  "tr_m03_r1": {
+   "en": "Ha, e to chhe.",
+   "es": "Ja, e to che."
+  },
+  "tr_m03_r2": {
+   "en": "Sachi vat.",
+   "es": "Sachi vat."
+  },
+  "tr_m03_r3": {
+   "en": "Ha, sache.",
+   "es": "Ja, sache."
+  },
+  "tr_m04_d1": {
+   "en": "Juo, Isue shu kahyu.",
+   "es": "Lluo, Isue shu kajiu."
+  },
+  "tr_m04_d2": {
+   "en": "Tame e kalam vanchasho?",
+   "es": "Tame e kalam vanchasho?"
+  },
+  "tr_m04_d3": {
+   "en": "Ahiya lakhyu chhe…",
+   "es": "Ajia lakiu che…"
+  },
+  "tr_m04_r1": {
+   "en": "Ha.",
+   "es": "Ja."
+  },
+  "tr_m04_r2": {
+   "en": "Motethi?",
+   "es": "Moteti?"
+  },
+  "tr_m04_r3": {
+   "en": "Ahi to lakhyu chhe ke…",
+   "es": "Aji to lakiu che ke…"
+  },
+  "tr_m05_d1": {
+   "en": "E jaNine tamne kevu lage chhe?",
+   "es": "E llanine tamne kevu lague che?"
+  },
+  "tr_m05_d2": {
+   "en": "Ahi jaNavya pramaNe, bhavishyama kevi babato nahi hoy?",
+   "es": "Aji llanavia pramane, bavishiama kevi babato naji joy?"
+  },
+  "tr_m05_r1": {
+   "en": "Aavu me pahelivar sambhalyu.",
+   "es": "Avu me pajelivar sambaliu."
+  },
+  "tr_m05_r2": {
+   "en": "Have mane samjayu.",
+   "es": "Jave mane samllaiu."
+  },
+  "tr_m05_r3": {
+   "en": "Ha, mane to bahu gamyu.",
+   "es": "Ja, mane to baju gamiu."
+  },
+  "tr_m05_r4": {
+   "en": "Mane aavi nahati khabar.",
+   "es": "Mane avi najati kabar."
+  },
+  "tr_m06_d1": {
+   "en": "Tamari munjhavaN hu samji shaku chhu.",
+   "es": "Tamari munllavan ju samlli shaku chu."
+  },
+  "tr_m06_d2": {
+   "en": "E jaNine saru lagyu ke tame ek dharmik vyakti…",
+   "es": "E llanine saru laguiu ke tame ek darmik viakti…"
+  },
+  "tr_m06_r1": {
+   "en": "PaN aavu to na bane.",
+   "es": "Pan avu to na bane."
+  },
+  "tr_m06_r2": {
+   "en": "E to shakya j nathi.",
+   "es": "E to shakiach nati."
+  },
+  "tr_m06_r3": {
+   "en": "Taklifo to rahevani chhe bhai, ema shu navu chhe?",
+   "es": "Taklifo to rajevani che bai, ema shu navu che?"
+  },
+  "tr_m06_r4": {
+   "en": "Mane to lagtu, ema to dharmani vato chhe.",
+   "es": "Mane to lagtu, ema to darmani vato che."
+  },
+  "tr_m06_r5": {
+   "en": "Hu maro dharma nahi badlu.",
+   "es": "Ju maro darma naji badlu."
+  },
+  "tr_m06_r6": {
+   "en": "Bhagvan visheni to vat j na karsho.",
+   "es": "Bagvan visheni to vatach na karsho."
+  },
+  "tr_m07_d1": {
+   "en": "Tame bizi chho etle bahu samay nahi lau.",
+   "es": "Tame bisi cho etle baju samay naji lau."
+  },
+  "tr_m07_d2": {
+   "en": "Hu samji shaku chhu.",
+   "es": "Ju samlli shaku chu."
+  },
+  "tr_m07_r1": {
+   "en": "Mane etloy ras nathi.",
+   "es": "Mane etloy ras nati."
+  },
+  "tr_m07_r2": {
+   "en": "Na, mare nathi jaNvu.",
+   "es": "Na, mare nati llanvu."
+  },
+  "tr_m07_r3": {
+   "en": "Mari pase bahu kam chhe.",
+   "es": "Mari pase baju kam che."
+  },
+  "tr_m07_r4": {
+   "en": "Ane aamey mare modu thay chhe.",
+   "es": "Ane amey mare modu tay che."
+  },
+  "tr_m08_d1": {
+   "en": "Aa tamara mate chhe.",
+   "es": "A tamara mate che."
+  },
+  "tr_m08_d2": {
+   "en": "Tame jarur aavjo.",
+   "es": "Tame llarur aullo."
+  },
+  "tr_m08_d3": {
+   "en": "Shu tamne aa megezin vanchvu gamshe?",
+   "es": "Shu tamne a meguesin vanchvu gamshe?"
+  },
+  "tr_m08_r1": {
+   "en": "Ha, mane gamshe.",
+   "es": "Ja, mane gamshe."
+  },
+  "tr_m08_r2": {
+   "en": "Hu rakhu chhu chopdi ane vanchish.",
+   "es": "Ju raku chu chopdi ane vanchish."
+  },
+  "tr_m08_r3": {
+   "en": "Gharma vat karish.",
+   "es": "Garma vat karish."
+  },
+  "tr_m08_r4": {
+   "en": "Shakya hashe to aavish.",
+   "es": "Shakia jashe to avish."
+  },
+  "tr_m09_d1": {
+   "en": "Shu aapNe ena vishe biji var vat kari shakie?",
+   "es": "Shu apne ena vishe billi var vat kari shakie?"
+  },
+  "tr_m09_d2": {
+   "en": "Shu kale tame aa samaye ghare hasho?",
+   "es": "Shu kale tame a samaie gare jasho?"
+  },
+  "tr_m09_d3": {
+   "en": "Tamaro nambar aapsho?",
+   "es": "Tamaro nambar apsho?"
+  },
+  "tr_m09_r1": {
+   "en": "Ha, hu ghare j hoish.",
+   "es": "Ja, ju garech joish."
+  },
+  "tr_m09_r2": {
+   "en": "Ha, chokkas mane favshe aa taim.",
+   "es": "Ja, chokas mane faushe a taim."
+  },
+  "tr_m09_r3": {
+   "en": "Aa lo maro nambar.",
+   "es": "A lo maro nambar."
+  },
+  "tr_m09_r4": {
+   "en": "Hu rah joish.",
+   "es": "Ju ra lloish."
+  },
+  "tr_m10_d1": {
+   "en": "Aaje kam par kevu rahyu?",
+   "es": "Alle kam par kevu rajiu?"
+  },
+  "tr_m10_d2": {
+   "en": "Gharma badha kem chhe?",
+   "es": "Garma bada kem che?"
+  },
+  "tr_m10_r1": {
+   "en": "Aakhu athvadiyu bahu j bizi gayu.",
+   "es": "Aku atvadiu bajuch bisi gaiu."
+  },
+  "tr_m10_r2": {
+   "en": "Aaram karvanoy samay na malyo.",
+   "es": "Aram karvanoy samay na malio."
+  },
+  "tr_m10_r3": {
+   "en": "Kaikne kaik chinta to hoy j.",
+   "es": "Kaikne kaik chinta to joich."
+  },
+  "tr_m10_r4": {
+   "en": "Pahela amara gamma badha loko kevu halimaline raheta hata.",
+   "es": "Pajela amara gamma bada loko kevu jalimaline rajeta jata."
+  },
+  "tr_m11_d1": {
+   "en": "Tamari sathe vat karine bahu saru lagyu.",
+   "es": "Tamari sate vat karine baju saru laguiu."
+  },
+  "tr_m11_d2": {
+   "en": "Tabiyat sachavjo.",
+   "es": "Tabiat sachaullo."
+  },
+  "tr_m11_r1": {
+   "en": "Aavjo.",
+   "es": "Aullo."
+  },
+  "tr_m11_r2": {
+   "en": "Bay.",
+   "es": "Bay."
+  },
+  "tr_m11_r3": {
+   "en": "Tame paN tabiyat sachavjo.",
+   "es": "Tame pan tabiat sachaullo."
+  },
+  "tr_m11_r4": {
+   "en": "Fari malishu.",
+   "es": "Fari malishu."
+  }
+ }
+}

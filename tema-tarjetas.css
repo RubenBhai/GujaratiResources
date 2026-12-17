@@ -48,6 +48,18 @@ h1 { font-family:'Fraunces',serif; font-size:2rem; font-weight:700; color:#FDF9F
 .ctl-btn:disabled { opacity:.7; }
 .ctl-btn[aria-pressed="true"] { border-color:var(--saffron); color:var(--saffron-light); }
 
+/* MENÚ: de la semana o toda la colección (17-dic-2026) */
+#vista-menu { display:grid; gap:14px; }
+.opcion { display:flex; align-items:center; gap:16px; background:var(--surface); border:1px solid var(--border); border-radius:var(--r-lg);
+  padding:22px 18px; color:var(--paper); text-decoration:none; box-shadow:var(--shadow-card); transition:transform .15s, border-color .15s; }
+.opcion:hover, .opcion:focus-visible { border-color:var(--saffron); transform:translateY(-2px); outline:none; }
+.opcion > span:nth-child(2) { flex:1; min-width:0; }
+.opcion-ico { font-size:2rem; line-height:1; }
+.opcion-tit { display:block; font-family:'Fraunces',serif; font-weight:700; font-size:1.3rem; line-height:1.25; color:#FDF9F1; }
+.opcion-sub { display:block; color:var(--ink-soft); font-size:.95rem; margin-top:3px; }
+.opcion-ir { color:var(--saffron); font-size:1.8rem; line-height:1; }
+#seg-rom .gu { font-weight:600; }
+
 /* LISTA DE MOMENTOS */
 .momentos { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
 .momento { display:flex; align-items:center; gap:14px; background:var(--surface); border:1px solid var(--border);
@@ -84,6 +96,7 @@ h1 { font-family:'Fraunces',serif; font-size:2rem; font-weight:700; color:#FDF9F
 .frase-gu { font-family:'Noto Serif Gujarati',serif; font-size:1.3rem; font-weight:600; color:var(--azul-gu); line-height:1.45; display:block; }
 .dicen .frase-gu { color:var(--amo); }
 .frase-es { color:var(--ink-soft); font-size:.95rem; display:block; margin-top:2px; }
+.frase-rom { color:var(--paper); font-size:1.08rem; font-weight:500; display:block; margin-top:1px; }
 .sin-es .frase-es { visibility:hidden; }
 .sin-es .frase:active .frase-es, .sin-es .frase.sonando .frase-es { visibility:visible; }
 
@@ -131,6 +144,7 @@ body.con-visor { overflow:hidden; }
   .imp-cara li { margin-bottom:1.6mm; }
   .imp-cara .gu { font-size:11.5pt; font-weight:600; color:#1d3f6e; display:block; line-height:1.35; }
   .imp-cara.dicen .gu { color:#5b3d10; }
+  .imp-cara .rom { font-size:10pt; color:#222; display:block; }
   .imp-cara .es { font-size:8.5pt; color:#555; display:block; }
 }
 
