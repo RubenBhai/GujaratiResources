@@ -236,6 +236,8 @@
         } else verPDF();
         return;
       }
+      // las de la semana tienen su PDF de tarjetas para recortar y doblar (17-dic-2026): se abre aparte, y desde ahí se imprime o se guarda
+      if (esSemana()) { var l = document.createElement('a'); l.href = pdfDe(); l.target = '_blank'; l.rel = 'noopener'; document.body.appendChild(l); l.click(); l.remove(); return; }
       try { window.print(); } catch (e) { verPDF(); }
     };
     $('btn-descargar').onclick = descargar; revisarDescarga();
