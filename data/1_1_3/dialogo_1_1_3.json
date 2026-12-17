@@ -94,7 +94,7 @@
       "ini": 0.3,
       "fin": 2.48,
       "audio": "audios/clase_1_1/dialogo_1_1_3_01.mp3",
-      "imagenFondo": "imagenes/Clase_1_1/D16_Dialogo_Fondo_1.jpg",
+      "imagenFondo": "imagenes/Clase_1_1/D16_Dialogo_Fondo_1b.jpg",
       "Burbuja_Posicion": {
         "x": 467,
         "y": 600,
@@ -139,7 +139,7 @@
           "alto": 135
         },
         {
-          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_2_3.png",
+          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_2_3b.png",
           "x": 674,
           "y": 240,
           "ancho": 310,
@@ -179,7 +179,7 @@
           "alto": 161
         },
         {
-          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_3_3.png",
+          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_3_3b.png",
           "x": 674,
           "y": 236,
           "ancho": 310,
@@ -606,7 +606,7 @@
           "alto": 172
         },
         {
-          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_12_2.png",
+          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_12_2b.png",
           "x": 886,
           "y": 256,
           "ancho": 211,
@@ -671,7 +671,7 @@
           "alto": 199
         },
         {
-          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_13_3.png",
+          "imagen": "imagenes/Clase_1_1/D16_Dialogo_Cambio_Escena_13_3b.png",
           "x": 677,
           "y": 255,
           "ancho": 420,
