@@ -87,10 +87,18 @@ a, button { transition:all 0.25s ease; }
 #btn-evaluar    { background:var(--sindoor); color:white; border:none; font-weight:700;
                   box-shadow:0 4px 14px rgba(168,54,42,0.3); }
 
-/* div de resultado de evaluación */
-#resultado-evaluacion { text-align:center; font-size:1.05rem; font-weight:700;
-  color:var(--saffron); margin-top:8px; line-height:1.3; min-height:0; }
-#resultado-evaluacion:empty { margin:0; }
+/* Resultado de la evaluación: franja sobre el dibujo (dentro de .frame-img), para que
+   se vea siempre que se vea el botón Evaluar. No recibe toques: se puede volver a dibujar. */
+#resultado-evaluacion { position:absolute; left:10px; right:10px; bottom:10px; z-index:2; pointer-events:none;
+  padding:10px 14px; border-radius:var(--radio-md); text-align:center; line-height:1.25;
+  background:rgba(44,36,32,0.95); border:2px solid var(--saffron); color:var(--paper);
+  box-shadow:0 6px 18px rgba(0,0,0,0.35); animation:resultado-entra 0.25s ease-out; }
+#resultado-evaluacion.logrado { background:rgba(74,107,83,0.96); border-color:#E8D9A0; color:#fff; }
+#resultado-evaluacion strong { display:block; font-size:1.55rem; font-weight:700; }
+#resultado-evaluacion span   { display:block; font-size:1.05rem; font-weight:600; margin-top:4px; text-wrap:balance; }
+#resultado-evaluacion span:empty { display:none; }
+@keyframes resultado-entra { from { opacity:0; transform:translateY(10px) scale(0.96); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce) { #resultado-evaluacion { animation:none; } }
 
 /* ── BOTTOM-ACTIONS ── */
 .bottom-actions { width:100%; max-width:340px; margin:0 auto;

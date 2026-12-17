@@ -11,6 +11,10 @@
    Expone:
      validarPlanaCompleta(segmentosJSON, trazosEstudiante)
        → { porcentaje: 0-100, porSegmento: [pct_seg1, pct_seg2, ...] }
+     planaSinDibujar(trazosEstudiante, anchoPlana)
+       → true si no hay nada dibujado (o solo un toque suelto)
+     pistaParaPlana(segmentosJSON, trazosEstudiante, resultado, anchoPlana)
+       → qué corregir, en una frase ('' si no hace falta). No cambia la nota.
    ═══════════════════════════════════════════════════════════════ */
 
 const N_REMUESTREO = 64;            
@@ -185,4 +189,48 @@ function validarPlanaCompleta(segmentosJSON, trazosEstudiante){
     : 0;
 
   return { porcentaje: porcentajeFinal, porSegmento: porcentajesPorSegmento };
+}
+
+// -----------------------------------------------------------------------------
+// PISTAS: por qué la nota salió baja (no cambian el porcentaje)
+// -----------------------------------------------------------------------------
+
+const PISTA_NOTA_OK     = 80;    // desde aquí hay celebración (UMBRAL_VICTORIA): sin pista
+const PISTA_TOQUE       = 0.04;  // fracción del ancho: un trazo más corto es un toque suelto
+const PISTA_SIN_DIBUJAR = 0.10;  // fracción del ancho: menos que esto es no haber dibujado
+
+function planaSinDibujar(trazosEstudiante, anchoPlana){
+  let total = 0;
+  (trazosEstudiante || []).forEach(function(t){ total += longitudTotal(t); });
+  return total < anchoPlana * PISTA_SIN_DIBUJAR;
+}
+
+function pistaParaPlana(segmentosJSON, trazosEstudiante, resultado, anchoPlana){
+  if (resultado.porcentaje >= PISTA_NOTA_OK) return '';
+
+  const trazos  = trazosEstudiante.filter(function(t){ return longitudTotal(t) >= anchoPlana * PISTA_TOQUE; });
+  const guias   = Object.keys(segmentosJSON)
+    .sort(function(a, b){ return parseInt(a.split('_')[1]) - parseInt(b.split('_')[1]); })
+    .map(function(nombre){ return segmentosJSON[nombre]; });
+  const n       = guias.length;
+
+  // ¿Algún trazo flojo queda bien si se recorre al revés? Entonces es la dirección.
+  const normalizados = normalizarTrazosGlobalmente(segmentosJSON, trazos);
+  const alReves = guias.some(function(guia, i){
+    if (resultado.porSegmento[i] >= 60) return false;
+    return normalizados.some(function(t){
+      return distanciaPromedioRemuestreada(guia, t.slice().reverse()) <= DISTANCIA_MAX_PARA_CERO * 0.4;
+    });
+  });
+  if (alReves) return 'Sigue la dirección de las flechas.';
+
+  // Los números de las flechas son tramos; cada trazo puede llevar varios seguidos.
+  if (trazos.length < n) return 'Son ' + n + ' trazos: levanta el dedo entre uno y otro.';
+  if (trazos.length > n) return (n === 1)
+    ? 'Es un solo trazo: hazlo sin levantar el dedo.'
+    : 'Son ' + n + ' trazos: no levantes el dedo a mitad de un trazo.';
+
+  return (resultado.porcentaje >= 61)
+    ? 'Acércate más a los puntos.'
+    : 'Toca «Ver» y mira cómo se hace.';
 }

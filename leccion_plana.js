@@ -57,9 +57,9 @@ function configurarCanvasPlana(img, segmentosJSON, sonidoVictoria, programaEfect
     if(yaEvaluado){
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       trazos = [];
-      etiquetaResultado.style.display = 'none';
       yaEvaluado = false;
     }
+    etiquetaResultado.style.display = 'none';
     dibujando = true;
     var p = posicionDesdeEvento(e);
     ultimoX = p.x; ultimoY = p.y;
@@ -99,6 +99,15 @@ function configurarCanvasPlana(img, segmentosJSON, sonidoVictoria, programaEfect
     etiquetaResultado.style.display = 'none';
   };
 
+  // El mensaje va grande sobre la plana; debajo, en pequeño, qué corregir (si hace falta)
+  function mostrarResultado(mensaje, pista, logrado){
+    etiquetaResultado.textContent = '';
+    etiquetaResultado.appendChild(document.createElement('strong')).textContent = mensaje;
+    etiquetaResultado.appendChild(document.createElement('span')).textContent   = pista;
+    etiquetaResultado.classList.toggle('logrado', logrado);
+    etiquetaResultado.style.display = '';
+  }
+
   function evaluarSegmentos(){
     var naturalW = img.naturalWidth, naturalH = img.naturalHeight;
     var cw = canvas.clientWidth, ch = canvas.clientHeight;
@@ -118,10 +127,15 @@ function configurarCanvasPlana(img, segmentosJSON, sonidoVictoria, programaEfect
   if(segmentosJSON){
     btnEvaluar.style.display = '';
     btnEvaluar.onclick = function(){
+      if(planaSinDibujar(trazos, canvas.clientWidth)){
+        mostrarResultado('Primero dibuja la letra', '', false);
+        return;
+      }
       var segmentosEscalados = evaluarSegmentos();
       var resultado          = validarPlanaCompleta(segmentosEscalados, trazos);
-      etiquetaResultado.textContent   = mensajeParaPorcentaje(resultado.porcentaje);
-      etiquetaResultado.style.display = '';
+      mostrarResultado(mensajeParaPorcentaje(resultado.porcentaje),
+                       pistaParaPlana(segmentosEscalados, trazos, resultado, canvas.clientWidth),
+                       resultado.porcentaje >= UMBRAL_VICTORIA);
       yaEvaluado = true;
       document.getElementById('btn-escuchar').click();
       revisarVictoria(resultado.porcentaje, sonidoVictoria, programaEfectoVictoria, _leccion);
