@@ -1,0 +1,212 @@
+{
+ "id": "familia-i",
+ "titulo": "De cosa a cualidad, y al revés: -ી",
+ "objetivos": [
+  "Reconocer las palabras que nacen de otra con -ી.",
+  "Saber si la palabra en -ી es la cosa o la cualidad."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "Muchas palabras nacen de otra con solo añadir <g>-ી</g>. Pero la <g>-ી</g> trabaja en las dos direcciones: a veces hace la cualidad (cómo es alguien) y a veces hace la cosa."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "La cosa",
+    "La cualidad, con -ી"
+   ],
+   "filas": [
+    [
+     "<g>સુખ</g> felicidad",
+     "<g>સુખી</g> feliz"
+    ],
+    [
+     "<g>દુઃખ</g> dolor, pena",
+     "<g>દુઃખી</g> triste"
+    ],
+    [
+     "<g>જરૂર</g> necesidad",
+     "<g>જરૂરી</g> necesario"
+    ],
+    [
+     "<g>જોખમ</g> peligro",
+     "<g>જોખમી</g> peligroso"
+    ],
+    [
+     "<g>ઘમંડ</g> orgullo",
+     "<g>ઘમંડી</g> orgulloso"
+    ],
+    [
+     "<g>ગુજરાત</g>",
+     "<g>ગુજરાતી</g> de Gujarat"
+    ]
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "Y al revés: de la cualidad a la cosa."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "La cualidad",
+    "La cosa, con -ી"
+   ],
+   "filas": [
+    [
+     "<g>ખુશ</g> contento",
+     "<g>ખુશી</g> alegría"
+    ],
+    [
+     "<g>તૈયાર</g> listo",
+     "<g>તૈયારી</g> preparación"
+    ],
+    [
+     "<g>બીમાર</g> enfermo",
+     "<g>બીમારી</g> enfermedad"
+    ],
+    [
+     "<g>ગરીબ</g> pobre",
+     "<g>ગરીબી</g> pobreza"
+    ],
+    [
+     "<g>ગરમ</g> caliente",
+     "<g>ગરમી</g> calor"
+    ],
+    [
+     "<g>જવાબદાર</g> responsable",
+     "<g>જવાબદારી</g> responsabilidad"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "આ રસ્તો જોખમી છે.",
+     "lit": "este · camino · peligroso · es",
+     "es": "Este camino es peligroso.",
+     "nota": "<g>જોખમ</g> es el peligro; <g>જોખમી</g> dice cómo es el camino."
+    },
+    {
+     "gu": "સભાની તૈયારી કરવી જરૂરી છે.",
+     "lit": "reunión-de · preparación · hacer · necesaria · es",
+     "es": "Es necesario preparar la reunión.",
+     "nota": "Las dos direcciones en una oración: <g>તૈયારી</g> es la cosa (de <g>તૈયાર</g>) y <g>જરૂરી</g> es la cualidad (de <g>જરૂર</g>)."
+    },
+    {
+     "gu": "તમને જોઈને મને ખુશી થઈ.",
+     "lit": "a usted · viendo · a mí · alegría · hubo",
+     "es": "Me alegró verlo.",
+     "nota": "<g>ખુશી</g> es la cosa, y es femenina: <g>થઈ</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "p",
+   "t": "La cualidad en <g>-ી</g> no cambia nunca, aunque la palabra que acompaña sea masculina, femenina o neutra:"
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "",
+    "<g>સારું</g> (cambia)",
+    "<g>સુખી</g> (no cambia)"
+   ],
+   "filas": [
+    [
+     "masculino",
+     "<g>સારો માણસ</g>",
+     "<g>સુખી માણસ</g>"
+    ],
+    [
+     "femenino",
+     "<g>સારી સ્ત્રી</g>",
+     "<g>સુખી સ્ત્રી</g>"
+    ],
+    [
+     "neutro",
+     "<g>સારું કુટુંબ</g>",
+     "<g>સુખી કુટુંબ</g>"
+    ],
+    [
+     "varios",
+     "<g>સારા લોકો</g>",
+     "<g>સુખી લોકો</g>"
+    ]
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Las que terminan en <g>-દાર</g> («que tiene…») hacen la cosa con <g>-દારી</g>: <g>જવાબદાર → જવાબદારી</g>, <g>વફાદાર → વફાદારી</g>."
+  },
+  {
+   "tipo": "clave",
+   "t": "Si la palabra de base es una cosa, la <g>-ી</g> hace la cualidad (<g>સુખ → સુખી</g>). Si es una cualidad, la <g>-ી</g> hace la cosa (<g>ખુશ → ખુશી</g>). La cualidad no cambia; la cosa es femenina."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>તે ___ માણસ છે.</g> (Es un hombre feliz.)",
+   "ops": [
+    "સુખ",
+    "સુખી"
+   ],
+   "ok": 1,
+   "exp": "<g>સુખી</g> dice cómo es el hombre."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>મને બહુ ___ થઈ.</g> (Me dio mucha alegría.)",
+   "ops": [
+    "ખુશ",
+    "ખુશી"
+   ],
+   "ok": 1,
+   "exp": "Lo que se siente es la cosa: <g>ખુશી</g>. Por eso <g>થઈ</g>, en femenino."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>આ કામ ___ છે.</g> (Este trabajo es necesario.)",
+   "ops": [
+    "જરૂર",
+    "જરૂરી"
+   ],
+   "ok": 1,
+   "exp": "Cómo es el trabajo: <g>જરૂરી</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>અમે સભાની ___ કરીએ છીએ.</g> (Preparamos la reunión.)",
+   "ops": [
+    "તૈયાર",
+    "તૈયારી"
+   ],
+   "ok": 1,
+   "exp": "Lo que se hace es la cosa: <g>તૈયારી</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તેઓ ___ લોકો છે.</g> (Son personas felices.)",
+   "ops": [
+    "સુખી",
+    "સુખા",
+    "સુખીઓ"
+   ],
+   "ok": 0,
+   "exp": "La cualidad en <g>-ી</g> no cambia: <g>સુખી લોકો</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>ઉનાળામાં બહુ ___ હોય છે.</g> (En verano hace mucho calor.)",
+   "ops": [
+    "ગરમ",
+    "ગરમી"
+   ],
+   "ok": 1,
+   "exp": "El calor es la cosa: <g>ગરમી</g>."
+  }
+ ]
+}

@@ -94,6 +94,12 @@
      "titulo": "El plural",
      "desc": "<g>છોકરા, છોકરીઓ, છોકરાં</g> y el plural de respeto.",
      "listo": true
+    },
+    {
+     "id": "familia-i",
+     "titulo": "De cosa a cualidad, y al revés: -ી",
+     "desc": "<g>સુખ → સુખી</g>, <g>ખુશ → ખુશી</g>.",
+     "listo": true
     }
    ]
   },

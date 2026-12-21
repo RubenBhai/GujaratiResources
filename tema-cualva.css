@@ -1,8 +1,10 @@
 /* tema-cualva.css (Claude, 21-dic-2026): «⚖️ ¿Cuál va?». Va después de tema-pfd.css (colores y botones de los recursos). */
-.cv-par .cv-tx { flex:1; min-width:0; }
+.cv-par .cv-tx, .cv-mezcla .cv-tx { flex:1; min-width:0; }
 .cv-par .t.gu { font-family:'Noto Serif Gujarati',serif; font-size:1.35rem; font-weight:700; }
 .cv-dom { font-size:1.2rem; }
 .cv-hechos { color:var(--verde); }
+.cv-mezcla { border-color:var(--saffron); } .cv-mezcla .t { font-weight:700; font-size:1.15rem; }
+.cv-de { margin:0 0 10px; font-size:.88rem; color:var(--ink-soft); } .cv-de .gu { font-size:1rem; }
 .cv-tit { font-size:2rem; line-height:1.3; }
 .cv-reglas { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin:8px 0 16px; }
 .cv-regla { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-md); padding:16px; min-width:0; }
