@@ -18,7 +18,8 @@
    21-dic-2026 (entrega 2; DISENO_CONCEPTOS.md 4.2 a 4.4): en las listas, estado(tipo, id, lee, desde) da la etiqueta (⭐ de tus
    lecciones · 🎓 se explica en… · 🎓 viene en… · ➕ mejor después de… · 💬 ya lo dijiste en…), si se atenúa (solo por letras),
    si queda con «Solo lo de mis lecciones» y su lugar en el orden; ordenar(lista, fnEstado) · solo(recurso) · cuenta(recurso, n, total,
-   ocultos) (la línea «⭐ N de tus lecciones · M en total» con el botón) · alFiltrar(recurso, fn) (qué repintar al tocarlo). */
+   ocultos) (la línea «⭐ N de tus lecciones · M en total» con el botón) · alFiltrar(recurso, fn) (qué repintar al tocarlo).
+   21-dic-2026 (entrega 3): enlacesCualva(tipo, id) da los enlaces «⚖️ ¿Cuál va?» de un tema (mismo concepto) o de un bloque. */
 (function () {
   'use strict';
   var CLAVE = 'hasta_leccion', AUTO = 'hasta_leccion_auto';
@@ -188,6 +189,15 @@
     if (filtros[r]) filtros[r]();
   });
 
+  function enlacesCualva(tipo, id) {
+    var cv = CON && CON.recursos && CON.recursos.cualva, f = CON && CON.recursos && CON.recursos[tipo] && CON.recursos[tipo][String(id)], h = '';
+    if (!cv) return '';
+    for (var k in cv) {
+      if ((tipo === 'bloques' && (cv[k].bl || []).indexOf(String(id)) >= 0) || (tipo === 'estudio' && f && f.c && cv[k].c === f.c))
+        h += '<a class="hl-cv" href="cualva.html#' + encodeURIComponent(k) + '">⚖️ ¿Cuál va? <span class="gu">' + E(cv[k].tit) + '</span> · practica la diferencia →</a>';
+    }
+    return h;
+  }
   function cabecera(tipo, id, lee, uso) {   // sin lee: el de conceptos.json (temas: 9 de cada 10 palabras; clases: su «desde»)
     if (lee === undefined) { var r = CON && CON.recursos && CON.recursos[tipo] && CON.recursos[tipo][String(id)]; lee = r && r.lee; }
     var c = cartel(tipo, id, uso), m = marca(lee, tipo === 'estudio' ? 'mejor desde' : null);
@@ -214,6 +224,8 @@
       '.hl-aviso{flex-basis:100%;font-size:.85rem;color:#E0A84A}' +
       '.hl-et{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin-top:4px}.hl-et .hl-desde{margin-top:0}' +
       '.hl-con.hl-dicho{color:#C8B99A}' +
+      '.hl-cv{display:block;margin:12px 0;padding:12px 14px;border-radius:12px;background:rgba(184,134,61,0.1);color:#E8D9C0;text-decoration:none;font-weight:600;line-height:1.4}' +
+      '.hl-cv .gu{font-family:"Noto Serif Gujarati",serif;color:#B8863D}' +
       '.hl-cuenta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 14px;font-size:.95rem;color:#C8B99A}' +
       '.hl-solo{font:inherit;font-size:.9rem;font-weight:600;background:transparent;color:#E8D9C0;border:1px solid #B8863D;border-radius:50px;padding:8px 14px;min-height:40px;cursor:pointer}' +
       '.hl-solo.on{background:#B8863D;color:#2C2420}' +
@@ -285,6 +297,6 @@
   window.HastaLeccion = { cargar: cargar, valor: valor, fijar: fijar, puede: puede, etiqueta: etiqueta, marca: marca,
     barra: barra, alCambiar: alCambiar, orden: function () { return orden.slice(); }, indice: indice,
     conceptos: function () { return CON; }, publicada: publicada, nivelLetras: nivelLetras, cartel: cartel, cabecera: cabecera,
-    estado: estado, ordenar: ordenar, solo: solo, cuenta: cuenta, alFiltrar: alFiltrar };
+    estado: estado, ordenar: ordenar, solo: solo, cuenta: cuenta, alFiltrar: alFiltrar, enlacesCualva: enlacesCualva };
   cargar();
 })();

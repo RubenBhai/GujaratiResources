@@ -75,7 +75,8 @@
     // 21-dic-2026: 📖 y 🎓 (de qué lección es, con el regreso a ella); si sus usos son de lecciones distintas, cada uso lleva la suya
     var h = '<span class="badge">' + E(cat) + '</span><h1 class="gu bq-tit">' + E(b.bloque) + '</h1><p class="sub bq-que">' + E(b.que) + '</p>' +
       HL.cabecera('bloques', b.id, b.lee) +
-      '<div class="bq-caja">' + b.explica + '</div>' + (b.ojo ? '<div class="bq-caja ojo">👀 ' + b.ojo + '</div>' : '');
+      '<div class="bq-caja">' + b.explica + '</div>' + (b.ojo ? '<div class="bq-caja ojo">👀 ' + b.ojo + '</div>' : '') +
+      HL.enlacesCualva('bloques', b.id);   // 21-dic-2026: «⚖️ ¿Cuál va?» debajo del «Ojo», si hay un par para este bloque
     function ejemplo(e) {
       var lejos = e.lee && !HL.puede(e.lee);   // un ejemplo «de más adelante» trae su propio «lee»
       return '<div class="item bq-ej' + (lejos ? ' hl-lejos' : '') + '"><div class="tx"><div class="gu">' + marcar(e.gu, b.marca) + '</div>' +

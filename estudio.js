@@ -171,6 +171,7 @@
       if (d.practica && d.practica.length) {
         h += '<section class="es-prac"><h2 class="es-sec">Practica</h2>' + d.practica.map(ejercicio).join('') + '<div class="es-res" id="es-res" hidden></div></section>';
       }
+      if (HL) h += HL.enlacesCualva('estudio', id);   // 21-dic-2026: «⚖️ ¿Cuál va?» del mismo concepto
       var ant = null, sig = null;
       for (var k = pos - 1; k >= 0; k--) if (lista[k].t.listo) { ant = lista[k]; break; }
       for (k = pos + 1; k < lista.length; k++) if (lista[k].t.listo) { sig = lista[k]; break; }

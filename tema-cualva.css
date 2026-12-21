@@ -1,0 +1,43 @@
+/* tema-cualva.css (Claude, 21-dic-2026): «⚖️ ¿Cuál va?». Va después de tema-pfd.css (colores y botones de los recursos). */
+.cv-par .cv-tx { flex:1; min-width:0; }
+.cv-par .t.gu { font-family:'Noto Serif Gujarati',serif; font-size:1.35rem; font-weight:700; }
+.cv-dom { font-size:1.2rem; }
+.cv-hechos { color:var(--verde); }
+.cv-tit { font-size:2rem; line-height:1.3; }
+.cv-reglas { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin:8px 0 16px; }
+.cv-regla { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-md); padding:16px; min-width:0; }
+.cv-op { font-size:1.9rem; font-weight:700; color:var(--saffron); line-height:1.2; }
+.cv-txt { margin:6px 0 10px; line-height:1.45; }
+.cv-ej { display:flex; gap:10px; align-items:center; padding:8px 0; border-top:1px solid var(--border); }
+.cv-ej .gu { font-size:1.15rem; } .cv-ej .es2 { color:var(--ink-soft); font-size:.92rem; }
+.cv-nota { background:rgba(184,134,61,0.1); border-radius:var(--r-sm); padding:12px 14px; line-height:1.45; }
+.cv-enl { margin:14px 0; text-align:center; } .cv-enl a { color:var(--saffron); font-weight:600; text-decoration:none; }
+.cv-bot { margin-top:16px; }
+.cv-cab { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+.cv-cab .badge .gu { letter-spacing:0; text-transform:none; font-size:.95rem; }
+.cv-ver { color:var(--saffron); font-weight:600; text-decoration:none; font-size:.95rem; padding:8px 0; }
+.cv-prog { height:6px; background:var(--surface); border-radius:3px; overflow:hidden; margin:10px 0 6px; }
+.cv-prog span { display:block; height:100%; background:var(--saffron); transition:width .3s; }
+.cv-n { color:var(--ink-soft); font-size:.85rem; margin:0 0 12px; }
+.cv-carta { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-md); padding:20px 18px; text-align:center; }
+.cv-es { font-size:1.15rem; font-weight:600; line-height:1.45; margin:0 0 14px; }
+.cv-gu { font-size:1.6rem; line-height:1.6; margin:0; overflow-wrap:anywhere; }
+.cv-hueco { display:inline-block; min-width:2.6em; border-bottom:3px solid var(--saffron); padding:0 6px; margin:0 2px; }
+.cv-hueco.lleno { color:var(--verde); border-bottom-color:var(--verde); }
+.cv-lejos { margin:10px 0 0; font-size:.85rem; color:var(--ink-soft); }
+.cv-ops { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0; }
+.cv-o { flex:1 1 30%; min-height:56px; padding:10px 8px; border-radius:var(--r-sm); border:2px solid var(--border); background:var(--surface-light);
+  color:var(--paper); font-size:1.4rem; font-weight:700; cursor:pointer; }
+.cv-o.cv-dos { font-family:inherit; font-size:1.05rem; }
+.cv-o:focus-visible { outline:3px solid var(--saffron); outline-offset:2px; }
+.cv-o.ok { background:var(--verde-fondo); border-color:var(--verde); color:#fff; }
+.cv-o.mal { background:var(--rojo); border-color:var(--rojo); color:#fff; }
+.cv-o:disabled { cursor:default; }
+.cv-res { border-radius:var(--r-md); padding:14px 16px; background:var(--surface); border-left:5px solid var(--verde); }
+.cv-res.mal { border-left-color:var(--rojo); }
+.cv-res b { font-size:1.1rem; } .cv-res p { margin:6px 0 10px; line-height:1.45; }
+.cv-oir { display:flex; gap:10px; align-items:center; } .cv-oir .gu { font-size:1.15rem; }
+.cv-final { text-align:center; background:var(--surface); border-radius:var(--r-md); padding:26px 18px; margin-top:12px; }
+.cv-puntos { font-family:'Fraunces',serif; font-size:2.6rem; font-weight:700; color:var(--saffron); }
+.cv-dom-txt { color:var(--verde); font-weight:600; }
+@media (max-width:420px) { .cv-gu { font-size:1.4rem; } .cv-o { font-size:1.25rem; } }
