@@ -200,7 +200,8 @@
       var quienes = []; d.lineas.forEach(function (l) { if (quienes.indexOf(l.quien) < 0) quienes.push(l.quien); });
       var lejos = !HL.puede(d.lee);
       h += '<div class="dlg' + (lejos ? ' hl-lejos' : '') + '" data-d="' + n + '"><div class="cab"><div><div class="quien" style="color:var(--saffron);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">' + E(D.situaciones[d.sit] || '') + '</div>' +
-        '<div class="tit">' + E(d.titulo) + '</div>' + (lejos ? HL.marca(d.lee) : '') + '</div></div>' +
+        '<div class="tit">' + E(d.titulo) + '</div>' + (lejos ? HL.marca(d.lee) : '') +
+        (window.EnFrases ? EnFrases.dialogo(d.lineas.map(function (l) { return l.gu; }), 'Aquí practicas', 3) : '') + '</div></div>' +   // 21-dic-2026, entrega 5
         '<div class="avs">' + quienes.map(avatar).join('') + '<span class="nombres">' + quienes.map(E).join(' · ') + '</span></div>' +
         '<div class="acc"><button class="btn sec todo" data-d="' + n + '">▶ Escuchar todo</button><button class="btn sec ocultar" data-d="' + n + '">🙈 Ocultar español</button></div>' +
         '<details><summary>Ver el diálogo (' + d.lineas.length + ' líneas)</summary>' +
@@ -270,7 +271,8 @@
     if (r === 'palabras') palabras(); else if (r === 'frases') frases(); else if (r === 'dialogos') dialogos(); else if (r === 'numeros') numeros(); else if (r === 'clases') { location.replace('clases.html'); return; } else menu();
   }
   Promise.all([fetch('data/pfd/tramos.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar()])
+    .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar(),
+    window.EnFrases ? EnFrases.cargar() : null])   // «Aquí practicas: …» en cada diálogo (si no carga, sale igual)
     .then(function (x) {
       D = x[0];
       // al cambiar el nivel se repintan el menú y las frases; el mazo y los diálogos siguen como están (no se corta lo que suena)

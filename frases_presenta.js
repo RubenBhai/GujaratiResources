@@ -3,6 +3,7 @@
    Muestra una frase a la vez: gujarati + romanización + español,
    audio de la frase completa, y las piezas numeradas (cada una con
    su audio e imagen). Usa el módulo compartido `Frases`.
+   21-dic-2026 (entrega 5 de los dos filtros): «En esta frase: …» con el enlace a su bloque (en_frases.js).
    ============================================================ */
 (function(){
   var escena = document.getElementById('escena');
@@ -19,6 +20,7 @@
       if(idx < 0) idx = 0;
       if(idx >= d.frases.length) idx = d.frases.length - 1;
       render();
+      if(window.EnFrases) EnFrases.cargar().then(function(x){ if(x) render(); });
     })
     .catch(function(){
       escena.innerHTML = '<p class="error-carga">No se pudieron cargar las frases. Revisa tu conexión.</p>';
@@ -38,6 +40,7 @@
     if(U(f.rom)) html += '<div class="frase-rom">' + f.rom + '</div>';
     if(f.es)     html += '<div class="frase-es">' + f.es + '</div>';
     if(Frases.marca(f)) html += '<div class="frase-lee">' + Frases.marca(f) + '</div>';   // pasa de la lección elegida
+    if(window.EnFrases) html += EnFrases.linea(f.gu);
     if(f.audio)  html += '<button class="btn-audio" data-audio="' + f.audio + '"><span class="ico">▶</span> Escuchar la frase</button>';
     html += '</div>';
 

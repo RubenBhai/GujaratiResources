@@ -63,6 +63,7 @@
     var sinEs = leer('dm_sin_es', '0') === '1';
     var h = '<span class="badge">' + E(S.titulo) + ' · ' + (l.sec === 'avanzado' ? 'Avanzado ' : 'Lección ') + l.n + '</span>' +
       '<h1>' + E(l.titulo) + '</h1><p class="dm-tit-gu" lang="gu">' + E(l.titulo_gu) + '</p>' +
+      (window.EnFrases ? EnFrases.dialogo(l.dialogo.map(function (x) { return x.gu; }), 'Aquí aparecen', 3) : '') +   // 21-dic-2026, entrega 5
       '<p class="dm-esc">' + E(l.escenario) + '</p>' +
       (l.url ? '<a class="dm-art" href="' + E(l.url) + '" target="_blank" rel="noopener">📖 Leer el artículo (jw.org) ↗</a>' : '') +
       '<h2>💬 Diálogo</h2><div class="dlg' + (sinEs ? ' sin-es' : '') + '" id="dm-dlg">' +
@@ -95,10 +96,11 @@
     var id = location.hash.replace('#', '');
     if (LEC[id]) leccion(LEC[id]); else lista();
   }
-  fetch('data/dialogos/dialogos.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); })
-    .then(function (d) {
-      D = d;
+  Promise.all([fetch('data/dialogos/dialogos.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }),
+    window.EnFrases ? EnFrases.cargar() : null])   // «Aquí aparecen: …» (si no carga, el diálogo sale igual)
+    .then(function (x) {
+      var d = x[0]; D = d;
       D.secciones.forEach(function (s) { s.lecciones.forEach(function (l) { LEC[l.id] = l; ORDEN.push(l); }); });
       window.addEventListener('hashchange', ruta); ruta();
     })

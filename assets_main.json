@@ -133,13 +133,13 @@
     },
     {
       "url": "dialogos.html",
-      "lastModified": 1796844096341,
-      "size": 2928
+      "lastModified": 1797892338388,
+      "size": 2966
     },
     {
       "url": "dialogos.js",
-      "lastModified": 1796844096342,
-      "size": 8122
+      "lastModified": 1797892338389,
+      "size": 8413
     },
     {
       "url": "dictado.html",
@@ -155,6 +155,11 @@
       "url": "efecto_victoria.js",
       "lastModified": 1794605400257,
       "size": 2781
+    },
+    {
+      "url": "en_frases.js",
+      "lastModified": 1797892338387,
+      "size": 4378
     },
     {
       "url": "especial_a_abierta_vs_cerrada.html",
@@ -293,13 +298,13 @@
     },
     {
       "url": "frases_presenta.html",
-      "lastModified": 1796706598160,
-      "size": 1149
+      "lastModified": 1797892338389,
+      "size": 1186
     },
     {
       "url": "frases_presenta.js",
-      "lastModified": 1796706598160,
-      "size": 4339
+      "lastModified": 1797892338390,
+      "size": 4587
     },
     {
       "url": "frases_pronuncia.html",
@@ -533,13 +538,13 @@
     },
     {
       "url": "pfd.html",
-      "lastModified": 1796688507280,
-      "size": 1257
+      "lastModified": 1797892338391,
+      "size": 1295
     },
     {
       "url": "pfd.js",
-      "lastModified": 1797873235683,
-      "size": 20315
+      "lastModified": 1797892338392,
+      "size": 20583
     },
     {
       "url": "pfd_repaso.html",
@@ -613,13 +618,13 @@
     },
     {
       "url": "tarjetas.html",
-      "lastModified": 1797513636561,
-      "size": 4241
+      "lastModified": 1797892338393,
+      "size": 4279
     },
     {
       "url": "tarjetas.js",
-      "lastModified": 1797522276989,
-      "size": 18937
+      "lastModified": 1797892338394,
+      "size": 19283
     },
     {
       "url": "tema-amigable_2.css",
@@ -933,8 +938,8 @@
     },
     {
       "url": "tema-tarjetas.css",
-      "lastModified": 1797513636563,
-      "size": 11051
+      "lastModified": 1797892338395,
+      "size": 11180
     },
     {
       "url": "tema-tip.css",
@@ -988,13 +993,13 @@
     },
     {
       "url": "tip.html",
-      "lastModified": 1797862649948,
-      "size": 1816
+      "lastModified": 1797892338396,
+      "size": 1854
     },
     {
       "url": "tip.js",
-      "lastModified": 1796688507283,
-      "size": 3089
+      "lastModified": 1797892338396,
+      "size": 3660
     },
     {
       "url": "transforma.html",
@@ -1085,6 +1090,11 @@
       "url": "data/diyas.js",
       "lastModified": 1794604186265,
       "size": 2738
+    },
+    {
+      "url": "data/en_frases.json",
+      "lastModified": 1797892338386,
+      "size": 93396
     },
     {
       "url": "data/estrellas.js",

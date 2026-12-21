@@ -90,6 +90,7 @@ h1 { font-family:'Fraunces',serif; font-size:2rem; font-weight:700; color:#FDF9F
   padding:12px 10px; text-align:left; color:var(--paper); cursor:pointer; }
 .frase:hover, .frase:focus-visible { background:var(--surface-light); border-color:var(--border); outline:none; }
 .frase.sonando { background:rgba(184,134,61,0.14); border-color:var(--saffron); }
+.frases > li > .ef { padding:0 10px 4px 58px; margin-top:-4px; }   /* «En esta frase: …» (en_frases.js), debajo del texto */
 .frase-play { flex-shrink:0; width:36px; height:36px; border-radius:50%; background:var(--saffron); color:#2C2420;
   display:flex; align-items:center; justify-content:center; font-size:.85rem; margin-top:2px; }
 .dicen .frase-play { background:var(--amo); }

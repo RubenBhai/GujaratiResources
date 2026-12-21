@@ -2,7 +2,8 @@
    Datos: data/tarjetas/tarjetas_rapidas.json · Audio: audios/tarjetas/<audio>_<m|h>.mp3
    17-dic-2026 (Rubén): menú intermedio con 1) Tarjetas de la semana y 2) Toda la colección. Las de la semana van sin categorías, en el orden de
    data/tarjetas/tarjetas_semana.json, y llevan escrito cómo suena cada frase, en estilo inglés (જ = j) o español (જ = ll).
-   Direcciones: (sin nada) el menú · #semana la lista de la semana · #semana-M3 una de sus tarjetas · #todas la colección · #M3 una tarjeta de la colección. */
+   Direcciones: (sin nada) el menú · #semana la lista de la semana · #semana-M3 una de sus tarjetas · #todas la colección · #M3 una tarjeta de la colección.
+   21-dic-2026 (entrega 5 de los dos filtros): debajo de cada frase de la tarjeta abierta, «En esta frase: …» con el enlace a su bloque (en_frases.js). */
 (function () {
   var DATOS = null, actual = 0, cara = 'digo', voz = 'm', sinEs = false, cat = 'todas';
   var SEMANA = null, modo = 'menu', rom = 'es', desdeLista = false;   // modo: 'menu' | 'semana' | 'todas'
@@ -91,7 +92,8 @@
     ul.innerHTML = m[cara].map(function (f, i) {
       return '<li><button class="frase" data-i="' + i + '"><span class="frase-play">▶</span><span>' +
         '<span class="frase-gu">' + esc(textoDe(f)) + (f.lee && completada(f.lee) ? ' <span class="lee" title="Ya la puedes leer">📖</span>' : '') + '</span>' +
-        (romDe(f, voz === 'h') ? '<span class="frase-rom" lang="gu-Latn">' + esc(romDe(f, voz === 'h')) + '</span>' : '') + '<span class="frase-es">' + esc(espDe(f)) + '</span></span></button></li>';
+        (romDe(f, voz === 'h') ? '<span class="frase-rom" lang="gu-Latn">' + esc(romDe(f, voz === 'h')) + '</span>' : '') + '<span class="frase-es">' + esc(espDe(f)) + '</span></span></button>' +
+        (window.EnFrases ? EnFrases.linea(textoDe(f)) : '') + '</li>';
     }).join('');
     [].forEach.call(ul.querySelectorAll('.frase'), function (b) {
       b.onclick = function () { parar(); tocar(m[cara][+b.dataset.i], b); };
@@ -258,6 +260,7 @@
     .then(function (d) { DATOS = d[0]; SEMANA = d[1];
       if (SEMANA) SEMANA.orden = SEMANA.orden.filter(function (id) { return indiceDe(id) >= 0; });
       if (SEMANA && !SEMANA.orden.length) SEMANA = null;
-      iniciar(); })
+      iniciar();
+      if (window.EnFrases) EnFrases.cargar().then(function (x) { if (x && !$('vista-tarjeta').hidden) pintarTarjeta(); }); })
     .catch(function () { $('vista-menu').hidden = true; $('vista-lista').hidden = false; $('momentos').innerHTML = '<p class="aviso">No se pudieron cargar las tarjetas. Revisa la conexión.</p>'; });
 })();

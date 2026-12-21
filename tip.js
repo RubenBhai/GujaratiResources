@@ -3,7 +3,8 @@
    (decisión de Rubén: una semana pasada ya nadie la mira). Datos: data/tips/tip.json.
    Audio de la conversación: audios/tarjetas/<audio>_<m|h>.mp3 (tarjeta 12 de las Tarjetas rápidas).
    7-dic-2026: el nivel sale del selector común «Llegué hasta la lección…» (hasta_leccion.js); data-n de cada palabra
-   = posición de su lección en data/lectura/etapas.json (recursos/tips/nivelar_tip.py). Ya no usa 'tip_nivel'. */
+   = posición de su lección en data/lectura/etapas.json (recursos/tips/nivelar_tip.py). Ya no usa 'tip_nivel'.
+   21-dic-2026 (entrega 5 de los dos filtros): cada frase clave (#b-fra) que sea un bloque de la colección enlaza a su bloque (en_frases.js). */
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
@@ -32,6 +33,13 @@
       b.onclick = function () { voz = b.dataset.voz; guardar('tarjetas_voz', voz); marcarVoz(); };
     });
     marcarVoz();
+    if (window.EnFrases) EnFrases.cargar().then(function (x) {
+      if (!x) return;
+      document.querySelectorAll('#b-fra li').forEach(function (li) {
+        var g = li.querySelector('.gu'), b = g && EnFrases.bloque(g.textContent);
+        if (b && !li.querySelector('.ef')) li.insertAdjacentHTML('beforeend', '<div class="ef">🧱 ' + EnFrases.enlace(b.id, 'Su bloque: ' + b.nombre + ' →') + '</div>');
+      });
+    });
     document.querySelectorAll('.play[data-audio]').forEach(function (b) {
       b.onclick = function () {
         document.querySelectorAll('.play.sonando').forEach(function (x) { x.classList.remove('sonando'); });
