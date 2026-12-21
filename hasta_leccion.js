@@ -8,13 +8,21 @@
      otra ('hasta_leccion_auto' = la última lección completada que ya se tomó en cuenta).
    · Nunca esconde nada: cada recurso atenúa lo que pasa de la lección elegida y dice desde cuál se lee.
    API (window.HastaLeccion): cargar() → Promise · valor() · fijar(cod) · puede(lee) · etiqueta(cod) · marca(lee)
-   · barra(contenedor) · alCambiar(fn) · orden() · indice(cod) */
+   · barra(contenedor) · alCambiar(fn) · orden() · indice(cod)
+   21-dic-2026 (entrega 1 de los dos filtros; diseño _claude/recursos_progresivos/conceptos/DISENO_CONCEPTOS.md, partes 4.1 y 4.2):
+   · El orden completo sale de data/conceptos.json (recursos/conceptos/construir_conceptos.py): los repasos (1.2.R…) y, en grupos
+     por etapa, las lecciones de las etapas 2 a 5 («· pronto» si no están publicadas; se pueden elegir si ya se sabe eso).
+     Las letras siguen saliendo de data/lectura/etapas.json. Al completar un repaso, el selector sube al repaso.
+   · API nueva: conceptos() · publicada(cod) · nivelLetras(cod) (la lección de letras equivalente) · cartel(tipo, id, uso)
+     (la etiqueta 🎓 de un tema, bloque o clase, con el enlace a su lección) · cabecera(tipo, id, lee, uso) (📖 y 🎓 juntas). */
 (function () {
   'use strict';
   var CLAVE = 'hasta_leccion', AUTO = 'hasta_leccion_auto';
-  // Orden de respaldo (los códigos no cambian); las letras de cada lección llegan con etapas.json.
-  var orden = ['1.1.1', '1.1.2', '1.1.3', '1.2.1', '1.2.2', '1.2.3', '1.3.1', '1.3.2', '1.3.3', '1.4.1', '1.4.2', '1.4.3'];
-  var letras = {}, oyentes = [], barras = [], cargando = null, memoria = {};
+  // Orden de respaldo (la etapa 1 con sus repasos); el orden completo llega con data/conceptos.json y las letras con etapas.json.
+  var orden = ['1.1.1', '1.1.2', '1.1.3', '1.2.1', '1.2.2', '1.2.3', '1.2.R', '1.3.1', '1.3.2', '1.3.3', '1.3.R', '1.4.1', '1.4.2', '1.4.3', '1.4.R'];
+  var letras = {}, ordenLetras = [], oyentes = [], barras = [], cargando = null, memoria = {};
+  var CON = null, textos = {}, pub = {}, etapaDe = {}, etapas = [], completo = false;   // completo: ya se conoce el orden de todas las lecciones
+  var PATRON = /^[1-9]\.\d+\.(\d+|R)$/;
 
   // Si el navegador no deja guardar (modo privado, almacenamiento bloqueado), el valor vive en memoria mientras dure la página.
   function leer(k) { try { var v = localStorage.getItem(k); if (v !== null) return v; } catch (e) {} return k in memoria ? memoria[k] : null; }
@@ -24,17 +32,18 @@
   }
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function indice(cod) { return (cod === '0' || !cod) ? -1 : orden.indexOf(cod); }
-  function valido(cod) { return cod === '0' || orden.indexOf(cod) >= 0; }
+  // Antes de cargar conceptos.json, un código con forma de lección (p. ej. 2.1.3) se guarda tal cual: se decide al cargar.
+  function valido(cod) { return cod === '0' || orden.indexOf(cod) >= 0 || (!completo && PATRON.test(cod || '')); }
   function mayor(a, b) { return indice(a) > indice(b); }
 
-  /* La lección completada más alta (leccion_1_2_3 = 'completada'; la de repaso X.X.R cuenta como X.X.3). */
+  /* La lección completada más alta (leccion_1_2_3 = 'completada'; desde el 21-dic el repaso X.X.R cuenta como X.X.R). */
   function maxCompletada() {
     var max = null;
     try {
       for (var i = 0; i < localStorage.length; i++) {
         var k = localStorage.key(i), m = /^leccion_(\d+)_(\d+)_([0-9R])$/.exec(k || '');
         if (!m || localStorage.getItem(k) !== 'completada') continue;
-        var cod = m[1] + '.' + m[2] + '.' + (m[3] === 'R' ? '3' : m[3]);
+        var cod = m[1] + '.' + m[2] + '.' + m[3];
         if (orden.indexOf(cod) >= 0 && (!max || mayor(cod, max))) max = cod;
       }
     } catch (e) {}
@@ -57,6 +66,12 @@
   function iniciar() {
     var v = leer(CLAVE), mc = maxCompletada(), auto = leer(AUTO);
     if (v !== null && !valido(v)) v = null;
+    if (v !== null && indice(v) < 0 && v !== '0') return;   // una lección de las etapas 2 a 5: se decide al cargar conceptos.json
+    var viejo = mc && /R$/.test(mc) ? mc.slice(0, -1) + '3' : null;   // antes del 21-dic el repaso se contaba como X.X.3
+    if (viejo && auto === viejo) {
+      if (v === viejo) { v = mc; poner(CLAVE, v); }
+      poner(AUTO, mc); auto = mc;
+    }
     if (v === null) {
       v = mc || desdeTip() || desdeTest();
       if (v) poner(CLAVE, v);
@@ -71,18 +86,60 @@
   function puede(lee) {
     var v = valor();
     if (!lee || v === null) return true;
+    if (v !== '0' && indice(v) < 0) return true;           // todavía no se sabe dónde va lo elegido: no se atenúa nada
     var i = indice(lee);
     return (i >= 0 || lee === '0') && i <= indice(v);   // una lección desconocida no se da por leída
   }
   function etiqueta(cod) {
     if (cod === '0') return 'Todavía no empiezo';
-    return cod + (letras[cod] ? ' · ' + letras[cod] : '');
+    if (letras[cod]) return cod + ' · ' + letras[cod];
+    return cod + (textos[cod] ? ' · ' + textos[cod] : '') + (pub[cod] === 0 ? ' · pronto' : '');
   }
-  function marca(lee) {
+  function publicada(cod) { return !CON || pub[cod] !== 0; }
+  /* La lección de letras equivalente: el repaso X.X.R lee lo de la X.X.3; desde la última de letras, ya se lee todo. */
+  function nivelLetras(cod) {
+    if (!cod || cod === '0' || !ordenLetras.length || ordenLetras.indexOf(cod) >= 0) return cod;
+    var i = indice(cod), u = ordenLetras[ordenLetras.length - 1];
+    if (i < 0) return null;
+    if (i > indice(u)) return u;
+    for (var k = ordenLetras.length - 1; k >= 0; k--) if (indice(ordenLetras[k]) <= i) return ordenLetras[k];
+    return null;
+  }
+  function marca(lee, desde) {   // desde: otro texto para «se lee desde» (en «Para estudiar en serio»: «mejor desde»)
     if (!lee) return '';
     var v = valor();
     if (v !== null && indice(lee) <= indice(v)) return '<span class="hl-desde hl-ya">📖 ya lo puedes leer</span>';
-    return '<span class="hl-desde">📖 se lee desde la ' + E(etiqueta(lee)) + '</span>';
+    return '<span class="hl-desde">📖 ' + (desde || 'se lee desde') + ' la ' + E(etiqueta(lee)) + '</span>';
+  }
+
+  /* ── La etiqueta 🎓 (DISENO_CONCEPTOS.md 4.2, «dentro»): de qué lección es lo que se está viendo, con el regreso a ella ── */
+  function fichaDe(tipo, id, uso) {
+    var r = CON && CON.recursos && CON.recursos[tipo], f = r && r[String(id)];
+    if (!f) return null;
+    if (f.usos) return uso ? (f.usos[uso] || null) : null;
+    return (f.c || f.pide) ? f : null;
+  }
+  function aLeccion(cod, txt) {
+    return publicada(cod) ? '<a href="leccion_notas.html?leccion=' + encodeURIComponent(cod) + '">' + txt + ' →</a>' : txt;
+  }
+  function cartel(tipo, id, uso) {
+    var f = fichaDe(tipo, id, uso);
+    if (!f) return '';
+    var v = valor(), con = f.c ? CON.conceptos[f.c] : null, nv = f.nv, sin = v === null || (v !== '0' && indice(v) < 0);
+    if (!con || con.tipo === 'X') {   // «un paso más»: ninguna lección lo enseña
+      if (sin || indice(nv) <= indice(v)) return '<span class="hl-con hl-paso">➕ Un paso más: no tiene lección, se aprende aquí</span>';
+      return '<span class="hl-con hl-luego">➕ ' + aLeccion(nv, 'Mejor después de la lección ' + E(nv)) + '</span>';
+    }
+    var L = con.l;
+    if (sin) return '<span class="hl-con">🎓 ' + aLeccion(L, 'Lección ' + E(L)) + '</span>';
+    if (indice(L) <= indice(v)) return '<span class="hl-con hl-ya">🎓 ' + (publicada(L) ? aLeccion(L, 'Lo viste en la lección ' + E(L)) : 'Es de la lección ' + E(L)) + '</span>';
+    if (publicada(L)) return '<span class="hl-con hl-luego">🎓 ' + aLeccion(L, 'Se explica en la lección ' + E(L)) + '</span>';
+    return '<span class="hl-con hl-pronto">🎓 Viene en la lección ' + E(L) + '</span>';
+  }
+  function cabecera(tipo, id, lee, uso) {   // sin lee: el de conceptos.json (temas: 9 de cada 10 palabras; clases: su «desde»)
+    if (lee === undefined) { var r = CON && CON.recursos && CON.recursos[tipo] && CON.recursos[tipo][String(id)]; lee = r && r.lee; }
+    var c = cartel(tipo, id, uso), m = marca(lee, tipo === 'estudio' ? 'mejor desde' : null);
+    return (c || m) ? '<div class="hl-cab">' + m + c + '</div>' : '';
   }
 
   function estilos() {
@@ -96,16 +153,29 @@
       '.hl-pista{flex-basis:100%;font-size:.85rem;color:#C8B99A}' +
       '.hl-lejos{opacity:.5}' +
       '.hl-desde{display:inline-block;font-size:.8rem;color:#C8B99A;margin-top:4px}' +
-      '.hl-desde.hl-ya{color:#A3C945}';
+      '.hl-desde.hl-ya{color:#A3C945}' +
+      '.hl-cab{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin:2px 0 12px}' +
+      '.hl-cab .hl-desde{margin-top:0}' +
+      '.hl-con{display:inline-block;font-size:.85rem;color:#C8B99A;line-height:1.4}' +
+      '.hl-con a{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}' +
+      '.hl-con.hl-ya{color:#A3C945}.hl-con.hl-luego{color:#E0A84A}.hl-con.hl-pronto,.hl-con.hl-paso{color:#A99B82}' +
+      '.hl-aviso{flex-basis:100%;font-size:.85rem;color:#E0A84A}';
     document.head.appendChild(s);
   }
   function pintarBarra(el) {
     var v = valor(), n = barras.indexOf(el), id = 'hl-sel-' + n;
-    var ops = (v === null ? '<option value="" selected>— elige —</option>' : '') +
-      ['0'].concat(orden).map(function (c) { return '<option value="' + c + '"' + (c === v ? ' selected' : '') + '>' + E(etiqueta(c)) + '</option>'; }).join('');
+    function op(c) { return '<option value="' + c + '"' + (c === v ? ' selected' : '') + '>' + E(etiqueta(c)) + '</option>'; }
+    var e1 = orden.filter(function (c) { return !etapaDe[c] || etapaDe[c] === 'e1'; });
+    var ops = (v === null ? '<option value="" selected>— elige —</option>' : '') + ['0'].concat(e1).map(op).join('');
+    etapas.forEach(function (e) {   // las etapas 2 a 5, en grupos: «si ya lo sabes»
+      var ls = orden.filter(function (c) { return etapaDe[c] === e.id; });
+      if (e.id !== 'e1' && ls.length) ops += '<optgroup label="' + E(e.t) + ' (si ya lo sabes)">' + ls.map(op).join('') + '</optgroup>';
+    });
+    if (v !== null && v !== '0' && orden.indexOf(v) < 0) ops += op(v);   // todavía sin cargar: que se vea lo elegido
     el.innerHTML = '<div class="hl-barra"><label class="hl-lbl" for="' + id + '">Llegué hasta la lección</label>' +
       '<select class="hl-sel" id="' + id + '">' + ops + '</select>' +
-      (v === null ? '<div class="hl-pista">Elige hasta qué lección llegaste para ver qué ya puedes leer.</div>' : '') + '</div>';
+      (v === null ? '<div class="hl-pista">Elige hasta qué lección llegaste para ver qué ya puedes leer.</div>' : '') +
+      (v !== null && CON && pub[v] === 0 ? '<div class="hl-aviso">Todavía no está publicada. Elígela solo si ya sabes esto.</div>' : '') + '</div>';
     el.querySelector('select').onchange = function () { if (this.value) fijar(this.value); };
   }
   function barra(cont) {
@@ -127,17 +197,26 @@
   }
   function alCambiar(fn) { oyentes.push(fn); }
 
+  function json(u) {
+    return fetch(u, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(function () { return null; });
+  }
   function cargar() {
     if (cargando) return cargando;
-    cargando = fetch('data/lectura/etapas.json', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) {
-        var o = (d.lecciones || []).map(function (l) { return l.codigo; });
-        if (o.length) orden = o;
+    cargando = Promise.all([json('data/lectura/etapas.json'), json('data/conceptos.json')]).then(function (x) {
+      var d = x[0], c = x[1], antes = valor();
+      if (d) {   // sin etapas.json: sin letras en el selector
         (d.lecciones || []).forEach(function (l) { letras[l.codigo] = l.letras || ''; });
-        barras.forEach(pintarBarra);
-      })
-      .catch(function () {});   // sin etapas.json se usa el orden de respaldo, sin letras
+        ordenLetras = (d.lecciones || []).map(function (l) { return l.codigo; });
+      }
+      if (c && c.lecciones && c.lecciones.length) {   // sin conceptos.json: el orden de respaldo (etapa 1 con sus repasos)
+        CON = c; completo = true; etapas = c.etapas || [];
+        orden = c.lecciones.map(function (l) { return l.cod; });
+        c.lecciones.forEach(function (l) { pub[l.cod] = l.pub; etapaDe[l.cod] = l.e; if (l.t) textos[l.cod] = l.t; });
+        iniciar();
+      }
+      barras.forEach(pintarBarra);
+      if (valor() !== antes) oyentes.forEach(function (fn) { try { fn(valor()); } catch (e) {} });
+    });
     return cargando;
   }
 
@@ -145,6 +224,7 @@
   estilos();
   window.addEventListener('storage', function (e) { if (e.key === CLAVE) avisar(); });   // otra pestaña lo cambió
   window.HastaLeccion = { cargar: cargar, valor: valor, fijar: fijar, puede: puede, etiqueta: etiqueta, marca: marca,
-    barra: barra, alCambiar: alCambiar, orden: function () { return orden.slice(); }, indice: indice };
+    barra: barra, alCambiar: alCambiar, orden: function () { return orden.slice(); }, indice: indice,
+    conceptos: function () { return CON; }, publicada: publicada, nivelLetras: nivelLetras, cartel: cartel, cabecera: cabecera };
   cargar();
 })();

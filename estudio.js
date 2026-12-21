@@ -3,10 +3,12 @@
    predicación y las reuniones, sin audio (es un estudio de análisis).
    Datos: data/estudio/indice.json (unidades y temas) y data/estudio/<tema>.json (explicación y práctica).
    Vistas por #hash: «» = índice, «#t/<id>» = tema. El avance se guarda en este dispositivo (estudio_hecho).
-   Marcas en los textos: <g>…</g> = gujarati; {{…}} = lo que se resalta. Los ejemplos son propios (R8). */
+   Marcas en los textos: <g>…</g> = gujarati; {{…}} = lo que se resalta. Los ejemplos son propios (R8).
+   21-dic-2026 (entrega 1 de los dos filtros): debajo del título de cada tema, 📖 desde qué lección se lee bien y 🎓 de qué
+   lección es su concepto, con el enlace para volver a ella (hasta_leccion.js, data/conceptos.json). */
 (function () {
   'use strict';
-  var app = document.getElementById('app'), IDX = null, CACHE = {};
+  var app = document.getElementById('app'), IDX = null, CACHE = {}, HL = window.HastaLeccion || null;
   var HECHO = {};
   try { HECHO = JSON.parse(localStorage.getItem('estudio_hecho') || '{}') || {}; } catch (e) {}
   function guardar() { try { localStorage.setItem('estudio_hecho', JSON.stringify(HECHO)); } catch (e) {} }
@@ -152,7 +154,8 @@
     (CACHE[id] ? Promise.resolve(CACHE[id]) : fetchJSON('data/estudio/' + id + '.json')).then(function (d) {
       CACHE[id] = d;
       var ti = IDX.unidades[cur.ui].temas.indexOf(cur.t);
-      var h = '<span class="badge">Lección ' + (cur.ui + 1) + '.' + (ti + 1) + ' · ' + E(IDX.unidades[cur.ui].titulo) + '</span><h1>' + E(d.titulo) + '</h1>';
+      var h = '<span class="badge">Lección ' + (cur.ui + 1) + '.' + (ti + 1) + ' · ' + E(IDX.unidades[cur.ui].titulo) + '</span><h1>' + E(d.titulo) + '</h1>' +
+        (HL ? HL.cabecera('estudio', id) : '');
       if (d.objetivos) h += '<ul class="es-obj">' + d.objetivos.map(function (o) { return '<li>' + H(o) + '</li>'; }).join('') + '</ul>';
       h += d.bloques.map(bloque).join('');
       if (d.practica && d.practica.length) {
@@ -176,6 +179,6 @@
     if (m) tema(m[1]); else indice();
     window.scrollTo(0, 0);
   }
-  fetchJSON('data/estudio/indice.json').then(function (d) { IDX = d; mostrar(); window.addEventListener('hashchange', mostrar); })
+  Promise.all([fetchJSON('data/estudio/indice.json'), HL ? HL.cargar() : null]).then(function (x) { IDX = x[0]; mostrar(); window.addEventListener('hashchange', mostrar); })
     .catch(function () { app.innerHTML = '<p class="cargando">No se pudo cargar. Revisa tu conexión y vuelve a intentarlo.</p>'; });
 })();

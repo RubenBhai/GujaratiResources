@@ -89,3 +89,17 @@ h1 { font-family:'Fraunces',serif; font-size:1.7rem; text-align:center; line-hei
 .bqn-play.sonando { border-color:var(--saffron); color:var(--saffron); }
 .bqn-ir { display:inline-block; margin-top:12px; color:var(--saffron); font-weight:700; text-decoration:none; font-size:1rem; }
 .bqn-ir:hover { text-decoration:underline; }
+
+/* ── PARA AMPLIAR (Claude, 21-dic-2026): lo que sigue de los conceptos de la lección, con enlace a cada recurso ── */
+.amp-lista { width:100%; display:flex; flex-direction:column; gap:10px; }
+.amp-card { display:flex; align-items:center; gap:12px; width:100%; background:var(--surface); border:1px solid var(--border);
+  border-left:4px solid var(--saffron); border-radius:var(--r-md); padding:14px 16px; color:var(--paper); text-decoration:none; }
+.amp-card:hover { background:var(--surface-light); }
+.amp-card .tx { flex:1; min-width:0; }
+.amp-ico { font-size:1.4rem; flex:0 0 auto; }
+.amp-tit { font-weight:700; font-size:1.05rem; line-height:1.35; }
+.amp-tit.gu { font-weight:600; font-size:1.3rem; color:var(--saffron); }
+.amp-lin { color:var(--ink-soft); font-size:.92rem; margin-top:2px; line-height:1.4; }
+.amp-n { color:var(--saffron); font-weight:700; flex:0 0 auto; }
+.amp-mas { color:var(--ink-soft); font-size:.85rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; margin-top:6px; }
+.amp-lejos { opacity:.5; border-left-color:var(--border); }

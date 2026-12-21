@@ -29,7 +29,7 @@
   /* ── filtros: tramo y situación ── */
   function listos() { return D.tramos.filter(function (t) { return t.listo; }); }
   function tramoDeNivel() {   // sin tramo guardado: el del nivel elegido, si ya está listo
-    var v = HL.valor(), t = v && listos().filter(function (t) { return HL.indice(t.desde) <= HL.indice(v) && HL.indice(v) <= HL.indice(t.hasta); })[0];
+    var v = HL.nivelLetras ? HL.nivelLetras(HL.valor()) : HL.valor(), t = v && listos().filter(function (t) { return HL.indice(t.desde) <= HL.indice(v) && HL.indice(v) <= HL.indice(t.hasta); })[0];
     return t ? t.id : 'todos';
   }
   function tramoSel() { var f = leer('pfdm_tramo', null) || tramoDeNivel(); return (f === 'todos' || listos().some(function (t) { return t.id === f; })) ? f : 'todos'; }

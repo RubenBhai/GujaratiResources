@@ -69,7 +69,9 @@
     offline(false); player.pause();
     document.getElementById('nav-atras').href = '#';
     var i = D.bloques.indexOf(b), cat = (D.categorias.filter(function (c) { return c.id === b.cat; })[0] || {}).titulo || '';
+    // 21-dic-2026: 📖 y 🎓 (de qué lección es, con el regreso a ella); si sus usos son de lecciones distintas, cada uso lleva la suya
     var h = '<span class="badge">' + E(cat) + '</span><h1 class="gu bq-tit">' + E(b.bloque) + '</h1><p class="sub bq-que">' + E(b.que) + '</p>' +
+      HL.cabecera('bloques', b.id, b.lee) +
       '<div class="bq-caja">' + b.explica + '</div>' + (b.ojo ? '<div class="bq-caja ojo">👀 ' + b.ojo + '</div>' : '');
     function ejemplo(e) {
       var lejos = e.lee && !HL.puede(e.lee);   // un ejemplo «de más adelante» trae su propio «lee»
@@ -91,7 +93,9 @@
     }
     if (b.usos && b.usos.length) {
       b.usos.forEach(function (u, k) {
+        var cu = HL.cartel('bloques', b.id, u.id);
         h += '<h2 class="bq-uso" id="uso-' + E(u.id) + '"><span class="bq-uso-n">' + (k + 1) + '</span><span>' + E(u.t) + '</span></h2>' +
+          (cu ? '<div class="hl-cab">' + cu + '</div>' : '') +
           (u.d ? '<div class="bq-caja bq-uso-d">' + u.d + '</div>' : '');
         b.ejemplos.filter(function (e) { return e.uso === u.id; }).forEach(function (e) { h += ejemplo(e); });
         var dl = dialogos(u.id);

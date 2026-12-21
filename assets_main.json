@@ -33,8 +33,8 @@
     },
     {
       "url": "bloques.js",
-      "lastModified": 1797452882031,
-      "size": 12970
+      "lastModified": 1797873235679,
+      "size": 13269
     },
     {
       "url": "cache_admin.html",
@@ -178,18 +178,18 @@
     },
     {
       "url": "estudio.html",
-      "lastModified": 1796468405929,
-      "size": 931
+      "lastModified": 1797873235679,
+      "size": 972
     },
     {
       "url": "estudio.js",
-      "lastModified": 1796469965094,
-      "size": 13649
+      "lastModified": 1797873235680,
+      "size": 14009
     },
     {
       "url": "evaluacion_trazos.js",
-      "lastModified": 1794604186272,
-      "size": 7571
+      "lastModified": 1797538607590,
+      "size": 9812
     },
     {
       "url": "frases.html",
@@ -363,8 +363,8 @@
     },
     {
       "url": "hasta_leccion.js",
-      "lastModified": 1796688507272,
-      "size": 7951
+      "lastModified": 1797873235681,
+      "size": 14394
     },
     {
       "url": "index.html",
@@ -428,13 +428,13 @@
     },
     {
       "url": "leccion_notas.html",
-      "lastModified": 1795810621223,
-      "size": 1357
+      "lastModified": 1797873235682,
+      "size": 1398
     },
     {
       "url": "leccion_notas.js",
-      "lastModified": 1797452882034,
-      "size": 12491
+      "lastModified": 1797873235683,
+      "size": 16146
     },
     {
       "url": "leccion_palabra.html",
@@ -478,23 +478,23 @@
     },
     {
       "url": "leccion_plana.html",
-      "lastModified": 1795810621227,
-      "size": 2330
+      "lastModified": 1797538607590,
+      "size": 2346
     },
     {
       "url": "leccion_plana.js",
-      "lastModified": 1797251390209,
-      "size": 11028
+      "lastModified": 1797538607591,
+      "size": 11745
     },
     {
       "url": "leccion_vocal.html",
-      "lastModified": 1795810621227,
-      "size": 4575
+      "lastModified": 1797538607592,
+      "size": 4591
     },
     {
       "url": "leccion_vocal.js",
-      "lastModified": 1797251390210,
-      "size": 16640
+      "lastModified": 1797538607593,
+      "size": 17330
     },
     {
       "url": "lectura.html",
@@ -528,8 +528,8 @@
     },
     {
       "url": "pfd.js",
-      "lastModified": 1797453128265,
-      "size": 20269
+      "lastModified": 1797873235683,
+      "size": 20315
     },
     {
       "url": "pfd_repaso.html",
@@ -608,8 +608,8 @@
     },
     {
       "url": "tarjetas.js",
-      "lastModified": 1797513636562,
-      "size": 18612
+      "lastModified": 1797522276989,
+      "size": 18937
     },
     {
       "url": "tema-amigable_2.css",
@@ -838,18 +838,18 @@
     },
     {
       "url": "tema-leccion_plana.css",
-      "lastModified": 1794605400304,
-      "size": 5775
+      "lastModified": 1797538607594,
+      "size": 6666
     },
     {
       "url": "tema-leccion_plana_desktop.css",
-      "lastModified": 1794604187634,
-      "size": 5692
+      "lastModified": 1797538607595,
+      "size": 5410
     },
     {
       "url": "tema-leccion_vocal.css",
-      "lastModified": 1794605400304,
-      "size": 8989
+      "lastModified": 1797538607596,
+      "size": 9934
     },
     {
       "url": "tema-leccion_vocal_desktop.css",
@@ -868,8 +868,8 @@
     },
     {
       "url": "tema-notas.css",
-      "lastModified": 1797452882035,
-      "size": 6459
+      "lastModified": 1797873235685,
+      "size": 7544
     },
     {
       "url": "tema-notas_desktop.css",
@@ -973,8 +973,8 @@
     },
     {
       "url": "tip.html",
-      "lastModified": 1796688507283,
-      "size": 1863
+      "lastModified": 1797862649948,
+      "size": 1816
     },
     {
       "url": "tip.js",
@@ -988,8 +988,8 @@
     },
     {
       "url": "transforma.js",
-      "lastModified": 1796688507285,
-      "size": 7318
+      "lastModified": 1797873235686,
+      "size": 7688
     },
     {
       "url": "ultima_posicion.js",
@@ -1025,6 +1025,11 @@
       "url": "video_jw.js",
       "lastModified": 1794605400314,
       "size": 4955
+    },
+    {
+      "url": "data/conceptos.json",
+      "lastModified": 1797873235678,
+      "size": 50818
     },
     {
       "url": "data/confeti.js",

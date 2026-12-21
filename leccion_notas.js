@@ -7,18 +7,25 @@ const JSON_URL    = 'data/' + _leccion + '/leccion_notas_' + _leccion + '.json';
 // Datos: data/bloques/en_lecciones.json (recursos/bloques/bloques_en_lecciones.py). Si no se puede cargar, no hay pantalla.
 // v106: si el bloque tiene varios usos, cada línea dice cuál tiene («Aquí: …»).
 const BLOQUES_URL = 'data/bloques/en_lecciones.json';
+// 21-dic-2026 (Claude, entrega 1 de los dos filtros): «🔎 Para ampliar», después de la explicación y antes de los bloques.
+// Lo que sigue de los conceptos de esta lección (temas, clases, bloques, «un paso más»), de data/conceptos.json
+// (recursos/conceptos/construir_conceptos.py). Hasta 4 que ya puede leer y, aparte, hasta 2 que todavía no.
+// El nivel es el de la lección o el del selector «Llegué hasta la lección…», el que sea más alto.
+// Si no hay nada que ya pueda leer, la pantalla no sale. Diseño: DISENO_CONCEPTOS.md, parte 5.
+const HL = window.HastaLeccion || null;
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
 
 let TOTAL = 0;
 let S_BLOQUES = -1;   // número de la pantalla de bloques (-1: esta lección no tiene)
+let S_AMPLIAR = -1;   // número de la pantalla «Para ampliar» (-1: no sale)
 
 function ir(n){
   document.querySelectorAll('.screen').forEach(function(s){ s.classList.remove('active'); });
   document.getElementById('s' + n).classList.add('active');
   document.getElementById('top-fill').style.width = Math.round((n / (TOTAL - 1)) * 100) + '%';
   // En la pantalla de bloques la dirección lleva #bloques: al volver de un bloque («← Atrás») se abre aquí mismo.
-  var hash = (n === S_BLOQUES) ? '#bloques' : '';
+  var hash = (n === S_BLOQUES) ? '#bloques' : (n === S_AMPLIAR) ? '#ampliar' : '';
   if(location.hash !== hash){
     try { history.replaceState(null, '', location.pathname + location.search + hash); } catch(e) {}
   }
@@ -67,6 +74,56 @@ function pantallaBloques(n, lista){
       a.play().catch(function(){ btn.classList.remove('sonando'); });
     };
   });
+  var btnRow          = document.createElement('div');
+  btnRow.className    = 'btn-row';
+  var btnAtras        = document.createElement('button');
+  btnAtras.className  = 'btn-sec';
+  btnAtras.textContent = '← Atrás';
+  btnAtras.onclick    = function(){ ir(n - 1); };
+  var btnSig          = document.createElement('button');
+  btnSig.className    = 'btn-main';
+  btnSig.textContent  = 'Siguiente →';
+  btnSig.onclick      = function(){ ir(n + 1); };
+  btnRow.appendChild(btnAtras);
+  btnRow.appendChild(btnSig);
+  s.appendChild(btnRow);
+  return s;
+}
+
+/* «Para ampliar»: { ya: [...], despues: [...] } con el nivel del estudiante, o null si no hay nada que ya pueda leer */
+function paraAmpliar(){
+  var C = HL && HL.conceptos(), lista = C && C.ampliar && C.ampliar[_leccionRaw];
+  if(!lista || !lista.length) return null;
+  var ix = HL.indice, nivel = _leccionRaw, v = HL.valor();
+  if(v && v !== '0' && ix(v) > ix(nivel)) nivel = v;
+  var ya = lista.filter(function(x){ return ix(x.lee) <= ix(nivel); }).slice(0, 4);
+  var despues = lista.filter(function(x){ return ix(x.lee) > ix(nivel); })
+                     .sort(function(a, b){ return ix(a.lee) - ix(b.lee); }).slice(0, 2);
+  return ya.length ? { ya: ya, despues: despues } : null;
+}
+
+var ICONO_AMPLIAR = { tema: '📚', clase: '🎛️', bloque: '🧱', par: '⚖️' };
+function tarjetaAmpliar(x, lejos){
+  return '<a class="amp-card' + (lejos ? ' amp-lejos' : '') + '" href="' + E(x.href) + '">' +
+    '<span class="amp-ico">' + (ICONO_AMPLIAR[x.tipo] || '🔎') + '</span>' +
+    '<div class="tx"><div class="amp-tit' + (x.tipo === 'bloque' ? ' gu' : '') + '">' + E(x.tit) + '</div>' +
+    '<div class="amp-lin">' + (lejos ? 'Vuelve cuando llegues a la ' + E(HL.etiqueta(x.lee)) : E(x.lin)) + '</div></div>' +
+    '<span class="amp-n">→</span></a>';
+}
+
+function pantallaAmpliar(n, amp){
+  var s = document.createElement('div');
+  s.className = 'screen';
+  s.id        = 's' + n;
+  var h = '<span class="badge">🔎 Para ampliar</span>' +
+          '<h1>¿Quieres saber más?</h1>' +
+          '<p class="lead">Lo de esta lección sigue aquí. Ábrelo ahora o sigue adelante.</p>' +
+          '<div class="amp-lista">' + amp.ya.map(function(x){ return tarjetaAmpliar(x, false); }).join('') + '</div>';
+  if(amp.despues.length){
+    h += '<div class="amp-lista"><div class="amp-mas">Más adelante</div>' +
+         amp.despues.map(function(x){ return tarjetaAmpliar(x, true); }).join('') + '</div>';
+  }
+  s.innerHTML = h;
   var btnRow          = document.createElement('div');
   btnRow.className    = 'btn-row';
   var btnAtras        = document.createElement('button');
@@ -143,7 +200,8 @@ Promise.all([
     .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); }),
   fetch(BLOQUES_URL + '?t=' + Date.now(), { cache: 'no-store' })
     .then(function(r){ return r.ok ? r.json() : null; })
-    .catch(function(){ return null; })
+    .catch(function(){ return null; }),
+  HL ? HL.cargar().catch(function(){ return null; }) : null
 ])
   .then(function(todo){
     var data = todo[0];
@@ -156,8 +214,10 @@ Promise.all([
 
     var notas      = data.notas;
     var totalNotas = notas.length;
-    S_BLOQUES = bloquesLeccion.length ? totalNotas + 1 : -1;
-    TOTAL = totalNotas + 2 + (bloquesLeccion.length ? 1 : 0); // intro + notas + (bloques) + fin
+    var amp = paraAmpliar();
+    S_AMPLIAR = amp ? totalNotas + 1 : -1;
+    S_BLOQUES = bloquesLeccion.length ? totalNotas + 1 + (amp ? 1 : 0) : -1;
+    TOTAL = totalNotas + 2 + (amp ? 1 : 0) + (bloquesLeccion.length ? 1 : 0); // intro + notas + (ampliar) + (bloques) + fin
 
     var contenedor = document.getElementById('contenedor-pantallas');
 
@@ -228,7 +288,10 @@ Promise.all([
       contenedor.appendChild(s);
     });
 
-    /* ── s(N+1): bloques de esta lección (si los hay) ── */
+    /* ── s(N+1): para ampliar (si hay algo que ya pueda leer) ── */
+    if(S_AMPLIAR > 0) contenedor.appendChild(pantallaAmpliar(S_AMPLIAR, amp));
+
+    /* ── luego: bloques de esta lección (si los hay) ── */
     if(S_BLOQUES > 0) contenedor.appendChild(pantallaBloques(S_BLOQUES, bloquesLeccion));
 
     /* ── último: fin ── */
@@ -257,6 +320,7 @@ Promise.all([
     contenedor.appendChild(sFin);
 
     if(location.hash === '#bloques' && S_BLOQUES > 0) ir(S_BLOQUES);   // vuelve de un bloque
+    if(location.hash === '#ampliar' && S_AMPLIAR > 0) ir(S_AMPLIAR);   // vuelve de un tema, una clase o un bloque
   })
   .catch(function(){
     document.body.innerHTML =

@@ -64,6 +64,12 @@ function construir() {
   document.getElementById('badge').textContent = datos.badge || 'Transforma la frase';
   document.getElementById('titulo').textContent = datos.titulo;
   document.getElementById('subtitulo').textContent = datos.subtitulo || '';
+  // 21-dic-2026: 📖 y 🎓 debajo del subtítulo (de qué lección es la clase, con el regreso a ella)
+  var cab = document.createElement('div'); cab.id = 'cm-cab';
+  document.getElementById('subtitulo').insertAdjacentElement('afterend', cab);
+  var pintarCab = function () { cab.innerHTML = HL.cabecera('clases', CLASE); };
+  pintarCab();
+  HL.alCambiar(pintarCab);
   document.getElementById('nota').innerHTML = datos.nota_html || '';
   if (!datos.nota_html) document.getElementById('nota').style.display = 'none';
   sel = Object.assign({}, datos.inicial);
