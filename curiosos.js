@@ -6,10 +6,13 @@
    16-dic-2026: cada conector que tiene su bloque en «Bloques de construcción» (campo "conectores" de
    data/bloques/bloques.json, recursos\bloques\conectores_bloques.py) enlaza a su explicación completa.
    16-dic-2026: lo que tiene varios sentidos («que; o») trae «sentidos», cada uno con su ejemplo
-   (_claude\frecuencias\curiosos\sentidos_app.py); se muestra cada sentido con el suyo. */
+   (_claude\frecuencias\curiosos\sentidos_app.py); se muestra cada sentido con el suyo.
+   21-dic-2026 (entrega 2 de los dos filtros): en cada lista, el selector «Llegué hasta la lección…», 📖 desde qué lección se lee
+   cada una (con su ejemplo; data/conceptos.json → lee_curiosos), y en verbos y conectores lo que falta del concepto
+   (⭐ · 🎓 · ➕). Lo que no se lee se atenúa; el orden por frecuencia no cambia. Botón «⭐ Solo lo de mis lecciones». */
 (function () {
   'use strict';
-  var app = document.getElementById('app'), D = null, q = '', BQ = {};
+  var app = document.getElementById('app'), D = null, q = '', BQ = {}, HL = window.HastaLeccion || null, CUENTA = '';
   var modo = 'c';
   try { modo = localStorage.getItem('curiosos_modo') === 't' ? 't' : 'c'; } catch (e) {}
 
@@ -59,12 +62,18 @@
       .sort(function (a, b) { return modo === 't' ? a.rt - b.rt : a.rc - b.rc; });
     var max = 0.5;
     xs.forEach(function (w) { max = Math.max(max, w.l, w.h); });
+    var C = HL && HL.conceptos(), LEE = (C && C.lee_curiosos && C.lee_curiosos[k]) || {}, st = {};
+    xs.forEach(function (w) { st[w.gu] = HL ? HL.estado(k, w.gu, LEE[w.gu]) : { html: '', lejos: false, star: true }; });
+    var solo = HL && HL.solo('curiosos'), mios = xs.filter(function (w) { return st[w.gu].star; }).length;
+    CUENTA = HL ? HL.cuenta('curiosos', mios, xs.length, solo ? xs.length - mios : 0) : '';
+    var cu = document.getElementById('hl-cuenta'); if (cu) cu.innerHTML = CUENTA;
+    if (solo) xs = xs.filter(function (w) { return st[w.gu].star; });
     if (q) xs = xs.filter(function (w) { return w.gu.indexOf(q) >= 0 || w.es.toLowerCase().indexOf(t) >= 0 || (w.f || []).some(function (f) { return f.indexOf(q) >= 0; }); });
     if (!xs.length) return '<p class="cu-vacio">No encontré nada con «' + E(q) + '».</p>';
     function ancho(x) { return (Math.sqrt(x / max) * 100).toFixed(1) + '%'; }
     return xs.map(function (w) {
       var n = k === 'palabras' ? (modo === 't' ? w.rt : w.rc) : w.r;
-      return '<div class="cu-fila"><span class="cu-n">' + n + '</span><div>' +
+      return '<div class="cu-fila' + (st[w.gu].lejos ? ' hl-lejos' : '') + '"><span class="cu-n">' + n + '</span><div>' +
         '<div class="cu-gu">' + E(w.gu) + (w.nv === 3 ? '<small>3 verbos</small>' : '') + '</div>' +
         '<div class="cu-es">' + E(w.es) + '</div>' +
         (w.f && w.f.length ? '<div class="cu-f">También: <span>' + w.f.map(E).join(', ') + '</span></div>' : '') +
@@ -72,6 +81,7 @@
           return '<div class="cu-ej"><span class="cu-s">' + (i + 1) + ' · ' + E(s.s) + '</span><span class="gu">' + resaltar(s.ej, s.ek) + '</span><span class="cu-et">' + E(s.et) + '</span></div>';
         }).join('') : (w.ej ? '<div class="cu-ej"><span class="gu">' + resaltar(w.ej, w.ek) + '</span><span class="cu-et">' + E(w.et) + '</span></div>' : '')) +
         (k === 'conectores' && BQ[w.gu] ? '<a class="cu-bq" href="bloques.html#' + E(BQ[w.gu]) + '">🧱 Explicación y más ejemplos →</a>' : '') +
+        st[w.gu].html +
         '</div><div class="cu-barras" title="En los libros ' + w.l + ' · al hablar ' + w.h + ' (por cada 10 000 palabras)">' +
         '<div class="bl"><i style="width:' + ancho(w.l) + '"></i></div><div class="bh"><i style="width:' + ancho(w.h) + '"></i></div></div></div>';
     }).join('');
@@ -81,10 +91,13 @@
     var L = LISTAS[k];
     var h = '<span class="badge">Para curiosos</span><h1>' + L.ico + ' ' + L.t + '</h1><div class="cu-caja">' + L.caja + '</div>';
     if (k === 'palabras') h += '<div class="filtro"><button class="chip' + (modo === 'c' ? ' on' : '') + '" data-modo="c">Con más contenido</button><button class="chip' + (modo === 't' ? ' on' : '') + '" data-modo="t">Todas</button></div>';
-    h += '<input class="cu-buscar" id="buscar" type="search" placeholder="Buscar en gujarati o en español" aria-label="Buscar" value="' + E(q) + '">' +
+    var fs = filas(k);
+    h += (HL ? '<div id="hl"></div><div id="hl-cuenta">' + CUENTA + '</div>' : '') +
+      '<input class="cu-buscar" id="buscar" type="search" placeholder="Buscar en gujarati o en español" aria-label="Buscar" value="' + E(q) + '">' +
       '<div class="cu-ley"><span><i class="l"></i>En los libros</span><span><i class="h"></i>Al hablar, en los videos</span><span>(por cada 10 000 palabras)</span></div>' +
-      '<div id="filas">' + filas(k) + '</div>';
+      '<div id="filas">' + fs + '</div>';
     app.innerHTML = h;
+    if (HL) HL.barra('hl');
     var b = document.getElementById('buscar'), tm = null;
     b.addEventListener('input', function () {
       clearTimeout(tm);
@@ -148,9 +161,12 @@
       })
       .catch(function () {});
   }
-  fetch('data/curiosos.json?t=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (d) {
+  function enLista() { var k = location.hash.slice(1); if (LISTAS[k]) document.getElementById('filas').innerHTML = filas(k); }
+  if (HL) { HL.alCambiar(enLista); HL.alFiltrar('curiosos', enLista); }
+  Promise.all([fetch('data/curiosos.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }), HL ? HL.cargar() : null])
+    .then(function (x) {
+      var d = x[0];
       D = d;
       try { if (guardados) aplicar(JSON.parse(guardados)); } catch (e) {}
       mostrar(); window.addEventListener('hashchange', mostrar); traerCambios(); traerBloques();

@@ -14,7 +14,11 @@
      por etapa, las lecciones de las etapas 2 a 5 («· pronto» si no están publicadas; se pueden elegir si ya se sabe eso).
      Las letras siguen saliendo de data/lectura/etapas.json. Al completar un repaso, el selector sube al repaso.
    · API nueva: conceptos() · publicada(cod) · nivelLetras(cod) (la lección de letras equivalente) · cartel(tipo, id, uso)
-     (la etiqueta 🎓 de un tema, bloque o clase, con el enlace a su lección) · cabecera(tipo, id, lee, uso) (📖 y 🎓 juntas). */
+     (la etiqueta 🎓 de un tema, bloque o clase, con el enlace a su lección) · cabecera(tipo, id, lee, uso) (📖 y 🎓 juntas).
+   21-dic-2026 (entrega 2; DISENO_CONCEPTOS.md 4.2 a 4.4): en las listas, estado(tipo, id, lee, desde) da la etiqueta (⭐ de tus
+   lecciones · 🎓 se explica en… · 🎓 viene en… · ➕ mejor después de… · 💬 ya lo dijiste en…), si se atenúa (solo por letras),
+   si queda con «Solo lo de mis lecciones» y su lugar en el orden; ordenar(lista, fnEstado) · solo(recurso) · cuenta(recurso, n, total,
+   ocultos) (la línea «⭐ N de tus lecciones · M en total» con el botón) · alFiltrar(recurso, fn) (qué repintar al tocarlo). */
 (function () {
   'use strict';
   var CLAVE = 'hasta_leccion', AUTO = 'hasta_leccion_auto';
@@ -136,6 +140,54 @@
     if (publicada(L)) return '<span class="hl-con hl-luego">🎓 ' + aLeccion(L, 'Se explica en la lección ' + E(L)) + '</span>';
     return '<span class="hl-con hl-pronto">🎓 Viene en la lección ' + E(L) + '</span>';
   }
+  /* ── En las listas (DISENO_CONCEPTOS.md 4.2): solo lo que falta; si no falta nada, ⭐ ── */
+  function fichaLista(tipo, id) {   // un bloque con usos de lecciones distintas cuenta por su primer uso
+    var r = CON && CON.recursos && CON.recursos[tipo], f = r && r[String(id)], m = null;
+    if (!f) return null;
+    if (f.usos) { for (var u in f.usos) if (!m || indice(f.usos[u].nv) < indice(m.nv)) m = f.usos[u]; return m; }
+    return (f.c || f.pide) ? f : null;
+  }
+  function estado(tipo, id, lee, desde) {
+    var v = valor(), leo = puede(lee), f = fichaLista(tipo, id);
+    if (v === null || (v !== '0' && indice(v) < 0) || !CON)   // sin elegir lección: como antes, solo las letras
+      return { html: '<div class="hl-et">' + marca(lee, desde) + '</div>', lejos: !leo, star: false, g: 1, k: 0 };
+    var con = f && f.c ? CON.conceptos[f.c] : null, paso = f && (!con || con.tipo === 'X');
+    var nv = f ? (paso ? f.nv : con.l) : null, listo = !f || indice(nv) <= indice(v), c = '';
+    if (!listo) {
+      c = paso ? '<span class="hl-con hl-pronto">➕ mejor después de la ' + E(nv) + '</span>'
+        : publicada(nv) ? '<span class="hl-con hl-luego">🎓 se explica en la ' + E(nv) + '</span>'
+        : '<span class="hl-con hl-pronto">🎓 viene en la ' + E(nv) + '</span>';
+      var d = tipo === 'bloques' && CON.dicho && CON.dicho[id];
+      if (d && indice(d) <= indice(v)) c = '<span class="hl-con hl-dicho">💬 ya lo dijiste en la ' + E(d) + '</span>' + c;
+    }
+    if (leo && listo) return { html: '<div class="hl-et">' + (f ? '<span class="hl-con hl-ya">⭐ de tus lecciones</span>' : marca(lee, desde)) + '</div>', lejos: false, star: true, g: 1, k: 0 };
+    if (leo) return { html: '<div class="hl-et">' + c + '</div>', lejos: false, star: false, g: 2, k: indice(nv) };
+    return { html: '<div class="hl-et">' + marca(lee, desde) + c + '</div>', lejos: true, star: false, g: 3, k: indice(lee) };
+  }
+  // Orden en las listas: 1.º lo ⭐ (y lo que no tiene concepto y ya se lee) · 2.º lo que ya se lee y se explica después, por lección ·
+  // 3.º lo atenuado, por la lección desde la que se lee. Dentro de cada grupo, el orden de siempre.
+  function ordenar(lista, fn) {
+    return lista.map(function (x, i) { return { x: x, i: i, e: fn(x) }; })
+      .sort(function (a, b) { return a.e.g - b.e.g || a.e.k - b.e.k || a.i - b.i; }).map(function (o) { return o.x; });
+  }
+  var filtros = {};
+  function solo(rec) { return valor() !== null && leer('hl_solo_' + rec) === '1'; }
+  function alFiltrar(rec, fn) { filtros[rec] = fn; }
+  function cuenta(rec, n, total, ocultos) {
+    if (valor() === null || !CON) return '';
+    var on = solo(rec);
+    return '<div class="hl-cuenta"><span>⭐ ' + n + ' de tus lecciones · ' + total + ' en total</span>' +
+      '<button type="button" class="hl-solo' + (on ? ' on' : '') + '" data-r="' + E(rec) + '" aria-pressed="' + on + '">⭐ Solo lo de mis lecciones</button>' +
+      (on && ocultos ? '<span class="hl-ocultos">Ocultos: ' + ocultos + ' · <button type="button" class="hl-vertodo" data-r="' + E(rec) + '">Ver todo</button></span>' : '') + '</div>';
+  }
+  document.addEventListener('click', function (ev) {
+    var b = ev.target && ev.target.closest && ev.target.closest('.hl-solo, .hl-vertodo');
+    if (!b) return;
+    var r = b.getAttribute('data-r');
+    poner('hl_solo_' + r, b.classList.contains('hl-solo') && !solo(r) ? '1' : null);
+    if (filtros[r]) filtros[r]();
+  });
+
   function cabecera(tipo, id, lee, uso) {   // sin lee: el de conceptos.json (temas: 9 de cada 10 palabras; clases: su «desde»)
     if (lee === undefined) { var r = CON && CON.recursos && CON.recursos[tipo] && CON.recursos[tipo][String(id)]; lee = r && r.lee; }
     var c = cartel(tipo, id, uso), m = marca(lee, tipo === 'estudio' ? 'mejor desde' : null);
@@ -159,7 +211,14 @@
       '.hl-con{display:inline-block;font-size:.85rem;color:#C8B99A;line-height:1.4}' +
       '.hl-con a{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}' +
       '.hl-con.hl-ya{color:#A3C945}.hl-con.hl-luego{color:#E0A84A}.hl-con.hl-pronto,.hl-con.hl-paso{color:#A99B82}' +
-      '.hl-aviso{flex-basis:100%;font-size:.85rem;color:#E0A84A}';
+      '.hl-aviso{flex-basis:100%;font-size:.85rem;color:#E0A84A}' +
+      '.hl-et{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin-top:4px}.hl-et .hl-desde{margin-top:0}' +
+      '.hl-con.hl-dicho{color:#C8B99A}' +
+      '.hl-cuenta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 14px;font-size:.95rem;color:#C8B99A}' +
+      '.hl-solo{font:inherit;font-size:.9rem;font-weight:600;background:transparent;color:#E8D9C0;border:1px solid #B8863D;border-radius:50px;padding:8px 14px;min-height:40px;cursor:pointer}' +
+      '.hl-solo.on{background:#B8863D;color:#2C2420}' +
+      '.hl-ocultos{flex-basis:100%;font-size:.85rem}' +
+      '.hl-vertodo{font:inherit;background:none;border:0;color:#E0A84A;text-decoration:underline;cursor:pointer;padding:4px 2px}';
     document.head.appendChild(s);
   }
   function pintarBarra(el) {
@@ -174,7 +233,7 @@
     if (v !== null && v !== '0' && orden.indexOf(v) < 0) ops += op(v);   // todavía sin cargar: que se vea lo elegido
     el.innerHTML = '<div class="hl-barra"><label class="hl-lbl" for="' + id + '">Llegué hasta la lección</label>' +
       '<select class="hl-sel" id="' + id + '">' + ops + '</select>' +
-      (v === null ? '<div class="hl-pista">Elige hasta qué lección llegaste para ver qué ya puedes leer.</div>' : '') +
+      (v === null ? '<div class="hl-pista">Elige hasta qué lección llegaste para ver qué ya puedes leer y qué ya viste.</div>' : '') +
       (v !== null && CON && pub[v] === 0 ? '<div class="hl-aviso">Todavía no está publicada. Elígela solo si ya sabes esto.</div>' : '') + '</div>';
     el.querySelector('select').onchange = function () { if (this.value) fijar(this.value); };
   }
@@ -225,6 +284,7 @@
   window.addEventListener('storage', function (e) { if (e.key === CLAVE) avisar(); });   // otra pestaña lo cambió
   window.HastaLeccion = { cargar: cargar, valor: valor, fijar: fijar, puede: puede, etiqueta: etiqueta, marca: marca,
     barra: barra, alCambiar: alCambiar, orden: function () { return orden.slice(); }, indice: indice,
-    conceptos: function () { return CON; }, publicada: publicada, nivelLetras: nivelLetras, cartel: cartel, cabecera: cabecera };
+    conceptos: function () { return CON; }, publicada: publicada, nivelLetras: nivelLetras, cartel: cartel, cabecera: cabecera,
+    estado: estado, ordenar: ordenar, solo: solo, cuenta: cuenta, alFiltrar: alFiltrar };
   cargar();
 })();

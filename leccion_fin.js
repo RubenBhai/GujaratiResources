@@ -62,9 +62,36 @@ function mostrarKahevat(k){
   caja.hidden = false;
 }
 
+/* ── «🔓 Con esta lección ya puedes abrir…» (Claude, 21-dic-2026; DISENO_CONCEPTOS.md 5.3): lo que queda listo justo con
+   esta lección (ya se lee y ya se explicó), de data/conceptos.json (campo «abre»). Hasta 3 y «y N cosas más». Si no carga, no sale. */
+function mostrarAbre(){
+  fetch('data/conceptos.json', { cache: 'no-store' })
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(c){
+      var a = c.abre && c.abre[_leccionRaw];
+      if(!a || !a.it || !a.it.length) return;
+      var ico = { tema: '📚', clase: '🎛️', bloque: '🧱', par: '⚖️' }, lista = document.getElementById('abre-lista');
+      a.it.slice(0, 3).forEach(function(x){
+        var el = document.createElement('a'); el.className = 'abre-item'; el.href = x.href;
+        var i = document.createElement('span'); i.className = 'abre-ico'; i.textContent = ico[x.tipo] || '🔓';
+        var tx = document.createElement('div'); tx.className = 'tx';
+        var t = document.createElement('div'); t.className = 'abre-tit' + (x.tipo === 'bloque' ? ' gu' : ''); t.textContent = x.tit;
+        var p = document.createElement('div'); p.className = 'abre-por'; p.textContent = x.por === 'visto' ? 'acabas de verlo' : 'ya lo puedes leer';
+        var n = document.createElement('span'); n.className = 'abre-n'; n.textContent = '→';
+        tx.appendChild(t); tx.appendChild(p); el.appendChild(i); el.appendChild(tx); el.appendChild(n); lista.appendChild(el);
+      });
+      var mas = a.n - Math.min(3, a.it.length);
+      if(mas > 0){ var m = document.getElementById('abre-mas'); m.textContent = 'y ' + mas + (mas === 1 ? ' cosa más' : ' cosas más') + ' → Recursos'; m.hidden = false; }
+      document.getElementById('abre-box').hidden = false;
+    })
+    .catch(function(){});
+}
+
 fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
   .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); })
   .then(function(data){
+
+    mostrarAbre();
 
     // Marcar lección como completada
     try { localStorage.setItem('leccion_' + _leccion, 'completada'); } catch(e) {}

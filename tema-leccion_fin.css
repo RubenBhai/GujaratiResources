@@ -410,3 +410,17 @@ h1 {
   .kahevat-sig { grid-template-columns: 1fr; gap: 2px; }
   .kahevat-sig dd { margin-bottom: 8px; }
 }
+
+/* ── «Con esta lección ya puedes abrir…» (Claude, 21-dic-2026): lo que queda listo con esta lección ── */
+.abre-box { text-align: left; }
+.abre-box .proxima-label { display: table; margin: 0 auto 14px; }
+.abre-item { display: flex; gap: 12px; align-items: center; padding: 12px 4px; border-bottom: 1px solid var(--borde-tarjeta);
+  color: var(--marron-oscuro); text-decoration: none; }
+.abre-item:last-child { border-bottom: 0; }
+.abre-ico { font-size: 1.4rem; flex: 0 0 auto; }
+.abre-item .tx { flex: 1; min-width: 0; }
+.abre-tit { font-weight: 600; line-height: 1.35; }
+.abre-tit.gu { font-family: 'Noto Serif Gujarati', serif; font-size: 1.2rem; }
+.abre-por { font-size: .88rem; color: var(--verde-sabio); margin-top: 2px; }
+.abre-n { color: var(--naranja-acento); font-weight: 700; }
+.abre-mas { display: block; text-align: center; margin-top: 10px; color: var(--naranja-acento); font-weight: 600; text-decoration: none; }

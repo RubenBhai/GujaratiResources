@@ -10,7 +10,10 @@
    (data/bloques/en_lecciones.json, de recursos/bloques/bloques_en_lecciones.py; si no carga, la sección no sale).
    16-dic-2026 (v106): un bloque con varios usos (campo "usos"; cada ejemplo y cada línea de lección dice el suyo) los muestra
    uno a uno: el uso, su explicación, sus ejemplos y las líneas de los diálogos con ese uso (Rubén: «señalar uno de sus usos
-   o significados y a continuación mostrar ejemplos con ese uso»). */
+   o significados y a continuación mostrar ejemplos con ese uso»).
+   21-dic-2026 (entrega 2 de los dos filtros): en la lista, cada bloque dice solo lo que falta (⭐ de tus lecciones · 🎓 se explica
+   en… · 🎓 viene en… · 💬 ya lo dijiste en…), el orden pone primero lo de tus lecciones, y el botón «⭐ Solo lo de mis lecciones»
+   deja solo eso (hasta_leccion.js: estado, ordenar, cuenta). */
 (function () {
   'use strict';
   var $app = document.getElementById('app'), D = null, CL = {}, EN = {}, player = new Audio(), sonando = null;
@@ -37,21 +40,21 @@
     document.getElementById('nav-atras').href = 'contenido.html';
     var cat = leer('bloques_cat', 'todos'), cats = D.categorias.filter(function (c) { return D.bloques.some(function (b) { return b.cat === c.id; }); });
     if (cat !== 'todos' && !cats.some(function (c) { return c.id === cat; })) cat = 'todos';
-    var vis = D.bloques.filter(function (b) { return cat === 'todos' || b.cat === cat; })
-      .map(function (b, i) { return { b: b, i: i }; })
-      .sort(function (x, y) { return HL.indice(x.b.lee) - HL.indice(y.b.lee) || x.i - y.i; })
-      .map(function (x) { return x.b; });
-    var leo = D.bloques.filter(function (b) { return HL.puede(b.lee); }).length;
+    var st = {}; D.bloques.forEach(function (b) { st[b.id] = HL.estado('bloques', b.id, b.lee); });
+    var vis = HL.ordenar(D.bloques.filter(function (b) { return cat === 'todos' || b.cat === cat; }), function (b) { return st[b.id]; });
+    var solo = HL.solo('bloques'), ocultos = solo ? vis.filter(function (b) { return !st[b.id].star; }).length : 0;
+    if (solo) vis = vis.filter(function (b) { return st[b.id].star; });
+    var mios = D.bloques.filter(function (b) { return st[b.id].star; }).length;
     var h = '<span class="badge">Para traducir con naturalidad</span><h1>🧱 Bloques de construcción</h1>' +
       '<p class="sub">El gujarati no se traduce palabra por palabra: se arma con piezas que ya existen. Aquí están esas piezas, con su traducción literal y la natural, para que veas cómo se construye una frase.</p>' +
-      '<div id="hl"></div>' + (HL.valor() !== null ? '<p class="sub bq-cuenta">Lees ' + leo + ' de ' + D.bloques.length + ' bloques.</p>' : '') +
+      '<div id="hl"></div>' + HL.cuenta('bloques', mios, D.bloques.length, ocultos) +
       '<div class="filtro">' + [{ id: 'todos', titulo: 'Todos' }].concat(cats).map(function (c) {
         return '<button class="chip' + (c.id === cat ? ' on' : '') + '" data-c="' + c.id + '">' + E(c.titulo) + '</button>'; }).join('') + '</div>';
     if (cat === 'unir') h += opcionConectores('Los 100 conectores que más se usan', '', 'Para curiosos · con un ejemplo cada uno');
     vis.forEach(function (b) {
-      h += '<a class="opcion bq' + (HL.puede(b.lee) ? '' : ' hl-lejos') + '" href="#' + b.id + '"><span class="bq-gu gu">' + E(b.bloque) + '</span><div><div class="t">' + E(b.que) + '</div>' +
+      h += '<a class="opcion bq' + (st[b.id].lejos ? ' hl-lejos' : '') + '" href="#' + b.id + '"><span class="bq-gu gu">' + E(b.bloque) + '</span><div><div class="t">' + E(b.que) + '</div>' +
         '<div class="d">' + E((D.categorias.filter(function (c) { return c.id === b.cat; })[0] || {}).titulo || '') + ' · ' + (b.usos ? b.usos.length + ' usos · ' : '') + b.ejemplos.length + ' ejemplos</div>' +
-        HL.marca(b.lee) + '</div><span class="n">→</span></a>';
+        st[b.id].html + '</div><span class="n">→</span></a>';
     });
     h += '<p class="sub nota">Se irán sumando bloques a medida que los encontremos en las publicaciones y las reuniones.</p>';
     $app.innerHTML = h;
@@ -159,6 +162,7 @@
       D = x[0]; x[1].clases.forEach(function (c) { CL[c.n] = c; });
       (x[3].lecciones || []).forEach(function (l) { l.bloques.forEach(function (b) { (EN[b.id] = EN[b.id] || []).push({ leccion: l.leccion, lineas: b.lineas }); }); });
       HL.alCambiar(function () { if (!location.hash.replace('#', '')) lista(); });
+      HL.alFiltrar('bloques', function () { if (!location.hash.replace('#', '')) lista(); });
       window.addEventListener('hashchange', ruta); ruta();
     })
     .catch(function () { $app.innerHTML = '<p class="cargando">No pude cargar los bloques. Revisa la conexión e inténtalo otra vez.</p>'; });

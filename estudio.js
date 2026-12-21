@@ -5,7 +5,9 @@
    Vistas por #hash: «» = índice, «#t/<id>» = tema. El avance se guarda en este dispositivo (estudio_hecho).
    Marcas en los textos: <g>…</g> = gujarati; {{…}} = lo que se resalta. Los ejemplos son propios (R8).
    21-dic-2026 (entrega 1 de los dos filtros): debajo del título de cada tema, 📖 desde qué lección se lee bien y 🎓 de qué
-   lección es su concepto, con el enlace para volver a ella (hasta_leccion.js, data/conceptos.json). */
+   lección es su concepto, con el enlace para volver a ella (hasta_leccion.js, data/conceptos.json).
+   21-dic-2026 (entrega 2): en el índice, el selector «Llegué hasta la lección…», lo que falta en cada tema (📖 mejor desde… ·
+   🎓 se explica en… · ⭐ de tus lecciones) y el botón «⭐ Solo lo de mis lecciones». El curso no se reordena ni se atenúa. */
 (function () {
   'use strict';
   var app = document.getElementById('app'), IDX = null, CACHE = {}, HL = window.HastaLeccion || null;
@@ -26,23 +28,31 @@
     var h = '<span class="badge">Para estudiar en serio</span><h1>📚 ' + E(IDX.titulo) + '</h1><p class="es-intro">' + H(IDX.intro) + '</p>';
     h += '<div class="es-caja">' + IDX.como.map(function (p) { return '<p>' + H(p) + '</p>'; }).join('') + '</div>';
     var pct = listos.length ? Math.round(hechos.length * 100 / listos.length) : 0;
+    var st = {}, F = HL && HL.conceptos() ? HL.conceptos().recursos.estudio : {};
+    listos.forEach(function (x) { st[x.t.id] = HL ? HL.estado('estudio', x.t.id, (F[x.t.id] || {}).lee, 'mejor desde') : { html: '', star: true }; });
+    var solo = HL && HL.solo('estudio'), mios = listos.filter(function (x) { return st[x.t.id].star; }).length;
+    if (HL) h += '<div id="hl"></div>' + HL.cuenta('estudio', mios, listos.length, solo ? listos.length - mios : 0);
     h += '<div class="es-progreso"><span>' + hechos.length + ' de ' + listos.length + ' lecciones</span><div class="es-barra"><i style="width:' + pct + '%"></i></div></div>';
     // Unidades cerradas para no abrumar (Rubén, 5-dic: «nunca como una inundación de información»). Se abre la que toca.
     var abierta = -1;
     IDX.unidades.forEach(function (u, ui) { if (abierta < 0 && u.temas.some(function (t) { return t.listo && !HECHO[t.id]; })) abierta = ui; });
     IDX.unidades.forEach(function (u, ui) {
       var lis = u.temas.filter(function (t) { return t.listo; }), hec = lis.filter(function (t) { return HECHO[t.id]; });
+      if (solo && !lis.some(function (t) { return st[t.id].star; })) return;   // con el filtro, la unidad sin nada de tus lecciones no sale
       var est = !lis.length ? 'En preparación' : hec.length === lis.length ? '✓ ' + hec.length + '/' + lis.length : hec.length + '/' + lis.length;
       h += '<details class="es-unidad"' + (ui === abierta ? ' open' : '') + '><summary><span class="un">Unidad ' + (ui + 1) + '</span><span class="ut">' + E(u.titulo) + '</span>' +
         '<span class="ue' + (lis.length && hec.length === lis.length ? ' ok' : '') + '">' + est + '</span></summary><p>' + H(u.desc) + '</p>';
       u.temas.forEach(function (t, ti) {
+        if (solo && !(t.listo && st[t.id].star)) return;
         var e = !t.listo ? '<span class="e">En preparación</span>' : HECHO[t.id] ? '<span class="e ok">✓ ' + HECHO[t.id].ok + '/' + HECHO[t.id].de + '</span>' : '<span class="e">Empezar →</span>';
-        var cuerpo = '<span class="n">' + (ui + 1) + '.' + (ti + 1) + '</span><div><div class="t">' + E(t.titulo) + '</div><div class="d">' + H(t.desc) + '</div></div>' + e;
+        var cuerpo = '<span class="n">' + (ui + 1) + '.' + (ti + 1) + '</span><div><div class="t">' + E(t.titulo) + '</div><div class="d">' + H(t.desc) + '</div>' +
+          (t.listo && st[t.id] ? st[t.id].html : '') + '</div>' + e;
         h += t.listo ? '<a class="es-tema" href="#t/' + t.id + '">' + cuerpo + '</a>' : '<div class="es-tema pronto">' + cuerpo + '</div>';
       });
       h += '</details>';
     });
     app.innerHTML = h;
+    if (HL) HL.barra('hl');
   }
 
   /* ---------- bloques de explicación ---------- */
@@ -179,6 +189,8 @@
     if (m) tema(m[1]); else indice();
     window.scrollTo(0, 0);
   }
+  function enIndice() { if (!/^#t\//.test(location.hash)) indice(); }
+  if (HL) { HL.alCambiar(enIndice); HL.alFiltrar('estudio', enIndice); }
   Promise.all([fetchJSON('data/estudio/indice.json'), HL ? HL.cargar() : null]).then(function (x) { IDX = x[0]; mostrar(); window.addEventListener('hashchange', mostrar); })
     .catch(function () { app.innerHTML = '<p class="cargando">No se pudo cargar. Revisa tu conexión y vuelve a intentarlo.</p>'; });
 })();
