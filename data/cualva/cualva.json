@@ -4549,6 +4549,3272 @@
      "lee": "1.3.1"
     }
    ]
+  },
+  {
+   "id": "tener-3",
+   "tit": "મારી પાસે / મારે / મને",
+   "que": "tengo: una cosa · familia · lo que siento",
+   "tipo": "sentido",
+   "lee": "1.2.3",
+   "reglas": [
+    {
+     "op": "મારી પાસે",
+     "txt": "una cosa que uno lleva o posee: un libro, dinero.",
+     "ej": [
+      {
+       "gu": "મારી પાસે એક પેન છે.",
+       "es": "Tengo un bolígrafo.",
+       "audio": "audios/cualva/cv_tener_3_e1.mp3",
+       "lee": "1.2.1"
+      },
+      {
+       "gu": "તમારી પાસે બાઇબલ છે?",
+       "es": "¿Tiene una Biblia?",
+       "audio": "audios/cualva/cv_tener_3_e2.mp3",
+       "lee": "1.2.3"
+      }
+     ]
+    },
+    {
+     "op": "મારે",
+     "txt": "la familia: hijos, hermanos (también se oye મને).",
+     "ej": [
+      {
+       "gu": "મારે બે દીકરા છે.",
+       "es": "Tengo dos hijos.",
+       "audio": "audios/cualva/cv_tener_3_e3.mp3",
+       "lee": "1.2.3"
+      },
+      {
+       "gu": "તમારે કેટલાં બાળકો છે?",
+       "es": "¿Cuántos hijos tiene?",
+       "audio": "audios/cualva/cv_tener_3_e4.mp3",
+       "lee": "1.3.3"
+      }
+     ]
+    },
+    {
+     "op": "મને",
+     "txt": "lo que se siente: fiebre, dolor, hambre, miedo.",
+     "ej": [
+      {
+       "gu": "મને તાવ છે.",
+       "es": "Tengo fiebre.",
+       "audio": "audios/cualva/cv_tener_3_e5.mp3",
+       "lee": "1.2.1"
+      },
+      {
+       "gu": "મને ડર લાગે છે.",
+       "es": "Tengo miedo.",
+       "audio": "audios/cualva/cv_tener_3_e6.mp3",
+       "lee": "1.3.2"
+      }
+     ]
+    }
+   ],
+   "nota": "El gujarati no tiene un verbo «tener»: dice de quién es con છે. Cosas: મારી પાસે. Familia: મારે. Lo que se siente: મને.",
+   "bloques": [
+    "pase"
+   ],
+   "items": [
+    {
+     "gu": "___ એક નવું બાઇબલ છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે",
+      "મને"
+     ],
+     "ok": "મારી પાસે",
+     "oye": "મારી પાસે",
+     "es": "Tengo una Biblia nueva.",
+     "por": "Una cosa que tengo: મારી પાસે.",
+     "completa": "મારી પાસે એક નવું બાઇબલ છે.",
+     "audio": "audios/cualva/cv_tener_3_1.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "___ બે દીકરીઓ છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે"
+     ],
+     "ok": "મારે",
+     "oye": "મારે",
+     "es": "Tengo dos hijas.",
+     "por": "La familia: મારે.",
+     "completa": "મારે બે દીકરીઓ છે.",
+     "audio": "audios/cualva/cv_tener_3_2.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "___ બહુ ભૂખ લાગી છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે",
+      "મને"
+     ],
+     "ok": "મને",
+     "oye": "મને",
+     "es": "Tengo mucha hambre.",
+     "por": "El hambre se siente: મને.",
+     "completa": "મને બહુ ભૂખ લાગી છે.",
+     "audio": "audios/cualva/cv_tener_3_3.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "___ પૈસા નથી.",
+     "ops": [
+      "મારી પાસે",
+      "મારે",
+      "મને"
+     ],
+     "ok": "મારી પાસે",
+     "oye": "મારી પાસે",
+     "es": "No tengo dinero.",
+     "por": "El dinero se lleva: મારી પાસે.",
+     "completa": "મારી પાસે પૈસા નથી.",
+     "audio": "audios/cualva/cv_tener_3_4.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "___ એક મોટો ભાઈ છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે"
+     ],
+     "ok": "મારે",
+     "oye": "મારે",
+     "es": "Tengo un hermano mayor.",
+     "por": "La familia: મારે.",
+     "completa": "મારે એક મોટો ભાઈ છે.",
+     "audio": "audios/cualva/cv_tener_3_5.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "___ માથામાં દુખાવો છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે",
+      "મને"
+     ],
+     "ok": "મને",
+     "oye": "મને",
+     "es": "Me duele la cabeza.",
+     "por": "El dolor se siente: મને.",
+     "completa": "મને માથામાં દુખાવો છે.",
+     "audio": "audios/cualva/cv_tener_3_6.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "___ એક સરસ પુસ્તિકા છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે",
+      "મને"
+     ],
+     "ok": "મારી પાસે",
+     "oye": "મારી પાસે",
+     "es": "Tengo un folleto muy bonito.",
+     "por": "Una cosa que tengo: મારી પાસે.",
+     "completa": "મારી પાસે એક સરસ પુસ્તિકા છે.",
+     "audio": "audios/cualva/cv_tener_3_7.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "gu": "___ ત્રણ બાળકો છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે"
+     ],
+     "ok": "મારે",
+     "oye": "મારે",
+     "es": "Tengo tres hijos.",
+     "por": "La familia: મારે.",
+     "completa": "મારે ત્રણ બાળકો છે.",
+     "audio": "audios/cualva/cv_tener_3_8.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "___ શરદી છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે",
+      "મને"
+     ],
+     "ok": "મને",
+     "oye": "મને",
+     "es": "Tengo un resfriado.",
+     "por": "El resfriado se siente: મને.",
+     "completa": "મને શરદી છે.",
+     "audio": "audios/cualva/cv_tener_3_9.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "___ ગાડી છે?",
+     "ops": [
+      "તમારી પાસે",
+      "તમને"
+     ],
+     "ok": "તમારી પાસે",
+     "oye": "તમારી પાસે",
+     "es": "¿Tiene carro?",
+     "por": "Una cosa: તમારી પાસે.",
+     "completa": "તમારી પાસે ગાડી છે?",
+     "audio": "audios/cualva/cv_tener_3_10.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "___ કોઈ બહેન છે?",
+     "ops": [
+      "તમારી પાસે",
+      "તમારે"
+     ],
+     "ok": "તમારે",
+     "oye": "તમારે",
+     "es": "¿Tiene hermanas?",
+     "por": "La familia: તમારે.",
+     "completa": "તમારે કોઈ બહેન છે?",
+     "audio": "audios/cualva/cv_tener_3_11.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "___ ઉધરસ છે.",
+     "ops": [
+      "મારી પાસે",
+      "મારે",
+      "મને"
+     ],
+     "ok": "મને",
+     "oye": "મને",
+     "es": "Tengo tos.",
+     "por": "La tos se siente: મને.",
+     "completa": "મને ઉધરસ છે.",
+     "audio": "audios/cualva/cv_tener_3_12.mp3",
+     "lee": "1.3.2"
+    }
+   ]
+  },
+  {
+   "id": "joie",
+   "tit": "જોઈએ છે / -વું જોઈએ",
+   "que": "necesito algo · debería hacerlo",
+   "tipo": "sentido",
+   "lee": "1.3.1",
+   "reglas": [
+    {
+     "op": "જોઈએ છે",
+     "txt": "necesitar o querer una cosa: agua, ayuda, tiempo.",
+     "ej": [
+      {
+       "gu": "મને પાણી જોઈએ છે.",
+       "es": "Necesito agua.",
+       "audio": "audios/cualva/cv_joie_e1.mp3",
+       "lee": "1.2.2"
+      },
+      {
+       "gu": "તમને શું જોઈએ છે?",
+       "es": "¿Qué necesita?",
+       "audio": "audios/cualva/cv_joie_e2.mp3",
+       "lee": "1.2.2"
+      }
+     ]
+    },
+    {
+     "op": "-વું જોઈએ",
+     "txt": "lo que hay que hacer o se debería hacer.",
+     "ej": [
+      {
+       "gu": "આપણે જવું જોઈએ.",
+       "es": "Debemos ir.",
+       "audio": "audios/cualva/cv_joie_e3.mp3",
+       "lee": "1.2.2"
+      },
+      {
+       "gu": "તમારે આરામ કરવો જોઈએ.",
+       "es": "Debería descansar.",
+       "audio": "audios/cualva/cv_joie_e4.mp3",
+       "lee": "1.2.2"
+      }
+     ]
+    }
+   ],
+   "nota": "Pregúntate: ¿se necesita una cosa o hay que hacer algo? Una cosa: જોઈએ છે. Hacer algo: el verbo en -વું y જોઈએ.",
+   "bloques": [
+    "joie-chhe",
+    "vu-joie"
+   ],
+   "items": [
+    {
+     "gu": "મને થોડું પાણી ___.",
+     "ops": [
+      "જોઈએ છે",
+      "પીવું જોઈએ"
+     ],
+     "ok": "જોઈએ છે",
+     "oye": "જોઈએ છે",
+     "es": "Necesito un poco de agua.",
+     "por": "Una cosa: જોઈએ છે.",
+     "completa": "મને થોડું પાણી જોઈએ છે.",
+     "audio": "audios/cualva/cv_joie_1.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "તમારે દવા ___.",
+     "ops": [
+      "જોઈએ છે",
+      "લેવી જોઈએ"
+     ],
+     "ok": "લેવી જોઈએ",
+     "oye": "લેવી જોઈએ",
+     "es": "Debería tomar la medicina.",
+     "por": "Hay que hacerlo: લેવી જોઈએ (દવા es femenina).",
+     "completa": "તમારે દવા લેવી જોઈએ.",
+     "audio": "audios/cualva/cv_joie_2.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "અમને બે ખુરશી ___.",
+     "ops": [
+      "જોઈએ છે",
+      "લાવવી જોઈએ"
+     ],
+     "ok": "જોઈએ છે",
+     "oye": "જોઈએ છે",
+     "es": "Necesitamos dos sillas.",
+     "por": "Una cosa: જોઈએ છે.",
+     "completa": "અમને બે ખુરશી જોઈએ છે.",
+     "audio": "audios/cualva/cv_joie_3.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "આપણે દરરોજ પ્રાર્થના ___.",
+     "ops": [
+      "જોઈએ છે",
+      "કરવી જોઈએ"
+     ],
+     "ok": "કરવી જોઈએ",
+     "oye": "કરવી જોઈએ",
+     "es": "Debemos orar todos los días.",
+     "por": "Hay que hacerlo: કરવી જોઈએ.",
+     "completa": "આપણે દરરોજ પ્રાર્થના કરવી જોઈએ.",
+     "audio": "audios/cualva/cv_joie_4.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "તમને બીજી ચા ___?",
+     "ops": [
+      "જોઈએ છે",
+      "પીવી જોઈએ"
+     ],
+     "ok": "જોઈએ છે",
+     "oye": "જોઈએ છે",
+     "es": "¿Quiere otro té?",
+     "por": "Una cosa: જોઈએ છે.",
+     "completa": "તમને બીજી ચા જોઈએ છે?",
+     "audio": "audios/cualva/cv_joie_5.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "તમારે વહેલા ___.",
+     "ops": [
+      "જોઈએ છે",
+      "સૂવું જોઈએ"
+     ],
+     "ok": "સૂવું જોઈએ",
+     "oye": "સૂવું જોઈએ",
+     "es": "Debería acostarse temprano.",
+     "por": "Hay que hacerlo: સૂવું જોઈએ.",
+     "completa": "તમારે વહેલા સૂવું જોઈએ.",
+     "audio": "audios/cualva/cv_joie_6.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "મને તમારી મદદ ___.",
+     "ops": [
+      "જોઈએ છે",
+      "કરવી જોઈએ"
+     ],
+     "ok": "જોઈએ છે",
+     "oye": "જોઈએ છે",
+     "es": "Necesito su ayuda.",
+     "por": "Una cosa (la ayuda): જોઈએ છે. Con કરવી જોઈએ sería «debo ayudarlo».",
+     "completa": "મને તમારી મદદ જોઈએ છે.",
+     "audio": "audios/cualva/cv_joie_7.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "બાળકોએ દૂધ ___.",
+     "ops": [
+      "જોઈએ છે",
+      "પીવું જોઈએ"
+     ],
+     "ok": "પીવું જોઈએ",
+     "oye": "પીવું જોઈએ",
+     "es": "Los niños deberían tomar leche.",
+     "por": "Hay que hacerlo: પીવું જોઈએ.",
+     "completa": "બાળકોએ દૂધ પીવું જોઈએ.",
+     "audio": "audios/cualva/cv_joie_8.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "મને એક થેલી ___.",
+     "ops": [
+      "જોઈએ છે",
+      "લેવી જોઈએ"
+     ],
+     "ok": "જોઈએ છે",
+     "oye": "જોઈએ છે",
+     "es": "Necesito una bolsa.",
+     "por": "Una cosa: જોઈએ છે.",
+     "completa": "મને એક થેલી જોઈએ છે.",
+     "audio": "audios/cualva/cv_joie_9.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "આપણે સમયસર ___.",
+     "ops": [
+      "જોઈએ છે",
+      "પહોંચવું જોઈએ"
+     ],
+     "ok": "પહોંચવું જોઈએ",
+     "oye": "પહોંચવું જોઈએ",
+     "es": "Debemos llegar a tiempo.",
+     "por": "Hay que hacerlo: પહોંચવું જોઈએ.",
+     "completa": "આપણે સમયસર પહોંચવું જોઈએ.",
+     "audio": "audios/cualva/cv_joie_10.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "તમારે બાઇબલ ___.",
+     "ops": [
+      "જોઈએ છે",
+      "વાંચવું જોઈએ"
+     ],
+     "ok": "વાંચવું જોઈએ",
+     "oye": "વાંચવું જોઈએ",
+     "es": "Debería leer la Biblia.",
+     "por": "Hay que hacerlo: વાંચવું જોઈએ.",
+     "completa": "તમારે બાઇબલ વાંચવું જોઈએ.",
+     "audio": "audios/cualva/cv_joie_11.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "અમને થોડો સમય ___.",
+     "ops": [
+      "જોઈએ છે",
+      "આપવો જોઈએ"
+     ],
+     "ok": "જોઈએ છે",
+     "oye": "જોઈએ છે",
+     "es": "Necesitamos un poco de tiempo.",
+     "por": "Una cosa (tiempo): જોઈએ છે.",
+     "completa": "અમને થોડો સમય જોઈએ છે.",
+     "audio": "audios/cualva/cv_joie_12.mp3",
+     "lee": "1.3.2"
+    }
+   ]
+  },
+  {
+   "id": "quiero-toca",
+   "tit": "-વું છે / -વાનું છે / -વું પડશે",
+   "que": "quiero · me toca · no queda otra",
+   "tipo": "sentido",
+   "lee": "1.3.2",
+   "reglas": [
+    {
+     "op": "-વું છે",
+     "txt": "lo que quiero hacer.",
+     "ej": [
+      {
+       "gu": "મારે ગુજરાતી શીખવું છે.",
+       "es": "Quiero aprender gujarati.",
+       "audio": "audios/cualva/cv_quiero_toca_e1.mp3",
+       "lee": "1.3.1"
+      },
+      {
+       "gu": "તમારે ક્યાં જવું છે?",
+       "es": "¿Adónde quiere ir?",
+       "audio": "audios/cualva/cv_quiero_toca_e2.mp3",
+       "lee": "1.2.3"
+      }
+     ]
+    },
+    {
+     "op": "-વાનું છે",
+     "txt": "lo que me toca: está en el plan o es mi tarea.",
+     "ej": [
+      {
+       "gu": "મારે આજે ભાષણ આપવાનું છે.",
+       "es": "Hoy me toca dar el discurso.",
+       "audio": "audios/cualva/cv_quiero_toca_e3.mp3",
+       "lee": "1.4.2"
+      },
+      {
+       "gu": "તમારે શું કરવાનું છે?",
+       "es": "¿Qué tiene que hacer?",
+       "audio": "audios/cualva/cv_quiero_toca_e4.mp3",
+       "lee": "1.2.1"
+      }
+     ]
+    },
+    {
+     "op": "-વું પડશે",
+     "txt": "lo que voy a tener que hacer: no queda otra.",
+     "ej": [
+      {
+       "gu": "મારે જવું પડશે.",
+       "es": "Voy a tener que irme.",
+       "audio": "audios/cualva/cv_quiero_toca_e5.mp3",
+       "lee": "1.3.2"
+      },
+      {
+       "gu": "આપણે રાહ જોવી પડશે.",
+       "es": "Vamos a tener que esperar.",
+       "audio": "audios/cualva/cv_quiero_toca_e6.mp3",
+       "lee": "1.3.2"
+      }
+     ]
+    }
+   ],
+   "nota": "Las tres llevan a la persona en -એ (મારે, તમારે, આપણે). Lo que cambia es el final del verbo.",
+   "bloques": [
+    "mare-vanu",
+    "vu-pade"
+   ],
+   "items": [
+    {
+     "gu": "મારે ગુજરાતી સારી રીતે ___.",
+     "ops": [
+      "બોલવું છે",
+      "બોલવાનું છે",
+      "બોલવું પડશે"
+     ],
+     "ok": "બોલવું છે",
+     "oye": "બોલવું છે",
+     "es": "Quiero hablar bien el gujarati.",
+     "por": "Lo que quiero: -વું છે.",
+     "completa": "મારે ગુજરાતી સારી રીતે બોલવું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_1.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "કાલે મારે ડૉક્ટર પાસે ___.",
+     "ops": [
+      "જવું છે",
+      "જવાનું છે",
+      "જવું પડશે"
+     ],
+     "ok": "જવાનું છે",
+     "oye": "જવાનું છે",
+     "es": "Mañana me toca ir al médico (tengo cita).",
+     "por": "Está en el plan: -વાનું છે.",
+     "completa": "કાલે મારે ડૉક્ટર પાસે જવાનું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_2.mp3",
+     "lee": "1.4.3"
+    },
+    {
+     "gu": "બસ નથી, ચાલીને ___.",
+     "ops": [
+      "જવું છે",
+      "જવાનું છે",
+      "જવું પડશે"
+     ],
+     "ok": "જવું પડશે",
+     "oye": "જવું પડશે",
+     "es": "No hay bus: vamos a tener que ir a pie.",
+     "por": "No queda otra: -વું પડશે.",
+     "completa": "બસ નથી, ચાલીને જવું પડશે.",
+     "audio": "audios/cualva/cv_quiero_toca_3.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "મારે આ ગીત ___.",
+     "ops": [
+      "ગાવું છે",
+      "ગાવાનું છે",
+      "ગાવું પડશે"
+     ],
+     "ok": "ગાવું છે",
+     "oye": "ગાવું છે",
+     "es": "Quiero cantar esta canción.",
+     "por": "Lo que quiero: -વું છે.",
+     "completa": "મારે આ ગીત ગાવું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_4.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "આજે સભામાં મારે વાંચન ___.",
+     "ops": [
+      "કરવું છે",
+      "કરવાનું છે",
+      "કરવું પડશે"
+     ],
+     "ok": "કરવાનું છે",
+     "oye": "કરવાનું છે",
+     "es": "Hoy en la reunión me toca la lectura.",
+     "por": "Es mi asignación: -વાનું છે.",
+     "completa": "આજે સભામાં મારે વાંચન કરવાનું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_5.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "વરસાદ પડે છે, ઘરે ___.",
+     "ops": [
+      "રહેવું છે",
+      "રહેવાનું છે",
+      "રહેવું પડશે"
+     ],
+     "ok": "રહેવું પડશે",
+     "oye": "રહેવું પડશે",
+     "es": "Está lloviendo: vamos a tener que quedarnos en casa.",
+     "por": "No queda otra: -વું પડશે.",
+     "completa": "વરસાદ પડે છે, ઘરે રહેવું પડશે.",
+     "audio": "audios/cualva/cv_quiero_toca_6.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "મારે એક દિવસ ભારત ___.",
+     "ops": [
+      "જોવું છે",
+      "જોવાનું છે",
+      "જોવું પડશે"
+     ],
+     "ok": "જોવું છે",
+     "oye": "જોવું છે",
+     "es": "Algún día quiero conocer la India.",
+     "por": "Lo que quiero: -વું છે.",
+     "completa": "મારે એક દિવસ ભારત જોવું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_7.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "રવિવારે અમારે સંમેલનમાં ___.",
+     "ops": [
+      "જવું છે",
+      "જવાનું છે",
+      "જવું પડશે"
+     ],
+     "ok": "જવાનું છે",
+     "oye": "જવાનું છે",
+     "es": "El domingo nos toca ir a la asamblea.",
+     "por": "Está en el plan: -વાનું છે.",
+     "completa": "રવિવારે અમારે સંમેલનમાં જવાનું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_8.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "ગાડી બગડી, હવે ___.",
+     "ops": [
+      "ચાલવું છે",
+      "ચાલવાનું છે",
+      "ચાલવું પડશે"
+     ],
+     "ok": "ચાલવું પડશે",
+     "oye": "ચાલવું પડશે",
+     "es": "Se dañó el carro: ahora vamos a tener que caminar.",
+     "por": "No queda otra: -વું પડશે.",
+     "completa": "ગાડી બગડી, હવે ચાલવું પડશે.",
+     "audio": "audios/cualva/cv_quiero_toca_9.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "મારે તમારી સાથે ___.",
+     "ops": [
+      "આવવું છે",
+      "આવવાનું છે",
+      "આવવું પડશે"
+     ],
+     "ok": "આવવું છે",
+     "oye": "આવવું છે",
+     "es": "Quiero ir con usted.",
+     "por": "Lo que quiero: -વું છે.",
+     "completa": "મારે તમારી સાથે આવવું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_10.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "આજે મારે ભોજન ___.",
+     "ops": [
+      "બનાવવું છે",
+      "બનાવવાનું છે",
+      "બનાવવું પડશે"
+     ],
+     "ok": "બનાવવાનું છે",
+     "oye": "બનાવવાનું છે",
+     "es": "Hoy me toca cocinar.",
+     "por": "Es mi tarea: -વાનું છે.",
+     "completa": "આજે મારે ભોજન બનાવવાનું છે.",
+     "audio": "audios/cualva/cv_quiero_toca_11.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "ડૉક્ટર નથી, કાલે ફરી ___.",
+     "ops": [
+      "આવવું છે",
+      "આવવાનું છે",
+      "આવવું પડશે"
+     ],
+     "ok": "આવવું પડશે",
+     "oye": "આવવું પડશે",
+     "es": "El doctor no está: va a tener que volver mañana.",
+     "por": "No queda otra: -વું પડશે.",
+     "completa": "ડૉક્ટર નથી, કાલે ફરી આવવું પડશે.",
+     "audio": "audios/cualva/cv_quiero_toca_12.mp3",
+     "lee": "1.4.3"
+    }
+   ]
+  },
+  {
+   "id": "lei-he-leido",
+   "tit": "વાંચ્યું / વાંચ્યું છે / વાંચ્યું હતું",
+   "que": "leí · he leído · había leído",
+   "tipo": "sentido",
+   "lee": "1.3.1",
+   "reglas": [
+    {
+     "op": "વાંચ્યું",
+     "txt": "cuenta lo que pasó, uno tras otro: «leí y después…».",
+     "ej": [
+      {
+       "gu": "મેં બાઇબલ વાંચ્યું અને પછી સૂઈ ગઈ.",
+       "es": "Leí la Biblia y después me dormí.",
+       "audio": "audios/cualva/cv_lei_he_leido_e1.mp3",
+       "lee": "1.3.1"
+      },
+      {
+       "gu": "તે આવ્યો અને બેઠો.",
+       "es": "Llegó y se sentó.",
+       "audio": "audios/cualva/cv_lei_he_leido_e2.mp3",
+       "lee": "1.4.1"
+      }
+     ]
+    },
+    {
+     "op": "વાંચ્યું છે",
+     "txt": "el resultado sigue ahora: «ya lo he leído», «¿alguna vez…?».",
+     "ej": [
+      {
+       "gu": "મેં આ પુસ્તક વાંચ્યું છે.",
+       "es": "Ya he leído este libro.",
+       "audio": "audios/cualva/cv_lei_he_leido_e3.mp3",
+       "lee": "1.3.1"
+      },
+      {
+       "gu": "તમે ક્યારેય આ ગીત સાંભળ્યું છે?",
+       "es": "¿Alguna vez ha oído esta canción?",
+       "audio": "audios/cualva/cv_lei_he_leido_e4.mp3",
+       "lee": "1.3.3"
+      }
+     ]
+    },
+    {
+     "op": "વાંચ્યું હતું",
+     "txt": "ya pasó: «había leído», o «aquella vez».",
+     "ej": [
+      {
+       "gu": "ગયા વર્ષે મેં એ વાંચ્યું હતું.",
+       "es": "Eso lo leí el año pasado.",
+       "audio": "audios/cualva/cv_lei_he_leido_e5.mp3",
+       "lee": "1.4.2"
+      },
+      {
+       "gu": "અમે ગયા મહિને પણ આવ્યા હતા.",
+       "es": "El mes pasado también vinimos.",
+       "audio": "audios/cualva/cv_lei_he_leido_e6.mp3",
+       "lee": "1.3.1"
+      }
+     ]
+    }
+   ],
+   "nota": "El pasado simple sirve muchas veces donde va છે o હતું. Por eso cada oración ofrece solo las dos opciones que no dicen lo mismo. Con «ayer», «el año pasado»: હતું, nunca છે.",
+   "bloques": [],
+   "items": [
+    {
+     "gu": "જુઓ, મેં તમારા માટે ચા ___.",
+     "ops": [
+      "બનાવી છે",
+      "બનાવી હતી"
+     ],
+     "ok": "બનાવી છે",
+     "oye": "બનાવી છે",
+     "es": "Mire, le preparé un té (aquí está).",
+     "por": "El té está aquí ahora: છે.",
+     "completa": "જુઓ, મેં તમારા માટે ચા બનાવી છે.",
+     "audio": "audios/cualva/cv_lei_he_leido_1.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "ગયા વર્ષે અમે સુરત ___.",
+     "ops": [
+      "ગયા છીએ",
+      "ગયા હતા"
+     ],
+     "ok": "ગયા હતા",
+     "oye": "ગયા હતા",
+     "es": "El año pasado fuimos a Surat.",
+     "por": "Ya pasó, el año pasado: હતા.",
+     "completa": "ગયા વર્ષે અમે સુરત ગયા હતા.",
+     "audio": "audios/cualva/cv_lei_he_leido_2.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "મેં બાઇબલ ___ અને પછી જમી.",
+     "ops": [
+      "વાંચ્યું",
+      "વાંચ્યું છે"
+     ],
+     "ok": "વાંચ્યું",
+     "oye": "વાંચ્યું",
+     "es": "Leí la Biblia y después comí.",
+     "por": "Uno tras otro: વાંચ્યું.",
+     "completa": "મેં બાઇબલ વાંચ્યું અને પછી જમી.",
+     "audio": "audios/cualva/cv_lei_he_leido_3.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "શું તમે ક્યારેય સિંહ ___?",
+     "ops": [
+      "જોયો છે",
+      "જોયો હતો"
+     ],
+     "ok": "જોયો છે",
+     "oye": "જોયો છે",
+     "es": "¿Alguna vez ha visto un león?",
+     "por": "«¿Alguna vez…?», hasta hoy: છે.",
+     "completa": "શું તમે ક્યારેય સિંહ જોયો છે?",
+     "audio": "audios/cualva/cv_lei_he_leido_4.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "તમે આવ્યા ત્યારે તે નીકળી ___.",
+     "ops": [
+      "ગયો છે",
+      "ગયો હતો"
+     ],
+     "ok": "ગયો હતો",
+     "oye": "ગયો હતો",
+     "es": "Cuando usted llegó, él ya se había ido.",
+     "por": "Antes de otro momento: હતો.",
+     "completa": "તમે આવ્યા ત્યારે તે નીકળી ગયો હતો.",
+     "audio": "audios/cualva/cv_lei_he_leido_5.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "મારો દીકરો હમણાં જ ___.",
+     "ops": [
+      "આવ્યો છે",
+      "આવ્યો હતો"
+     ],
+     "ok": "આવ્યો છે",
+     "oye": "આવ્યો છે",
+     "es": "Mi hijo acaba de llegar.",
+     "por": "Acaba de pasar y aquí está: છે.",
+     "completa": "મારો દીકરો હમણાં જ આવ્યો છે.",
+     "audio": "audios/cualva/cv_lei_he_leido_6.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "અમે ગયા અઠવાડિયે પણ ___.",
+     "ops": [
+      "આવ્યા છીએ",
+      "આવ્યા હતા"
+     ],
+     "ok": "આવ્યા હતા",
+     "oye": "આવ્યા હતા",
+     "es": "(En una revisita) La semana pasada también vinimos.",
+     "por": "Ya pasó, la semana pasada: હતા.",
+     "completa": "અમે ગયા અઠવાડિયે પણ આવ્યા હતા.",
+     "audio": "audios/cualva/cv_lei_he_leido_7.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "તેણે બારણું ખોલ્યું અને ___.",
+     "ops": [
+      "હસ્યો",
+      "હસ્યો છે"
+     ],
+     "ok": "હસ્યો",
+     "oye": "હસ્યો",
+     "es": "Abrió la puerta y se rió.",
+     "por": "Uno tras otro: હસ્યો.",
+     "completa": "તેણે બારણું ખોલ્યું અને હસ્યો.",
+     "audio": "audios/cualva/cv_lei_he_leido_8.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "જુઓ, બસ ___.",
+     "ops": [
+      "આવી છે",
+      "આવી હતી"
+     ],
+     "ok": "આવી છે",
+     "oye": "આવી છે",
+     "es": "Mire, ya llegó el bus (ahí está).",
+     "por": "Llegó y ahí está: છે.",
+     "completa": "જુઓ, બસ આવી છે.",
+     "audio": "audios/cualva/cv_lei_he_leido_9.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "બાળપણમાં મેં આ વાર્તા ___.",
+     "ops": [
+      "સાંભળી છે",
+      "સાંભળી હતી"
+     ],
+     "ok": "સાંભળી હતી",
+     "oye": "સાંભળી હતી",
+     "es": "Oí este cuento de niña.",
+     "por": "Aquella vez, de niña: હતી.",
+     "completa": "બાળપણમાં મેં આ વાર્તા સાંભળી હતી.",
+     "audio": "audios/cualva/cv_lei_he_leido_10.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "હું તમને આ આપવા ___.",
+     "ops": [
+      "આવ્યો છું",
+      "આવ્યો હતો"
+     ],
+     "ok": "આવ્યો છું",
+     "oye": "આવ્યો છું",
+     "es": "(Dice Paresh, en la puerta) Vine a darle esto.",
+     "por": "Vine y aquí estoy: છું.",
+     "completa": "હું તમને આ આપવા આવ્યો છું.",
+     "audio": "audios/cualva/cv_lei_he_leido_11.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "મેં કાલે બે કલાક ___.",
+     "ops": [
+      "વાંચ્યું છે",
+      "વાંચ્યું હતું"
+     ],
+     "ok": "વાંચ્યું હતું",
+     "oye": "વાંચ્યું હતું",
+     "es": "Ayer leí dos horas.",
+     "por": "Ayer: હતું, nunca છે.",
+     "completa": "મેં કાલે બે કલાક વાંચ્યું હતું.",
+     "audio": "audios/cualva/cv_lei_he_leido_12.mp3",
+     "lee": "1.3.1"
+    }
+   ]
+  },
+  {
+   "id": "kem-shamate",
+   "tit": "કેમ / કેમ કે / એટલે",
+   "que": "¿por qué? · porque · por eso",
+   "tipo": "sentido",
+   "lee": "1.3.2",
+   "reglas": [
+    {
+     "op": "કેમ",
+     "txt": "la pregunta: «¿por qué?».",
+     "ej": [
+      {
+       "gu": "તમે કેમ ઉદાસ છો?",
+       "es": "¿Por qué está triste?",
+       "audio": "audios/cualva/cv_kem_shamate_e1.mp3",
+       "lee": "1.2.3"
+      },
+      {
+       "gu": "તે કેમ ન આવ્યો?",
+       "es": "¿Por qué no vino?",
+       "audio": "audios/cualva/cv_kem_shamate_e2.mp3",
+       "lee": "1.2.3"
+      }
+     ]
+    },
+    {
+     "op": "કેમ કે",
+     "txt": "«porque»: lo que sigue es la razón.",
+     "ej": [
+      {
+       "gu": "હું નહિ ખાઉં, કેમ કે ભૂખ નથી.",
+       "es": "No voy a comer porque no tengo hambre.",
+       "audio": "audios/cualva/cv_kem_shamate_e3.mp3",
+       "lee": "1.3.3"
+      },
+      {
+       "gu": "જલદી ચાલો, કેમ કે મોડું થાય છે.",
+       "es": "Vamos rápido, porque se hace tarde.",
+       "audio": "audios/cualva/cv_kem_shamate_e4.mp3",
+       "lee": "1.3.2"
+      }
+     ]
+    },
+    {
+     "op": "એટલે",
+     "txt": "«por eso, así que»: lo que sigue es lo que pasó.",
+     "ej": [
+      {
+       "gu": "મને ભૂખ નથી, એટલે નહિ ખાઉં.",
+       "es": "No tengo hambre, así que no voy a comer.",
+       "audio": "audios/cualva/cv_kem_shamate_e5.mp3",
+       "lee": "1.3.3"
+      },
+      {
+       "gu": "વરસાદ પડ્યો, એટલે અમે ઘરે રહ્યા.",
+       "es": "Llovió, así que nos quedamos en casa.",
+       "audio": "audios/cualva/cv_kem_shamate_e6.mp3",
+       "lee": "1.4.1"
+      }
+     ]
+    }
+   ],
+   "nota": "Mira qué viene después: una razón (કેમ કે) o lo que pasó por eso (એટલે). Si es pregunta, કેમ solo.",
+   "bloques": [
+    "kem-ke",
+    "etle"
+   ],
+   "items": [
+    {
+     "gu": "તમે ___ મોડા આવ્યા?",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ",
+     "oye": "કેમ",
+     "es": "¿Por qué llegó tarde?",
+     "por": "Es una pregunta: કેમ.",
+     "completa": "તમે કેમ મોડા આવ્યા?",
+     "audio": "audios/cualva/cv_kem_shamate_1.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "તે ખુશ છે, ___ રજા છે.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "Está contento porque hay vacaciones.",
+     "por": "Lo que sigue es la razón: કેમ કે.",
+     "completa": "તે ખુશ છે, કેમ કે રજા છે.",
+     "audio": "audios/cualva/cv_kem_shamate_2.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "બસ ન આવી, ___ અમે ચાલીને ગયા.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "એટલે",
+     "oye": "એટલે",
+     "es": "El bus no llegó, así que fuimos a pie.",
+     "por": "Lo que sigue pasó por eso: એટલે.",
+     "completa": "બસ ન આવી, એટલે અમે ચાલીને ગયા.",
+     "audio": "audios/cualva/cv_kem_shamate_3.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "બાળક ___ રડે છે?",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ",
+     "oye": "કેમ",
+     "es": "¿Por qué llora el niño?",
+     "por": "Es una pregunta: કેમ.",
+     "completa": "બાળક કેમ રડે છે?",
+     "audio": "audios/cualva/cv_kem_shamate_4.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "બારી બંધ કરો, ___ ઠંડી છે.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "Cierre la ventana, porque hace frío.",
+     "por": "Lo que sigue es la razón: કેમ કે.",
+     "completa": "બારી બંધ કરો, કેમ કે ઠંડી છે.",
+     "audio": "audios/cualva/cv_kem_shamate_5.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "હું થાકી ગઈ, ___ સૂઈ જાઉં છું.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "એટલે",
+     "oye": "એટલે",
+     "es": "Estoy cansada, así que me voy a dormir.",
+     "por": "Lo que sigue pasó por eso: એટલે.",
+     "completa": "હું થાકી ગઈ, એટલે સૂઈ જાઉં છું.",
+     "audio": "audios/cualva/cv_kem_shamate_6.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "તમે ___ ગુજરાતી શીખો છો?",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ",
+     "oye": "કેમ",
+     "es": "¿Por qué aprende gujarati?",
+     "por": "Es una pregunta: કેમ.",
+     "completa": "તમે કેમ ગુજરાતી શીખો છો?",
+     "audio": "audios/cualva/cv_kem_shamate_7.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "ફોન નહિ કરું, ___ મોડું થયું.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "No voy a llamar porque ya es tarde.",
+     "por": "Lo que sigue es la razón: કેમ કે.",
+     "completa": "ફોન નહિ કરું, કેમ કે મોડું થયું.",
+     "audio": "audios/cualva/cv_kem_shamate_8.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "રજા છે, ___ બધા ઘરે છે.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "એટલે",
+     "oye": "એટલે",
+     "es": "Hay vacaciones, así que todos están en casa.",
+     "por": "Lo que sigue pasó por eso: એટલે.",
+     "completa": "રજા છે, એટલે બધા ઘરે છે.",
+     "audio": "audios/cualva/cv_kem_shamate_9.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "તે આજે ___ ચૂપ છે?",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ",
+     "oye": "કેમ",
+     "es": "¿Por qué está callado hoy?",
+     "por": "Es una pregunta: કેમ.",
+     "completa": "તે આજે કેમ ચૂપ છે?",
+     "audio": "audios/cualva/cv_kem_shamate_10.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "અમે ખુશ છીએ, ___ તમે આવ્યા.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "Estamos contentos porque usted vino.",
+     "por": "Lo que sigue es la razón: કેમ કે.",
+     "completa": "અમે ખુશ છીએ, કેમ કે તમે આવ્યા.",
+     "audio": "audios/cualva/cv_kem_shamate_11.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "મને તાવ હતો, ___ હું ન આવી.",
+     "ops": [
+      "કેમ",
+      "કેમ કે",
+      "એટલે"
+     ],
+     "ok": "એટલે",
+     "oye": "એટલે",
+     "es": "Tenía fiebre, por eso no vine.",
+     "por": "Lo que sigue pasó por eso: એટલે.",
+     "completa": "મને તાવ હતો, એટલે હું ન આવી.",
+     "audio": "audios/cualva/cv_kem_shamate_12.mp3",
+     "lee": "1.3.2"
+    }
+   ]
+  },
+  {
+   "id": "tenu-potanu",
+   "tit": "તેનું / પોતાનું",
+   "que": "de él (de otro) · su propio",
+   "tipo": "sentido",
+   "lee": "1.3.3",
+   "reglas": [
+    {
+     "op": "તેનું",
+     "txt": "de otra persona, no del que hace la acción.",
+     "ej": [
+      {
+       "gu": "આ તેનું ઘર છે.",
+       "es": "Esta es la casa de él.",
+       "audio": "audios/cualva/cv_tenu_potanu_e1.mp3",
+       "lee": "1.4.1"
+      },
+      {
+       "gu": "હું તેના ભાઈને ઓળખું છું.",
+       "es": "Conozco al hermano de él.",
+       "audio": "audios/cualva/cv_tenu_potanu_e2.mp3",
+       "lee": "1.3.3"
+      }
+     ]
+    },
+    {
+     "op": "પોતાનું",
+     "txt": "del mismo que hace la acción: «su propio».",
+     "ej": [
+      {
+       "gu": "રાજ પોતાનું કામ કરે છે.",
+       "es": "Raj hace su trabajo (el suyo).",
+       "audio": "audios/cualva/cv_tenu_potanu_e3.mp3",
+       "lee": "1.2.2"
+      },
+      {
+       "gu": "વીણા પોતાની દીકરી સાથે આવી.",
+       "es": "Vina vino con su hija.",
+       "audio": "audios/cualva/cv_tenu_potanu_e4.mp3",
+       "lee": "1.2.3"
+      }
+     ]
+    }
+   ],
+   "nota": "Las dos cambian como મારું: તેનો, તેની, તેના · પોતાનો, પોતાની, પોતાના. Pregúntate: ¿es del que hace la acción? Sí: પોતાનું.",
+   "bloques": [],
+   "items": [
+    {
+     "gu": "વીણા ___ દીકરા સાથે આવી.",
+     "ops": [
+      "તેના",
+      "પોતાના"
+     ],
+     "ok": "પોતાના",
+     "oye": "પોતાના",
+     "es": "Vina vino con su hijo (con el suyo).",
+     "por": "Es de Vina, la que vino: પોતાના.",
+     "completa": "વીણા પોતાના દીકરા સાથે આવી.",
+     "audio": "audios/cualva/cv_tenu_potanu_1.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "હું ___ ઘરે ગઈ.",
+     "ops": [
+      "તેના",
+      "પોતાના"
+     ],
+     "ok": "તેના",
+     "oye": "તેના",
+     "es": "Fui a la casa de él.",
+     "por": "No es mía: તેના. Con પોતાના sería «a mi casa».",
+     "completa": "હું તેના ઘરે ગઈ.",
+     "audio": "audios/cualva/cv_tenu_potanu_2.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "રાજ ___ ગાડી ધુએ છે.",
+     "ops": [
+      "તેની",
+      "પોતાની"
+     ],
+     "ok": "પોતાની",
+     "oye": "પોતાની",
+     "es": "Raj lava su carro (el suyo).",
+     "por": "Es de Raj, el que lava: પોતાની.",
+     "completa": "રાજ પોતાની ગાડી ધુએ છે.",
+     "audio": "audios/cualva/cv_tenu_potanu_3.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "મને ___ નામ યાદ નથી.",
+     "ops": [
+      "તેનું",
+      "પોતાનું"
+     ],
+     "ok": "તેનું",
+     "oye": "તેનું",
+     "es": "No me acuerdo del nombre de él.",
+     "por": "Es de otro: તેનું.",
+     "completa": "મને તેનું નામ યાદ નથી.",
+     "audio": "audios/cualva/cv_tenu_potanu_4.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "મીના ___ માને મદદ કરે છે.",
+     "ops": [
+      "તેની",
+      "પોતાની"
+     ],
+     "ok": "પોતાની",
+     "oye": "પોતાની",
+     "es": "Mina ayuda a su mamá (a la suya).",
+     "por": "Es de Mina, la que ayuda: પોતાની.",
+     "completa": "મીના પોતાની માને મદદ કરે છે.",
+     "audio": "audios/cualva/cv_tenu_potanu_5.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "આ ___ પુસ્તક છે.",
+     "ops": [
+      "તેનું",
+      "પોતાનું"
+     ],
+     "ok": "તેનું",
+     "oye": "તેનું",
+     "es": "Este es el libro de él.",
+     "por": "Nadie hace una acción: તેનું.",
+     "completa": "આ તેનું પુસ્તક છે.",
+     "audio": "audios/cualva/cv_tenu_potanu_6.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "gu": "દરેક જણ ___ નિર્ણય લે છે.",
+     "ops": [
+      "તેનો",
+      "પોતાનો"
+     ],
+     "ok": "પોતાનો",
+     "oye": "પોતાનો",
+     "es": "Cada uno toma su propia decisión.",
+     "por": "Es de cada uno, el que decide: પોતાનો.",
+     "completa": "દરેક જણ પોતાનો નિર્ણય લે છે.",
+     "audio": "audios/cualva/cv_tenu_potanu_7.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "અમે ___ દીકરીને મળ્યા.",
+     "ops": [
+      "તેની",
+      "પોતાની"
+     ],
+     "ok": "તેની",
+     "oye": "તેની",
+     "es": "Conocimos a la hija de él.",
+     "por": "No es nuestra: તેની.",
+     "completa": "અમે તેની દીકરીને મળ્યા.",
+     "audio": "audios/cualva/cv_tenu_potanu_8.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "તેણે ___ ભૂલ સ્વીકારી.",
+     "ops": [
+      "તેની",
+      "પોતાની"
+     ],
+     "ok": "પોતાની",
+     "oye": "પોતાની",
+     "es": "Reconoció su error (el suyo).",
+     "por": "Es del que la reconoce: પોતાની.",
+     "completa": "તેણે પોતાની ભૂલ સ્વીકારી.",
+     "audio": "audios/cualva/cv_tenu_potanu_9.mp3",
+     "lee": "1.4.3"
+    },
+    {
+     "gu": "તમે ___ ફોન નંબર જાણો છો?",
+     "ops": [
+      "તેનો",
+      "પોતાનો"
+     ],
+     "ok": "તેનો",
+     "oye": "તેનો",
+     "es": "¿Sabe el número de teléfono de él?",
+     "por": "No es suyo: તેનો.",
+     "completa": "તમે તેનો ફોન નંબર જાણો છો?",
+     "audio": "audios/cualva/cv_tenu_potanu_10.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "પરેશ ___ ભાઈ સાથે રહે છે.",
+     "ops": [
+      "તેના",
+      "પોતાના"
+     ],
+     "ok": "પોતાના",
+     "oye": "પોતાના",
+     "es": "Paresh vive con su hermano (el suyo).",
+     "por": "Es de Paresh, el que vive: પોતાના.",
+     "completa": "પરેશ પોતાના ભાઈ સાથે રહે છે.",
+     "audio": "audios/cualva/cv_tenu_potanu_11.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "મેં ___ પત્ની સાથે વાત કરી.",
+     "ops": [
+      "તેની",
+      "પોતાની"
+     ],
+     "ok": "તેની",
+     "oye": "તેની",
+     "es": "Hablé con la esposa de él.",
+     "por": "No es mía: તેની.",
+     "completa": "મેં તેની પત્ની સાથે વાત કરી.",
+     "audio": "audios/cualva/cv_tenu_potanu_12.mp3",
+     "lee": "1.4.3"
+    }
+   ]
+  },
+  {
+   "id": "karu-rahyo",
+   "tit": "કરું છું / કરી રહ્યો છું",
+   "que": "hago · estoy haciendo ahora",
+   "tipo": "casi",
+   "lee": "1.3.1",
+   "reglas": [
+    {
+     "op": "કરું છું",
+     "txt": "lo de siempre (todos los días) y también lo de ahora.",
+     "ej": [
+      {
+       "gu": "હું દરરોજ પ્રાર્થના કરું છું.",
+       "es": "Oro todos los días.",
+       "audio": "audios/cualva/cv_karu_rahyo_e1.mp3",
+       "lee": "1.4.2"
+      },
+      {
+       "gu": "તમે શું કરો છો?",
+       "es": "¿Qué hace? (ahora, o en la vida)",
+       "audio": "audios/cualva/cv_karu_rahyo_e2.mp3",
+       "lee": "1.1.3"
+      }
+     ]
+    },
+    {
+     "op": "કરી રહ્યો છું",
+     "txt": "solo lo de ahora mismo: lo subraya.",
+     "ej": [
+      {
+       "gu": "હું રસોઈ બનાવી રહી છું.",
+       "es": "Estoy cocinando.",
+       "audio": "audios/cualva/cv_karu_rahyo_e3.mp3",
+       "lee": "1.2.3"
+      },
+      {
+       "gu": "તે આવી રહ્યા છે.",
+       "es": "Ya vienen (están en camino).",
+       "audio": "audios/cualva/cv_karu_rahyo_e4.mp3",
+       "lee": "1.2.3"
+      }
+     ]
+    }
+   ],
+   "nota": "Lo de ahora: sirven las dos. Lo de siempre (દરરોજ, દર રવિવારે, હંમેશાં): solo el presente. રહ્યો cambia con quien habla: રહ્યો, રહી, રહ્યા.",
+   "bloques": [
+    "i-rahyu"
+   ],
+   "items": [
+    {
+     "gu": "હું દરરોજ બાઇબલ ___.",
+     "ops": [
+      "વાંચું છું",
+      "વાંચી રહી છું",
+      "las dos"
+     ],
+     "ok": "વાંચું છું",
+     "oye": "વાંચું છું",
+     "es": "Leo la Biblia todos los días.",
+     "por": "Lo de siempre: solo વાંચું છું.",
+     "completa": "હું દરરોજ બાઇબલ વાંચું છું.",
+     "audio": "audios/cualva/cv_karu_rahyo_1.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "જુઓ, બહાર વરસાદ ___.",
+     "ops": [
+      "પડે છે",
+      "પડી રહ્યો છે",
+      "las dos"
+     ],
+     "ok": "las dos",
+     "oye": "પડી રહ્યો છે",
+     "es": "Mire, está lloviendo afuera.",
+     "por": "Ahora mismo: sirven las dos.",
+     "completa": "જુઓ, બહાર વરસાદ પડી રહ્યો છે.",
+     "audio": "audios/cualva/cv_karu_rahyo_2.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "અમે દર રવિવારે સભામાં ___.",
+     "ops": [
+      "જઈએ છીએ",
+      "જઈ રહ્યા છીએ",
+      "las dos"
+     ],
+     "ok": "જઈએ છીએ",
+     "oye": "જઈએ છીએ",
+     "es": "Vamos a la reunión todos los domingos.",
+     "por": "Lo de siempre: solo જઈએ છીએ.",
+     "completa": "અમે દર રવિવારે સભામાં જઈએ છીએ.",
+     "audio": "audios/cualva/cv_karu_rahyo_3.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "હમણાં હું રસોઈ ___.",
+     "ops": [
+      "બનાવું છું",
+      "બનાવી રહી છું",
+      "las dos"
+     ],
+     "ok": "las dos",
+     "oye": "બનાવી રહી છું",
+     "es": "(Dice Vina) Ahora estoy cocinando.",
+     "por": "Ahora mismo: sirven las dos.",
+     "completa": "હમણાં હું રસોઈ બનાવી રહી છું.",
+     "audio": "audios/cualva/cv_karu_rahyo_4.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "તે રોજ બસમાં ___.",
+     "ops": [
+      "જાય છે",
+      "જઈ રહ્યો છે",
+      "las dos"
+     ],
+     "ok": "જાય છે",
+     "oye": "જાય છે",
+     "es": "Todos los días va en bus.",
+     "por": "Lo de siempre: solo જાય છે.",
+     "completa": "તે રોજ બસમાં જાય છે.",
+     "audio": "audios/cualva/cv_karu_rahyo_5.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "તમે અત્યારે શું ___?",
+     "ops": [
+      "કરો છો",
+      "કરી રહ્યા છો",
+      "las dos"
+     ],
+     "ok": "las dos",
+     "oye": "કરી રહ્યા છો",
+     "es": "¿Qué está haciendo ahora?",
+     "por": "Ahora mismo: sirven las dos.",
+     "completa": "તમે અત્યારે શું કરી રહ્યા છો?",
+     "audio": "audios/cualva/cv_karu_rahyo_6.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "મારો દીકરો હંમેશાં સાચું ___.",
+     "ops": [
+      "બોલે છે",
+      "બોલી રહ્યો છે",
+      "las dos"
+     ],
+     "ok": "બોલે છે",
+     "oye": "બોલે છે",
+     "es": "Mi hijo siempre dice la verdad.",
+     "por": "Lo de siempre: solo બોલે છે.",
+     "completa": "મારો દીકરો હંમેશાં સાચું બોલે છે.",
+     "audio": "audios/cualva/cv_karu_rahyo_7.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "ઊભા રહો, હું ___.",
+     "ops": [
+      "આવું છું",
+      "આવી રહ્યો છું",
+      "las dos"
+     ],
+     "ok": "las dos",
+     "oye": "આવી રહ્યો છું",
+     "es": "(Dice Paresh) Espere, ya voy.",
+     "por": "Ahora mismo: sirven las dos.",
+     "completa": "ઊભા રહો, હું આવી રહ્યો છું.",
+     "audio": "audios/cualva/cv_karu_rahyo_8.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "આજકાલ હું ગુજરાતી ___.",
+     "ops": [
+      "શીખું છું",
+      "શીખી રહી છું",
+      "las dos"
+     ],
+     "ok": "las dos",
+     "oye": "શીખું છું",
+     "es": "(Dice Vina) Estos días estoy aprendiendo gujarati.",
+     "por": "Lo de estos días: sirven las dos.",
+     "completa": "આજકાલ હું ગુજરાતી શીખું છું.",
+     "audio": "audios/cualva/cv_karu_rahyo_9.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "હું સવારે વહેલો ___.",
+     "ops": [
+      "ઊઠું છું",
+      "ઊઠી રહ્યો છું",
+      "las dos"
+     ],
+     "ok": "ઊઠું છું",
+     "oye": "ઊઠું છું",
+     "es": "(Dice Paresh) En las mañanas me levanto temprano.",
+     "por": "Lo de siempre: solo ઊઠું છું.",
+     "completa": "હું સવારે વહેલો ઊઠું છું.",
+     "audio": "audios/cualva/cv_karu_rahyo_10.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "બાળકો બહાર ___.",
+     "ops": [
+      "રમે છે",
+      "રમી રહ્યાં છે",
+      "las dos"
+     ],
+     "ok": "las dos",
+     "oye": "રમી રહ્યાં છે",
+     "es": "Los niños están jugando afuera.",
+     "por": "Ahora mismo: sirven las dos.",
+     "completa": "બાળકો બહાર રમી રહ્યાં છે.",
+     "audio": "audios/cualva/cv_karu_rahyo_11.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "તે દર અઠવાડિયે મને ફોન ___.",
+     "ops": [
+      "કરે છે",
+      "કરી રહ્યો છે",
+      "las dos"
+     ],
+     "ok": "કરે છે",
+     "oye": "કરે છે",
+     "es": "Me llama cada semana.",
+     "por": "Lo de siempre: solo કરે છે.",
+     "completa": "તે દર અઠવાડિયે મને ફોન કરે છે.",
+     "audio": "audios/cualva/cv_karu_rahyo_12.mp3",
+     "lee": "1.4.1"
+    }
+   ]
+  },
+  {
+   "id": "devu-levu",
+   "tit": "-ી દેવું / -ી લેવું",
+   "que": "para otro · para uno mismo",
+   "tipo": "sentido",
+   "lee": "1.3.1",
+   "reglas": [
+    {
+     "op": "-ી દેવું",
+     "txt": "la acción va hacia otro, o se hace de una vez.",
+     "ej": [
+      {
+       "gu": "તેને આ પુસ્તક આપી દો.",
+       "es": "Dele este libro.",
+       "audio": "audios/cualva/cv_devu_levu_e1.mp3",
+       "lee": "1.2.3"
+      },
+      {
+       "gu": "હું કાલે પૈસા આપી દઈશ.",
+       "es": "Mañana le doy el dinero.",
+       "audio": "audios/cualva/cv_devu_levu_e2.mp3",
+       "lee": "1.2.3"
+      }
+     ]
+    },
+    {
+     "op": "-ી લેવું",
+     "txt": "la acción es para uno mismo, o se hace bien.",
+     "ej": [
+      {
+       "gu": "આ સરનામું લખી લો.",
+       "es": "Anótese esta dirección.",
+       "audio": "audios/cualva/cv_devu_levu_e3.mp3",
+       "lee": "1.3.1"
+      },
+      {
+       "gu": "થોડો આરામ કરી લો.",
+       "es": "Descanse un poco.",
+       "audio": "audios/cualva/cv_devu_levu_e4.mp3",
+       "lee": "1.3.2"
+      }
+     ]
+    }
+   ],
+   "nota": "દેવું es «dar»: mira hacia otro. લેવું es «tomar»: mira hacia uno. El verbo de adelante va en -ી: લખી, આપી, કરી.",
+   "bloques": [
+    "i-devu",
+    "i-levu"
+   ],
+   "items": [
+    {
+     "gu": "આ સરનામું લખી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "લો",
+     "oye": "લો",
+     "es": "Anótese esta dirección.",
+     "por": "Es para usted: લો.",
+     "completa": "આ સરનામું લખી લો.",
+     "audio": "audios/cualva/cv_devu_levu_1.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "મને તમારો નંબર લખી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "દો",
+     "oye": "દો",
+     "es": "Escríbame su número.",
+     "por": "Es para mí, para otro: દો.",
+     "completa": "મને તમારો નંબર લખી દો.",
+     "audio": "audios/cualva/cv_devu_levu_2.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "પહેલાં ચા પી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "લો",
+     "oye": "લો",
+     "es": "Primero tómese el té.",
+     "por": "Es para usted: લો.",
+     "completa": "પહેલાં ચા પી લો.",
+     "audio": "audios/cualva/cv_devu_levu_3.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "આ પત્ર તેને આપી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "દો",
+     "oye": "દો",
+     "es": "Dele esta carta a él.",
+     "por": "Va hacia otro: દો.",
+     "completa": "આ પત્ર તેને આપી દો.",
+     "audio": "audios/cualva/cv_devu_levu_4.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "તમે થોડો આરામ કરી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "લો",
+     "oye": "લો",
+     "es": "Descanse un poco.",
+     "por": "Es para usted: લો.",
+     "completa": "તમે થોડો આરામ કરી લો.",
+     "audio": "audios/cualva/cv_devu_levu_5.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "હું કાલે પૈસા પાછા આપી ___.",
+     "ops": [
+      "દઈશ",
+      "લઈશ"
+     ],
+     "ok": "દઈશ",
+     "oye": "દઈશ",
+     "es": "Mañana le devuelvo el dinero.",
+     "por": "Va hacia otro: દઈશ.",
+     "completa": "હું કાલે પૈસા પાછા આપી દઈશ.",
+     "audio": "audios/cualva/cv_devu_levu_6.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "આ કલમ યાદ કરી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "લો",
+     "oye": "લો",
+     "es": "Apréndase este versículo de memoria.",
+     "por": "Es para usted: લો.",
+     "completa": "આ કલમ યાદ કરી લો.",
+     "audio": "audios/cualva/cv_devu_levu_7.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "તેને સાચું કહી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "દો",
+     "oye": "દો",
+     "es": "Dígale la verdad.",
+     "por": "Va hacia otro: દો.",
+     "completa": "તેને સાચું કહી દો.",
+     "audio": "audios/cualva/cv_devu_levu_8.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "હું તમને વાંચી ___?",
+     "ops": [
+      "દઉં",
+      "લઉં"
+     ],
+     "ok": "દઉં",
+     "oye": "દઉં",
+     "es": "¿Se lo leo?",
+     "por": "Es para usted, para otro: દઉં.",
+     "completa": "હું તમને વાંચી દઉં?",
+     "audio": "audios/cualva/cv_devu_levu_9.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "પહેલાં હું એક વાર વાંચી ___.",
+     "ops": [
+      "દઉં",
+      "લઉં"
+     ],
+     "ok": "લઉં",
+     "oye": "લઉં",
+     "es": "Primero déjeme leerlo yo una vez.",
+     "por": "Es para mí: લઉં.",
+     "completa": "પહેલાં હું એક વાર વાંચી લઉં.",
+     "audio": "audios/cualva/cv_devu_levu_10.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "આ પુસ્તિકા તમે રાખી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "લો",
+     "oye": "લો",
+     "es": "Quédese usted con este folleto.",
+     "por": "Es para usted: લો.",
+     "completa": "આ પુસ્તિકા તમે રાખી લો.",
+     "audio": "audios/cualva/cv_devu_levu_11.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "બાળકને પાણી આપી ___.",
+     "ops": [
+      "દો",
+      "લો"
+     ],
+     "ok": "દો",
+     "oye": "દો",
+     "es": "Dele agua al niño.",
+     "por": "Va hacia otro: દો.",
+     "completa": "બાળકને પાણી આપી દો.",
+     "audio": "audios/cualva/cv_devu_levu_12.mp3",
+     "lee": "1.3.3"
+    }
+   ]
+  },
+  {
+   "id": "na-nahi",
+   "tit": "ન / નહિ / નથી",
+   "que": "el «no» que toca con cada verbo",
+   "tipo": "sentido",
+   "lee": "1.2.3",
+   "reglas": [
+    {
+     "op": "ન",
+     "txt": "delante del verbo: pedidos, pasado y después de જો.",
+     "ej": [
+      {
+       "gu": "ત્યાં ન જાઓ.",
+       "es": "No vaya allá.",
+       "audio": "audios/cualva/cv_na_nahi_e1.mp3",
+       "lee": "1.2.3"
+      },
+      {
+       "gu": "તે સભામાં ન આવ્યો.",
+       "es": "No vino a la reunión.",
+       "audio": "audios/cualva/cv_na_nahi_e2.mp3",
+       "lee": "1.3.3"
+      }
+     ]
+    },
+    {
+     "op": "નહિ",
+     "txt": "«no voy a…», y después del verbo en pasado.",
+     "ej": [
+      {
+       "gu": "હું નહિ ભૂલું.",
+       "es": "No voy a olvidar.",
+       "audio": "audios/cualva/cv_na_nahi_e3.mp3",
+       "lee": "1.3.3"
+      },
+      {
+       "gu": "તે આવ્યો નહિ.",
+       "es": "No vino.",
+       "audio": "audios/cualva/cv_na_nahi_e4.mp3",
+       "lee": "1.2.3"
+      }
+     ]
+    },
+    {
+     "op": "નથી",
+     "txt": "con lo de siempre y lo de ahora.",
+     "ej": [
+      {
+       "gu": "તે ચા પીતી નથી.",
+       "es": "Ella no toma té.",
+       "audio": "audios/cualva/cv_na_nahi_e5.mp3",
+       "lee": "1.3.1"
+      },
+      {
+       "gu": "મને સમજાતું નથી.",
+       "es": "No entiendo.",
+       "audio": "audios/cualva/cv_na_nahi_e6.mp3",
+       "lee": "1.2.2"
+      }
+     ]
+    }
+   ],
+   "nota": "Las tres dicen «no»; las cambia el verbo. Pedido o જો: ન. Futuro: નહિ. Presente: નથી, con el verbo en -તો, -તી, -તા.",
+   "bloques": [
+    "neg-imper"
+   ],
+   "items": [
+    {
+     "gu": "તમે ચિંતા ___ કરો.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "ન",
+     "oye": "ન",
+     "es": "No se preocupe.",
+     "por": "Es un pedido: ન.",
+     "completa": "તમે ચિંતા ન કરો.",
+     "audio": "audios/cualva/cv_na_nahi_1.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "હું આ દિવસ ___ ભૂલું.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "નહિ",
+     "oye": "નહિ",
+     "es": "No voy a olvidar este día.",
+     "por": "«No voy a…»: નહિ.",
+     "completa": "હું આ દિવસ નહિ ભૂલું.",
+     "audio": "audios/cualva/cv_na_nahi_2.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "તે માંસ ખાતો ___.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "નથી",
+     "oye": "નથી",
+     "es": "Él no come carne.",
+     "por": "Lo de siempre: નથી.",
+     "completa": "તે માંસ ખાતો નથી.",
+     "audio": "audios/cualva/cv_na_nahi_3.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "જો તમે ___ સમજો, તો પૂછજો.",
+     "ops": [
+      "ન",
+      "નથી"
+     ],
+     "ok": "ન",
+     "oye": "ન",
+     "es": "Si no entiende, pregunte.",
+     "por": "Después de જો: ન.",
+     "completa": "જો તમે ન સમજો, તો પૂછજો.",
+     "audio": "audios/cualva/cv_na_nahi_4.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "તે કાલે ___ આવ્યો.",
+     "ops": [
+      "ન",
+      "નહિ"
+     ],
+     "ok": "ન",
+     "oye": "ન",
+     "es": "Ayer no vino.",
+     "por": "Delante del pasado: ન.",
+     "completa": "તે કાલે ન આવ્યો.",
+     "audio": "audios/cualva/cv_na_nahi_5.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "અમે રવિવારે કામ કરતા ___.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "નથી",
+     "oye": "નથી",
+     "es": "Los domingos no trabajamos.",
+     "por": "Lo de siempre: નથી.",
+     "completa": "અમે રવિવારે કામ કરતા નથી.",
+     "audio": "audios/cualva/cv_na_nahi_6.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "મેં તેને જોયો ___.",
+     "ops": [
+      "ન",
+      "નહિ"
+     ],
+     "ok": "નહિ",
+     "oye": "નહિ",
+     "es": "No lo vi.",
+     "por": "Después del pasado: નહિ.",
+     "completa": "મેં તેને જોયો નહિ.",
+     "audio": "audios/cualva/cv_na_nahi_7.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "અહીં ___ બેસો.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "ન",
+     "oye": "ન",
+     "es": "No se siente aquí.",
+     "por": "Es un pedido: ન.",
+     "completa": "અહીં ન બેસો.",
+     "audio": "audios/cualva/cv_na_nahi_8.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "હું કોઈને ___ કહું.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "નહિ",
+     "oye": "નહિ",
+     "es": "No le voy a decir a nadie.",
+     "por": "«No voy a…»: નહિ.",
+     "completa": "હું કોઈને નહિ કહું.",
+     "audio": "audios/cualva/cv_na_nahi_9.mp3",
+     "lee": "1.1.3"
+    },
+    {
+     "gu": "મારી દીકરી ટીવી જોતી ___.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "નથી",
+     "oye": "નથી",
+     "es": "Mi hija no ve televisión.",
+     "por": "Lo de siempre: નથી.",
+     "completa": "મારી દીકરી ટીવી જોતી નથી.",
+     "audio": "audios/cualva/cv_na_nahi_10.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "જો વરસાદ ___ પડે, તો આવીશું.",
+     "ops": [
+      "ન",
+      "નથી"
+     ],
+     "ok": "ન",
+     "oye": "ન",
+     "es": "Si no llueve, vamos a ir.",
+     "por": "Después de જો: ન.",
+     "completa": "જો વરસાદ ન પડે, તો આવીશું.",
+     "audio": "audios/cualva/cv_na_nahi_11.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "મને ગુજરાતી બોલતાં આવડતું ___.",
+     "ops": [
+      "ન",
+      "નહિ",
+      "નથી"
+     ],
+     "ok": "નથી",
+     "oye": "નથી",
+     "es": "No sé hablar gujarati.",
+     "por": "Lo de ahora: નથી.",
+     "completa": "મને ગુજરાતી બોલતાં આવડતું નથી.",
+     "audio": "audios/cualva/cv_na_nahi_12.mp3",
+     "lee": "1.3.2"
+    }
+   ]
+  },
+  {
+   "id": "koi-kai",
+   "tit": "કોઈ / કંઈ",
+   "que": "alguien · algo",
+   "tipo": "sentido",
+   "lee": "1.2.3",
+   "reglas": [
+    {
+     "op": "કોઈ",
+     "txt": "«alguien», y con ના, નથી: «nadie».",
+     "ej": [
+      {
+       "gu": "બારણે કોઈ છે.",
+       "es": "Hay alguien en la puerta.",
+       "audio": "audios/cualva/cv_koi_kai_e1.mp3",
+       "lee": "1.2.3"
+      },
+      {
+       "gu": "ઘરે કોઈ નથી.",
+       "es": "No hay nadie en casa.",
+       "audio": "audios/cualva/cv_koi_kai_e2.mp3",
+       "lee": "1.4.1"
+      }
+     ]
+    },
+    {
+     "op": "કંઈ",
+     "txt": "«algo», y con ના, નથી: «nada».",
+     "ej": [
+      {
+       "gu": "તમને કંઈ જોઈએ છે?",
+       "es": "¿Necesita algo?",
+       "audio": "audios/cualva/cv_koi_kai_e3.mp3",
+       "lee": "1.2.2"
+      },
+      {
+       "gu": "મને કંઈ ખબર નથી.",
+       "es": "No sé nada.",
+       "audio": "audios/cualva/cv_koi_kai_e4.mp3",
+       "lee": "1.3.1"
+      }
+     ]
+    }
+   ],
+   "nota": "Una persona: કોઈ. Una cosa: કંઈ. En frases que afirman se oye mucho con -ક: કોઈક (alguien), કંઈક (algo).",
+   "bloques": [],
+   "items": [
+    {
+     "gu": "બારણું ખખડે છે, ___ આવ્યું.",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કોઈ",
+     "oye": "કોઈ",
+     "es": "Tocan la puerta: vino alguien.",
+     "por": "Una persona: કોઈ.",
+     "completa": "બારણું ખખડે છે, કોઈ આવ્યું.",
+     "audio": "audios/cualva/cv_koi_kai_1.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "તમારે ___ પીવું છે?",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કંઈ",
+     "oye": "કંઈ",
+     "es": "¿Quiere tomar algo?",
+     "por": "Una cosa: કંઈ.",
+     "completa": "તમારે કંઈ પીવું છે?",
+     "audio": "audios/cualva/cv_koi_kai_2.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "gu": "___ મને મદદ કરો!",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કોઈ",
+     "oye": "કોઈ",
+     "es": "¡Alguien ayúdeme!",
+     "por": "Una persona: કોઈ.",
+     "completa": "કોઈ મને મદદ કરો!",
+     "audio": "audios/cualva/cv_koi_kai_3.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "મેં આજે ___ ખાધું નથી.",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કંઈ",
+     "oye": "કંઈ",
+     "es": "Hoy no he comido nada.",
+     "por": "Una cosa: કંઈ (con નથી, «nada»).",
+     "completa": "મેં આજે કંઈ ખાધું નથી.",
+     "audio": "audios/cualva/cv_koi_kai_4.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "ત્યાં ___ રહે છે?",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કોઈ",
+     "oye": "કોઈ",
+     "es": "¿Vive alguien allí?",
+     "por": "Una persona: કોઈ.",
+     "completa": "ત્યાં કોઈ રહે છે?",
+     "audio": "audios/cualva/cv_koi_kai_5.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "મને ___ સમજાયું નહિ.",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કંઈ",
+     "oye": "કંઈ",
+     "es": "No entendí nada.",
+     "por": "Una cosa: કંઈ (con નહિ, «nada»).",
+     "completa": "મને કંઈ સમજાયું નહિ.",
+     "audio": "audios/cualva/cv_koi_kai_6.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "આ વાત ___ને કહેશો નહિ.",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કોઈ",
+     "oye": "કોઈ",
+     "es": "No le diga esto a nadie.",
+     "por": "Una persona: કોઈને.",
+     "completa": "આ વાત કોઈને કહેશો નહિ.",
+     "audio": "audios/cualva/cv_koi_kai_7.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "gu": "તમે ___ કહ્યું?",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કંઈ",
+     "oye": "કંઈ",
+     "es": "¿Dijo algo?",
+     "por": "Una cosa: કંઈ.",
+     "completa": "તમે કંઈ કહ્યું?",
+     "audio": "audios/cualva/cv_koi_kai_8.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "મારે તમને ___ પૂછવું છે.",
+     "ops": [
+      "કોઈક",
+      "કંઈક"
+     ],
+     "ok": "કંઈક",
+     "oye": "કંઈક",
+     "es": "Quiero preguntarle algo.",
+     "por": "Una cosa, y afirma: કંઈક.",
+     "completa": "મારે તમને કંઈક પૂછવું છે.",
+     "audio": "audios/cualva/cv_koi_kai_9.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "gu": "સભામાં ___ નવું આવ્યું હતું?",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કોઈ",
+     "oye": "કોઈ",
+     "es": "¿Vino alguien nuevo a la reunión?",
+     "por": "Una persona: કોઈ.",
+     "completa": "સભામાં કોઈ નવું આવ્યું હતું?",
+     "audio": "audios/cualva/cv_koi_kai_10.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "ફ્રિજમાં ___ નથી.",
+     "ops": [
+      "કોઈ",
+      "કંઈ"
+     ],
+     "ok": "કંઈ",
+     "oye": "કંઈ",
+     "es": "No hay nada en la refrigeradora.",
+     "por": "Una cosa: કંઈ.",
+     "completa": "ફ્રિજમાં કંઈ નથી.",
+     "audio": "audios/cualva/cv_koi_kai_11.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "___ તમને શોધતું હતું.",
+     "ops": [
+      "કોઈક",
+      "કંઈક"
+     ],
+     "ok": "કોઈક",
+     "oye": "કોઈક",
+     "es": "Alguien lo andaba buscando.",
+     "por": "Una persona, y afirma: કોઈક.",
+     "completa": "કોઈક તમને શોધતું હતું.",
+     "audio": "audios/cualva/cv_koi_kai_12.mp3",
+     "lee": "1.3.2"
+    }
+   ]
+  },
+  {
+   "id": "kadach-hashe",
+   "tit": "કદાચ / હશે",
+   "que": "tal vez · debe de",
+   "tipo": "sentido",
+   "lee": "1.3.2",
+   "reglas": [
+    {
+     "op": "કદાચ",
+     "txt": "«tal vez»: algo que puede pasar o no. Muchas veces con futuro.",
+     "ej": [
+      {
+       "gu": "કદાચ તે કાલે આવશે.",
+       "es": "Tal vez venga mañana.",
+       "audio": "audios/cualva/cv_kadach_hashe_e1.mp3",
+       "lee": "1.3.1"
+      },
+      {
+       "gu": "કદાચ વરસાદ પડશે.",
+       "es": "Tal vez llueva.",
+       "audio": "audios/cualva/cv_kadach_hashe_e2.mp3",
+       "lee": "1.3.2"
+      }
+     ]
+    },
+    {
+     "op": "હશે",
+     "txt": "«debe de»: lo que uno supone de ahora o de antes.",
+     "ej": [
+      {
+       "gu": "તે ઘરે હશે.",
+       "es": "Debe de estar en casa.",
+       "audio": "audios/cualva/cv_kadach_hashe_e3.mp3",
+       "lee": "1.4.1"
+      },
+      {
+       "gu": "તમે આ જોયું હશે.",
+       "es": "Seguramente ya vio esto.",
+       "audio": "audios/cualva/cv_kadach_hashe_e4.mp3",
+       "lee": "1.2.2"
+      }
+     ]
+    }
+   ],
+   "nota": "Pueden ir juntas: કદાચ તે બીમાર હશે (a lo mejor está enfermo). Aquí el español decide: «tal vez» + algo que vendrá, o «debe de».",
+   "bloques": [
+    "kadach",
+    "hashe"
+   ],
+   "items": [
+    {
+     "gu": "રાહુલ આજે ___.",
+     "ops": [
+      "કદાચ આવશે",
+      "આવ્યો હશે"
+     ],
+     "ok": "કદાચ આવશે",
+     "oye": "કદાચ આવશે",
+     "es": "Tal vez Rahul venga hoy.",
+     "por": "«Tal vez» y vendrá: કદાચ + futuro.",
+     "completa": "રાહુલ આજે કદાચ આવશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_1.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "તે અત્યારે ઘરે ___.",
+     "ops": [
+      "કદાચ પહોંચી જશે",
+      "પહોંચી ગયો હશે"
+     ],
+     "ok": "પહોંચી ગયો હશે",
+     "oye": "પહોંચી ગયો હશે",
+     "es": "A esta hora ya debe de haber llegado a casa.",
+     "por": "«Debe de»: હશે.",
+     "completa": "તે અત્યારે ઘરે પહોંચી ગયો હશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_2.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "તમે આ વીડિયો ___.",
+     "ops": [
+      "કદાચ જોશો",
+      "જોયો હશે"
+     ],
+     "ok": "જોયો હશે",
+     "oye": "જોયો હશે",
+     "es": "Seguramente ya vio este video.",
+     "por": "«Seguramente ya…»: હશે.",
+     "completa": "તમે આ વીડિયો જોયો હશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_3.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "તમને આ ગીત ___.",
+     "ops": [
+      "કદાચ ગમશે",
+      "ગમ્યું હશે"
+     ],
+     "ok": "કદાચ ગમશે",
+     "oye": "કદાચ ગમશે",
+     "es": "Quizás le guste esta canción.",
+     "por": "«Quizás» y vendrá: કદાચ + futuro.",
+     "completa": "તમને આ ગીત કદાચ ગમશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_4.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "આજે તે ___.",
+     "ops": [
+      "કદાચ બહુ થાકી જશે",
+      "બહુ થાકી ગયો હશે"
+     ],
+     "ok": "બહુ થાકી ગયો હશે",
+     "oye": "બહુ થાકી ગયો હશે",
+     "es": "Hoy debe de estar muy cansado.",
+     "por": "«Debe de»: હશે.",
+     "completa": "આજે તે બહુ થાકી ગયો હશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_5.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "કાલે ___.",
+     "ops": [
+      "કદાચ વરસાદ પડશે",
+      "વરસાદ પડ્યો હશે"
+     ],
+     "ok": "કદાચ વરસાદ પડશે",
+     "oye": "કદાચ વરસાદ પડશે",
+     "es": "Tal vez llueva mañana.",
+     "por": "«Tal vez» y vendrá: કદાચ + futuro.",
+     "completa": "કાલે કદાચ વરસાદ પડશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_6.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "બાળકો અત્યારે ___.",
+     "ops": [
+      "કદાચ સૂઈ જશે",
+      "સૂઈ ગયાં હશે"
+     ],
+     "ok": "સૂઈ ગયાં હશે",
+     "oye": "સૂઈ ગયાં હશે",
+     "es": "Los niños ya deben de estar dormidos.",
+     "por": "«Deben de»: હશે.",
+     "completa": "બાળકો અત્યારે સૂઈ ગયાં હશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_7.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "આજે મહેમાનો ___.",
+     "ops": [
+      "કદાચ મોડા આવશે",
+      "મોડા આવ્યા હશે"
+     ],
+     "ok": "કદાચ મોડા આવશે",
+     "oye": "કદાચ મોડા આવશે",
+     "es": "Tal vez hoy los invitados lleguen tarde.",
+     "por": "«Tal vez» y vendrá: કદાચ + futuro.",
+     "completa": "આજે મહેમાનો કદાચ મોડા આવશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_8.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "અત્યારે તેને ___.",
+     "ops": [
+      "કદાચ ભૂખ લાગશે",
+      "ભૂખ લાગી હશે"
+     ],
+     "ok": "ભૂખ લાગી હશે",
+     "oye": "ભૂખ લાગી હશે",
+     "es": "A esta hora debe de tener hambre.",
+     "por": "«Debe de»: હશે.",
+     "completa": "અત્યારે તેને ભૂખ લાગી હશે.",
+     "audio": "audios/cualva/cv_kadach_hashe_9.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "આવતા વર્ષે અમે ___.",
+     "ops": [
+      "કદાચ ભારત જઈશું",
+      "ભારત ગયા હશે"
+     ],
+     "ok": "કદાચ ભારત જઈશું",
+     "oye": "કદાચ ભારત જઈશું",
+     "es": "Tal vez vayamos a la India el año que viene.",
+     "por": "«Tal vez» y vendrá: કદાચ + futuro.",
+     "completa": "આવતા વર્ષે અમે કદાચ ભારત જઈશું.",
+     "audio": "audios/cualva/cv_kadach_hashe_10.mp3",
+     "lee": "1.4.2"
+    }
+   ]
+  },
+  {
+   "id": "mate-lidhe",
+   "tit": "માટે / ને લીધે / કેમ કે",
+   "que": "para · por causa de · porque",
+   "tipo": "sentido",
+   "lee": "1.3.2",
+   "reglas": [
+    {
+     "op": "માટે",
+     "txt": "«para»: a quién va o para qué.",
+     "ej": [
+      {
+       "gu": "આ ભેટ તમારા માટે છે.",
+       "es": "Este regalo es para usted.",
+       "audio": "audios/cualva/cv_mate_lidhe_e1.mp3",
+       "lee": "1.3.3"
+      },
+      {
+       "gu": "અમે પ્રાર્થના માટે ભેગા થયા.",
+       "es": "Nos reunimos para orar.",
+       "audio": "audios/cualva/cv_mate_lidhe_e2.mp3",
+       "lee": "1.4.2"
+      }
+     ]
+    },
+    {
+     "op": "ને લીધે",
+     "txt": "«por, a causa de», después de una palabra.",
+     "ej": [
+      {
+       "gu": "વરસાદને લીધે અમે ઘરે રહ્યા.",
+       "es": "Por la lluvia nos quedamos en casa.",
+       "audio": "audios/cualva/cv_mate_lidhe_e3.mp3",
+       "lee": "1.4.1"
+      },
+      {
+       "gu": "તમારા લીધે મને સત્ય મળ્યું.",
+       "es": "Gracias a usted conocí la verdad.",
+       "audio": "audios/cualva/cv_mate_lidhe_e4.mp3",
+       "lee": "1.3.3"
+      }
+     ]
+    },
+    {
+     "op": "કેમ કે",
+     "txt": "«porque»: une dos frases; después viene la razón.",
+     "ej": [
+      {
+       "gu": "અમે ઘરે રહ્યા, કેમ કે વરસાદ હતો.",
+       "es": "Nos quedamos en casa porque llovía.",
+       "audio": "audios/cualva/cv_mate_lidhe_e5.mp3",
+       "lee": "1.4.1"
+      },
+      {
+       "gu": "હું જાઉં છું, કેમ કે મોડું થયું.",
+       "es": "Me voy porque ya es tarde.",
+       "audio": "audios/cualva/cv_mate_lidhe_e6.mp3",
+       "lee": "1.3.2"
+      }
+     ]
+    }
+   ],
+   "nota": "Después de તમારા, તેના (o de algo con -ના) va લીધે solo: તમારા લીધે. Si sigue una frase con verbo, es કેમ કે.",
+   "bloques": [
+    "mate",
+    "lidhe",
+    "kem-ke"
+   ],
+   "items": [
+    {
+     "gu": "મેં તમારા ___ ચા બનાવી.",
+     "ops": [
+      "માટે",
+      "લીધે"
+     ],
+     "ok": "માટે",
+     "oye": "માટે",
+     "es": "Hice té para usted.",
+     "por": "A quién va: માટે.",
+     "completa": "મેં તમારા માટે ચા બનાવી.",
+     "audio": "audios/cualva/cv_mate_lidhe_1.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "___ બસ મોડી આવી.",
+     "ops": [
+      "ટ્રાફિક માટે",
+      "ટ્રાફિકને લીધે"
+     ],
+     "ok": "ટ્રાફિકને લીધે",
+     "oye": "ટ્રાફિકને લીધે",
+     "es": "El bus llegó tarde por el tráfico.",
+     "por": "La causa: ને લીધે.",
+     "completa": "ટ્રાફિકને લીધે બસ મોડી આવી.",
+     "audio": "audios/cualva/cv_mate_lidhe_2.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "મોડી આવી, ___ બસ ન મળી.",
+     "ops": [
+      "કેમ કે",
+      "ને લીધે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "Llegué tarde porque no encontré bus.",
+     "por": "Sigue una frase con verbo: કેમ કે.",
+     "completa": "મોડી આવી, કેમ કે બસ ન મળી.",
+     "audio": "audios/cualva/cv_mate_lidhe_3.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "હું અહીં ___ આવી છું.",
+     "ops": [
+      "પ્રચાર માટે",
+      "પ્રચારને લીધે"
+     ],
+     "ok": "પ્રચાર માટે",
+     "oye": "પ્રચાર માટે",
+     "es": "Vine aquí a predicar.",
+     "por": "Para qué: માટે.",
+     "completa": "હું અહીં પ્રચાર માટે આવી છું.",
+     "audio": "audios/cualva/cv_mate_lidhe_4.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "___ તે ન આવી.",
+     "ops": [
+      "તાવ માટે",
+      "તાવને લીધે"
+     ],
+     "ok": "તાવને લીધે",
+     "oye": "તાવને લીધે",
+     "es": "No vino por la fiebre.",
+     "por": "La causa: ને લીધે.",
+     "completa": "તાવને લીધે તે ન આવી.",
+     "audio": "audios/cualva/cv_mate_lidhe_5.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "તે ખાતો નથી, ___ બીમાર છે.",
+     "ops": [
+      "કેમ કે",
+      "ને લીધે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "No come porque está enfermo.",
+     "por": "Sigue una frase con verbo: કેમ કે.",
+     "completa": "તે ખાતો નથી, કેમ કે બીમાર છે.",
+     "audio": "audios/cualva/cv_mate_lidhe_6.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "આ પૈસા ___ છે.",
+     "ops": [
+      "બાળકો માટે",
+      "બાળકોને લીધે"
+     ],
+     "ok": "બાળકો માટે",
+     "oye": "બાળકો માટે",
+     "es": "Este dinero es para los niños.",
+     "por": "A quién va: માટે.",
+     "completa": "આ પૈસા બાળકો માટે છે.",
+     "audio": "audios/cualva/cv_mate_lidhe_7.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "તમારા ___ હું ખુશ છું.",
+     "ops": [
+      "માટે",
+      "લીધે"
+     ],
+     "ok": "લીધે",
+     "oye": "લીધે",
+     "es": "Gracias a usted estoy contenta.",
+     "por": "La causa: લીધે.",
+     "completa": "તમારા લીધે હું ખુશ છું.",
+     "audio": "audios/cualva/cv_mate_lidhe_8.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "બારી ખોલો, ___ બહુ ગરમી છે.",
+     "ops": [
+      "કેમ કે",
+      "ને લીધે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "Abra la ventana, porque hace mucho calor.",
+     "por": "Sigue una frase con verbo: કેમ કે.",
+     "completa": "બારી ખોલો, કેમ કે બહુ ગરમી છે.",
+     "audio": "audios/cualva/cv_mate_lidhe_9.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "અમે ___ ભેગા થયા છીએ.",
+     "ops": [
+      "સભા માટે",
+      "સભાને લીધે"
+     ],
+     "ok": "સભા માટે",
+     "oye": "સભા માટે",
+     "es": "Nos juntamos para la reunión.",
+     "por": "Para qué: માટે.",
+     "completa": "અમે સભા માટે ભેગા થયા છીએ.",
+     "audio": "audios/cualva/cv_mate_lidhe_10.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "___ રસ્તા બંધ છે.",
+     "ops": [
+      "પૂર માટે",
+      "પૂરને લીધે"
+     ],
+     "ok": "પૂરને લીધે",
+     "oye": "પૂરને લીધે",
+     "es": "Las calles están cerradas por la inundación.",
+     "por": "La causa: ને લીધે.",
+     "completa": "પૂરને લીધે રસ્તા બંધ છે.",
+     "audio": "audios/cualva/cv_mate_lidhe_11.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "દવા લો, ___ તમને તાવ છે.",
+     "ops": [
+      "કેમ કે",
+      "ને લીધે"
+     ],
+     "ok": "કેમ કે",
+     "oye": "કેમ કે",
+     "es": "Tómese la medicina, porque tiene fiebre.",
+     "por": "Sigue una frase con verbo: કેમ કે.",
+     "completa": "દવા લો, કેમ કે તમને તાવ છે.",
+     "audio": "audios/cualva/cv_mate_lidhe_12.mp3",
+     "lee": "1.2.3"
+    }
+   ]
+  },
+  {
+   "id": "pramane-jevu",
+   "tit": "પ્રમાણે / જેવું / તરીકે",
+   "que": "según · parecido a · en calidad de",
+   "tipo": "sentido",
+   "lee": "1.3.3",
+   "reglas": [
+    {
+     "op": "પ્રમાણે",
+     "txt": "«según, como dice»: se sigue lo que alguien dijo o mandó.",
+     "ej": [
+      {
+       "gu": "બાઇબલ પ્રમાણે જીવીએ.",
+       "es": "Vivamos según la Biblia.",
+       "audio": "audios/cualva/cv_pramane_jevu_e1.mp3",
+       "lee": "1.2.3"
+      },
+      {
+       "gu": "તમે કહો એ પ્રમાણે કરીશું.",
+       "es": "Haremos lo que usted diga.",
+       "audio": "audios/cualva/cv_pramane_jevu_e2.mp3",
+       "lee": "1.2.2"
+      }
+     ]
+    },
+    {
+     "op": "જેવું",
+     "txt": "«parecido a»: compara. Cambia: જેવો, જેવી, જેવા.",
+     "ej": [
+      {
+       "gu": "તે તેના પિતા જેવો છે.",
+       "es": "Se parece a su papá.",
+       "audio": "audios/cualva/cv_pramane_jevu_e3.mp3",
+       "lee": "1.2.2"
+      },
+      {
+       "gu": "આ ઘર મહેલ જેવું છે.",
+       "es": "Esta casa parece un palacio.",
+       "audio": "audios/cualva/cv_pramane_jevu_e4.mp3",
+       "lee": "1.4.1"
+      }
+     ]
+    },
+    {
+     "op": "તરીકે",
+     "txt": "«de, en calidad de»: el papel que alguien tiene.",
+     "ej": [
+      {
+       "gu": "તે શિક્ષક તરીકે કામ કરે છે.",
+       "es": "Trabaja de maestro.",
+       "audio": "audios/cualva/cv_pramane_jevu_e5.mp3",
+       "lee": "1.4.3"
+      },
+      {
+       "gu": "મેં આ ભેટ તરીકે આપ્યું.",
+       "es": "Lo di de regalo.",
+       "audio": "audios/cualva/cv_pramane_jevu_e6.mp3",
+       "lee": "1.3.3"
+      }
+     ]
+    }
+   ],
+   "nota": "El español dice «como» para las tres. Pregúntate: ¿sigo lo que dijo alguien (પ્રમાણે), me parezco (જેવું) o es un papel (તરીકે)?",
+   "bloques": [
+    "pramane",
+    "jevu",
+    "tarike"
+   ],
+   "items": [
+    {
+     "gu": "ડૉક્ટરના કહ્યા ___ દવા લો.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવી",
+      "તરીકે"
+     ],
+     "ok": "પ્રમાણે",
+     "oye": "પ્રમાણે",
+     "es": "Tome la medicina como le dijo el doctor.",
+     "por": "Sigue lo que dijo el doctor: પ્રમાણે.",
+     "completa": "ડૉક્ટરના કહ્યા પ્રમાણે દવા લો.",
+     "audio": "audios/cualva/cv_pramane_jevu_1.mp3",
+     "lee": "1.4.3"
+    },
+    {
+     "gu": "તે બિલકુલ તેની મા ___ છે.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવી",
+      "તરીકે"
+     ],
+     "ok": "જેવી",
+     "oye": "જેવી",
+     "es": "Es igualita a su mamá.",
+     "por": "Se parece: જેવી.",
+     "completa": "તે બિલકુલ તેની મા જેવી છે.",
+     "audio": "audios/cualva/cv_pramane_jevu_2.mp3",
+     "lee": "1.2.3"
+    },
+    {
+     "gu": "તે ત્યાં ડ્રાઇવર ___ કામ કરે છે.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવો",
+      "તરીકે"
+     ],
+     "ok": "તરીકે",
+     "oye": "તરીકે",
+     "es": "Allí trabaja de chofer.",
+     "por": "Su papel: તરીકે.",
+     "completa": "તે ત્યાં ડ્રાઇવર તરીકે કામ કરે છે.",
+     "audio": "audios/cualva/cv_pramane_jevu_3.mp3",
+     "lee": "1.4.2"
+    },
+    {
+     "gu": "બધું યોજના ___ થયું.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવું",
+      "તરીકે"
+     ],
+     "ok": "પ્રમાણે",
+     "oye": "પ્રમાણે",
+     "es": "Todo salió según el plan.",
+     "por": "Sigue el plan: પ્રમાણે.",
+     "completa": "બધું યોજના પ્રમાણે થયું.",
+     "audio": "audios/cualva/cv_pramane_jevu_4.mp3",
+     "lee": "1.3.2"
+    },
+    {
+     "gu": "તમારો અવાજ તમારા પિતા ___ છે.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવો",
+      "તરીકે"
+     ],
+     "ok": "જેવો",
+     "oye": "જેવો",
+     "es": "Su voz se parece a la de su papá.",
+     "por": "Se parece: જેવો (અવાજ es masculina).",
+     "completa": "તમારો અવાજ તમારા પિતા જેવો છે.",
+     "audio": "audios/cualva/cv_pramane_jevu_5.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "હું અહીં મહેમાન ___ આવી છું.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવી",
+      "તરીકે"
+     ],
+     "ok": "તરીકે",
+     "oye": "તરીકે",
+     "es": "Vine aquí de invitada.",
+     "por": "Su papel: તરીકે.",
+     "completa": "હું અહીં મહેમાન તરીકે આવી છું.",
+     "audio": "audios/cualva/cv_pramane_jevu_6.mp3",
+     "lee": "1.2.1"
+    },
+    {
+     "gu": "તમારી ઇચ્છા ___ કરો.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવું",
+      "તરીકે"
+     ],
+     "ok": "પ્રમાણે",
+     "oye": "પ્રમાણે",
+     "es": "Hágalo como usted quiera.",
+     "por": "Sigue lo que usted quiere: પ્રમાણે.",
+     "completa": "તમારી ઇચ્છા પ્રમાણે કરો.",
+     "audio": "audios/cualva/cv_pramane_jevu_7.mp3",
+     "lee": "1.4.3"
+    },
+    {
+     "gu": "આ ફળ કેરી ___ લાગે છે.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવું",
+      "તરીકે"
+     ],
+     "ok": "જેવું",
+     "oye": "જેવું",
+     "es": "Esta fruta sabe parecido al mango.",
+     "por": "Se parece: જેવું.",
+     "completa": "આ ફળ કેરી જેવું લાગે છે.",
+     "audio": "audios/cualva/cv_pramane_jevu_8.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "મેં આ પુસ્તક ભેટ ___ આપ્યું.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવું",
+      "તરીકે"
+     ],
+     "ok": "તરીકે",
+     "oye": "તરીકે",
+     "es": "Di este libro de regalo.",
+     "por": "Su papel: de regalo, તરીકે.",
+     "completa": "મેં આ પુસ્તક ભેટ તરીકે આપ્યું.",
+     "audio": "audios/cualva/cv_pramane_jevu_9.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "ઈસુના શિક્ષણ ___ જીવો.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવું",
+      "તરીકે"
+     ],
+     "ok": "પ્રમાણે",
+     "oye": "પ્રમાણે",
+     "es": "Viva según lo que enseñó Jesús.",
+     "por": "Sigue lo que enseñó: પ્રમાણે.",
+     "completa": "ઈસુના શિક્ષણ પ્રમાણે જીવો.",
+     "audio": "audios/cualva/cv_pramane_jevu_10.mp3",
+     "lee": "1.4.3"
+    },
+    {
+     "gu": "તેમનું ઘર મહેલ ___ છે.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવું",
+      "તરીકે"
+     ],
+     "ok": "જેવું",
+     "oye": "જેવું",
+     "es": "Su casa parece un palacio.",
+     "por": "Se parece: જેવું.",
+     "completa": "તેમનું ઘર મહેલ જેવું છે.",
+     "audio": "audios/cualva/cv_pramane_jevu_11.mp3",
+     "lee": "1.4.1"
+    },
+    {
+     "gu": "તે અમારા ગામમાં ડૉક્ટર ___ આવ્યા.",
+     "ops": [
+      "પ્રમાણે",
+      "જેવા",
+      "તરીકે"
+     ],
+     "ok": "તરીકે",
+     "oye": "તરીકે",
+     "es": "Llegó a nuestro pueblo de médico.",
+     "por": "Su papel: તરીકે.",
+     "completa": "તે અમારા ગામમાં ડૉક્ટર તરીકે આવ્યા.",
+     "audio": "audios/cualva/cv_pramane_jevu_12.mp3",
+     "lee": "1.4.3"
+    }
+   ]
+  },
+  {
+   "id": "shikhvu",
+   "tit": "શીખવું / શીખવવું · સમજવું / સમજાવવું",
+   "que": "aprender · enseñar; entender · explicar",
+   "tipo": "sentido",
+   "lee": "1.3.1",
+   "reglas": [
+    {
+     "op": "શીખવું",
+     "txt": "«aprender»: lo hace uno mismo.",
+     "ej": [
+      {
+       "gu": "હું ગુજરાતી શીખું છું.",
+       "es": "Aprendo gujarati.",
+       "audio": "audios/cualva/cv_shikhvu_e1.mp3",
+       "lee": "1.3.1"
+      },
+      {
+       "gu": "બાળકો ઝડપથી શીખે છે.",
+       "es": "Los niños aprenden rápido.",
+       "audio": "audios/cualva/cv_shikhvu_e2.mp3",
+       "lee": "1.4.1"
+      }
+     ]
+    },
+    {
+     "op": "શીખવવું",
+     "txt": "«enseñar»: hace que otro aprenda (con -વ).",
+     "ej": [
+      {
+       "gu": "તે બાળકોને બાઇબલ શીખવે છે.",
+       "es": "Les enseña la Biblia a los niños.",
+       "audio": "audios/cualva/cv_shikhvu_e3.mp3",
+       "lee": "1.3.3"
+      },
+      {
+       "gu": "મારી મા મને રસોઈ શીખવે છે.",
+       "es": "Mi mamá me enseña a cocinar.",
+       "audio": "audios/cualva/cv_shikhvu_e4.mp3",
+       "lee": "1.3.1"
+      }
+     ]
+    },
+    {
+     "op": "સમજવું",
+     "txt": "«entender»: lo hace uno mismo.",
+     "ej": [
+      {
+       "gu": "હું તમારી વાત સમજું છું.",
+       "es": "Entiendo lo que dice.",
+       "audio": "audios/cualva/cv_shikhvu_e5.mp3",
+       "lee": "1.2.2"
+      },
+      {
+       "gu": "હવે હું સમજી.",
+       "es": "Ahora entendí.",
+       "audio": "audios/cualva/cv_shikhvu_e6.mp3",
+       "lee": "1.2.2"
+      }
+     ]
+    },
+    {
+     "op": "સમજાવવું",
+     "txt": "«explicar»: hace que otro entienda (con -આવ).",
+     "ej": [
+      {
+       "gu": "મને સમજાવો.",
+       "es": "Explíqueme.",
+       "audio": "audios/cualva/cv_shikhvu_e7.mp3",
+       "lee": "1.2.2"
+      },
+      {
+       "gu": "શિક્ષક દાખલો આપીને સમજાવે છે.",
+       "es": "El maestro explica con un ejemplo.",
+       "audio": "audios/cualva/cv_shikhvu_e8.mp3",
+       "lee": "1.4.3"
+      }
+     ]
+    }
+   ],
+   "nota": "Con -વ o -આવ en medio, uno hace que otro aprenda o entienda: શીખ → શીખવ, સમજ → સમજાવ. El que aprende va con -ને: મને, બાળકોને.",
+   "bloques": [
+    "ta-shikhvu"
+   ],
+   "items": [
+    {
+     "gu": "મારા પિતા મને તરતાં ___ છે.",
+     "ops": [
+      "શીખે",
+      "શીખવે"
+     ],
+     "ok": "શીખવે",
+     "oye": "શીખવે",
+     "es": "Mi papá me enseña a nadar.",
+     "por": "Hace que yo aprenda: શીખવે.",
+     "completa": "મારા પિતા મને તરતાં શીખવે છે.",
+     "audio": "audios/cualva/cv_shikhvu_1.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "તમે ગુજરાતી ક્યાં ___?",
+     "ops": [
+      "શીખ્યા",
+      "શીખવ્યા"
+     ],
+     "ok": "શીખ્યા",
+     "oye": "શીખ્યા",
+     "es": "¿Dónde aprendió gujarati?",
+     "por": "Lo aprendió usted: શીખ્યા.",
+     "completa": "તમે ગુજરાતી ક્યાં શીખ્યા?",
+     "audio": "audios/cualva/cv_shikhvu_2.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "કૃપા કરીને મને ___.",
+     "ops": [
+      "સમજો",
+      "સમજાવો"
+     ],
+     "ok": "સમજાવો",
+     "oye": "સમજાવો",
+     "es": "Por favor, explíqueme.",
+     "por": "Que yo entienda: સમજાવો.",
+     "completa": "કૃપા કરીને મને સમજાવો.",
+     "audio": "audios/cualva/cv_shikhvu_3.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "હવે હું તમારી વાત ___ છું.",
+     "ops": [
+      "સમજું",
+      "સમજાવું"
+     ],
+     "ok": "સમજું",
+     "oye": "સમજું",
+     "es": "Ahora entiendo lo que dice.",
+     "por": "Lo entiendo yo: સમજું.",
+     "completa": "હવે હું તમારી વાત સમજું છું.",
+     "audio": "audios/cualva/cv_shikhvu_4.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "આપણે ભૂલોમાંથી ___ છીએ.",
+     "ops": [
+      "શીખીએ",
+      "શીખવીએ"
+     ],
+     "ok": "શીખીએ",
+     "oye": "શીખીએ",
+     "es": "Aprendemos de los errores.",
+     "por": "Lo aprendemos nosotros: શીખીએ.",
+     "completa": "આપણે ભૂલોમાંથી શીખીએ છીએ.",
+     "audio": "audios/cualva/cv_shikhvu_5.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "શિક્ષક ચિત્ર બતાવીને ___ છે.",
+     "ops": [
+      "સમજે",
+      "સમજાવે"
+     ],
+     "ok": "સમજાવે",
+     "oye": "સમજાવે",
+     "es": "El maestro explica con un dibujo.",
+     "por": "Que otros entiendan: સમજાવે.",
+     "completa": "શિક્ષક ચિત્ર બતાવીને સમજાવે છે.",
+     "audio": "audios/cualva/cv_shikhvu_6.mp3",
+     "lee": "1.4.3"
+    },
+    {
+     "gu": "હું મારા દીકરાને વાંચતાં ___ છું.",
+     "ops": [
+      "શીખું",
+      "શીખવું"
+     ],
+     "ok": "શીખવું",
+     "oye": "શીખવું",
+     "es": "Le enseño a leer a mi hijo.",
+     "por": "Hago que él aprenda: શીખવું.",
+     "completa": "હું મારા દીકરાને વાંચતાં શીખવું છું.",
+     "audio": "audios/cualva/cv_shikhvu_7.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "શું તમે મને આ ___ શકો?",
+     "ops": [
+      "સમજી",
+      "સમજાવી"
+     ],
+     "ok": "સમજાવી",
+     "oye": "સમજાવી",
+     "es": "¿Me puede explicar esto?",
+     "por": "Que yo entienda: સમજાવી.",
+     "completa": "શું તમે મને આ સમજાવી શકો?",
+     "audio": "audios/cualva/cv_shikhvu_8.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "બાળકો રમતાં રમતાં ___ છે.",
+     "ops": [
+      "શીખે",
+      "શીખવે"
+     ],
+     "ok": "શીખે",
+     "oye": "શીખે",
+     "es": "Los niños aprenden jugando.",
+     "por": "Lo aprenden ellos: શીખે.",
+     "completa": "બાળકો રમતાં રમતાં શીખે છે.",
+     "audio": "audios/cualva/cv_shikhvu_9.mp3",
+     "lee": "1.3.3"
+    },
+    {
+     "gu": "મારી વાત કોઈ ___ નથી.",
+     "ops": [
+      "સમજતું",
+      "સમજાવતું"
+     ],
+     "ok": "સમજતું",
+     "oye": "સમજતું",
+     "es": "Nadie entiende lo que digo.",
+     "por": "Entender: સમજતું.",
+     "completa": "મારી વાત કોઈ સમજતું નથી.",
+     "audio": "audios/cualva/cv_shikhvu_10.mp3",
+     "lee": "1.2.2"
+    },
+    {
+     "gu": "યહોવા આપણને પ્રેમથી ___ છે.",
+     "ops": [
+      "શીખે",
+      "શીખવે"
+     ],
+     "ok": "શીખવે",
+     "oye": "શીખવે",
+     "es": "Jehová nos enseña con amor.",
+     "por": "Hace que aprendamos: શીખવે.",
+     "completa": "યહોવા આપણને પ્રેમથી શીખવે છે.",
+     "audio": "audios/cualva/cv_shikhvu_11.mp3",
+     "lee": "1.3.1"
+    },
+    {
+     "gu": "તમે બહુ સારી રીતે ___ છો.",
+     "ops": [
+      "સમજો",
+      "સમજાવો"
+     ],
+     "ok": "સમજાવો",
+     "oye": "સમજાવો",
+     "es": "Usted explica muy bien.",
+     "por": "Hace que otros entiendan: સમજાવો.",
+     "completa": "તમે બહુ સારી રીતે સમજાવો છો.",
+     "audio": "audios/cualva/cv_shikhvu_12.mp3",
+     "lee": "1.2.3"
+    }
+   ]
   }
  ]
 }

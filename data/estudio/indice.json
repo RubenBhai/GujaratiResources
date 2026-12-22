@@ -100,6 +100,12 @@
      "titulo": "De cosa a cualidad, y al revés: -ી",
      "desc": "<g>સુખ → સુખી</g>, <g>ખુશ → ખુશી</g>.",
      "listo": true
+    },
+    {
+     "id": "familia-mente",
+     "titulo": "Cómo se hace algo: -થી, -પણે, -પૂર્વક",
+     "desc": "<g>પ્રેમ → પ્રેમથી</g>, <g>સારું → સારી રીતે</g>.",
+     "listo": true
     }
    ]
   },

@@ -1,0 +1,244 @@
+{
+ "id": "familia-mente",
+ "titulo": "Cómo se hace algo: -થી, -પણે, -પૂર્વક",
+ "objetivos": [
+  "Decir cómo se hace algo: «con cuidado», «fácilmente», «bien».",
+  "Reconocer <g>-પણે</g> y <g>-પૂર્વક</g> en lo que se lee."
+ ],
+ "bloques": [
+  {
+   "tipo": "p",
+   "t": "En español muchas veces se dice con «-mente»: «atentamente», «fácilmente». El gujarati tiene varias maneras, y una es la más común por mucho."
+  },
+  {
+   "tipo": "sec",
+   "t": "1. La cosa + -થી: lo más común"
+  },
+  {
+   "tipo": "p",
+   "t": "Se toma la cosa (el amor, la paciencia) y se le pega <g>-થી</g>, el mismo de <g>બાઇબલમાંથી</g>. Aquí es «con»: «con amor», «con paciencia»."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "La cosa",
+    "Con -થી",
+    "En español"
+   ],
+   "filas": [
+    [
+     "<g>પ્રેમ</g> amor",
+     "<g>પ્રેમથી</g>",
+     "con cariño"
+    ],
+    [
+     "<g>ધ્યાન</g> atención",
+     "<g>ધ્યાનથી</g>",
+     "con atención"
+    ],
+    [
+     "<g>ધીરજ</g> paciencia",
+     "<g>ધીરજથી</g>",
+     "con paciencia"
+    ],
+    [
+     "<g>ખુશી</g> alegría",
+     "<g>ખુશીથી</g>",
+     "con gusto"
+    ],
+    [
+     "<g>હિંમત</g> valor",
+     "<g>હિંમતથી</g>",
+     "con valor"
+    ],
+    [
+     "<g>સહેલાઈ</g> facilidad",
+     "<g>સહેલાઈથી</g>",
+     "fácilmente"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તેમણે ધ્યાનથી સાંભળ્યું.",
+     "lit": "él-(por) · atención-con · escuchado",
+     "es": "Escuchó con atención."
+    },
+    {
+     "gu": "બાળકો સાથે ધીરજથી વાત કરો.",
+     "lit": "niños · con · paciencia-con · conversación · haga",
+     "es": "Hable con paciencia con los niños."
+    },
+    {
+     "gu": "હું ખુશીથી તમને મદદ કરીશ.",
+     "lit": "yo · alegría-con · a usted · ayuda · haré",
+     "es": "Con gusto lo ayudo."
+    }
+   ]
+  },
+  {
+   "tipo": "ojo",
+   "t": "Con <g>દિલ</g> casi siempre va <g>પૂરા</g>: <g>પૂરા દિલથી</g>, «de todo corazón». Se oye mucho en las reuniones: <g>પૂરા દિલથી યહોવાને પ્રેમ કરીએ</g>."
+  },
+  {
+   "tipo": "sec",
+   "t": "2. Cómo es + રીતે"
+  },
+  {
+   "tipo": "p",
+   "t": "Con las palabras que dicen cómo es algo (bueno, regular, distinto) se usa <g>રીતે</g>, «de manera»: <g>સારી રીતે</g> es «bien», palabra por palabra «de buena manera». <g>રીત</g> es femenina; por eso <g>સારી</g>."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Cómo es",
+    "Con રીતે",
+    "En español"
+   ],
+   "filas": [
+    [
+     "<g>સારું</g> bueno",
+     "<g>સારી રીતે</g>",
+     "bien"
+    ],
+    [
+     "<g>નિયમિત</g> regular",
+     "<g>નિયમિત રીતે</g>",
+     "con regularidad"
+    ],
+    [
+     "<g>અલગ</g> distinto",
+     "<g>અલગ રીતે</g>",
+     "de otra manera"
+    ],
+    [
+     "<g>પૂરું</g> completo",
+     "<g>પૂરી રીતે</g>",
+     "por completo"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "તમે બહુ સારી રીતે સમજાવ્યું.",
+     "lit": "usted · muy · buena · manera-en · explicado",
+     "es": "Lo explicó muy bien."
+    },
+    {
+     "gu": "અમે નિયમિત રીતે મળીએ છીએ.",
+     "lit": "nosotros · regular · manera-en · nos reunimos · estamos",
+     "es": "Nos reunimos con regularidad."
+    }
+   ]
+  },
+  {
+   "tipo": "sec",
+   "t": "3. Lo que se lee: -પણે y -પૂર્વક"
+  },
+  {
+   "tipo": "p",
+   "t": "En las publicaciones y en los discursos salen dos finales más. En la conversación se oyen poco: basta reconocerlos."
+  },
+  {
+   "tipo": "tabla",
+   "cab": [
+    "Final",
+    "Va con",
+    "Ejemplos"
+   ],
+   "filas": [
+    [
+     "<g>-પણે</g>",
+     "cómo es (la cualidad)",
+     "<g>સ્પષ્ટપણે</g> claramente · <g>પ્રામાણિકપણે</g> honestamente · <g>સંપૂર્ણપણે</g> por completo"
+    ],
+    [
+     "<g>-પૂર્વક</g>",
+     "la cosa, como <g>-થી</g>",
+     "<g>ધ્યાનપૂર્વક</g> atentamente · <g>બુદ્ધિપૂર્વક</g> con sabiduría"
+    ]
+   ]
+  },
+  {
+   "tipo": "ej",
+   "items": [
+    {
+     "gu": "બાઇબલ આ વિશે સ્પષ્ટપણે જણાવે છે.",
+     "lit": "Biblia · esto · sobre · claramente · da a conocer · está",
+     "es": "La Biblia lo dice claramente."
+    },
+    {
+     "gu": "આ લેખ ધ્યાનપૂર્વક વાંચો.",
+     "lit": "este · artículo · atención-con · lea",
+     "es": "Lea este artículo con atención.",
+     "nota": "<g>ધ્યાનથી</g> y <g>ધ્યાનપૂર્વક</g> dicen lo mismo; la segunda suena a libro. Al hablar: <g>ધ્યાનથી</g>."
+    }
+   ]
+  },
+  {
+   "tipo": "clave",
+   "t": "Para decir cómo se hace algo: la cosa + <g>-થી</g> (<g>પ્રેમથી</g>) o cómo es + <g>રીતે</g> (<g>સારી રીતે</g>). <g>-પણે</g> y <g>-પૂર્વક</g> son de lo escrito: basta reconocerlos."
+  }
+ ],
+ "practica": [
+  {
+   "tipo": "elige",
+   "q": "<g>મારી વાત ___ સાંભળો.</g> (Escuche con atención lo que le digo.)",
+   "ops": [
+    "ધ્યાન",
+    "ધ્યાનથી"
+   ],
+   "ok": 1,
+   "exp": "Cómo se escucha: la cosa + <g>-થી</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "«Usted canta muy bien»:",
+   "ops": [
+    "તમે બહુ સારી રીતે ગાઓ છો.",
+    "તમે બહુ સારુંથી ગાઓ છો."
+   ],
+   "ok": 0,
+   "exp": "Con lo que dice cómo es, <g>રીતે</g>: <g>સારી રીતે</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>તેમની સાથે ___ વર્તો.</g> (Trátelos con cariño.)",
+   "ops": [
+    "પ્રેમથી",
+    "પ્રેમ રીતે"
+   ],
+   "ok": 0,
+   "exp": "<g>પ્રેમ</g> es la cosa: <g>પ્રેમથી</g>."
+  },
+  {
+   "tipo": "elige",
+   "q": "<g>સ્પષ્ટપણે</g> quiere decir…",
+   "ops": [
+    "claramente",
+    "la claridad"
+   ],
+   "ok": 0,
+   "exp": "<g>-પણે</g> dice cómo se hace algo."
+  },
+  {
+   "tipo": "elige",
+   "q": "Al hablar, «con atención» se dice casi siempre:",
+   "ops": [
+    "ધ્યાનથી",
+    "ધ્યાનપૂર્વક"
+   ],
+   "ok": 0,
+   "exp": "Las dos dicen lo mismo, pero <g>ધ્યાનપૂર્વક</g> suena a libro."
+  },
+  {
+   "tipo": "traduce",
+   "es": "Con gusto lo ayudo.",
+   "gu": "હું ખુશીથી તમને મદદ કરીશ."
+  }
+ ]
+}
