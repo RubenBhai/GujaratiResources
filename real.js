@@ -2,7 +2,8 @@
    Pedido de Rubén (18-dic): audios de gente real con «un rol muy relevante en las lecciones, ejercicios de comprensión de audio real».
    Diseño: _claude/recursos_progresivos/conceptos/DISENO_CONCEPTOS.md, parte 7. Datos: data/real/clips.json (recursos/real/construir_clips.py).
    Audios: audios/real/ (IndicVoices, AI4Bharat · CC BY 4.0; «nuestra voz»: Sarvam, solo en clips escogidos —Rubén, 21-dic 17:47—).
-   ?leccion=1.3.1  los clips de esa lección, del más lento al más rápido (desde «Pasos finales para pensar en Gujarati»)
+   ?leccion=1.3.1  los clips de esa lección, del más lento al más rápido (desde «Pasos finales para pensar en Gujarati»);
+                   si la lección no tiene propios, los de las dos anteriores (data «recicla»; 22-dic, versión 123)
    #c/<id>         un clip solo (desde la lista) · #creditos  la página de créditos
    (nada)          la lista: todos los clips con «👂 conoces N de cada 10 palabras», ⭐ y «Solo lo de mis lecciones»
    Cada clip: 1. Escucha sin texto (también más lento; hasta 3 veces) · 2. ¿Qué oíste? (3 opciones) · 3. Míralo (texto, traducción y,
@@ -61,6 +62,8 @@
     var c = D.clips[S.ids[S.i]], n = S.ids.length, h = '';
     document.title = '🎧 Voces reales · Piensa en Gujarati';
     h += '<span class="badge">' + (LEC ? 'Lección ' + E(LEC) + ' · ' : '') + 'Gujarati real</span><h1>🎧 Voces reales</h1>';
+    var rec = LEC && D.recicla && D.recicla[LEC];   // la lección no tiene voces propias: repasa las de las anteriores (diseño, parte 7)
+    if (rec && S.fase === 1 && S.i === 0) h += '<p class="rl-rec">🔁 Repaso: voces de la lección ' + rec.map(E).join(' y ') + '</p>';
     if (n > 1) h += '<div class="cv-prog"><span style="width:' + Math.round(S.i / n * 100) + '%"></span></div><p class="cv-n">Audio ' + (S.i + 1) + ' de ' + n + '</p>';
     h += '<ol class="rl-pasos">' + ['Escucha', '¿Qué oíste?', 'Míralo', 'Otra vez'].map(function (t, k) {
       return '<li class="' + (k + 1 === S.fase ? 'on' : k + 1 < S.fase ? 'ya' : '') + '">' + E(t) + '</li>'; }).join('') + '</ol>';
@@ -135,7 +138,8 @@
     callar();
     document.title = '🎧 Gujarati real · Piensa en Gujarati';
     var ids = [];
-    Object.keys(D.lecciones).sort(function (a, b) { return idx(a) - idx(b); }).forEach(function (L) { ids = ids.concat(D.lecciones[L]); });
+    Object.keys(D.lecciones).filter(function (L) { return !(D.recicla && D.recicla[L]); })   // las prestadas ya salen en su lección
+      .sort(function (a, b) { return idx(a) - idx(b); }).forEach(function (L) { ids = ids.concat(D.lecciones[L]); });
     var solo = HL && HL.solo('real'), mios = ids.filter(function (i) { return deTusLecciones(D.clips[i]); });
     var vis = solo ? mios : ids;
     var h = '<span class="badge">Gente real</span><h1>🎧 Gujarati real</h1>' +

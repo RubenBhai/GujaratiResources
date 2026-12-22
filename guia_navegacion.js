@@ -70,23 +70,32 @@
       // X.X.R (Claude, 20-nov-2026): enlaces propios de la lección
       if(data.enlaces && data.enlaces.length){
         var sec = document.createElement('section');
-        sec.className = 'guia-card tema-pensar';
+        sec.className = 'guia-card tema-pensar rep-enlaces';
         sec.innerHTML = '<div class="card-icon">🧩</div><h2>' + (data.enlaces_titulo || 'Repaso') + '</h2><div class="card-links">' +
           data.enlaces.map(function(e){ return '<a class="link-item" href="' + e.href + '">' + e.texto + '</a>'; }).join('') + '</div>';
         var cont = document.querySelector('.guia-container');
         if(cont) cont.insertBefore(sec, cont.firstChild);
       }
+      vocesReales();
     })
     .catch(function(){
       // Sin JSON de visibilidad → todos los botones y secciones visibles por defecto
+      vocesReales();
     });
 
-  /* ── «🎧 Voces reales» (Claude, 21-dic-2026, entrega 6): solo si la lección tiene (data/real/clips.json) ── */
-  fetch('data/real/clips.json', { cache: 'no-store' })
-    .then(function(r){ return r.ok ? r.json() : null; })
-    .then(function(d){
-      var ids = d && d.lecciones && d.lecciones[_lec], el = document.getElementById('link-real');
-      if(el && ids && ids.length){ el.href = 'real.html?leccion=' + _lec; el.style.display = ''; }
-    })
-    .catch(function(){});
+  /* ── «🎧 Voces reales» (Claude, 21-dic-2026, entrega 6): solo si la lección tiene (data/real/clips.json). Se llama cuando ya está
+     armado el mapa: en un repaso (X.X.R, sin «Pensar en Gujarati») va dentro de su tarjeta de enlaces (versión 123) ── */
+  function vocesReales(){
+    fetch('data/real/clips.json', { cache: 'no-store' })
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        var ids = d && d.lecciones && d.lecciones[_lec];
+        if(!ids || !ids.length) return;
+        var href = 'real.html?leccion=' + _lec, rep = document.querySelector('.rep-enlaces .card-links');
+        if(rep){ var a = document.createElement('a'); a.className = 'link-item'; a.href = href; a.textContent = '🎧 Voces reales'; rep.appendChild(a); return; }
+        var el = document.getElementById('link-real');
+        if(el){ el.href = href; el.style.display = ''; }
+      })
+      .catch(function(){});
+  }
 })();

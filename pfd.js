@@ -190,54 +190,67 @@
   }
 
   /* ── diálogos ── */
+  function quienesDe(d) { var q = []; d.lineas.forEach(function (l) { if (q.indexOf(l.quien) < 0) q.push(l.quien); }); return q; }
+  function cabDialogo(d) {   // situación, título, la marca de letras si todavía no se lee y «Aquí practicas»
+    var lejos = !HL.puede(d.lee);
+    return '<div class="cab"><div><div class="quien" style="color:var(--saffron);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">' + E(D.situaciones[d.sit] || '') + '</div>' +
+      '<div class="tit">' + E(d.titulo) + '</div>' + (lejos ? HL.marca(d.lee) : '') +
+      (window.EnFrases ? EnFrases.dialogo(d.lineas.map(function (l) { return l.gu; }), 'Aquí practicas', 3) : '') + '</div></div>';   // 21-dic-2026, entrega 5
+  }
+  function avsDe(d) { var q = quienesDe(d); return '<div class="avs">' + q.map(avatar).join('') + '<span class="nombres">' + q.map(E).join(' · ') + '</span></div>'; }
+  /* 21-dic-2026 (Rubén, 21:20: «Siiiii»): la lista queda corta y cada diálogo se abre en su propia pantalla (#dialogos/<id>), como en los
+     Diálogos maestros: «← Diálogos», el anterior y el siguiente (de la lista con los filtros de ahora). Antes se abría ahí mismo (<details>). */
   function dialogos() {
     parar();
     document.getElementById('nav-atras').href = '#';
     var h = '<span class="badge">Diálogos</span><h1>Escucha la conversación</h1>' + filtrosHtml(true);
     var ds = junta('dialogos', true);
     if (!ds.length) { $app.innerHTML = h + vacio(); enlazarFiltros(dialogos); return; }
-    ds.forEach(function (d, n) {
-      var quienes = []; d.lineas.forEach(function (l) { if (quienes.indexOf(l.quien) < 0) quienes.push(l.quien); });
-      var lejos = !HL.puede(d.lee);
-      h += '<div class="dlg' + (lejos ? ' hl-lejos' : '') + '" data-d="' + n + '"><div class="cab"><div><div class="quien" style="color:var(--saffron);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">' + E(D.situaciones[d.sit] || '') + '</div>' +
-        '<div class="tit">' + E(d.titulo) + '</div>' + (lejos ? HL.marca(d.lee) : '') +
-        (window.EnFrases ? EnFrases.dialogo(d.lineas.map(function (l) { return l.gu; }), 'Aquí practicas', 3) : '') + '</div></div>' +   // 21-dic-2026, entrega 5
-        '<div class="avs">' + quienes.map(avatar).join('') + '<span class="nombres">' + quienes.map(E).join(' · ') + '</span></div>' +
-        '<div class="acc"><button class="btn sec todo" data-d="' + n + '">▶ Escuchar todo</button><button class="btn sec ocultar" data-d="' + n + '">🙈 Ocultar español</button></div>' +
-        '<details><summary>Ver el diálogo (' + d.lineas.length + ' líneas)</summary>' +
-        d.lineas.map(function (x, i) {
-          var c = (D.personajes[x.quien] || {}).color || 'var(--saffron)';
-          return '<div class="item" data-i="' + i + '"><div class="tx"><div class="quien" style="color:' + E(c) + '">' + E(x.quien) + '</div><div class="gu">' + E(x.gu) +
-            '</div><div class="es2">' + E(x.es) + '</div></div>' + (x.audio ? '<button class="play" data-a="' + E(x.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
-        }).join('') + '</details></div>';
+    ds.forEach(function (d) {
+      h += '<div class="dlg' + (HL.puede(d.lee) ? '' : ' hl-lejos') + '">' + cabDialogo(d) + avsDe(d) +   // «Aquí practicas» trae enlaces: la tarjeta no es un enlace
+        '<a class="btn sec dlg-ver" href="#dialogos/' + encodeURIComponent(d.id) + '">Ver el diálogo (' + d.lineas.length + ' líneas) →</a></div>';
     });
-    $app.innerHTML = h; enlazarFiltros(dialogos); enlazarPlays($app);
-    $app.querySelectorAll('.btn.todo').forEach(function (b) {
-      b.onclick = function () {
-        var caja = b.closest('.dlg');
-        if (b.classList.contains('on')) { parar(); b.classList.remove('on'); b.textContent = '▶ Escuchar todo'; return; }
-        parar(); $app.querySelectorAll('.btn.todo.on').forEach(function (x) { x.classList.remove('on'); x.textContent = '▶ Escuchar todo'; });
-        caja.querySelector('details').open = true;
-        b.classList.add('on'); b.textContent = '■ Parar';
-        cola = Array.prototype.slice.call(caja.querySelectorAll('.item[data-i]'));
-        (function sig() {
-          $app.querySelectorAll('.item.activa').forEach(function (x) { x.classList.remove('activa'); });
-          var it = cola.shift();
-          if (!it) { b.classList.remove('on'); b.textContent = '▶ Escuchar todo'; return; }
-          var pl = it.querySelector('.play');
-          if (!pl) { sig(); return; }
-          it.classList.add('activa'); it.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-          oir(pl.dataset.a, pl, function () { if (b.classList.contains('on')) setTimeout(sig, 450); });
-        })();
-      };
-    });
-    $app.querySelectorAll('.btn.ocultar').forEach(function (b) {
-      b.onclick = function () {
-        var caja = b.closest('.dlg'), on = caja.classList.toggle('sin-es');
-        b.textContent = on ? '👁 Mostrar español' : '🙈 Ocultar español';
-        caja.querySelector('details').open = true;
-      };
-    });
+    $app.innerHTML = h; enlazarFiltros(dialogos);
+  }
+  function dialogo(id) {
+    parar();
+    var ds = junta('dialogos', true), n = -1, d = null;
+    ds.forEach(function (x, k) { if (x.id === id) { n = k; d = x; } });
+    if (!d) listos().forEach(function (t) { (t.dialogos || []).forEach(function (x) { if (x.id === id) d = Object.assign({ tramo: t }, x); }); });   // fuera de los filtros de ahora
+    if (!d) { location.replace('#dialogos'); return; }
+    document.getElementById('nav-atras').href = '#dialogos';
+    var ant = n > 0 ? ds[n - 1] : null, sig = n >= 0 && n + 1 < ds.length ? ds[n + 1] : null;
+    var h = '<span class="badge">Diálogo' + (n >= 0 ? ' ' + (n + 1) + ' de ' + ds.length : '') + '</span>' +
+      '<div class="dlg dlg-sola' + (HL.puede(d.lee) ? '' : ' hl-lejos') + '">' + cabDialogo(d) + avsDe(d) +
+      '<div class="acc"><button class="btn sec todo">▶ Escuchar todo</button><button class="btn sec ocultar">🙈 Ocultar español</button></div>' +
+      d.lineas.map(function (x, i) {
+        var c = (D.personajes[x.quien] || {}).color || 'var(--saffron)';
+        return '<div class="item" data-i="' + i + '"><div class="tx"><div class="quien" style="color:' + E(c) + '">' + E(x.quien) + '</div><div class="gu">' + E(x.gu) +
+          '</div><div class="es2">' + E(x.es) + '</div></div>' + (x.audio ? '<button class="play" data-a="' + E(x.audio) + '" aria-label="Escuchar">▶</button>' : '') + '</div>';
+      }).join('') + '</div>' +
+      '<div class="botones bq-nav">' + (ant ? '<a class="btn sec" href="#dialogos/' + encodeURIComponent(ant.id) + '">← ' + E(ant.titulo) + '</a>' : '') +
+      '<a class="btn sec" href="#dialogos">Todos los diálogos</a>' +
+      (sig ? '<a class="btn sec" href="#dialogos/' + encodeURIComponent(sig.id) + '">' + E(sig.titulo) + ' →</a>' : '') + '</div>';
+    $app.innerHTML = h; enlazarPlays($app);
+    var caja = $app.querySelector('.dlg'), b = $app.querySelector('.btn.todo');
+    b.onclick = function () {
+      if (b.classList.contains('on')) { parar(); b.classList.remove('on'); b.textContent = '▶ Escuchar todo'; return; }
+      parar(); b.classList.add('on'); b.textContent = '■ Parar';
+      cola = Array.prototype.slice.call(caja.querySelectorAll('.item[data-i]'));
+      (function sigue() {
+        $app.querySelectorAll('.item.activa').forEach(function (x) { x.classList.remove('activa'); });
+        var it = cola.shift();
+        if (!it) { b.classList.remove('on'); b.textContent = '▶ Escuchar todo'; return; }
+        var pl = it.querySelector('.play');
+        if (!pl) { sigue(); return; }
+        it.classList.add('activa'); it.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        oir(pl.dataset.a, pl, function () { if (b.classList.contains('on')) setTimeout(sigue, 450); });
+      })();
+    };
+    $app.querySelector('.btn.ocultar').onclick = function () {
+      var on = caja.classList.toggle('sin-es');
+      this.textContent = on ? '👁 Mostrar español' : '🙈 Ocultar español';
+    };
   }
 
   /* ── números ── */
@@ -268,7 +281,7 @@
     var r = location.hash.replace('#', '');
     window.scrollTo(0, 0);
     var off = document.getElementById('offline'); if (off) off.style.display = r ? 'none' : '';
-    if (r === 'palabras') palabras(); else if (r === 'frases') frases(); else if (r === 'dialogos') dialogos(); else if (r === 'numeros') numeros(); else if (r === 'clases') { location.replace('clases.html'); return; } else menu();
+    if (r === 'palabras') palabras(); else if (r === 'frases') frases(); else if (r === 'dialogos') dialogos(); else if (r.indexOf('dialogos/') === 0) dialogo(decodeURIComponent(r.slice(9))); else if (r === 'numeros') numeros(); else if (r === 'clases') { location.replace('clases.html'); return; } else menu();
   }
   Promise.all([fetch('data/pfd/tramos.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar(),

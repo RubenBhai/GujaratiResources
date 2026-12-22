@@ -138,3 +138,6 @@ body.claro .ejemplo { background:rgba(181,101,63,0.08); }
 .bq-uso-n { flex:0 0 auto; width:30px; height:30px; border-radius:50%; background:var(--saffron); color:var(--bg); display:inline-flex; align-items:center; justify-content:center; font-family:'Source Sans 3',sans-serif; font-size:1rem; font-weight:700; }
 .bq-uso-d { border-left-color:var(--saffron); }
 .bq-dlg-tit { color:var(--saffron); font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; margin:14px 0 8px; }
+/* 21-dic-2026 (Claude, versión 123): en «Palabra → Frase → Diálogo» cada diálogo se abre en su pantalla */
+.dlg .dlg-ver { display:block; margin-top:12px; text-align:center; text-decoration:none; }
+.dlg-sola .item { margin-top:8px; }
