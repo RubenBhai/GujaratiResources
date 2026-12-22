@@ -28,6 +28,12 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     document.getElementById('btn-fin-leccion').href = 'leccion_fin.html?leccion=' + _leccionRaw;
   })
+  .then(function(){   // 21-dic-2026 (Claude, entrega 6): «🎧 Voces reales», si la lección tiene; no cambia lo que cuenta para completarla
+    return fetch('data/real/clips.json', { cache: 'no-store' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+      var ids = d && d.lecciones && d.lecciones[_leccionRaw], b = document.getElementById('btn-real');
+      if(b && ids && ids.length){ b.href = 'real.html?leccion=' + _leccionRaw; b.style.display = ''; }
+    }).catch(function(){});
+  })
   .catch(function(){
     document.querySelector('.wrap').innerHTML =
       '<p class="error-carga">No se pudo cargar el contenido. Revisa tu conexión.</p>';

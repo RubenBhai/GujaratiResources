@@ -80,4 +80,13 @@
     .catch(function(){
       // Sin JSON de visibilidad → todos los botones y secciones visibles por defecto
     });
+
+  /* ── «🎧 Voces reales» (Claude, 21-dic-2026, entrega 6): solo si la lección tiene (data/real/clips.json) ── */
+  fetch('data/real/clips.json', { cache: 'no-store' })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(d){
+      var ids = d && d.lecciones && d.lecciones[_lec], el = document.getElementById('link-real');
+      if(el && ids && ids.length){ el.href = 'real.html?leccion=' + _lec; el.style.display = ''; }
+    })
+    .catch(function(){});
 })();
