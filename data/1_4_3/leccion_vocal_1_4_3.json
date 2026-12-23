@@ -88,13 +88,12 @@
       "tipo": "con_matra",
       "vocal": "conjuntiva",
       "matra": "ઞ",
-      "badge": "ઙ ઞ: nasales unidas a otra letra",
+      "badge": "ઞ: nasal unida a otra letra",
       "audios_secuencia": [
-        "audios/clase_1_1/audio_alfa_m_nga.mp3",
         "audios/clase_1_1/audio_alfa_m_nya.mp3",
         "audios/clase_1_1/audio_alfa_m_jnya.mp3"
       ],
-      "texto_boton": "Escucha ઙ, ઞ y જ્ઞ",
+      "texto_boton": "Escucha ઞ y જ્ઞ",
       "reto_flash_json": "Leccion_1_4_3_vo3",
       "ecuaciones": [
         {
