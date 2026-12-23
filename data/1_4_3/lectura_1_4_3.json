@@ -14,49 +14,49 @@
       "gujarati": "શનિવારે સવારે ભરત વહેલો ઊઠ્યો.",
       "espanol": "El sábado en la mañana, Bharat se levantó temprano.",
       "ini": 0.3,
-      "fin": 2.89
+      "fin": 2.7
     },
     {
       "id": 2,
       "gujarati": "સીમાએ તેને કહ્યું કે આજે પરેશભાઈ આવશે.",
       "espanol": "Seema le dijo que ese día vendría Paresh (literal: que hoy Paresh vendrá).",
-      "ini": 3.59,
-      "fin": 6.33
+      "ini": 3.4,
+      "fin": 6.29
     },
     {
       "id": 3,
       "gujarati": "પરેશભાઈ ભરત માટે ભેટમાં એક મૅગેઝિન લઈને આવ્યા.",
       "espanol": "Paresh llegó con una revista de regalo para Bharat (literal: tomando una revista de regalo vino).",
-      "ini": 7.03,
-      "fin": 10.61
+      "ini": 6.99,
+      "fin": 10.46
     },
     {
       "id": 4,
       "gujarati": "ભરતે પૂછ્યું કે શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે.",
       "espanol": "Bharat preguntó si de verdad Dios escucha las oraciones.",
-      "ini": 11.31,
-      "fin": 15.04
+      "ini": 11.16,
+      "fin": 14.8
     },
     {
       "id": 5,
       "gujarati": "પરેશભાઈએ તેને ગીતશાસ્ત્રમાંથી એક કલમ બતાવી.",
       "espanol": "Paresh le mostró un versículo de los Salmos.",
-      "ini": 15.74,
-      "fin": 19.28
+      "ini": 15.5,
+      "fin": 18.83
     },
     {
       "id": 6,
       "gujarati": "ચા પછી બંને બહાર ઝાડ નીચે બેઠા, અને પરેશભાઈએ યહોવાના સંગઠન વિશે વાત કરી.",
       "espanol": "Después del té, los dos se sentaron afuera, debajo del árbol, y Paresh habló de la organización de Jehová.",
-      "ini": 19.98,
-      "fin": 25.97
+      "ini": 19.53,
+      "fin": 25.55
     },
     {
       "id": 7,
       "gujarati": "પછી પરેશભાઈએ કહ્યું કે તે આવતા શનિવારે ફરી આવશે.",
       "espanol": "Después Paresh dijo que volvería el próximo sábado (literal: que vendrá otra vez el próximo sábado).",
-      "ini": 26.67,
-      "fin": 30.3
+      "ini": 26.25,
+      "fin": 30.18
     }
   ]
 }

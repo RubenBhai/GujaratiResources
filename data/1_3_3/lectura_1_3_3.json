@@ -14,35 +14,35 @@
       "gujarati": "શનિવારે વીણા અને સીમા બજારમાં મળે છે.",
       "espanol": "El sábado, Vina y Seema se encuentran en el mercado.",
       "ini": 0.3,
-      "fin": 3.94
+      "fin": 3.4
     },
     {
       "id": 2,
       "gujarati": "ગુરુવારે સીમાનો પહેલો બાઇબલ અભ્યાસ હતો.",
       "espanol": "El jueves fue el primer estudio bíblico de Seema.",
-      "ini": 4.64,
-      "fin": 7.68
+      "ini": 4.1,
+      "fin": 7.01
     },
     {
       "id": 3,
       "gujarati": "અભ્યાસ ઈશ્વરના નામ વિશે હતો, અને બધું સહેલું હતું.",
       "espanol": "El estudio fue sobre el nombre de Dios, y todo fue fácil.",
-      "ini": 8.38,
-      "fin": 12.71
+      "ini": 7.71,
+      "fin": 11.6
     },
     {
       "id": 4,
       "gujarati": "અભ્યાસ વખતે સીમાના પતિ નોકરીમાં હતા.",
       "espanol": "Durante el estudio, el esposo de Seema estaba en el trabajo.",
-      "ini": 13.41,
-      "fin": 16.15
+      "ini": 12.3,
+      "fin": 15.16
     },
     {
       "id": 5,
       "gujarati": "કાલે સીમા મનિષાને ત્યાં જમવા જશે અને તેમના માટે ફળ લઈ જશે.",
       "espanol": "Mañana Seema va a ir a comer a casa de Manisha y le va a llevar fruta.",
-      "ini": 16.85,
-      "fin": 21.43
+      "ini": 15.86,
+      "fin": 20.5
     }
   ]
 }

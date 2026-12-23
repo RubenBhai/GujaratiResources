@@ -14,35 +14,35 @@
       "gujarati": "મનિષા કહે છે: આજે અમારી સાથે જમવા આવો.",
       "espanol": "Manisha dice: «Vengan hoy a comer con nosotros».",
       "ini": 0.3,
-      "fin": 3.74
+      "fin": 3.68
     },
     {
       "id": 2,
       "gujarati": "પણ આજે વીણા પાસે સમય નથી.",
       "espanol": "Pero hoy Vina no tiene tiempo.",
-      "ini": 4.44,
-      "fin": 6.44
+      "ini": 4.38,
+      "fin": 6.7
     },
     {
       "id": 3,
       "gujarati": "વીણા કહે છે: મારે કામ પર જવું જોઈએ.",
       "espanol": "Vina dice: «Tengo que ir al trabajo».",
-      "ini": 7.14,
-      "fin": 9.54
+      "ini": 7.4,
+      "fin": 10.31
     },
     {
       "id": 4,
       "gujarati": "તો તેઓ રવિવારે જમવા આવશે.",
       "espanol": "Entonces vendrán a comer el domingo.",
-      "ini": 10.24,
-      "fin": 12.96
+      "ini": 11.01,
+      "fin": 13.04
     },
     {
       "id": 5,
       "gujarati": "રોહન અને રોશની પણ આવશે. રોશની તો હમણાંથી તૈયાર છે!",
       "espanol": "Rohan y Roshni también vendrán. ¡Roshni ya está lista desde ahora!",
-      "ini": 13.66,
-      "fin": 17.82
+      "ini": 13.74,
+      "fin": 17.83
     }
   ]
 }

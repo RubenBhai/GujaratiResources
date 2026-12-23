@@ -92,7 +92,7 @@
       "gujarati": "નમસ્તે, વીણા. તમે કેમ છો?",
       "espanol": "Hola, Vina. ¿Cómo está?",
       "ini": 0.3,
-      "fin": 2.48,
+      "fin": 2.36,
       "audio": "audios/clase_1_1/dialogo_1_1_3_01.mp3",
       "imagenFondo": "imagenes/Clase_1_1/D16_Dialogo_Fondo_1b.jpg",
       "Burbuja_Posicion": {
@@ -111,8 +111,8 @@
       "lado": "abajo",
       "gujarati": "નમસ્તે. હું સારી છું.",
       "espanol": "Hola. Estoy bien.",
-      "ini": 2.98,
-      "fin": 4.8,
+      "ini": 2.86,
+      "fin": 4.74,
       "audio": "audios/clase_1_1/dialogo_1_1_3_02.mp3",
       "Burbuja_Posicion": {
         "x": 886,
@@ -160,8 +160,8 @@
       "lado": "abajo",
       "gujarati": "આ તમારો છોકરો છે?",
       "espanol": "¿Este es su hijo?",
-      "ini": 5.3,
-      "fin": 6.9,
+      "ini": 5.24,
+      "fin": 6.51,
       "audio": "audios/clase_1_1/dialogo_1_1_3_03.mp3",
       "coordenada_escena": [
         {
@@ -216,8 +216,8 @@
       "lado": "abajo",
       "gujarati": "હા, આ મારો છોકરો છે. તેનું નામ રોહન છે.",
       "espanol": "Sí, es mi hijo. Se llama Rohan.",
-      "ini": 7.4,
-      "fin": 10.15,
+      "ini": 7.01,
+      "fin": 10.64,
       "audio": "audios/clase_1_1/dialogo_1_1_3_04.mp3",
       "coordenada_escena": [
         {
@@ -265,8 +265,8 @@
       "lado": "abajo",
       "gujarati": "અને આ તમારી છોકરી છે?",
       "espanol": "¿Y esta es su hija?",
-      "ini": 10.65,
-      "fin": 12.61,
+      "ini": 11.14,
+      "fin": 12.63,
       "audio": "audios/clase_1_1/dialogo_1_1_3_05.mp3",
       "coordenada_escena": [
         {
@@ -314,8 +314,8 @@
       "lado": "abajo",
       "gujarati": "હા, આ મારી છોકરી છે. તેનું નામ રોશની છે.",
       "espanol": "Sí, es mi hija. Se llama Roshni.",
-      "ini": 13.11,
-      "fin": 16.68,
+      "ini": 13.13,
+      "fin": 16.88,
       "audio": "audios/clase_1_1/dialogo_1_1_3_06.mp3",
       "coordenada_escena": [
         {
@@ -370,8 +370,8 @@
       "lado": "abajo",
       "gujarati": "નમસ્તે, રોશની! તારી ઉંમર શું છે?",
       "espanol": "¡Hola, Roshni! ¿Qué edad tienes?",
-      "ini": 17.18,
-      "fin": 20.17,
+      "ini": 17.38,
+      "fin": 19.86,
       "audio": "audios/clase_1_1/dialogo_1_1_3_07.mp3",
       "Burbuja_Posicion": {
         "x": 467,
@@ -412,8 +412,8 @@
       "lado": "abajo",
       "gujarati": "મારી ઉંમર સાત છે.",
       "espanol": "Tengo siete años.",
-      "ini": 20.67,
-      "fin": 22.75,
+      "ini": 20.36,
+      "fin": 21.66,
       "audio": "audios/clase_1_1/dialogo_1_1_3_08.mp3",
       "Burbuja_Posicion": {
         "x": 614,
@@ -461,8 +461,8 @@
       "lado": "abajo",
       "gujarati": "અને રોહન, તારી ઉંમર શું છે?",
       "espanol": "¿Y tú, Rohan, qué edad tienes?",
-      "ini": 23.25,
-      "fin": 25.41,
+      "ini": 22.16,
+      "fin": 24.16,
       "audio": "audios/clase_1_1/dialogo_1_1_3_09.mp3",
       "coordenada_escena": [
         {
@@ -503,8 +503,8 @@
       "lado": "abajo",
       "gujarati": "તેની ઉંમર છ છે!",
       "espanol": "¡Tiene seis años!",
-      "ini": 25.91,
-      "fin": 27.83,
+      "ini": 24.66,
+      "fin": 26.0,
       "audio": "audios/clase_1_1/dialogo_1_1_3_10.mp3",
       "coordenada_escena": [
         {
@@ -545,8 +545,8 @@
       "lado": "abajo",
       "gujarati": "મા, હું શું કરું?",
       "espanol": "Mamá, ¿qué hago?",
-      "ini": 28.33,
-      "fin": 30.167,
+      "ini": 26.5,
+      "fin": 28.05,
       "audio": "audios/clase_1_1/dialogo_1_1_3_11.mp3",
       "coordenada_escena": [
         {
@@ -594,8 +594,8 @@
       "lado": "abajo",
       "gujarati": "રાત છે. આરામ કરો!",
       "espanol": "Es de noche. ¡A descansar!",
-      "ini": 30.83,
-      "fin": 32.75,
+      "ini": 28.55,
+      "fin": 30.61,
       "audio": "audios/clase_1_1/dialogo_1_1_3_12.mp3",
       "coordenada_escena": [
         {
@@ -643,8 +643,8 @@
       "lado": "abajo",
       "gujarati": "અમારી રાત મસ્ત છે!",
       "espanol": "¡Nuestra noche es genial!",
-      "ini": 33.25,
-      "fin": 35.01,
+      "ini": 31.11,
+      "fin": 33.64,
       "audio": "audios/clase_1_1/dialogo_1_1_3_13.mp3",
       "Burbuja_Posicion": {
         "x": 614,

@@ -14,35 +14,35 @@
       "gujarati": "ગુરુવારે સાંજે મનિષા સીમાના ઘરે અભ્યાસ માટે ગઈ.",
       "espanol": "El jueves en la tarde, Manisha fue a casa de Seema para el estudio.",
       "ini": 0.3,
-      "fin": 4.65
+      "fin": 4.04
     },
     {
       "id": 2,
       "gujarati": "સીમા બજારમાંથી મોડી આવી, કારણ કે બસ મોડી હતી.",
       "espanol": "Seema llegó tarde del mercado, porque el bus estaba atrasado (literal: estaba tarde).",
-      "ini": 5.35,
-      "fin": 9.08
+      "ini": 4.74,
+      "fin": 8.57
     },
     {
       "id": 3,
       "gujarati": "તે દોઢ કલાક બસ માટે ઊભી રહી, અને બહુ થાકી ગઈ.",
       "espanol": "Estuvo parada hora y media esperando el bus (literal: por el bus), y se cansó mucho.",
-      "ini": 9.78,
-      "fin": 13.56
+      "ini": 9.27,
+      "fin": 13.11
     },
     {
       "id": 4,
       "gujarati": "પાઠ સીમાને થોડો અઘરો લાગ્યો, પણ તેને ગમ્યો.",
       "espanol": "A Seema la lección le pareció un poco difícil, pero le gustó.",
-      "ini": 14.26,
-      "fin": 17.68
+      "ini": 13.81,
+      "fin": 17.17
     },
     {
       "id": 5,
       "gujarati": "પછી અભ્યાસ શરૂ થયો.",
       "espanol": "Después empezó el estudio.",
-      "ini": 18.38,
-      "fin": 20.09
+      "ini": 17.87,
+      "fin": 19.58
     }
   ]
 }

@@ -14,35 +14,35 @@
       "gujarati": "મનિષા સીમાને ત્યાં જાય છે.",
       "espanol": "Manisha va a casa de Seema.",
       "ini": 0.3,
-      "fin": 2.41
+      "fin": 2.32
     },
     {
       "id": 2,
       "gujarati": "સીમાને બાઇબલ વિશે બધું જાણવું છે.",
       "espanol": "Seema quiere saber todo sobre la Biblia.",
-      "ini": 3.11,
-      "fin": 5.56
+      "ini": 3.02,
+      "fin": 5.65
     },
     {
       "id": 3,
       "gujarati": "તેઓ ગુરુવારે સાથે બાઇબલ વાંચશે.",
       "espanol": "El jueves van a leer la Biblia juntas.",
-      "ini": 6.26,
-      "fin": 8.83
+      "ini": 6.35,
+      "fin": 8.77
     },
     {
       "id": 4,
       "gujarati": "મનિષા તેને એક ટૂંકો વીડિયો બતાવશે.",
       "espanol": "Manisha le va a mostrar un video corto.",
-      "ini": 9.53,
-      "fin": 12.29
+      "ini": 9.47,
+      "fin": 12.14
     },
     {
       "id": 5,
       "gujarati": "રવિવારે સીમા મનિષાને ત્યાં જમવા જશે.",
       "espanol": "El domingo, Seema va a ir a comer a casa de Manisha.",
-      "ini": 12.99,
-      "fin": 16.09
+      "ini": 12.84,
+      "fin": 15.65
     }
   ]
 }

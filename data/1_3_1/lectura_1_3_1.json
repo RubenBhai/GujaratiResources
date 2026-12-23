@@ -14,35 +14,35 @@
       "gujarati": "એક દિવસ વીણા સીમાને ત્યાં જાય છે.",
       "espanol": "Un día, Vina va a casa de Seema.",
       "ini": 0.3,
-      "fin": 2.74
+      "fin": 2.7
     },
     {
       "id": 2,
       "gujarati": "સીમા કહે છે: તે દિવસે મને ત્યાંના લોકો બહુ ગમ્યા.",
       "espanol": "Seema dice: «Ese día me gustó mucho la gente de allá».",
-      "ini": 3.44,
-      "fin": 7.42
+      "ini": 3.4,
+      "fin": 7.09
     },
     {
       "id": 3,
       "gujarati": "પણ તેને ખબર નથી કે યહોવા કોણ છે.",
       "espanol": "Pero no sabe quién es Jehová.",
-      "ini": 8.12,
-      "fin": 11.05
+      "ini": 7.79,
+      "fin": 10.5
     },
     {
       "id": 4,
       "gujarati": "વીણા કહે છે: યહોવા ઈશ્વરનું નામ છે.",
       "espanol": "Vina le dice: «Jehová es el nombre de Dios».",
-      "ini": 11.75,
-      "fin": 14.99
+      "ini": 11.2,
+      "fin": 14.39
     },
     {
       "id": 5,
       "gujarati": "મનિષા સીમાને બાઇબલમાંથી શીખવશે.",
       "espanol": "Manisha le va a enseñar a Seema con la Biblia.",
-      "ini": 15.69,
-      "fin": 18.49
+      "ini": 15.09,
+      "fin": 17.71
     }
   ]
 }

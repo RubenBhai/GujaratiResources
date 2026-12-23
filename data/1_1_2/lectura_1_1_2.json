@@ -13,36 +13,36 @@
       "id": 1,
       "gujarati": "વીણાબેન અને મનિષાબેન ફ્રેન્ડ છે.",
       "espanol": "Vina y Manisha son amigas.",
-      "ini": 0.198,
-      "fin": 2.392
+      "ini": 0.3,
+      "fin": 2.8
     },
     {
       "id": 2,
       "gujarati": "મનિષાબેન મજામાં છે.",
       "espanol": "Manisha está muy bien.",
-      "ini": 3.244,
-      "fin": 4.817
+      "ini": 3.5,
+      "fin": 5.24
     },
     {
       "id": 3,
       "gujarati": "રોહન છોકરો છે.",
       "espanol": "Rohan es el hijo.",
-      "ini": 5.636,
-      "fin": 7.0
+      "ini": 5.94,
+      "fin": 7.31
     },
     {
       "id": 4,
       "gujarati": "વીણાબેન સુરતમાં રહે છે.",
       "espanol": "Vina vive en Surat.",
-      "ini": 8.111,
-      "fin": 10.0
+      "ini": 8.01,
+      "fin": 9.91
     },
     {
       "id": 5,
       "gujarati": "શ્રીયાબેન સારું છે.",
       "espanol": "Shriya está bien.",
-      "ini": 11.0,
-      "fin": 12.258
+      "ini": 10.61,
+      "fin": 12.19
     }
   ]
 }

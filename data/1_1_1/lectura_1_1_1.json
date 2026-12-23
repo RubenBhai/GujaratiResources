@@ -14,35 +14,35 @@
       "gujarati": "મનિષાબેન અને શ્રીયાબેન સંમેલનમાં છે.",
       "espanol": "Manisha y Shriya están en la asamblea.",
       "ini": 0.3,
-      "fin": 3.33
+      "fin": 3.07
     },
     {
       "id": 2,
       "gujarati": "શ્રીયાબેન મજામાં છે.",
       "espanol": "Shriya está muy bien.",
-      "ini": 4.03,
-      "fin": 5.71
+      "ini": 3.77,
+      "fin": 5.43
     },
     {
       "id": 3,
       "gujarati": "અને મનિષાબેન પણ મજામાં છે.",
       "espanol": "Y Manisha también está muy bien.",
-      "ini": 6.41,
-      "fin": 8.46
+      "ini": 6.13,
+      "fin": 8.24
     },
     {
       "id": 4,
       "gujarati": "રીતુભાઈ મામા છે.",
       "espanol": "Ritu es el tío materno.",
-      "ini": 9.16,
-      "fin": 10.58
+      "ini": 8.94,
+      "fin": 10.31
     },
     {
       "id": 5,
       "gujarati": "અને સોહાનભાઈ કાકા છે.",
       "espanol": "Y Sohan es el tío paterno.",
-      "ini": 11.28,
-      "fin": 13.28
+      "ini": 11.01,
+      "fin": 12.85
     }
   ]
 }

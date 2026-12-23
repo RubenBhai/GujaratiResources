@@ -14,35 +14,35 @@
       "gujarati": "રવિવારે વીણા અને પરેશ મનિષાને ત્યાં જમવા આવે છે.",
       "espanol": "El domingo, Vina y Paresh van a comer a casa de Manisha.",
       "ini": 0.3,
-      "fin": 4.14
+      "fin": 4.09
     },
     {
       "id": 2,
       "gujarati": "મનિષા પૂછે છે: તમે ક્યાં રહો છો?",
       "espanol": "Manisha pregunta: «¿Dónde viven ustedes?».",
-      "ini": 4.84,
-      "fin": 7.48
+      "ini": 4.79,
+      "fin": 7.39
     },
     {
       "id": 3,
       "gujarati": "પરેશ કહે છે: અમે સુરતમાં રહીએ છીએ.",
       "espanol": "Paresh dice: «Vivimos en Surat».",
-      "ini": 8.18,
-      "fin": 10.72
+      "ini": 8.09,
+      "fin": 10.92
     },
     {
       "id": 4,
       "gujarati": "રોશની પૂછે છે: આ કોણ છે?",
       "espanol": "Roshni pregunta: «¿Quién es este?».",
-      "ini": 11.42,
-      "fin": 14.14
+      "ini": 11.62,
+      "fin": 14.07
     },
     {
       "id": 5,
       "gujarati": "મનિષાના પતિ નોકરીમાં છે. તે સાંજે આવશે.",
       "espanol": "El esposo de Manisha está en el trabajo. Llega en la tarde.",
-      "ini": 14.84,
-      "fin": 18.38
+      "ini": 14.77,
+      "fin": 17.96
     }
   ]
 }

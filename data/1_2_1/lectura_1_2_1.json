@@ -14,35 +14,35 @@
       "gujarati": "આ વીણા છે. પરેશ વીણાના પતિ છે.",
       "espanol": "Esta es Vina. Paresh es el esposo de Vina.",
       "ini": 0.3,
-      "fin": 3.18
+      "fin": 3.16
     },
     {
       "id": 2,
       "gujarati": "પરેશ સુરતમાં સરકારી નોકરી કરે છે.",
       "espanol": "Paresh tiene un empleo en el gobierno, en Surat.",
-      "ini": 3.88,
-      "fin": 6.84
+      "ini": 3.86,
+      "fin": 6.46
     },
     {
       "id": 3,
       "gujarati": "મનિષાના પતિ પણ સુરતમાં નોકરી કરે છે.",
       "espanol": "El esposo de Manisha también trabaja en Surat.",
-      "ini": 7.54,
-      "fin": 10.66
+      "ini": 7.16,
+      "fin": 9.93
     },
     {
       "id": 4,
       "gujarati": "રોશની મનિષા માસીને નમસ્તે કહે છે.",
       "espanol": "Roshni saluda a la tía Manisha.",
-      "ini": 11.36,
-      "fin": 14.08
+      "ini": 10.63,
+      "fin": 13.26
     },
     {
       "id": 5,
       "gujarati": "હમણાં નહીં, પણ પછી વાત કરશે.",
       "espanol": "Ahora no, pero hablarán después.",
-      "ini": 14.78,
-      "fin": 16.78
+      "ini": 13.96,
+      "fin": 16.28
     }
   ]
 }
