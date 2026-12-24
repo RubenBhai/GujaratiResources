@@ -99,49 +99,92 @@
       "ini": 0.3,
       "fin": 1.85,
       "audio": "audios/clase_1_1/dialogo_1_2_3_01.mp3",
-      "imagenFondo": "imagenes/Clase_1_1/D6_Dialogo_Fondo_1.jpg",
+      "imagenFondo": "imagenes/Clase_1_1/D19n_Dialogo_Fondo.jpg",
       "Burbuja_Posicion": {
-        "x": 370,
+        "x": 935,
         "y": 600,
-        "cola": 370
+        "cola": 935
       },
       "avatarActivo": {
-        "x": 370,
-        "y": 123
-      }
+        "x": 935,
+        "y": 118
+      },
+      "coordenada_escena": []
     },
     {
       "id": 2,
       "avatar": "vina",
-      "lado": "arriba",
+      "lado": "abajo",
       "gujarati": "નમસ્તે! વાહ, બહુ સરસ!",
       "espanol": "¡Hola! ¡Qué bonito!",
       "ini": 2.35,
       "fin": 4.87,
       "audio": "audios/clase_1_1/dialogo_1_2_3_02.mp3",
       "Burbuja_Posicion": {
-        "x": 760,
-        "y": 12,
-        "cola": 760
+        "x": 562,
+        "y": 600,
+        "cola": 562
       },
       "avatarActivo": {
-        "x": 760,
-        "y": 156
+        "x": 562,
+        "y": 108
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_2_1.png",
-          "x": 688,
-          "y": 155,
-          "ancho": 114,
-          "alto": 112
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_0.jpg",
+          "x": 0,
+          "y": 0,
+          "ancho": 1376,
+          "alto": 768
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_2_2.png",
-          "x": 658,
-          "y": 239,
-          "ancho": 201,
-          "alto": 291
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_1.png",
+          "x": 699,
+          "y": 70,
+          "ancho": 138,
+          "alto": 182
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_2.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_3.png",
+          "x": 449,
+          "y": 116,
+          "ancho": 212,
+          "alto": 427
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_4.png",
+          "x": 899,
+          "y": 279,
+          "ancho": 149,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_5.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_6.png",
+          "x": 475,
+          "y": 529,
+          "ancho": 36,
+          "alto": 38
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_7.png",
+          "x": 580,
+          "y": 593,
+          "ancho": 39,
+          "alto": 36
         }
       ]
     },
@@ -155,77 +198,161 @@
       "fin": 7.18,
       "audio": "audios/clase_1_1/dialogo_1_2_3_03.mp3",
       "Burbuja_Posicion": {
-        "x": 370,
+        "x": 330,
         "y": 600,
-        "cola": 370
+        "cola": 330
       },
       "avatarActivo": {
-        "x": 370,
-        "y": 123
+        "x": 330,
+        "y": 100
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_3_1.png",
-          "x": 689,
-          "y": 155,
-          "ancho": 110,
-          "alto": 106
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_1.png",
+          "x": 698,
+          "y": 71,
+          "ancho": 139,
+          "alto": 181
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_3_2.png",
-          "x": 659,
-          "y": 256,
-          "ancho": 200,
-          "alto": 273
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_2.png",
+          "x": 244,
+          "y": 106,
+          "ancho": 177,
+          "alto": 198
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_3_3.png",
-          "x": 391,
-          "y": 280,
-          "ancho": 199,
-          "alto": 248
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_3.png",
+          "x": 336,
+          "y": 122,
+          "ancho": 325,
+          "alto": 420
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_4.png",
+          "x": 899,
+          "y": 268,
+          "ancho": 161,
+          "alto": 234
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_5.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_6.png",
+          "x": 235,
+          "y": 343,
+          "ancho": 47,
+          "alto": 68
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_7.png",
+          "x": 285,
+          "y": 362,
+          "ancho": 37,
+          "alto": 37
         }
       ]
     },
     {
       "id": 4,
       "avatar": "rohan",
-      "lado": "arriba",
+      "lado": "abajo",
       "gujarati": "બહુ સરસ, માસી!",
       "espanol": "¡Muy bien, tía!",
       "ini": 7.68,
       "fin": 9.02,
       "audio": "audios/clase_1_1/dialogo_1_2_3_04.mp3",
       "Burbuja_Posicion": {
-        "x": 1120,
-        "y": 12,
-        "cola": 1120
+        "x": 1148,
+        "y": 600,
+        "cola": 1148
       },
       "avatarActivo": {
-        "x": 1120,
-        "y": 263
+        "x": 1148,
+        "y": 326
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_4_1.png",
-          "x": 392,
-          "y": 280,
-          "ancho": 197,
-          "alto": 246
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_1.png",
+          "x": 698,
+          "y": 70,
+          "ancho": 139,
+          "alto": 184
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_4_2.png",
-          "x": 1070,
-          "y": 284,
-          "ancho": 133,
-          "alto": 154
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_2.png",
+          "x": 245,
+          "y": 106,
+          "ancho": 173,
+          "alto": 198
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_4_3.png",
-          "x": 1011,
-          "y": 393,
-          "ancho": 112,
-          "alto": 210
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_3.png",
+          "x": 494,
+          "y": 122,
+          "ancho": 137,
+          "alto": 146
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_4.png",
+          "x": 899,
+          "y": 269,
+          "ancho": 156,
+          "alto": 188
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_5.png",
+          "x": 1078,
+          "y": 335,
+          "ancho": 143,
+          "alto": 141
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_6.png",
+          "x": 341,
+          "y": 341,
+          "ancho": 144,
+          "alto": 128
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_7.png",
+          "x": 237,
+          "y": 359,
+          "ancho": 36,
+          "alto": 45
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_8.png",
+          "x": 1031,
+          "y": 469,
+          "ancho": 94,
+          "alto": 155
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_9.png",
+          "x": 1175,
+          "y": 508,
+          "ancho": 35,
+          "alto": 38
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_10.png",
+          "x": 1159,
+          "y": 557,
+          "ancho": 35,
+          "alto": 36
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_11.png",
+          "x": 305,
+          "y": 696,
+          "ancho": 35,
+          "alto": 35
         }
       ]
     },
@@ -239,70 +366,140 @@
       "fin": 11.5,
       "audio": "audios/clase_1_1/dialogo_1_2_3_05.mp3",
       "Burbuja_Posicion": {
-        "x": 370,
+        "x": 330,
         "y": 600,
-        "cola": 370
+        "cola": 330
       },
       "avatarActivo": {
-        "x": 370,
-        "y": 123
+        "x": 330,
+        "y": 100
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_5_1.png",
-          "x": 400,
-          "y": 280,
-          "ancho": 195,
-          "alto": 123
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_1.png",
+          "x": 699,
+          "y": 70,
+          "ancho": 138,
+          "alto": 183
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_5_2.png",
-          "x": 1070,
-          "y": 293,
-          "ancho": 131,
-          "alto": 142
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_2.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_5_3.png",
-          "x": 1012,
-          "y": 393,
-          "ancho": 111,
-          "alto": 210
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_3.png",
+          "x": 494,
+          "y": 122,
+          "ancho": 137,
+          "alto": 146
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_4.png",
+          "x": 899,
+          "y": 267,
+          "ancho": 161,
+          "alto": 234
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_5.png",
+          "x": 340,
+          "y": 300,
+          "ancho": 157,
+          "alto": 171
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_6.png",
+          "x": 1079,
+          "y": 333,
+          "ancho": 143,
+          "alto": 143
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_7.png",
+          "x": 1031,
+          "y": 477,
+          "ancho": 91,
+          "alto": 146
         }
       ]
     },
     {
       "id": 6,
       "avatar": "paresh",
-      "lado": "arriba",
+      "lado": "abajo",
       "gujarati": "અમે સુરતમાં રહીએ છીએ.",
       "espanol": "Vivimos en Surat.",
       "ini": 12.0,
       "fin": 13.53,
       "audio": "audios/clase_1_1/dialogo_1_2_3_06.mp3",
       "Burbuja_Posicion": {
-        "x": 918,
-        "y": 12,
-        "cola": 918
+        "x": 766,
+        "y": 600,
+        "cola": 766
       },
       "avatarActivo": {
-        "x": 918,
-        "y": 118
+        "x": 766,
+        "y": 66
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_6_1.png",
-          "x": 824,
-          "y": 277,
-          "ancho": 145,
-          "alto": 130
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_1.png",
+          "x": 705,
+          "y": 79,
+          "ancho": 121,
+          "alto": 167
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_6_2.png",
-          "x": 400,
-          "y": 280,
-          "ancho": 192,
-          "alto": 123
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_2.png",
+          "x": 476,
+          "y": 113,
+          "ancho": 166,
+          "alto": 177
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_3.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_4.png",
+          "x": 656,
+          "y": 239,
+          "ancho": 145,
+          "alto": 273
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_5.png",
+          "x": 899,
+          "y": 279,
+          "ancho": 149,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_6.png",
+          "x": 339,
+          "y": 301,
+          "ancho": 155,
+          "alto": 170
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_7.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_8.png",
+          "x": 264,
+          "y": 391,
+          "ancho": 36,
+          "alto": 36
         }
       ]
     },
@@ -316,84 +513,287 @@
       "fin": 15.04,
       "audio": "audios/clase_1_1/dialogo_1_2_3_07.mp3",
       "Burbuja_Posicion": {
-        "x": 370,
+        "x": 330,
         "y": 600,
-        "cola": 370
+        "cola": 330
       },
       "avatarActivo": {
-        "x": 370,
-        "y": 123
+        "x": 330,
+        "y": 100
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_7_1.png",
-          "x": 329,
-          "y": 131,
-          "ancho": 133,
-          "alto": 132
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_1.png",
+          "x": 705,
+          "y": 79,
+          "ancho": 121,
+          "alto": 154
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_7_2.png",
-          "x": 824,
-          "y": 278,
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_2.png",
+          "x": 477,
+          "y": 113,
+          "ancho": 166,
+          "alto": 173
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_3.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_4.png",
+          "x": 656,
+          "y": 242,
           "ancho": 144,
-          "alto": 129
+          "alto": 270
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_5.png",
+          "x": 899,
+          "y": 279,
+          "ancho": 149,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_6.png",
+          "x": 299,
+          "y": 320,
+          "ancho": 194,
+          "alto": 153
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_7.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
         }
       ]
     },
     {
       "id": 8,
       "avatar": "paresh",
-      "lado": "arriba",
+      "lado": "abajo",
       "gujarati": "બે વરસ પહેલાં.",
       "espanol": "Hace dos años.",
       "ini": 15.54,
       "fin": 16.72,
       "audio": "audios/clase_1_1/dialogo_1_2_3_08.mp3",
       "Burbuja_Posicion": {
-        "x": 918,
-        "y": 12,
-        "cola": 918
+        "x": 766,
+        "y": 600,
+        "cola": 766
       },
       "avatarActivo": {
-        "x": 918,
-        "y": 118
+        "x": 766,
+        "y": 66
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_8_1.png",
-          "x": 761,
-          "y": 215,
-          "ancho": 157,
-          "alto": 188
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_1.png",
+          "x": 700,
+          "y": 79,
+          "ancho": 133,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_2.png",
+          "x": 477,
+          "y": 112,
+          "ancho": 272,
+          "alto": 400
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_3.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_4.png",
+          "x": 899,
+          "y": 279,
+          "ancho": 149,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_5.png",
+          "x": 312,
+          "y": 321,
+          "ancho": 179,
+          "alto": 152
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_6.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_7.png",
+          "x": 798,
+          "y": 466,
+          "ancho": 37,
+          "alto": 37
         }
       ]
     },
     {
       "id": 9,
       "avatar": "roshni",
-      "lado": "arriba",
+      "lado": "abajo",
       "gujarati": "માસી, આ કોણ છે?",
       "espanol": "Tía, ¿quién es este?",
       "ini": 17.22,
       "fin": 18.67,
       "audio": "audios/clase_1_1/dialogo_1_2_3_09.mp3",
       "Burbuja_Posicion": {
-        "x": 885,
-        "y": 12,
-        "cola": 885
+        "x": 975,
+        "y": 600,
+        "cola": 975
       },
       "avatarActivo": {
-        "x": 885,
-        "y": 343
+        "x": 975,
+        "y": 266
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_9_1.png",
-          "x": 802,
-          "y": 215,
-          "ancho": 217,
-          "alto": 518
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_1.png",
+          "x": 699,
+          "y": 76,
+          "ancho": 137,
+          "alto": 161
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_2.png",
+          "x": 477,
+          "y": 111,
+          "ancho": 281,
+          "alto": 401
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_3.png",
+          "x": 252,
+          "y": 112,
+          "ancho": 171,
+          "alto": 192
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_4.png",
+          "x": 738,
+          "y": 229,
+          "ancho": 36,
+          "alto": 36
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_5.png",
+          "x": 882,
+          "y": 267,
+          "ancho": 209,
+          "alto": 493
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_6.png",
+          "x": 1074,
+          "y": 326,
+          "ancho": 155,
+          "alto": 151
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_7.png",
+          "x": 845,
+          "y": 386,
+          "ancho": 36,
+          "alto": 37
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_8.png",
+          "x": 859,
+          "y": 400,
+          "ancho": 36,
+          "alto": 36
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_9.png",
+          "x": 810,
+          "y": 406,
+          "ancho": 55,
+          "alto": 51
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_10.png",
+          "x": 840,
+          "y": 498,
+          "ancho": 36,
+          "alto": 38
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_11.png",
+          "x": 754,
+          "y": 554,
+          "ancho": 46,
+          "alto": 40
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_12.png",
+          "x": 826,
+          "y": 554,
+          "ancho": 43,
+          "alto": 38
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_13.png",
+          "x": 770,
+          "y": 626,
+          "ancho": 35,
+          "alto": 35
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_14.png",
+          "x": 777,
+          "y": 644,
+          "ancho": 35,
+          "alto": 36
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_15.png",
+          "x": 747,
+          "y": 658,
+          "ancho": 37,
+          "alto": 37
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_16.png",
+          "x": 667,
+          "y": 678,
+          "ancho": 65,
+          "alto": 54
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_17.png",
+          "x": 778,
+          "y": 680,
+          "ancho": 48,
+          "alto": 65
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_18.png",
+          "x": 813,
+          "y": 688,
+          "ancho": 37,
+          "alto": 41
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_19.png",
+          "x": 723,
+          "y": 698,
+          "ancho": 36,
+          "alto": 35
         }
       ]
     },
@@ -407,49 +807,133 @@
       "fin": 21.46,
       "audio": "audios/clase_1_1/dialogo_1_2_3_10.mp3",
       "Burbuja_Posicion": {
-        "x": 370,
+        "x": 330,
         "y": 600,
-        "cola": 370
+        "cola": 330
       },
       "avatarActivo": {
-        "x": 370,
-        "y": 123
+        "x": 330,
+        "y": 100
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_10_1.png",
-          "x": 802,
-          "y": 334,
-          "ancho": 217,
-          "alto": 397
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_1.png",
+          "x": 699,
+          "y": 74,
+          "ancho": 141,
+          "alto": 154
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_2.png",
+          "x": 241,
+          "y": 101,
+          "ancho": 269,
+          "alto": 370
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_3.png",
+          "x": 482,
+          "y": 112,
+          "ancho": 149,
+          "alto": 156
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_4.png",
+          "x": 882,
+          "y": 267,
+          "ancho": 208,
+          "alto": 492
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_5.png",
+          "x": 1076,
+          "y": 335,
+          "ancho": 152,
+          "alto": 136
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_6.png",
+          "x": 237,
+          "y": 363,
+          "ancho": 35,
+          "alto": 38
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_7.png",
+          "x": 275,
+          "y": 692,
+          "ancho": 35,
+          "alto": 35
         }
       ]
     },
     {
       "id": 11,
       "avatar": "vina",
-      "lado": "arriba",
+      "lado": "abajo",
       "gujarati": "મનિષા, હું શું મદદ કરું?",
       "espanol": "Manisha, ¿en qué te ayudo?",
       "ini": 21.96,
       "fin": 23.92,
       "audio": "audios/clase_1_1/dialogo_1_2_3_11.mp3",
       "Burbuja_Posicion": {
-        "x": 760,
-        "y": 12,
-        "cola": 760
+        "x": 562,
+        "y": 600,
+        "cola": 562
       },
       "avatarActivo": {
-        "x": 760,
-        "y": 156
+        "x": 562,
+        "y": 108
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_11_1.png",
-          "x": 574,
-          "y": 156,
-          "ancho": 288,
-          "alto": 612
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_1.png",
+          "x": 706,
+          "y": 79,
+          "ancho": 120,
+          "alto": 149
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_2.png",
+          "x": 243,
+          "y": 106,
+          "ancho": 419,
+          "alto": 437
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_3.png",
+          "x": 494,
+          "y": 116,
+          "ancho": 137,
+          "alto": 152
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_4.png",
+          "x": 899,
+          "y": 279,
+          "ancho": 149,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_5.png",
+          "x": 599,
+          "y": 289,
+          "ancho": 46,
+          "alto": 54
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_6.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_7.png",
+          "x": 243,
+          "y": 577,
+          "ancho": 35,
+          "alto": 35
         }
       ]
     },
@@ -463,35 +947,70 @@
       "fin": 25.89,
       "audio": "audios/clase_1_1/dialogo_1_2_3_12.mp3",
       "Burbuja_Posicion": {
-        "x": 370,
+        "x": 330,
         "y": 600,
-        "cola": 370
+        "cola": 330
       },
       "avatarActivo": {
-        "x": 370,
-        "y": 123
+        "x": 330,
+        "y": 100
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_12_1.png",
-          "x": 304,
-          "y": 130,
-          "ancho": 162,
-          "alto": 135
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_1.png",
+          "x": 706,
+          "y": 79,
+          "ancho": 120,
+          "alto": 149
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_12_2.png",
-          "x": 575,
-          "y": 155,
-          "ancho": 287,
-          "alto": 613
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_2.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_12_3.png",
-          "x": 397,
-          "y": 233,
-          "ancho": 192,
-          "alto": 177
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_3.png",
+          "x": 494,
+          "y": 122,
+          "ancho": 137,
+          "alto": 146
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_4.png",
+          "x": 899,
+          "y": 279,
+          "ancho": 149,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_5.png",
+          "x": 345,
+          "y": 315,
+          "ancho": 317,
+          "alto": 228
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_6.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_7.png",
+          "x": 506,
+          "y": 549,
+          "ancho": 36,
+          "alto": 36
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_8.png",
+          "x": 313,
+          "y": 594,
+          "ancho": 35,
+          "alto": 36
         }
       ]
     },
@@ -505,28 +1024,56 @@
       "fin": 27.73,
       "audio": "audios/clase_1_1/dialogo_1_2_3_13.mp3",
       "Burbuja_Posicion": {
-        "x": 370,
+        "x": 330,
         "y": 600,
-        "cola": 370
+        "cola": 330
       },
       "avatarActivo": {
-        "x": 370,
-        "y": 123
+        "x": 330,
+        "y": 100
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_13_1.png",
-          "x": 330,
-          "y": 133,
-          "ancho": 267,
-          "alto": 280
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_1.png",
+          "x": 706,
+          "y": 79,
+          "ancho": 120,
+          "alto": 149
         },
         {
-          "imagen": "imagenes/Clase_1_1/D6_Dialogo_Cambio_Escena_13_2.png",
-          "x": 182,
-          "y": 180,
-          "ancho": 204,
-          "alto": 459
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_2.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_3.png",
+          "x": 494,
+          "y": 122,
+          "ancho": 137,
+          "alto": 146
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_4.png",
+          "x": 899,
+          "y": 279,
+          "ancho": 149,
+          "alto": 157
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_5.png",
+          "x": 235,
+          "y": 317,
+          "ancho": 281,
+          "alto": 163
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_6.png",
+          "x": 1086,
+          "y": 339,
+          "ancho": 125,
+          "alto": 132
         }
       ]
     }
