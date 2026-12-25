@@ -31,6 +31,7 @@ var mostrarMarcadorActivo = false;
 
 var imagenesCacheadas = [];
 var spritesColocados  = [];  // registro para reposicionar en cada frame
+var spritesPendientes = [];  // 25-dic-2026: trozos con "t" (2 o 3 cuadros en una línea): entran a los t segundos de empezar la línea
 
 function precargarImagenes(){
   var urls = [];
@@ -92,6 +93,7 @@ function construirEscena(){
   burbujaDeDialogo = [];
   mostradas        = DIALOGOS.map(function(){ return false; });
   spritesColocados = [];
+  spritesPendientes = [];
 
   var claveAIndice = {};
 
@@ -215,8 +217,20 @@ function posicionarSprite(s){
 function colocarSprites(d){
   var contenedor = document.getElementById('sprites-escena');
   if(!contenedor || !d.coordenada_escena) return;
+  ponerPendientes(Infinity);   // los cuadros que faltaban de la línea anterior van antes: los trozos de esta se recortaron sobre ellos
   d.coordenada_escena.forEach(function(s){
     if(!s.imagen) return;
+    if(s.t > 0){ spritesPendientes.push({ at: d.ini + s.t, s: s }); return; }
+    ponerSprite(contenedor, s);
+  });
+}
+
+function ponerPendientes(hasta){
+  var contenedor = document.getElementById('sprites-escena');
+  while(contenedor && spritesPendientes.length && spritesPendientes[0].at <= hasta) ponerSprite(contenedor, spritesPendientes.shift().s);
+}
+
+function ponerSprite(contenedor, s){
     var img = document.createElement('img');
     img.src = s.imagen;
     img.style.cssText = 'position:absolute;pointer-events:none;';
@@ -232,7 +246,6 @@ function colocarSprites(d){
     };
     spritesColocados.push(registro);
     posicionarSprite(registro);
-  });
 }
 
 function reposicionarSprites(){
@@ -460,6 +473,7 @@ function seguir(){
     var dur = audio.duration || (DIALOGOS.length ? DIALOGOS[DIALOGOS.length - 1].fin : 20);
     fill.style.width = Math.min(100, (t / dur) * 100) + '%';
     reposicionarSprites();
+    ponerPendientes(t);
 
     DIALOGOS.forEach(function(d, i){
       var bIdx = burbujaDeDialogo[i];
@@ -539,6 +553,7 @@ function seguir(){
 
 audio.addEventListener('ended', function(){
   fill.style.width = '100%';
+  ponerPendientes(Infinity);
   burbujas.forEach(function(b){ b.classList.remove('activa'); });
   document.getElementById('btn-pause').style.display = 'none';
   document.getElementById('btn-play').disabled = false;

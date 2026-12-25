@@ -41,6 +41,14 @@ var imagenesCacheadas = [];
 var dimensionesImagen = {};
 var spritesColocados  = [];
 var spritesPuestos    = {};
+/* 25-dic-2026: 2 o 3 cuadros en una línea. Los trozos con "t" entran a los t segundos de empezar la línea: con el audio de la app,
+   mientras el estudiante graba (un poco más tarde: habla más despacio) y, al repetir, a la misma proporción de su grabación. */
+var cuadrosLinea      = [];   // los trozos con t de la línea actual, en orden ({s, reg})
+var spritesPendientes = [];   // los que todavía no entran
+var _vigiaCuadros     = null;
+var duracionGrabada   = {};   // segundos que duró la grabación del estudiante en cada línea
+var grabacionInicio   = 0;
+var LENTITUD_ESTUDIANTE = 1.3;
 
 var fondoActualUrl    = null;
 var RESALTADOR_URL    = null;
@@ -161,16 +169,60 @@ function colocarSprites(indice, d){
   if(!contenedor || !d.coordenada_escena) return;
   if(spritesPuestos[indice]) return;
   spritesPuestos[indice] = true;
+  pararVigia();
+  ponerPendientes(Infinity);   // los cuadros que faltaban de la línea anterior van antes: los trozos de esta se recortaron sobre ellos
+  cuadrosLinea = []; spritesPendientes = [];
   d.coordenada_escena.forEach(function(s){
     if(!s.imagen) return;
-    var img = document.createElement('img');
-    img.src = s.imagen;
-    img.style.cssText = 'position:absolute;pointer-events:none;';
-    contenedor.appendChild(img);
-    var registro = { el:img, x:s.x, y:s.y, ancho:s.ancho, alto:s.alto, imagen:s.imagen };
-    spritesColocados.push(registro);
-    posicionarSprite(registro);
+    if(s.t > 0){ var c = { s: s, reg: null }; cuadrosLinea.push(c); spritesPendientes.push(c); return; }
+    ponerSprite(contenedor, s);
   });
+}
+
+function ponerSprite(contenedor, s){
+  var img = document.createElement('img');
+  img.src = s.imagen;
+  img.style.cssText = 'position:absolute;pointer-events:none;';
+  contenedor.appendChild(img);
+  var registro = { el:img, x:s.x, y:s.y, ancho:s.ancho, alto:s.alto, imagen:s.imagen };
+  spritesColocados.push(registro);
+  posicionarSprite(registro);
+  return registro;
+}
+
+function ponerPendientes(seg){
+  var contenedor = document.getElementById('sprites-escena');
+  while(contenedor && spritesPendientes.length && spritesPendientes[0].s.t <= seg){
+    var c = spritesPendientes.shift(); c.reg = ponerSprite(contenedor, c.s);
+  }
+}
+
+/* reloj(): segundos de la línea en el tiempo del audio de la app */
+function vigilarCuadros(reloj){
+  pararVigia();
+  if(!spritesPendientes.length) return;
+  function paso(){
+    ponerPendientes(reloj());
+    _vigiaCuadros = spritesPendientes.length ? requestAnimationFrame(paso) : null;
+  }
+  _vigiaCuadros = requestAnimationFrame(paso);
+}
+
+function pararVigia(){
+  if(_vigiaCuadros) cancelAnimationFrame(_vigiaCuadros);
+  _vigiaCuadros = null;
+}
+
+/* El estudiante vuelve a grabar la misma línea: los cuadros que ya entraron se quitan y vuelven a esperar */
+function reiniciarCuadrosLinea(){
+  pararVigia();
+  cuadrosLinea.forEach(function(c){
+    if(!c.reg) return;
+    if(c.reg.el && c.reg.el.parentNode) c.reg.el.parentNode.removeChild(c.reg.el);
+    var k = spritesColocados.indexOf(c.reg); if(k >= 0) spritesColocados.splice(k, 1);
+    c.reg = null;
+  });
+  spritesPendientes = cuadrosLinea.slice();
 }
 
 function reposicionarSprites(){ spritesColocados.forEach(posicionarSprite); }
@@ -180,6 +232,8 @@ function limpiarSprites(){
   if(contenedor) contenedor.innerHTML = '';
   spritesColocados = [];
   spritesPuestos   = {};
+  pararVigia();
+  cuadrosLinea = []; spritesPendientes = [];
 }
 
 function posicionarResaltado(coords){
@@ -506,6 +560,7 @@ function avanzar(){
   audio.onerror = continuar;
   audio.src     = d.audio;
   var p = audio.play();
+  vigilarCuadros(function(){ return audio.currentTime; });
   if(p && p.catch) p.catch(function(err){
     // Navegador bloqueó el audio (iOS fuera de un toque): sin esto 'ended'
     // nunca llega y la conversación se congela. Pedimos un toque para seguir.
@@ -583,6 +638,8 @@ function toggleGrabacion(){
     audioChunks    = [];
     mediaRecorder.ondataavailable = function(e){ if(e.data && e.data.size > 0) audioChunks.push(e.data); };
     mediaRecorder.onstop = function(){
+      duracionGrabada[idxActual] = (performance.now() - grabacionInicio) / 1000;
+      ponerPendientes(Infinity); pararVigia();   // terminó de hablar: queda el último cuadro de la línea
       /* también llega aquí si el sistema cortó el micrófono (llamada, cambio de app):
          se deja el botón coherente para que el siguiente toque no sea un toque muerto */
       grabando = false;
@@ -593,6 +650,9 @@ function toggleGrabacion(){
       stream.getTracks().forEach(function(t){ t.stop(); });
     };
     mediaRecorder.start();
+    reiniciarCuadrosLinea();
+    grabacionInicio = performance.now();
+    vigilarCuadros(function(){ return (performance.now() - grabacionInicio) / 1000 / LENTITUD_ESTUDIANTE; });
     grabando       = true;
     btn.innerHTML  = '🛑 Detener';
     btn.classList.add('recording');
@@ -667,6 +727,7 @@ function enviarTurno(blob){
 }
 
 function finalizar(){
+  ponerPendientes(Infinity); pararVigia();
   document.getElementById('progress-fill').style.width = '100%';
   var pct;
   if(notasEstudiante.length === 0){
@@ -698,6 +759,7 @@ function reiniciarTodo(){
   idxActual            = 0;
   notasEstudiante      = [];
   audioBlobsEstudiante = {};
+  duracionGrabada      = {};
   DIALOGOS.forEach(function(d){ delete d.gujaratiTranscrito; });
   document.getElementById('btn-iniciar').style.display = 'block';
   document.getElementById('turno-box').style.display   = 'none';
@@ -765,12 +827,16 @@ function siguienteReplay(){
     audio.onended = null; audio.onerror = null;
     audio.src     = blobUrl;
     audio.play().catch(function(){});
+    var refDur = Math.max(0.3, (d.fin || 0) - (d.ini || 0));
+    var escala = (duracionGrabada[i] || refDur * LENTITUD_ESTUDIANTE) / refDur;
+    vigilarCuadros(function(){ return audio.currentTime / escala; });
     audio.onended = function(){ URL.revokeObjectURL(blobUrl); replayIdx++; setTimeout(siguienteReplay, 400); };
     audio.onerror = function(){ URL.revokeObjectURL(blobUrl); replayIdx++; setTimeout(siguienteReplay, 400); };
   } else {
     audio.onended = null; audio.onerror = null;
     audio.src     = d.audio;
     audio.play().catch(function(){});
+    vigilarCuadros(function(){ return audio.currentTime; });
     audio.onended = function(){ replayIdx++; setTimeout(siguienteReplay, 400); };
     audio.onerror = function(){ replayIdx++; setTimeout(siguienteReplay, 400); };
   }
