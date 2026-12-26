@@ -170,6 +170,23 @@
           "significado": "la gente de allá · -ના = «de»"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> <span class=\"gu\">ચાલો</span> quiere decir «vamos», y también sirve para empezar o para despedirse, como nuestro «bueno…». Al hablar suele sonar <span class=\"gu\">ચલો</span>."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ચલો, આવજો!",
+          "significado": "bueno, ¡hasta luego! · escrito: <span class=\"gu\">ચાલો, આવજો!</span>",
+          "audio": "audios/clase_1_1/oido_1_3_1.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

@@ -234,6 +234,133 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rp1",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_3_03.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Te preguntan esto. ¿Qué contestas?",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "બહુ સરસ હતો!",
+              "correcta": true
+            },
+            {
+              "texto": "કાલે જ!"
+            },
+            {
+              "texto": "તે નોકરીમાં હતા"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_3_3_09.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Le preguntan esto a Seema. ¿Qué contesta?",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "ના, તે નોકરીમાં હતા",
+              "correcta": true
+            },
+            {
+              "texto": "ના, કોઈ તકલીફ નહોતી"
+            },
+            {
+              "texto": "હા, હું ફળ લઉં છું"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rc1",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_duhkh.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "♻️ ¿Te acuerdas de esta palabra? Toca la imagen",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_duhkh_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_khush_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_vichaar_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rc2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_vichaar.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "♻️ ¿Te acuerdas de esta palabra? Toca la imagen",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_vichaar_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_duhkh_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_madad_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rc3",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_yohaan.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "♻️ ¿Te acuerdas de esta palabra? Toca la imagen",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_yohaan_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_vepaarii_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_raajaa_noinfo.jpg"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

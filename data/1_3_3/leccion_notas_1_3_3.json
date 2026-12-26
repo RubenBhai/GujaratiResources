@@ -177,6 +177,23 @@
           "significado": "estoy comprando fruta · લેવું = tomar, comprar"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> Al hablar, casi todos dan las gracias con <span class=\"gu\">થેંક યુ</span>, del inglés. <span class=\"gu\">આભાર</span> es más formal, y siempre queda bien."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "થેંક યુ, આવજો!",
+          "significado": "¡gracias, hasta luego! · también <span class=\"gu\">આભાર, આવજો!</span>",
+          "audio": "audios/clase_1_1/oido_1_3_3.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

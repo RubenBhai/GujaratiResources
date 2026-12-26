@@ -1,0 +1,67 @@
+{
+  "leccion": "1.3.1",
+  "home": "leccion_intro.html?leccion=1.3.1",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "આવો, આવો",
+        "es": "¡pasen, pasen!"
+      },
+      {
+        "gu": "ખબર",
+        "es": "noticia · <span class=\"gu\">તમને ખબર છે?</span> = ¿sabe?"
+      },
+      {
+        "gu": "વિશે",
+        "es": "sobre, acerca de"
+      },
+      {
+        "gu": "કદાચ",
+        "es": "quizás"
+      },
+      {
+        "gu": "મને ખૂબ ગમશે",
+        "es": "me gustaría mucho"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 1 min 49 s",
+    "titulo": "Revisita — Eclesiastés 9:5, 10",
+    "descripcion": "Dos hermanas vuelven a visitar a Anita. El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202008_2_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "¿Cómo las recibe Anita?",
+        "respuesta": "<span class=\"gu\">આવો, આવો</span>: ¡pasen, pasen!",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Le preguntan qué pasa después de la muerte. ¿Sabe la respuesta?",
+        "respuesta": "No: dice <span class=\"gu\">ખબર નહીં</span>, que es como mucha gente dice <span class=\"gu\">ખબર નથી</span>.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Cuántas veces oíste <span class=\"gu\">ખબર</span>?",
+        "respuesta": "Tres: «no sé», «¿sabe usted?» y «no se sabe nada».",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Al final le ofrecen volver. ¿Qué contesta?",
+        "respuesta": "<span class=\"gu\">મને ખૂબ ગમશે</span>: ¡me gustaría mucho!",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.3.1",
+  "continuar_caption": "Continuar →"
+}

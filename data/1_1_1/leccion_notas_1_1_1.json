@@ -138,6 +138,23 @@
           "significado": "esa es una oportunidad"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> A un niño o a un buen amigo se le dice <span class=\"gu\">કેમ છે</span> en vez de <span class=\"gu\">કેમ છો</span>. En la predicación y con los mayores, tú di siempre <span class=\"gu\">કેમ છો</span>."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "કેમ છે?",
+          "significado": "¿qué tal? · con confianza",
+          "audio": "audios/clase_1_1/oido_1_1_1.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

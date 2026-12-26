@@ -919,8 +919,8 @@
       "id": 10,
       "avatar": "manisha",
       "lado": "abajo",
-      "gujarati": "વાહ! કેટલા સરસ!",
-      "espanol": "¡Wua! Qué bien.",
+      "gujarati": "વાહ! કેટલું સરસ!",
+      "espanol": "¡Vaya, qué bien!",
       "avatarActivo": {
         "x": 575,
         "y": 71
@@ -931,7 +931,7 @@
         "cola": 575
       },
       "ini": 18.82,
-      "fin": 20.41,
+      "fin": 20.5,
       "audio": "audios/clase_1_1/dialogo_1_1_2_10.mp3",
       "coordenada_escena": [
         {

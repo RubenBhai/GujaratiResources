@@ -97,6 +97,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

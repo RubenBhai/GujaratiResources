@@ -60,7 +60,7 @@
     ]
   },
   "nivel4": {
-    "instruccion": "Escucha el audio toca las palabras en Gujarati para completar la oración.",
+    "instruccion": "Escucha el audio toca las palabras en gujarati para completar la oración.",
     "sesiones": [
       {
         "audio_oracion_completa": "audios/clase_1_1/audio_e_maamaa_chhe.mp3",

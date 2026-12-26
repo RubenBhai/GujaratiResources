@@ -727,6 +727,7 @@ function enviarTurno(blob){
 }
 
 function finalizar(){
+  if(window.Progreso) Progreso.hecho();
   ponerPendientes(Infinity); pararVigia();
   document.getElementById('progress-fill').style.width = '100%';
   var pct;
@@ -911,6 +912,7 @@ window.addEventListener('resize', function(){
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

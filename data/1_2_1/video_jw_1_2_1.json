@@ -1,0 +1,67 @@
+{
+  "leccion": "1.2.1",
+  "home": "leccion_intro.html?leccion=1.2.1",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "કેમ છો?",
+        "es": "¿cómo está?"
+      },
+      {
+        "gu": "વિશ્વ",
+        "es": "mundo, universo"
+      },
+      {
+        "gu": "પણ",
+        "es": "pero · también"
+      },
+      {
+        "gu": "મારા પતિ",
+        "es": "mi esposo"
+      },
+      {
+        "gu": "વાત",
+        "es": "conversación, asunto"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 2 min",
+    "titulo": "Primera revisita — 1 Juan 4:8",
+    "descripcion": "Es la vecina del video de la 1.1.3: vuelven a verla. El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202001_2_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "Al principio se saludan. ¿Qué le presentan a la vecina?",
+        "respuesta": "A una amiga que se llama Urja. Se saludan con un «hi» y un «¿todo bien?».",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Hablan de cómo es Jehová. ¿De qué dicen que es dueño?",
+        "respuesta": "De todo el universo: oirás <span class=\"gu\">વિશ્વ</span>, una palabra de esta lección.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Cuántas veces oíste <span class=\"gu\">પણ</span>? ¿Qué quiere decir ahí?",
+        "respuesta": "Varias, y casi siempre quiere decir «pero».",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Al final las dos hablan de sus esposos. ¿Qué palabras oíste?",
+        "respuesta": "<span class=\"gu\">મારા પતિ</span>, «mi esposo»: la vecina quiere que el suyo también escuche.",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.2.1",
+  "continuar_caption": "Continuar →"
+}

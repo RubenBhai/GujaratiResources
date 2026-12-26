@@ -30,6 +30,7 @@
     });
     document.getElementById('app').innerHTML = h;
     HL.barra('hl');
+    if (window.Progreso) Progreso.pintar(document.getElementById('app'));   // ✓ en las que ya estudió (26-dic-2026)
     document.querySelectorAll('[data-pronto]').forEach(function (a) { a.onclick = function () { toast('Muy pronto: llega con su lección'); }; });
   }
   Promise.all([fetch('data/transforma/clases.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar()])

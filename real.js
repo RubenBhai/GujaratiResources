@@ -124,7 +124,7 @@
   function fin() {
     callar();
     var n = S.ids.length;
-    if (LEC) poner('real_hecha_' + LEC.replace(/\./g, '_'), '1');
+    if (LEC) { poner('real_hecha_' + LEC.replace(/\./g, '_'), '1'); if (window.Progreso) Progreso.hecho(); }
     app.innerHTML = '<span class="badge">Gujarati real</span><h1>🎧 Voces reales</h1>' +
       '<div class="cv-final"><div class="cv-puntos">' + S.ok + ' de ' + n + '</div><p>' + (n > 1 ? 'Entendiste la idea de ' + S.ok + ' de ' + n + ' personas de Gujarat.' :
         S.ok ? 'Entendiste la idea.' : 'Esta vez no. Vuelve a escucharlo cuando quieras.') + '</p>' +

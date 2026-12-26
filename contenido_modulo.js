@@ -67,13 +67,23 @@ function construir(data){
     }
   });
 
+  /* ── «✨ Mejorada»: lo nuevo en las lecciones que ya estudió (26-dic-2026; novedades.js) ── */
+  if(window.Novedades) Novedades.cargar().then(function(){
+    document.querySelectorAll('.leccion[data-l]').forEach(function(el){
+      var L = el.dataset.l; if(!Novedades.toca(L) || !Novedades.de(L).length) return;
+      var x = document.createElement('div'); x.className = 'lec-nueva'; x.textContent = '✨ Mejorada'; el.querySelector('.lec-info').appendChild(x);
+    });
+  }).catch(function(){});
+
   /* ── Botón principal ── */
   if(leccionActiva){
     var btn = document.createElement('a');
     btn.className   = 'btn-empezar sec-izq ord-final';
     btn.id          = 'btn-empezar';
     btn.href        = 'leccion_loader.html?leccion=' + leccionActiva.codigo_leccion;
-    btn.textContent = 'Empezar con la Lección ' + leccionActiva.numero + ' →';
+    var nom = /R$/.test(leccionActiva.codigo_leccion) ? 'el repaso' : 'la Lección ' + leccionActiva.numero;
+    btn.textContent = (window.Progreso && Progreso.empezada(leccionActiva.codigo_leccion) ? 'Seguir con ' : 'Empezar con ') + nom + ' →';
+    if(activaHecha){ btn.href = data.atras || 'contenido.html'; btn.textContent = '✔ Módulo terminado · Elegir otro →'; }   // ya las hizo todas (26-dic-2026)
     colIzq.appendChild(btn);
   }
 }
@@ -142,17 +152,21 @@ function renderListaLecciones(sec){
 
   (sec.items || []).forEach(function(l){
     var esActiva = (l.estado === 'activa');
+    // 26-dic-2026: el alumno ve aquí qué terminó y por dónde va (los datos ya se guardaban; no se mostraban)
+    var P = window.Progreso, lista_ya = esActiva && P && P.completa(l.codigo_leccion);
+    var va = esActiva && P && !lista_ya && P.empezada(l.codigo_leccion) ? P.lugar(l.codigo_leccion) : null;
     var el = document.createElement(esActiva ? 'a' : 'div');
     el.className = 'leccion ' + (l.estado || 'proxima');
-    if(esActiva) el.href = 'leccion_loader.html?leccion=' + l.codigo_leccion;
+    if(esActiva){ el.href = 'leccion_loader.html?leccion=' + l.codigo_leccion; el.dataset.l = l.codigo_leccion; }
     el.innerHTML =
       '<span class="lec-num">' + (l.numero != null ? l.numero : '') + '</span>' +
       '<div class="lec-info">' +
         '<div class="lec-title">' + (l.titulo   || '') + '</div>' +
         '<div class="lec-sub">'   + (l.sub_html || '') + '</div>' +
+        (lista_ya ? '<div class="lec-avance hecha">✔ Terminada</div>' : va ? '<div class="lec-avance">▶ Vas por: ' + P.nombre(va.pagina) + '</div>' : '') +
       '</div>' +
       (esActiva
-        ? '<span class="lec-status">▶</span>'
+        ? '<span class="lec-status' + (lista_ya ? ' check' : '') + '">' + (lista_ya ? '✔' : '▶') + '</span>'
         : '<span class="lec-soon">Muy pronto</span>');
     lista.appendChild(el);
   });
@@ -184,6 +198,7 @@ function etiqueta(txt, n){
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

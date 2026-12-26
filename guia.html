@@ -40,6 +40,7 @@
 
   <div id="continuar" data-guia="1" hidden></div>
   <div class="siguiente" id="siguiente"></div>
+  <section id="ya-estudie" aria-label="Lo que ya estudié"></section>
   <a class="paso test-link" href="test_nivel.html"><div class="num">🎯</div><div><div class="t">¿Vuelves después de un tiempo?</div><p>Si te sientes perdido, haz el <b>test de nivel</b>: unos 3 minutos y te decimos en qué lección seguir.</p></div></a>
 
   <h2>El camino</h2>
@@ -73,6 +74,8 @@
   <p class="sub">En las lecciones, las tarjetas y los recursos verás el botón <b>«⬇️ Guardar para usar sin internet»</b>. Tócalo con wifi y después practica en el bus o donde no haya señal.</p>
   <a class="btn sabe" style="display:block;margin:18px 0 8px" href="contenido.html">¡Empezar! →</a>
 </div>
+<script src="ultima_posicion.js"></script>
+<script src="ya_estudie.js"></script>
 <script>
 /* «Tu siguiente paso» (Claude, 21-nov-2026): según las lecciones que el alumno ya terminó, la guía le dice qué sigue
    y qué recursos le recomendamos ahora. Al publicar una lección nueva, se suma a LECCIONES y, si hace falta, a RECOMIENDA.
@@ -100,7 +103,8 @@
     return [cod, ICO[x.tipo] || '🔓', t + (x.por === 'visto' ? ': acabas de verlo' : ': ya lo puedes leer'), x.href];
   }
   function hecha(c) { try { return localStorage.getItem('leccion_' + c.replace(/\./g, '_')) === 'completada'; } catch (e) { return false; } }
-  var orden = LECCIONES.map(function (l) { return l[0]; });
+  var orden = LECCIONES.map(function (l) { return l[0]; }), ABRE = null;
+  function calcular() {   // 26-dic-2026: se vuelve a llamar cada vez que el alumno marca algo en «Lo que ya estudié»
   var sig = LECCIONES.filter(function (l) { return !hecha(l[0]); })[0];
   var ultima = -1; orden.forEach(function (c, i) { if (hecha(c)) ultima = i; });
   var tn = null; try { tn = JSON.parse(localStorage.getItem('test_nivel') || 'null'); } catch (e) {}
@@ -108,7 +112,7 @@
     sig = LECCIONES.filter(function (l) { return l[0] === tn.leccion; })[0] || sig;   // el test de nivel manda volver a una lección anterior
   var h = '<div class="lbl">👉 Tu siguiente paso' + (tn && tn.leccion !== 'todas' && sig && sig[0] === tn.leccion ? ' (según tu test de nivel)' : '') + '</div>';
   if (sig) h += '<div class="t">' + (ultima < 0 ? 'Empieza por la lección ' : 'Lección ') + sig[0] + ' · ' + sig[1] + '</div>' +
-                '<a class="btn sabe" href="leccion_loader.html?leccion=' + sig[0] + '">Ir a la lección ' + sig[0] + ' →</a>';
+                '<a class="btn sabe" href="leccion_loader.html?leccion=' + sig[0] + '">' + (window.Progreso && Progreso.empezada(sig[0]) ? 'Seguir con' : 'Ir a') + ' la lección ' + sig[0] + ' →</a>';
   else h += '<div class="t">¡Terminaste todas las lecciones publicadas! 🎉</div><p class="sub">La próxima está en camino. Mientras tanto, practica con los recursos de abajo.</p>';
   function pintar(abre) {
     var todos = [];
@@ -122,9 +126,12 @@
         return '<li><a href="' + r[3] + '">' + r[1] + ' ' + r[2] + ' →</a></li>'; }).join('') + '</ul>';
     document.getElementById('siguiente').innerHTML = s;
   }
-  pintar(null);
+  pintar(ABRE);
+  }
+  calcular();
   fetch('data/conceptos.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (c) { pintar(c.abre); }).catch(function () {});
+    .then(function (c) { ABRE = c.abre; calcular(); }).catch(function () {});
+  if (window.YaEstudie) YaEstudie.montar(LECCIONES, function () { calcular(); if (window.pintarContinuar) pintarContinuar(); });
 })();
 </script>
 <script src="continuar.js"></script>

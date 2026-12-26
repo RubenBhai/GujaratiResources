@@ -67,6 +67,18 @@
     {
       "gujarati": "છે",
       "audio": "audios/clase_1_1/audio_m_chhe.mp3"
+    },
+    {
+      "gujarati": "કામ",
+      "audio": "audios/clase_1_1/audio_m_kaam.mp3"
+    },
+    {
+      "gujarati": "મોકો",
+      "audio": "audios/clase_1_1/audio_m_moko.mp3"
+    },
+    {
+      "gujarati": "અમારું",
+      "audio": "audios/clase_1_1/audio_m_amaaru(m).mp3"
     }
   ],
   "oraciones": [
@@ -104,29 +116,29 @@
       "id": "4",
       "palabras": [
         "મારું",
-        "અહેસાસ",
+        "કામ",
         "છે"
       ],
-      "espanol": "es mi sentimiento"
+      "espanol": "es mi trabajo"
     },
     {
       "id": "5",
       "palabras": [
-        "અમારો",
-        "સરકાર",
+        "અમારું",
+        "કામ",
         "મહાન",
         "છે"
       ],
-      "espanol": "nuestro gobierno es grande"
+      "espanol": "nuestro trabajo es grandioso"
     },
     {
       "id": "6",
       "palabras": [
         "મારો",
-        "સરકાર",
+        "મોકો",
         "છે"
       ],
-      "espanol": "es mi gobierno"
+      "espanol": "es mi oportunidad"
     },
     {
       "id": "7",

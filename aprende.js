@@ -606,6 +606,7 @@ function responderAccion(valoracion, item){
 
 /* ---------- FIN ---------- */
 function irAFin(){
+  if(window.Progreso) Progreso.hecho();
   var h2 = document.querySelector('#screen-fin h2');
   if(h2) h2.textContent = (sesionCombosHechos === 0 && sesionPracticados === 0) ? '¡Estás al día!' : '¡Sesión completada!';
   document.getElementById('top-fill').style.width           = '100%';
@@ -651,6 +652,7 @@ fetch(JSON_URL)
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

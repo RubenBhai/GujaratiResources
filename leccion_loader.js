@@ -45,10 +45,34 @@
     pctEl.textContent  = pct + '%';
   }
 
+  /* Si el alumno ya empezó esta lección, NO se le devuelve al principio (26-dic-2026): antes, después de una actualización
+     volvía a pedir la descarga y arrancaba en el video, y parecía que todo su avance se había perdido.
+       ?ir=1  viene del botón «▶ Continuar»: directo a donde quedó, sin preguntar.                                        */
+  var P = window.Progreso, _lugar = P ? P.lugar(_leccionRaw) : null;
+  var _terminada = !!(P && P.completa(_leccionRaw)), _empezada = !!(P && P.empezada(_leccionRaw));
   function irALeccion(){
+    if(_params.get('ir') === '1' && _lugar){ window.location.replace(_lugar.url); return; }
+    if(_terminada || _empezada){ mostrarSeguir(); return; }
     estadoEl.textContent = '¡Listo! Comenzando...';
     if(recursoEl) recursoEl.textContent = ''; 
     setTimeout(function(){ window.location.href = _destino; }, 400);
+  }
+  function mostrarSeguir(){
+    var z = document.getElementById('zona-seguir'); if(!z){ window.location.href = _destino; return; }
+    verZona('seguir'); z.textContent = '';
+    function boton(clase, ico, titulo, sub, href){
+      var a = document.createElement('a'); a.className = 'elec-btn ' + clase; a.href = href; a.style.textDecoration = 'none';
+      var i = document.createElement('span'); i.className = 'elec-ico'; i.textContent = ico;
+      var t = document.createElement('span'); t.textContent = titulo;
+      if(sub){ var s = document.createElement('span'); s.className = 'elec-sub'; s.textContent = sub; t.appendChild(s); }
+      a.appendChild(i); a.appendChild(t); z.appendChild(a);
+    }
+    var tit = document.createElement('div'); tit.className = 'elec-titulo';
+    tit.textContent = _terminada ? '✔ Ya terminaste esta lección' : 'Ya empezaste esta lección';
+    z.appendChild(tit);
+    if(_empezada && !(_terminada && _lugar.pagina === 'leccion_fin')) boton('elec-descargar', '▶', 'Seguir donde quedaste', P.nombre(_lugar.pagina), _lugar.url);
+    boton(_terminada && _lugar && _lugar.pagina === 'leccion_fin' || !_empezada ? 'elec-descargar' : 'elec-online', '🧭', _terminada ? 'Repasar lo que quieras' : 'Ver el mapa de la lección', 'Eliges la actividad; las que ya hiciste tienen ✓', 'guia_navegacion.html?leccion=' + _leccionRaw);
+    boton('elec-online', '↺', 'Desde el principio', 'No borra lo que ya hiciste', _destino);
   }
 
   /* Descarga un asset utilizando la Cache API y las 3 reglas de validación */
@@ -185,7 +209,7 @@
       .catch(function(){
         estadoEl.textContent = '¡Listo!';
         setProgreso(1, 1);
-        setTimeout(function(){ window.location.href = _destino; }, 600);
+        setTimeout(irALeccion, 600);
       });
   }
 
@@ -198,10 +222,17 @@
   function verZona(cual){
     if(zonaEleccion) zonaEleccion.style.display = (cual === 'eleccion') ? 'flex' : 'none';
     if(zonaProgreso) zonaProgreso.style.display = (cual === 'progreso') ? 'flex' : 'none';
+    var zs = document.getElementById('zona-seguir'); if(zs) zs.style.display = (cual === 'seguir') ? 'flex' : 'none';
   }
 
   function mostrarEleccion(pend){
     if(tamanoEl) tamanoEl.textContent = mb(pend.bytesPendientes) + ' MB';
+    if(_localManifestAssets.length && pend.bytesPendientes < pend.bytesTotal){   // ya la tenía: es una mejora, no empezar de nuevo
+      var ti = document.getElementById('elec-titulo'), li = document.querySelector('.elec-tamano-linea'), av = document.getElementById('elec-aviso');
+      if(ti) ti.textContent = 'Mejoramos esta lección';
+      if(li && tamanoEl){ li.textContent = 'Lo nuevo pesa '; li.appendChild(tamanoEl); }
+      if(av && !av.textContent) av.textContent = 'Tu progreso sigue guardado.';
+    }
     verZona('eleccion');
   }
 

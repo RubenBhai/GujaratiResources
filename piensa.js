@@ -386,6 +386,7 @@ function opcionElegir(btn, esCorrecta){
 
 /* ── FIN ── */
 function irAFin(){
+  if(window.Progreso && _params.get('solo') !== 'nuevas') Progreso.hecho();
   detenerMedios();
   document.getElementById('top-fill').style.width = '100%';
   document.getElementById('fin-total').textContent    = totalPregs;
@@ -399,6 +400,9 @@ fetch(JSON_URL)
   .then(function(data){
     DATA        = data;
     ACTIVIDADES = data.actividades || [];
+    if(_params.get('solo') === 'nuevas'){   // desde Novedades: solo «¿Qué contestas?» y las palabras que vuelven (26-dic-2026)
+      var nuevas = ACTIVIDADES.filter(function(a){ return /^r[pc]/.test(a.id); }); if(nuevas.length) ACTIVIDADES = nuevas;
+    }
     var st = document.getElementById('stat-total');
     if(st) st.textContent = ACTIVIDADES.length;
     if(data.titulo)  document.getElementById('inicio-titulo').textContent = data.titulo;
@@ -426,6 +430,7 @@ fetch(JSON_URL)
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

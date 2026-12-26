@@ -23,7 +23,7 @@
 })();
 
 /* ── Progreso del curso ── */
-var TOTAL_LECCIONES = 97;
+var TOTAL_LECCIONES = 91;   // 26-dic-2026: 15 de la etapa 1 + 76 de la ruta aprobada (etapas 2 a 5)
 
 function calcularProgreso(){
   var completadas = 0;
@@ -50,9 +50,17 @@ function calcularProgreso(){
 
   document.querySelectorAll('.leccion[data-leccion]').forEach(function(el){
     var id = el.getAttribute('data-leccion');
-    if(localStorage.getItem('leccion_' + id) === 'completada'){
+    var de = (el.getAttribute('data-lecciones') || id).split(' ');
+    var ya = de.filter(function(x){ return localStorage.getItem('leccion_' + x) === 'completada'; }).length;
+    if(ya === de.length || localStorage.getItem('leccion_' + id) === 'completada'){
       var status = el.querySelector('.lec-status');
       if(status){ status.className = 'lec-status check'; status.innerHTML = '✔'; }
+    }
+    // «2 de 4 lecciones ✔» (26-dic-2026): antes el módulo solo cambiaba al terminarlo entero
+    var info = el.querySelector('.lec-info'), linea = el.querySelector('.lec-avance');
+    if(ya && info){
+      if(!linea){ linea = document.createElement('div'); linea.className = 'lec-avance'; info.appendChild(linea); }
+      linea.textContent = '✔ ' + ya + ' de ' + de.length + ' lecciones';
     }
   });
 }
@@ -146,6 +154,7 @@ calcularProgreso();
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

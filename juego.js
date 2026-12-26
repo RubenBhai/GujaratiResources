@@ -146,7 +146,7 @@ function bNext(){
   player.pause(); player.currentTime = 0;
   bIdx++;
   if(bIdx < B_TOTAL){ bShowCard(); }
-  else { goTo('screen-c'); }
+  else { if(window.Progreso){ Progreso.hecho('juego:a'); Progreso.hecho('juego:b'); } goTo('screen-c'); }
 }
 
 /* ===== FASE C ===== */
@@ -168,7 +168,7 @@ function initC(){
 }
 
 function cShowRound(){
-  if(cIdx >= C_ROUNDS){ goTo('screen-fin'); return; }
+  if(cIdx >= C_ROUNDS){ if(window.Progreso) Progreso.hecho('juego:c'); goTo('screen-fin'); return; }
   cLocked      = false;
   cFallo       = false;
   cCurrentItem = cQueue[cIdx];
@@ -259,6 +259,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

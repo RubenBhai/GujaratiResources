@@ -213,6 +213,23 @@
           "significado": "¡está bien!"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> Al hablar, <span class=\"gu\">આવ્યો હતો</span> se junta en una sola palabra: <span class=\"gu\">આવ્યો’તો</span>. Es lo mismo, dicho más rápido."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હું કાલે આવ્યો’તો",
+          "significado": "vine ayer (hombre) · escrito: <span class=\"gu\">હું કાલે આવ્યો હતો</span>",
+          "audio": "audios/clase_1_1/oido_1_4_1.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

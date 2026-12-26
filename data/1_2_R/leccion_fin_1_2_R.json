@@ -1,97 +1,97 @@
 {
- "sonido_victoria": "audios/clase_1_1/victoria.mp3",
- "programa_efecto_victoria": "estrellas",
- "leccion": "1.2.R",
- "resumen": {
-  "consonantes": 0,
-  "vocales": 0,
-  "palabras": 15,
-  "frase_ejemplo": "તમે અહીં પહેલી વાર આવ્યા?",
-  "texto_html": "Repasaste <strong>15 palabras</strong> en frases de la predicación, aprendiste <strong>las terminaciones</strong> y ya puedes recibir a alguien en la reunión: <span class=\"gu-inline\">તમે અહીં પહેલી વાર આવ્યા?</span>"
- },
- "letras_aprendidas": [
-  "ો",
-  "ી",
-  "ું",
-  "ા",
-  "ાં"
- ],
- "palabras_aprendidas": [
-  {
-   "gujarati": "નામ",
-   "significa": "nombre"
+  "sonido_victoria": "audios/clase_1_1/victoria.mp3",
+  "programa_efecto_victoria": "estrellas",
+  "leccion": "1.2.R",
+  "resumen": {
+    "consonantes": 0,
+    "vocales": 0,
+    "palabras": 15,
+    "frase_ejemplo": "તમે અહીં પહેલી વાર આવ્યા?",
+    "texto_html": "Repasaste <strong>15 palabras</strong> en frases de la predicación, aprendiste <strong>las terminaciones</strong> y ya puedes recibir a alguien en la reunión: <span class=\"gu-inline\">તમે અહીં પહેલી વાર આવ્યા?</span> <strong>Ya puedo…</strong><ul style=\"text-align:left;margin:.4em 0 .6em 1.1em;padding:0\"><li>Recibir una visita: <span class=\"gu-inline\">આવો, આવો! · અંદર આવો · તમે બેસો ને</span></li><li>Preguntar dónde vive y en qué trabaja, y contestarlo tú: <span class=\"gu-inline\">તમે ક્યાં રહો છો? · હું સુરતમાં રહું છું · તમે શું કામ કરો છો?</span></li><li>Invitar a comer, o decir con amabilidad que hoy no puedes: <span class=\"gu-inline\">અમારી સાથે જમવા આવો ને · આજે તો સમય નથી</span></li></ul><strong>Tu misión para esta semana:</strong> en la reunión, pregúntale a alguien que hable gujarati «<span class=\"gu\">તમે ક્યાં રહો છો?</span>» y cuéntale dónde vives tú: «<span class=\"gu\">હું પનામામાં રહું છું</span>»."
   },
-  {
-   "gujarati": "યહોવા",
-   "significa": "Jehová"
+  "letras_aprendidas": [
+    "ો",
+    "ી",
+    "ું",
+    "ા",
+    "ાં"
+  ],
+  "palabras_aprendidas": [
+    {
+      "gujarati": "નામ",
+      "significa": "nombre"
+    },
+    {
+      "gujarati": "યહોવા",
+      "significa": "Jehová"
+    },
+    {
+      "gujarati": "પ્રેમ",
+      "significa": "amor"
+    },
+    {
+      "gujarati": "બાઇબલ",
+      "significa": "Biblia"
+    },
+    {
+      "gujarati": "પુસ્તક",
+      "significa": "libro"
+    },
+    {
+      "gujarati": "જવાબ",
+      "significa": "respuesta"
+    },
+    {
+      "gujarati": "જીવન",
+      "significa": "vida"
+    },
+    {
+      "gujarati": "શાંતિ",
+      "significa": "paz"
+    },
+    {
+      "gujarati": "દુનિયા",
+      "significa": "mundo"
+    },
+    {
+      "gujarati": "લોકો",
+      "significa": "gente, personas"
+    },
+    {
+      "gujarati": "સમય",
+      "significa": "tiempo, hora"
+    },
+    {
+      "gujarati": "વાત",
+      "significa": "conversación, asunto"
+    },
+    {
+      "gujarati": "કામ",
+      "significa": "trabajo"
+    },
+    {
+      "gujarati": "પરિવાર",
+      "significa": "familia"
+    },
+    {
+      "gujarati": "પતિ",
+      "significa": "esposo"
+    }
+  ],
+  "proxima_leccion": {
+    "cantidad_letras": 0,
+    "letras": [],
+    "codigo": "1.3.1"
   },
-  {
-   "gujarati": "પ્રેમ",
-   "significa": "amor"
-  },
-  {
-   "gujarati": "બાઇબલ",
-   "significa": "Biblia"
-  },
-  {
-   "gujarati": "પુસ્તક",
-   "significa": "libro"
-  },
-  {
-   "gujarati": "જવાબ",
-   "significa": "respuesta"
-  },
-  {
-   "gujarati": "જીવન",
-   "significa": "vida"
-  },
-  {
-   "gujarati": "શાંતિ",
-   "significa": "paz"
-  },
-  {
-   "gujarati": "દુનિયા",
-   "significa": "mundo"
-  },
-  {
-   "gujarati": "લોકો",
-   "significa": "gente, personas"
-  },
-  {
-   "gujarati": "સમય",
-   "significa": "tiempo, hora"
-  },
-  {
-   "gujarati": "વાત",
-   "significa": "conversación, asunto"
-  },
-  {
-   "gujarati": "કામ",
-   "significa": "trabajo"
-  },
-  {
-   "gujarati": "પરિવાર",
-   "significa": "familia"
-  },
-  {
-   "gujarati": "પતિ",
-   "significa": "esposo"
+  "kahevat": {
+    "numero": 5,
+    "gujarati": "સંપ ત્યાં જંપ",
+    "literal": "Donde hay unidad, hay calma",
+    "significa": "Una familia o un grupo unido vive en paz",
+    "equivalente": "La unión hace la fuerza",
+    "cuando": "Cuando una familia o un grupo trabaja junto y en armonía: así todo sale mejor",
+    "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌ",
+    "audio_m": "audios/clase_1_1/kahevat_1_2_R_m.mp3",
+    "audio_h": "audios/clase_1_1/kahevat_1_2_R_h.mp3"
   }
- ],
- "proxima_leccion": {
-  "cantidad_letras": 0,
-  "letras": [],
-  "codigo": "1.3.1"
- },
- "kahevat": {
-  "numero": 5,
-  "gujarati": "સંપ ત્યાં જંપ",
-  "literal": "Donde hay unidad, hay calma",
-  "significa": "Una familia o un grupo unido vive en paz",
-  "equivalente": "La unión hace la fuerza",
-  "cuando": "Cuando una familia o un grupo trabaja junto y en armonía: así todo sale mejor",
-  "conocidas": "કમછઅઆએઓાેોસરહઉુંનતશઇઈિીણપવઊૂજથયઐૈદબલઔૌ",
-  "audio_m": "audios/clase_1_1/kahevat_1_2_R_m.mp3",
-  "audio_h": "audios/clase_1_1/kahevat_1_2_R_h.mp3"
- }
 }

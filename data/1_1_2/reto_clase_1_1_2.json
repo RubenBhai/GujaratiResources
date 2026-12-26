@@ -40,7 +40,7 @@
       },
       {
         "audio": "audios/clase_1_1/reto_leccion_1_1_2_audio_5.mp3",
-        "elemento": "સરકાર",
+        "elemento": "કામ",
         "respuesta": 1
       }
     ]
@@ -53,7 +53,7 @@
         "gujarati": "આ મારો છોકરો છે"
       },
       {
-        "gujarati": "અમારો સરકાર મહાન છે"
+        "gujarati": "અમારું કામ મહાન છે"
       },
       {
         "gujarati": "હું સુરતમાં રહું છું"
@@ -64,7 +64,7 @@
     ]
   },
   "nivel4": {
-    "instruccion": "Escucha el audio y toca las palabras en Gujarati para completar la oración.",
+    "instruccion": "Escucha el audio y toca las palabras en gujarati para completar la oración.",
     "sesiones": [
       {
         "audio_oracion_completa": "audios/clase_1_1/audio_m_saaru(m)_chhe.mp3",
@@ -105,19 +105,19 @@
         ]
       },
       {
-        "oracion_completa": "અમારો સરકાર મહાન છે",
-        "espanol": "Nuestro gobierno es grande",
+        "oracion_completa": "અમારું કામ મહાન છે",
+        "espanol": "Nuestro trabajo es grandioso",
         "fragmentos": [
           {
             "texto": "મહાન છે",
             "audio": "audios/clase_1_1/dictado_backwards_1_1_2_02_frag_1.mp3"
           },
           {
-            "texto": "સરકાર મહાન છે",
+            "texto": "કામ મહાન છે",
             "audio": "audios/clase_1_1/dictado_backwards_1_1_2_02_frag_2.mp3"
           },
           {
-            "texto": "અમારો સરકાર મહાન છે",
+            "texto": "અમારું કામ મહાન છે",
             "audio": "audios/clase_1_1/dictado_backwards_1_1_2_02_frag_3.mp3"
           }
         ]

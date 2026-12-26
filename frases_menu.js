@@ -49,6 +49,7 @@
         html += '</a>';
       });
       lista.innerHTML = html;
+      if(window.Progreso) Progreso.pintar(lista);   // ✓ en lo que ya estudió (26-dic-2026)
       // Cada conjunto trae el «lee» de sus frases: con eso se cuenta lo que ya se lee.
       return Promise.all(cats.map(function(c){
         return fetch('data/frases/frases_' + encodeURIComponent(c.set) + '.json?t=' + Date.now(), { cache:'no-store' })

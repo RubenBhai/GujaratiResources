@@ -194,6 +194,23 @@
           "significado": "¿verdad que viene? · ને? al final pide un «sí»"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> Para decir «con», además de <span class=\"gu\">સાથે</span> vas a oír <span class=\"gu\">જોડે</span>. Quieren decir lo mismo."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "મારી જોડે આવો",
+          "significado": "venga conmigo · también <span class=\"gu\">મારી સાથે આવો</span>",
+          "audio": "audios/clase_1_1/oido_1_3_2.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

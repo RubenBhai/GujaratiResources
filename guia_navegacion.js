@@ -85,7 +85,34 @@
 
   /* ── «🎧 Voces reales» (Claude, 21-dic-2026, entrega 6): solo si la lección tiene (data/real/clips.json). Se llama cuando ya está
      armado el mapa: en un repaso (X.X.R, sin «Pensar en Gujarati») va dentro de su tarjeta de enlaces (versión 123) ── */
+  function marcas(){   // 26-dic-2026: ✓ en cada actividad hecha y una línea arriba con la cuenta
+    var P = window.Progreso, cont = document.querySelector('.guia-container'); if(!P || !cont) return;
+    P.pintar(cont, _lec);
+    var c = P.cuenta(cont, _lec), el = document.getElementById('pg-linea');
+    if(!P.completa(_lec) && !c.hechas) return;
+    if(!el){ el = document.createElement('div'); el.id = 'pg-linea'; el.className = 'pg-linea'; cont.parentNode.insertBefore(el, cont); }
+    el.textContent = (P.completa(_lec) ? '✔ Terminaste esta lección' : 'Vas avanzando') + (c.hechas ? ' · ' + c.hechas + ' de ' + c.total + ' actividades ✓' : '');
+  }
+  setTimeout(marcas, 0); window.addEventListener('pageshow', marcas);
+  function novedades(){   // «✨ Lo nuevo en esta lección», para quien ya la estudió; cada línea se va al abrirla
+    var N = window.Novedades, cont = document.querySelector('.guia-container'), viejo = document.getElementById('nv-mapa'); if(!N || !cont) return;
+    N.cargar().then(function(){
+      var xs = N.toca(_lec) ? N.de(_lec) : []; if(viejo) viejo.remove(); if(!xs.length) return;
+      var s = document.createElement('section'); s.id = 'nv-mapa'; s.className = 'guia-card'; s.style.borderTopColor = '#D9A441';
+      s.innerHTML = '<h2>✨ Lo nuevo en esta lección</h2><div class="card-links">' + xs.map(function(x){ return '<a class="link-item" data-nov="' + x.id + '" href="' + x.h + '">' + x.i + ' ' + x.q + '</a>'; }).join('') + '</div>';
+      cont.insertBefore(s, cont.firstChild);
+    }).catch(function(){});
+  }
+  novedades(); window.addEventListener('pageshow', function(e){ if(e.persisted) novedades(); });
+  /* El video de jw.org y la canción vivían solo dentro del Reto: aquí también (26-dic-2026) */
+  fetch('data/' + _folder + '/reto_clase_' + _folder + '.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    var caja = document.querySelector('.tema-pensar:not(.rep-enlaces) .card-links'); if(!d || !caja) return;
+    [['video_jw', '🎬 Video en gujarati'], ['cantar_jw', '🎵 Canta y lee']].forEach(function(x){
+      if(!d[x[0]]) return; var a = document.createElement('a'); a.className = 'link-item'; a.href = x[0] + '.html?leccion=' + _lec; a.textContent = x[1]; caja.appendChild(a);
+    }); marcas();
+  }).catch(function(){});
   function vocesReales(){
+    marcas();
     fetch('data/real/clips.json', { cache: 'no-store' })
       .then(function(r){ return r.ok ? r.json() : null; })
       .then(function(d){
@@ -94,7 +121,7 @@
         var href = 'real.html?leccion=' + _lec, rep = document.querySelector('.rep-enlaces .card-links');
         if(rep){ var a = document.createElement('a'); a.className = 'link-item'; a.href = href; a.textContent = '🎧 Voces reales'; rep.appendChild(a); return; }
         var el = document.getElementById('link-real');
-        if(el){ el.href = href; el.style.display = ''; }
+        if(el){ el.href = href; el.style.display = ''; marcas(); }
       })
       .catch(function(){});
   }

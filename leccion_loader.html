@@ -22,7 +22,7 @@
 
   <!-- ZONA CENTRAL A: elección (botones). Visible al llegar si falta descargar. -->
   <div class="zona-eleccion" id="zona-eleccion">
-    <div class="elec-titulo">¿Cómo quieres esta lección?</div>
+    <div class="elec-titulo" id="elec-titulo">¿Cómo quieres esta lección?</div>
     <div class="elec-tamano-linea">Ocupa <b id="elec-tamano">— MB</b> en tu dispositivo</div>
     <div class="elec-aviso" id="elec-aviso"></div>
 
@@ -45,6 +45,9 @@
     </button>
   </div>
 
+  <!-- ZONA CENTRAL C: ya la empezó o ya la terminó (26-dic-2026). La arma leccion_loader.js con lo que guarda ultima_posicion.js -->
+  <div class="zona-eleccion" id="zona-seguir" style="display:none"></div>
+
   <!-- ZONA CENTRAL B: progreso (barra). Visible al descargar. -->
   <div class="zona-progreso" id="zona-progreso">
     <div class="loader-estado" id="loader-estado">Preparando...</div>
@@ -61,6 +64,7 @@
 
 </div>
 
+<script src="ultima_posicion.js"></script>
 <script src="leccion_loader.js"></script>
 
 </body>

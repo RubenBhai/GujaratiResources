@@ -143,6 +143,23 @@
           "significado": "la niña pequeña"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> Al hablar se oye más <span class=\"gu\">એનું</span> que <span class=\"gu\">તેનું</span>, y <span class=\"gu\">એની</span> en vez de <span class=\"gu\">તેની</span>. Quieren decir lo mismo; en los libros vas a leer <span class=\"gu\">તેનું</span>."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "એનું નામ રોહન છે",
+          "significado": "se llama Rohan · también <span class=\"gu\">તેનું નામ રોહન છે</span>",
+          "audio": "audios/clase_1_1/oido_1_1_3.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

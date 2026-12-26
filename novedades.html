@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>Novedades · Piensa en Gujarati</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Serif+Gujarati:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tema-pfd.css">
+<style>
+  .nv-fecha { color:var(--saffron); font-weight:700; margin-top:18px; }
+  .nv-item { display:flex; gap:12px; align-items:center; min-height:52px; padding:10px 12px; margin-bottom:8px; background:var(--surface); border:1px solid var(--border); border-radius:var(--r-sm); color:var(--paper); text-decoration:none; line-height:1.4; }
+  .nv-item:hover, .nv-item:focus-visible { border-color:var(--saffron); outline:none; } .nv-item.vista { opacity:.7; }
+  .nv-i { flex:0 0 30px; font-size:1.35rem; text-align:center; } .nv-f { margin-left:auto; color:var(--saffron); font-weight:700; } .vista .nv-f { color:var(--verde); }
+  .nv-lec { border-bottom:1px solid var(--border); } .nv-lec summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:10px; min-height:50px; font-size:1.08rem; }
+  .nv-lec summary::-webkit-details-marker { display:none; } .nv-lec summary::after { content:'▾'; color:var(--saffron); } .nv-lec[open] summary::after { transform:rotate(180deg); }
+  .nv-n { margin-left:auto; color:var(--verde); font-size:.95rem; } .nv-lec .nv-item { background:#241D1A; }
+  .nv-corr > div { padding:12px 2px; border-bottom:1px solid var(--border); font-size:1.15rem; } .nv-corr s { color:var(--ink-soft); } .nv-corr b { color:var(--verde); } .nv-corr p { color:var(--ink-soft); font-size:1rem; line-height:1.5; margin-top:4px; }
+</style>
+</head>
+<body>
+<nav class="nav-bar">
+  <a class="nav-btn" href="contenido.html" data-atras>← Atrás</a>
+  <a class="nav-btn home" href="contenido.html" aria-label="Inicio">🏠 Menú</a>
+</nav>
+<div class="wrap">
+  <h1>✨ Novedades</h1>
+  <p class="sub">Lo que mejoramos, por si quieres verlo de nuevo. No tienes que repetir nada: tu progreso sigue igual.</p>
+  <div id="nv-app"><p class="cargando">Un momento…</p></div>
+</div>
+<script src="ultima_posicion.js"></script>
+<script src="novedades.js"></script>
+<script src="nav_atras.js"></script>
+</body>
+</html>

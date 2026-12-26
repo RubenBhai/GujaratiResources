@@ -144,6 +144,23 @@
           "significado": "¡yo ya estoy lista! (તો da fuerza)"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> <span class=\"gu\">જાઉં</span> («voy, me voy») se acorta al hablar: <span class=\"gu\">જઉં</span>. Es la misma forma que usó Rohan en <span class=\"gu\">હું પણ આવું?</span> («¿voy yo también?»)."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "તો હું જઉં?",
+          "significado": "¿entonces me voy? · escrito: <span class=\"gu\">તો હું જાઉં?</span>",
+          "audio": "audios/clase_1_1/oido_1_2_2.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

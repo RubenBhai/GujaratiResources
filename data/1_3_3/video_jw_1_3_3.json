@@ -1,0 +1,67 @@
+{
+  "leccion": "1.3.3",
+  "home": "leccion_intro.html?leccion=1.3.3",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "કોણ હતા?",
+        "es": "¿quién era? · con respeto, <span class=\"gu\">હતા</span>"
+      },
+      {
+        "gu": "ઈશ્વરના",
+        "es": "de Dios"
+      },
+      {
+        "gu": "કોઈ … ન હતી",
+        "es": "no había ninguna…"
+      },
+      {
+        "gu": "ફરી મળીને",
+        "es": "cuando nos volvamos a ver"
+      },
+      {
+        "gu": "મને ગમશે",
+        "es": "me gustaría"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 1 min 18 s",
+    "titulo": "Primera conversación — Mateo 16:16",
+    "descripcion": "Hablan de quién era Jesús. El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202103_1_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "¿De quién hablan?",
+        "respuesta": "De Jesús. Preguntan quién era: <span class=\"gu\">કોણ હતા?</span>",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Cuántas veces oíste <span class=\"gu\">હતા</span>, más o menos?",
+        "respuesta": "Unas siete. Es «era» o «estaba», dicho con respeto: como en <span class=\"gu\">તે નોકરીમાં હતા</span>.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Dicen que Jesús no tenía ninguna maldad. ¿Cómo dicen «no había»?",
+        "respuesta": "<span class=\"gu\">ન હતી</span>: es otra manera de decir <span class=\"gu\">નહોતી</span>.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Cómo quedan para otro día?",
+        "respuesta": "<span class=\"gu\">ફરી મળીને</span>, «nos volvemos a ver», y contesta <span class=\"gu\">મને ગમશે</span>: ¡me gustaría!",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.3.3",
+  "continuar_caption": "Continuar →"
+}

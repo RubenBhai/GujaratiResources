@@ -1,7 +1,7 @@
 {
   "leccion": "1.4.3",
   "lectura": {
-    "titulo": "Práctica de Echo Reading",
+    "titulo": "Práctica de lectura en eco",
     "subtitulo": "Lectura guiada",
     "intro": "Sigue el texto en gujarati con el dedo y lee en voz baja sincronizado con el audio. Toca cualquier frase para repetirla.",
     "audio": "audios/clase_1_1/lectura_1_4_3.mp3",

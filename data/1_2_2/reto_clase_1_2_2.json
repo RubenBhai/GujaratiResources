@@ -63,7 +63,7 @@
     ]
   },
   "nivel4": {
-    "instruccion": "Escucha el audio y toca las palabras en Gujarati para completar la oración.",
+    "instruccion": "Escucha el audio y toca las palabras en gujarati para completar la oración.",
     "sesiones": [
       {
         "audio_oracion_completa": "audios/clase_1_1/dialogo_1_2_2_02.mp3",
@@ -131,6 +131,6 @@
       }
     ]
   },
-  "video_jw": false,
+  "video_jw": true,
   "cantar_jw": true
 }

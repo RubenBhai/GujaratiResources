@@ -424,6 +424,7 @@ function mostrarResultado(pct, detalle, modo){
 
   // BUG CORREGIDO: era 'data.sonido_victoria' (fuera de scope) → 'DATA.sonido_victoria'
   if(pct >= 81){
+    if(window.Progreso) Progreso.hecho();
     revisarVictoria(pct, DATA.sonido_victoria, DATA.programa_efecto_victoria, _leccion);
   }
 }
@@ -918,6 +919,7 @@ fetch(JSON_URL)
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

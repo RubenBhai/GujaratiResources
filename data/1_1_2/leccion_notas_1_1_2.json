@@ -64,9 +64,9 @@
         },
         {
           "tipo": "ejemplo",
-          "gu": "મારો સરકાર",
-          "literal": "mi gobierno",
-          "significado": "mi gobierno"
+          "gu": "મારો મોકો",
+          "literal": "mi oportunidad",
+          "significado": "mi oportunidad"
         },
         {
           "tipo": "texto",
@@ -103,9 +103,9 @@
         },
         {
           "tipo": "ejemplo",
-          "gu": "મારું અહેસાસ",
-          "literal": "mi sentimiento",
-          "significado": "mi sentimiento"
+          "gu": "મારું કામ",
+          "literal": "mi trabajo",
+          "significado": "mi trabajo"
         },
         {
           "tipo": "correspondencia",
@@ -146,6 +146,23 @@
               "color": 3
             }
           ]
+        }
+      ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> En Surat, la ciudad de Vina, mucha gente cambia la <span class=\"gu\">સ</span> por <span class=\"gu\">હ</span>: en vez de <span class=\"gu\">સારું</span> oirás <span class=\"gu\">હારું</span>. Tú di <span class=\"gu\">સારું</span>: lo otro es para que lo reconozcas."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "હારું છે",
+          "significado": "está bien · tú dices <span class=\"gu\">સારું છે</span>",
+          "audio": "audios/clase_1_1/oido_1_1_2.mp3",
+          "detalle": "así se dice al hablar"
         }
       ]
     }

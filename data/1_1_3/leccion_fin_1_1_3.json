@@ -6,7 +6,8 @@
     "consonantes": 3,
     "vocales": 2,
     "palabras": 16,
-    "frase_ejemplo": "નમસ્તે"
+    "frase_ejemplo": "નમસ્તે",
+    "texto_html": "Terminaste el primer módulo. Aprendiste <strong>3 consonantes</strong>, <strong>2 vocales</strong> y <strong>16 palabras</strong> más. <strong>Ya puedo…</strong><ul style=\"text-align:left;margin:.4em 0 .6em 1.1em;padding:0\"><li>Saludar y preguntar cómo está: <span class=\"gu-inline\">નમસ્તે · તમે કેમ છો?</span></li><li>Presentar a tu familia: <span class=\"gu-inline\">આ મારો છોકરો છે · આ મારી છોકરી છે</span></li><li>Decir tu nombre y preguntar la edad: <span class=\"gu-inline\">મારું નામ … છે · તારી ઉંમર શું છે?</span></li></ul><strong>Tu misión para esta semana:</strong> saluda a alguien que hable gujarati con «<span class=\"gu\">નમસ્તે! કેમ છો?</span>» y dile tu nombre: «<span class=\"gu\">મારું નામ … છે</span>»."
   },
   "letras_aprendidas": [
     "ન",

@@ -233,6 +233,133 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rp1",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_2_1_05.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Te preguntan esto. ¿Qué contestas?",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "હું સરકારી નોકરી કરું છું",
+              "correcta": true
+            },
+            {
+              "texto": "હું સારી છું"
+            },
+            {
+              "texto": "આ મારા પતિ છે"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_2_1_11.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Te invitan a pasar, pero ahora no puedes. ¿Qué contestas?",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "હમણાં નહીં, પણ પછી",
+              "correcta": true
+            },
+            {
+              "texto": "મારા પતિ પણ"
+            },
+            {
+              "texto": "મારું નામ પરેશ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rc1",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_mashiin.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "♻️ ¿Te acuerdas de esta palabra? Toca la imagen",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_mashiin_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_rasto_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_naak_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rc2",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_rasto.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "♻️ ¿Te acuerdas de esta palabra? Toca la imagen",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_rasto_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_mashiin_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_sonu(m)_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rc3",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/audio_m_maataa.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "♻️ ¿Te acuerdas de esta palabra? Toca la imagen",
+          "modo": "imagen",
+          "opciones": [
+            {
+              "imagen": "imagenes/Clase_1_1/img_maataa_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_chokrii_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_shariir_noinfo.jpg"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

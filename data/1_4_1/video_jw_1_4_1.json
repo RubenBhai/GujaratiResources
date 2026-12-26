@@ -1,0 +1,71 @@
+{
+  "leccion": "1.4.1",
+  "home": "leccion_intro.html?leccion=1.4.1",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "આવ્યો હતો",
+        "es": "vine · como en «vine la semana pasada»"
+      },
+      {
+        "gu": "અઘરું",
+        "es": "difícil"
+      },
+      {
+        "gu": "સમય",
+        "es": "tiempo"
+      },
+      {
+        "gu": "પૈસા",
+        "es": "dinero"
+      },
+      {
+        "gu": "કુટુંબ",
+        "es": "familia"
+      },
+      {
+        "gu": "ફરી મળી",
+        "es": "volver a vernos"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 1 min 49 s",
+    "titulo": "Revisita — 1 Timoteo 6:9, 10",
+    "descripcion": "Tony vuelve a visitar a Thomas. El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202012_2_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "¿Cómo le recuerda Tony que ya vino?",
+        "respuesta": "Le dice que vino la semana pasada: <span class=\"gu\">આવ્યો હતો</span>.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Thomas dice que ganarse la vida hoy es muy… ¿qué?",
+        "respuesta": "Muy difícil: <span class=\"gu\">ઘણું અઘરું</span>.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿De quién habla Thomas como ejemplo?",
+        "respuesta": "De su jefe: todo el día piensa en el dinero (<span class=\"gu\">પૈસા</span>) y no tiene tiempo (<span class=\"gu\">સમય</span>) para la familia.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Para cuándo quedan?",
+        "respuesta": "Para el sábado: <span class=\"gu\">આ શનિવારે</span>.",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.4.1",
+  "continuar_caption": "Continuar →"
+}

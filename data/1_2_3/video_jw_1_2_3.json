@@ -1,0 +1,67 @@
+{
+  "leccion": "1.2.3",
+  "home": "leccion_intro.html?leccion=1.2.3",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "યાદ છે?",
+        "es": "¿se acuerda?"
+      },
+      {
+        "gu": "સવાલ",
+        "es": "pregunta"
+      },
+      {
+        "gu": "કલમ",
+        "es": "versículo"
+      },
+      {
+        "gu": "દુનિયા",
+        "es": "mundo"
+      },
+      {
+        "gu": "કોણ છે?",
+        "es": "¿quién es?"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 1 min 30 s",
+    "titulo": "Revisita — 1 Juan 5:19",
+    "descripcion": "Dos hermanos vuelven a visitar a Sunil. El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202007_2_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "¿Qué le preguntan a Sunil al llegar?",
+        "respuesta": "Si se acuerda de ellos: <span class=\"gu\">યાદ છે?</span>",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Leen un versículo. ¿Qué palabra de esta lección se repite?",
+        "respuesta": "<span class=\"gu\">દુનિયા</span>, «mundo»: en manos de quién está.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Sunil hace una pregunta con <span class=\"gu\">કોણ</span>. ¿Cuál es?",
+        "respuesta": "«¿Quién es ese malvado?»: <span class=\"gu\">એ … કોણ છે?</span>.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Para cuándo quedan las respuestas a otras preguntas?",
+        "respuesta": "Para la próxima visita: oirás <span class=\"gu\">જવાબ</span>, «respuesta».",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.2.3",
+  "continuar_caption": "Continuar →"
+}

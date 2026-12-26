@@ -1,0 +1,290 @@
+{
+ "entregas": [
+  {
+   "v": 139,
+   "f": "2026-12-26",
+   "titulo": "Lecciones 1.1.1 a 1.4.3, mejoradas",
+   "general": [
+    {
+     "i": "✔",
+     "q": "Tu progreso se ve en todas partes: qué lecciones terminaste, por dónde vas y qué actividades ya hiciste.",
+     "h": "contenido.html"
+    },
+    {
+     "i": "🧭",
+     "q": "Si ya habías estudiado y no sale marcado, márcalo tú en «Lo que ya estudié».",
+     "h": "guia.html#ya-estudie"
+    },
+    {
+     "i": "✍️",
+     "q": "Al evaluar tu escritura, ahora cuenta la forma de la letra, no si pasaste por los puntos.",
+     "h": "leccion_letra.html?leccion=1.1.1"
+    },
+    {
+     "i": "🔤",
+     "q": "En la 1.1.2 corregimos cuatro frases en gujarati.",
+     "h": "novedades.html#c112"
+    }
+   ],
+   "lecciones": [
+    {
+     "l": "1.1.1",
+     "c": [
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.1.1#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.1.1&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.1.2",
+     "c": [
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.1.2#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.1.2&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.1.3",
+     "c": [
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.1.3#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.1.3&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.2.1",
+     "c": [
+      {
+       "i": "🎬",
+       "q": "Un video de jw.org en gujarati, con preguntas",
+       "h": "video_jw.html?leccion=1.2.1"
+      },
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.2.1#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.2.1&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.2.2",
+     "c": [
+      {
+       "i": "🎬",
+       "q": "Un video de jw.org en gujarati, con preguntas",
+       "h": "video_jw.html?leccion=1.2.2"
+      },
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.2.2#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.2.2&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.2.3",
+     "c": [
+      {
+       "i": "🎬",
+       "q": "Un video de jw.org en gujarati, con preguntas",
+       "h": "video_jw.html?leccion=1.2.3"
+      },
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.2.3#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.2.3&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.3.1",
+     "c": [
+      {
+       "i": "🎭",
+       "q": "El diálogo ahora se mueve: cambian los gestos y las escenas",
+       "h": "video.html?leccion=1.3.1&next=video_interactivo.html&modo=desafio"
+      },
+      {
+       "i": "🎬",
+       "q": "Un video de jw.org en gujarati, con preguntas",
+       "h": "video_jw.html?leccion=1.3.1"
+      },
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.3.1#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.3.1&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.3.2",
+     "c": [
+      {
+       "i": "🎭",
+       "q": "El diálogo ahora se mueve: cambian los gestos y las escenas",
+       "h": "video.html?leccion=1.3.2&next=video_interactivo.html&modo=desafio"
+      },
+      {
+       "i": "🎬",
+       "q": "Un video de jw.org en gujarati, con preguntas",
+       "h": "video_jw.html?leccion=1.3.2"
+      },
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.3.2#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.3.2&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.3.3",
+     "c": [
+      {
+       "i": "🎭",
+       "q": "El diálogo ahora se mueve: cambian los gestos y las escenas",
+       "h": "video.html?leccion=1.3.3&next=video_interactivo.html&modo=desafio"
+      },
+      {
+       "i": "🎬",
+       "q": "Un video de jw.org en gujarati, con preguntas",
+       "h": "video_jw.html?leccion=1.3.3"
+      },
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.3.3#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.3.3&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.4.1",
+     "c": [
+      {
+       "i": "🎭",
+       "q": "El diálogo ahora se mueve: cambian los gestos y las escenas",
+       "h": "video.html?leccion=1.4.1&next=video_interactivo.html&modo=desafio"
+      },
+      {
+       "i": "🎬",
+       "q": "Un video de jw.org en gujarati, con preguntas",
+       "h": "video_jw.html?leccion=1.4.1"
+      },
+      {
+       "i": "👂",
+       "q": "Así lo vas a oír: cómo lo dice la gente en la calle",
+       "h": "leccion_notas.html?leccion=1.4.1#oido"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.4.1&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.4.2",
+     "c": [
+      {
+       "i": "🎭",
+       "q": "El diálogo ahora se mueve: cambian los gestos y las escenas",
+       "h": "video.html?leccion=1.4.2&next=video_interactivo.html&modo=desafio"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.4.2&solo=nuevas"
+      }
+     ]
+    },
+    {
+     "l": "1.4.3",
+     "c": [
+      {
+       "i": "🎭",
+       "q": "El diálogo ahora se mueve: cambian los gestos y las escenas",
+       "h": "video.html?leccion=1.4.3&next=video_interactivo.html&modo=desafio"
+      },
+      {
+       "i": "💬",
+       "q": "¿Qué contestas? Preguntas nuevas para responder en una conversación",
+       "h": "piensa.html?leccion=1.4.3&solo=nuevas"
+      }
+     ]
+    }
+   ],
+   "corregido": [
+    {
+     "antes": "કેટલા સરસ!",
+     "ahora": "કેટલું સરસ!",
+     "por": "«¡qué bien!» va en neutro."
+    },
+    {
+     "antes": "અમારો સરકાર",
+     "ahora": "અમારી સરકાર",
+     "por": "સરકાર (gobierno) es femenina. La cambiamos por અમારું કામ મહાન છે, «nuestro trabajo es grandioso»."
+    },
+    {
+     "antes": "મારું અહેસાસ",
+     "ahora": "મારો અહેસાસ",
+     "por": "અહેસાસ (sentimiento) es masculina."
+    },
+    {
+     "antes": "શ્રીયાબેન સારું છે",
+     "ahora": "શ્રીયાબેન સારી છે",
+     "por": "de una mujer se dice સારી."
+    }
+   ]
+  }
+ ]
+}

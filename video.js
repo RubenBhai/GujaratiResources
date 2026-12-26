@@ -552,6 +552,7 @@ function seguir(){
 }
 
 audio.addEventListener('ended', function(){
+  if(_modo !== 'desafio' && window.Progreso) Progreso.hecho();   // en «desafio» cuenta el diálogo, no el video
   fill.style.width = '100%';
   ponerPendientes(Infinity);
   burbujas.forEach(function(b){ b.classList.remove('activa'); });

@@ -156,6 +156,23 @@
           "significado": "¡todos a comer! · બધા = todos. Palabra nueva: tiene una letra que aún no conoces, ધ. Por ahora, reconócela de oído"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> «Hermana» se escribe <span class=\"gu\">બહેન</span>, pero se dice <span class=\"gu\">બેન</span>. Por eso los nombres del curso son <span class=\"gu\">મનિષાબેન</span> y <span class=\"gu\">વીણાબેન</span>: así se le habla con respeto a una mujer."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આ મારી બેન છે",
+          "significado": "esta es mi hermana · escrito: <span class=\"gu\">આ મારી બહેન છે</span>",
+          "audio": "audios/clase_1_1/oido_1_2_3.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

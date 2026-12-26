@@ -260,6 +260,7 @@ function seguirLectura() {
 }
 
 audio.addEventListener('ended', function() {
+  if(window.Progreso) Progreso.hecho();
   fill.style.width = '100%';
   if (segmentoHover === -1) {
     document.getElementById('sub-es').textContent = '';
@@ -361,6 +362,7 @@ if (_btnVolver) {
       if (localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if (localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

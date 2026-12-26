@@ -45,6 +45,7 @@
         '<div class="dm-gu" lang="gu">' + E(l.titulo_gu) + '</div><div class="d">' + E(l.escenario) + '</div></div><span class="n">→</span></a>';
     });
     $app.innerHTML = h;
+    if (window.Progreso) Progreso.pintar($app);   // ✓ en los que ya estudió (26-dic-2026)
     $app.querySelectorAll('.chip[data-s]').forEach(function (c) { c.onclick = function () { guardar('dm_sec', c.dataset.s); lista(); }; });
   }
 

@@ -320,6 +320,7 @@ Promise.all([
     contenedor.appendChild(sFin);
 
     if(location.hash === '#bloques' && S_BLOQUES > 0) ir(S_BLOQUES);   // vuelve de un bloque
+    if(location.hash === '#oido') document.querySelectorAll('.screen').forEach(function(s){ if(s.textContent.indexOf('Así lo vas a oír') >= 0 && /^s\d+$/.test(s.id)) ir(+s.id.slice(1)); });   // desde Novedades (26-dic-2026)
     if(location.hash === '#ampliar' && S_AMPLIAR > 0) ir(S_AMPLIAR);   // vuelve de un tema, una clase o un bloque
   })
   .catch(function(){
@@ -340,6 +341,7 @@ Promise.all([
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }

@@ -1,0 +1,71 @@
+{
+  "leccion": "1.2.2",
+  "home": "leccion_intro.html?leccion=1.2.2",
+  "badge": "Escucha gujarati real",
+  "titulo": "Un video en gujarati de verdad",
+  "lead": "No entenderás todo, y no hace falta. Escucha y caza las palabras que ya conoces.",
+  "antes": {
+    "titulo": "Antes de ver · escucha estas",
+    "palabras": [
+      {
+        "gu": "આજે",
+        "es": "hoy"
+      },
+      {
+        "gu": "આ મારા પતિ",
+        "es": "este es mi esposo"
+      },
+      {
+        "gu": "…વું જોઈએ",
+        "es": "hay que… · como en <span class=\"gu\">મારે જવું જોઈએ</span>"
+      },
+      {
+        "gu": "પ્રેમ",
+        "es": "amor"
+      },
+      {
+        "gu": "યોહાન",
+        "es": "Juan"
+      },
+      {
+        "gu": "જીવન",
+        "es": "vida"
+      }
+    ]
+  },
+  "video": {
+    "kicker": "Video · 1 min 42 s",
+    "titulo": "Segunda revisita — Juan 17:3",
+    "descripcion": "Sigue la historia: ahora está el esposo de la vecina. El video está en el sitio oficial; cuando termines, vuelve aquí para las preguntas.",
+    "boton": "▶ Ver el video en JW.ORG",
+    "aviso": "Se abre en jw.org, en otra pestaña",
+    "url": "https://www.jw.org/finder?srcid=jwlshare&wtlocale=GU&lank=pub-mwbv_202001_3_VIDEO"
+  },
+  "despues": {
+    "titulo": "Después de ver · toca cada pregunta para ver una pista",
+    "preguntas": [
+      {
+        "pregunta": "¿A quién presenta la vecina al principio?",
+        "respuesta": "A su esposo: <span class=\"gu\">આ મારા પતિ, મયંક</span> (Mayank).",
+        "duracion": 4
+      },
+      {
+        "pregunta": "Repiten mucho <span class=\"gu\">જોઈએ</span>. ¿Qué están diciendo?",
+        "respuesta": "Lo que hay que hacer: <span class=\"gu\">કરવું જોઈએ</span>, «hay que hacerlo». Es la forma de <span class=\"gu\">મારે કામ પર જવું જોઈએ</span>.",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Qué libro de la Biblia leen?",
+        "respuesta": "Juan (<span class=\"gu\">યોહાન</span>), capítulo 17. Ahí oirás <span class=\"gu\">જીવન</span>, «vida».",
+        "duracion": 4
+      },
+      {
+        "pregunta": "¿Por qué obedecemos a Dios, según la conversación?",
+        "respuesta": "Porque lo amamos: oirás <span class=\"gu\">પ્રેમ</span>.",
+        "duracion": 4
+      }
+    ]
+  },
+  "continuar": "leccion_pensarEnGUJ.html?leccion=1.2.2",
+  "continuar_caption": "Continuar →"
+}

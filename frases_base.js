@@ -134,6 +134,7 @@ var Frases = (function(){
         if(lv === null){
           try{ localStorage.setItem('appVersion', sv); }catch(e){}
         }else if(lv !== sv){
+          if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
           try{ localStorage.setItem('appVersion', sv); }catch(e){}
           location.reload(true);
         }

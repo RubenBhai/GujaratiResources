@@ -395,6 +395,7 @@ function evalMsgJuego(pct){
 }
 
 function mostrarResultadoFinal(){
+  if(window.Progreso) Progreso.hecho();
   document.getElementById('top-fill').style.width='100%';
   if(hayFaseC){
     var pct=Math.round((cScore/C_ROUNDS)*100), ev=evalMsgJuego(pct);
@@ -497,7 +498,7 @@ function reiniciarRepaso(){
       var localV=null;
       try { localV=localStorage.getItem('appVersion'); } catch(e){}
       if(localV===null){ try { localStorage.setItem('appVersion',serverV); } catch(e){} }
-      else if(localV!==serverV){ try { localStorage.setItem('appVersion',serverV); } catch(e){} location.reload(true); }
+      else if(localV!==serverV){ if(navigator.userActivation && navigator.userActivation.hasBeenActive) return; try { localStorage.setItem('appVersion',serverV); } catch(e){} location.reload(true); }
     })
     .catch(function(){});
 })();

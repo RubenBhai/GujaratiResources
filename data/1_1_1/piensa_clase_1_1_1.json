@@ -13,8 +13,15 @@
         {
           "enunciado": "Ordena lo que escuchaste",
           "modo": "ordenar",
-          "respuesta": ["એ", "મામા", "છે"],
-          "distractores": ["આ", "કાકા"]
+          "respuesta": [
+            "એ",
+            "મામા",
+            "છે"
+          ],
+          "distractores": [
+            "આ",
+            "કાકા"
+          ]
         }
       ]
     },
@@ -30,9 +37,16 @@
           "modo": "opcion",
           "opciones_idioma": "gu",
           "opciones": [
-            { "texto": "આ મામા છે", "correcta": true },
-            { "texto": "એ કાકા છે" },
-            { "texto": "એ મામા છે" }
+            {
+              "texto": "આ મામા છે",
+              "correcta": true
+            },
+            {
+              "texto": "એ કાકા છે"
+            },
+            {
+              "texto": "એ મામા છે"
+            }
           ]
         }
       ]
@@ -49,9 +63,16 @@
           "modo": "opcion",
           "opciones_idioma": "es",
           "opciones": [
-            { "texto": "ese es el tío materno", "correcta": true },
-            { "texto": "esta es la mamá" },
-            { "texto": "ese es el trabajo" }
+            {
+              "texto": "ese es el tío materno",
+              "correcta": true
+            },
+            {
+              "texto": "esta es la mamá"
+            },
+            {
+              "texto": "ese es el trabajo"
+            }
           ]
         }
       ]
@@ -67,10 +88,71 @@
           "enunciado": "¿Cuál es el tío materno?",
           "modo": "imagen",
           "opciones": [
-            { "imagen": "imagenes/Clase_1_1/img_maamaa_noinfo.jpg", "correcta": true },
-            { "imagen": "imagenes/Clase_1_1/img_kaakaa_noinfo.jpg" },
-            { "imagen": "imagenes/Clase_1_1/img_maa_noinfo.jpg" },
-            { "imagen": "imagenes/Clase_1_1/img_kaam_noinfo.jpg" }
+            {
+              "imagen": "imagenes/Clase_1_1/img_maamaa_noinfo.jpg",
+              "correcta": true
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_kaakaa_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_maa_noinfo.jpg"
+            },
+            {
+              "imagen": "imagenes/Clase_1_1/img_kaam_noinfo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp1",
+      "estimulo": {
+        "tipo": "audio",
+        "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Te preguntan si es tu tío materno, pero es el paterno. ¿Qué contestas?",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "એ કાકા છે",
+              "correcta": true
+            },
+            {
+              "texto": "એ મામા છે"
+            },
+            {
+              "texto": "કેમ છો?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp2",
+      "estimulo": {
+        "tipo": "imagen",
+        "imagen": "imagenes/Clase_1_1/img_kaakaa_noinfo.jpg"
+      },
+      "preguntas": [
+        {
+          "enunciado": "Llega tu tío paterno. ¿Cómo lo saludas?",
+          "modo": "opcion",
+          "opciones_idioma": "gu",
+          "opciones": [
+            {
+              "texto": "કેમ છો, કાકા?",
+              "correcta": true
+            },
+            {
+              "texto": "કેમ છો, મામા?"
+            },
+            {
+              "texto": "એ કાકા છે"
+            }
           ]
         }
       ]

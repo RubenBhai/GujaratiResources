@@ -145,6 +145,23 @@
           "significado": "sí, está bien"
         }
       ]
+    },
+    {
+      "destacado": false,
+      "practica_flash": [],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "<strong>Así lo vas a oír.</strong> Para decir «está bien» o «de acuerdo», muchos dicen <span class=\"gu\">ઓકે</span>, del inglés. Las dos sirven: <span class=\"gu\">ઓકે</span> y <span class=\"gu\">સારું</span>."
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "ઓકે, સારું",
+          "significado": "de acuerdo, está bien",
+          "audio": "audios/clase_1_1/oido_1_2_1.mp3",
+          "detalle": "así se dice al hablar"
+        }
+      ]
     }
   ],
   "fin_pantalla": {

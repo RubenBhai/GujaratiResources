@@ -17,14 +17,29 @@
     compone: 'Compone', reto: 'Reto', reto_flash: 'Reto relámpago', piensa: 'Piensa', generador: 'Generador', lectura: 'Lectura',
     video_interactivo: 'Diálogo', video_jw: 'Video', repaso: 'Repaso', guia_navegacion: 'Mapa de la lección', dictado: 'Dictado',
     backwards: 'Repetir por partes', cantar_jw: 'Canción' };
+  window.pintarContinuar = pintar; pintar();
+  /* Terminó una lección: «Continuar» lleva a la siguiente publicada, no a la pantalla final que ya vio (26-dic-2026) */
+  function seguir(L) {
+    var H = window.HastaLeccion, b = caja.querySelector('.cont-btn'); if (!H || !b) return;
+    H.cargar().then(function () {
+      var o = H.orden(), i = o.indexOf(L) + 1; while (i > 0 && i < o.length && window.Progreso && Progreso.completa(o[i])) i++;
+      if (i < 1 || i >= o.length || !H.publicada(o[i])) return;
+      b.href = 'leccion_loader.html?leccion=' + o[i];
+      b.querySelector('b').textContent = 'Sigue con la lección ' + o[i];
+      b.querySelector('.cont-tx > span').textContent = '✔ Ya terminaste la ' + L;
+    }).catch(function () {});
+  }
+  function pintar() {
   var p = null; try { p = JSON.parse(localStorage.getItem('ultima_posicion') || 'null'); } catch (e) {}
   var hechas = 0; try { for (var i = 0; i < localStorage.length; i++) if (/^leccion_/.test(localStorage.key(i)) && localStorage.getItem(localStorage.key(i)) === 'completada') hechas++; } catch (e) {}
   var dias = p && p.t ? Math.floor((Date.now() - p.t) / 864e5) : null;
   function hace(d) { return d === 0 ? 'hoy' : d === 1 ? 'ayer' : 'hace ' + d + ' días'; }
   var h = '';
   if (p && p.url) {
+    var bajada = false; try { bajada = !!localStorage.getItem('manifest_' + p.leccion.replace(/\./g, '_')); } catch (e) {}
+    if (bajada) p.url = 'leccion_loader.html?leccion=' + p.leccion + '&ir=1';   // 26-dic-2026: si hubo mejoras, las baja y sigue donde quedó
     h += '<a class="cont-btn" href="' + p.url.replace(/"/g, '&quot;') + '"><span class="cont-ico">▶</span><span class="cont-tx"><b>Continuar la lección ' + p.leccion + '</b>' +
-         '<span>' + (NOMBRE[p.pagina] || 'Donde quedaste') + ' · ' + hace(dias) + '</span></span><span class="cont-fl">→</span></a>';
+         '<span>' + (window.Progreso ? Progreso.nombre(p.pagina) : NOMBRE[p.pagina] || 'Donde quedaste') + ' · ' + hace(dias) + '</span></span><span class="cont-fl">→</span></a>';
   }
   var tn = null; try { tn = JSON.parse(localStorage.getItem('test_nivel') || 'null'); } catch (e) {}
   var testReciente = tn && p && tn.t > p.t;                    // ya hizo el test después de su última lección
@@ -33,4 +48,6 @@
          'Si te sientes perdido, haz el test de 3 minutos y te decimos por dónde seguir. <a href="test_nivel.html">Hacer el test →</a></div>';
   }
   caja.innerHTML = h; caja.hidden = !h;
+  if (p && p.pagina === 'leccion_fin') window.addEventListener('load', function () { seguir(p.leccion); });
+  }
 })();

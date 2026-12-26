@@ -64,6 +64,7 @@ function construirSopa(oracion){
 function nuevaRonda(){
   actual = elegirOracion();
   if(!actual){
+    if(!_flash.length && window.Progreso) Progreso.hecho();   // terminó todas (no solo las de una nota)
     var btn = document.getElementById('btn-check');
     btn.textContent = 'Regresar';
     btn.onclick     = function(){ history.back(); };
@@ -199,6 +200,7 @@ fetch(JSON_URL)
       if(localV === null){
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
       } else if(localV !== serverV){
+        if(navigator.userActivation && navigator.userActivation.hasBeenActive) return;   // ya empezó: no recargarle a mitad (se hace en la próxima pantalla)
         try { localStorage.setItem('appVersion', serverV); } catch(e) {}
         location.reload(true);
       }
