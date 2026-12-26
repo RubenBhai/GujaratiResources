@@ -99,7 +99,7 @@
       "ini": 0.3,
       "fin": 1.85,
       "audio": "audios/clase_1_1/dialogo_1_2_3_01.mp3",
-      "imagenFondo": "imagenes/Clase_1_1/D19n_Dialogo_Fondo.jpg",
+      "imagenFondo": "imagenes/Clase_1_1/D19o_Dialogo_Fondo.jpg",
       "Burbuja_Posicion": {
         "x": 935,
         "y": 600,
@@ -131,60 +131,68 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_0.jpg",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_0.jpg",
           "x": 0,
           "y": 0,
           "ancho": 1376,
           "alto": 768
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_1.png",
           "x": 699,
           "y": 70,
           "ancho": 138,
           "alto": 182
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_2.png",
           "x": 252,
           "y": 114,
           "ancho": 159,
           "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_3.png",
           "x": 449,
           "y": 116,
           "ancho": 212,
           "alto": 427
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_4.png",
           "x": 899,
           "y": 279,
           "ancho": 149,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_5.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
           "alto": 132
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_6.png",
           "x": 475,
           "y": 529,
           "ancho": 36,
           "alto": 38
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_2_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_7.png",
           "x": 580,
           "y": 593,
           "ancho": 39,
           "alto": 36
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_2_8.png",
+          "x": 446,
+          "y": 114,
+          "ancho": 216,
+          "alto": 518,
+          "t": 0.86
         }
       ]
     },
@@ -208,53 +216,67 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_1.png",
           "x": 698,
           "y": 71,
           "ancho": 139,
           "alto": 181
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_2.png",
           "x": 244,
           "y": 106,
           "ancho": 177,
           "alto": 198
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_3.png",
           "x": 336,
-          "y": 122,
+          "y": 115,
           "ancho": 325,
-          "alto": 420
+          "alto": 514
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_4.png",
           "x": 899,
           "y": 268,
           "ancho": 161,
           "alto": 234
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_5.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
           "alto": 132
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_6.png",
           "x": 235,
           "y": 343,
           "ancho": 47,
           "alto": 68
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_3_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_7.png",
           "x": 285,
           "y": 362,
           "ancho": 37,
           "alto": 37
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_8.png",
+          "x": 521,
+          "y": 436,
+          "ancho": 37,
+          "alto": 37
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_3_9.png",
+          "x": 510,
+          "y": 566,
+          "ancho": 35,
+          "alto": 35
         }
       ]
     },
@@ -278,77 +300,77 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_1.png",
           "x": 698,
           "y": 70,
           "ancho": 139,
           "alto": 184
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_2.png",
           "x": 245,
           "y": 106,
           "ancho": 173,
           "alto": 198
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_3.png",
           "x": 494,
           "y": 122,
           "ancho": 137,
           "alto": 146
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_4.png",
           "x": 899,
           "y": 269,
           "ancho": 156,
           "alto": 188
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_5.png",
           "x": 1078,
           "y": 335,
           "ancho": 143,
           "alto": 141
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_6.png",
-          "x": 341,
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_6.png",
+          "x": 340,
           "y": 341,
-          "ancho": 144,
+          "ancho": 145,
           "alto": 128
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_7.png",
           "x": 237,
           "y": 359,
           "ancho": 36,
           "alto": 45
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_8.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_8.png",
           "x": 1031,
           "y": 469,
           "ancho": 94,
           "alto": 155
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_9.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_9.png",
           "x": 1175,
           "y": 508,
           "ancho": 35,
           "alto": 38
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_10.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_10.png",
           "x": 1159,
           "y": 557,
           "ancho": 35,
           "alto": 36
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_4_11.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_4_11.png",
           "x": 305,
           "y": 696,
           "ancho": 35,
@@ -376,49 +398,49 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_5_1.png",
           "x": 699,
           "y": 70,
           "ancho": 138,
           "alto": 183
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_5_2.png",
           "x": 252,
           "y": 114,
           "ancho": 159,
           "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_5_3.png",
           "x": 494,
           "y": 122,
           "ancho": 137,
           "alto": 146
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_5_4.png",
           "x": 899,
           "y": 267,
           "ancho": 161,
           "alto": 234
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_5_5.png",
           "x": 340,
           "y": 300,
           "ancho": 157,
           "alto": 171
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_5_6.png",
           "x": 1079,
           "y": 333,
           "ancho": 143,
           "alto": 143
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_5_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_5_7.png",
           "x": 1031,
           "y": 477,
           "ancho": 91,
@@ -446,56 +468,56 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_1.png",
           "x": 705,
           "y": 79,
           "ancho": 121,
           "alto": 167
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_2.png",
           "x": 476,
-          "y": 113,
-          "ancho": 166,
-          "alto": 177
+          "y": 112,
+          "ancho": 167,
+          "alto": 178
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_3.png",
           "x": 252,
           "y": 114,
           "ancho": 159,
           "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_4.png",
           "x": 656,
           "y": 239,
           "ancho": 145,
           "alto": 273
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_5.png",
           "x": 899,
           "y": 279,
           "ancho": 149,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_6.png",
           "x": 339,
           "y": 301,
           "ancho": 155,
           "alto": 170
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_7.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
           "alto": 132
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_6_8.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_6_8.png",
           "x": 264,
           "y": 391,
           "ancho": 36,
@@ -523,49 +545,49 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_7_1.png",
           "x": 705,
           "y": 79,
           "ancho": 121,
           "alto": 154
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_7_2.png",
           "x": 477,
           "y": 113,
-          "ancho": 166,
+          "ancho": 165,
           "alto": 173
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_7_3.png",
           "x": 252,
           "y": 114,
           "ancho": 159,
           "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_7_4.png",
           "x": 656,
           "y": 242,
           "ancho": 144,
           "alto": 270
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_7_5.png",
           "x": 899,
           "y": 279,
           "ancho": 149,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_7_6.png",
           "x": 299,
           "y": 320,
-          "ancho": 194,
+          "ancho": 195,
           "alto": 153
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_7_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_7_7.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
@@ -593,49 +615,49 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_8_1.png",
           "x": 700,
           "y": 79,
           "ancho": 133,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_8_2.png",
           "x": 477,
           "y": 112,
           "ancho": 272,
           "alto": 400
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_8_3.png",
           "x": 252,
           "y": 114,
           "ancho": 159,
           "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_8_4.png",
           "x": 899,
           "y": 279,
           "ancho": 149,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_8_5.png",
           "x": 312,
           "y": 321,
           "ancho": 179,
           "alto": 152
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_8_6.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
           "alto": 132
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_8_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_8_7.png",
           "x": 798,
           "y": 466,
           "ancho": 37,
@@ -663,133 +685,133 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_1.png",
           "x": 699,
           "y": 76,
           "ancho": 137,
           "alto": 161
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_2.png",
           "x": 477,
           "y": 111,
           "ancho": 281,
           "alto": 401
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_3.png",
           "x": 252,
           "y": 112,
           "ancho": 171,
           "alto": 192
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_4.png",
           "x": 738,
           "y": 229,
           "ancho": 36,
           "alto": 36
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_5.png",
           "x": 882,
           "y": 267,
           "ancho": 209,
           "alto": 493
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_6.png",
           "x": 1074,
           "y": 326,
           "ancho": 155,
           "alto": 151
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_7.png",
           "x": 845,
           "y": 386,
           "ancho": 36,
           "alto": 37
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_8.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_8.png",
           "x": 859,
           "y": 400,
           "ancho": 36,
           "alto": 36
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_9.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_9.png",
           "x": 810,
           "y": 406,
           "ancho": 55,
           "alto": 51
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_10.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_10.png",
           "x": 840,
           "y": 498,
           "ancho": 36,
           "alto": 38
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_11.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_11.png",
           "x": 754,
           "y": 554,
           "ancho": 46,
           "alto": 40
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_12.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_12.png",
           "x": 826,
           "y": 554,
           "ancho": 43,
           "alto": 38
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_13.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_13.png",
           "x": 770,
           "y": 626,
           "ancho": 35,
           "alto": 35
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_14.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_14.png",
           "x": 777,
           "y": 644,
           "ancho": 35,
           "alto": 36
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_15.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_15.png",
           "x": 747,
           "y": 658,
           "ancho": 37,
           "alto": 37
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_16.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_16.png",
           "x": 667,
           "y": 678,
           "ancho": 65,
           "alto": 54
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_17.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_17.png",
           "x": 778,
           "y": 680,
           "ancho": 48,
           "alto": 65
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_18.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_18.png",
           "x": 813,
           "y": 688,
           "ancho": 37,
           "alto": 41
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_9_19.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_9_19.png",
           "x": 723,
           "y": 698,
           "ancho": 36,
@@ -817,53 +839,109 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_1.png",
           "x": 699,
           "y": 74,
           "ancho": 141,
           "alto": 154
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_2.png",
           "x": 241,
           "y": 101,
           "ancho": 269,
           "alto": 370
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_3.png",
           "x": 482,
           "y": 112,
           "ancho": 149,
           "alto": 156
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_4.png",
           "x": 882,
           "y": 267,
           "ancho": 208,
           "alto": 492
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_5.png",
           "x": 1076,
           "y": 335,
           "ancho": 152,
           "alto": 136
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_6.png",
           "x": 237,
           "y": 363,
           "ancho": 35,
           "alto": 38
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_10_7.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_7.png",
           "x": 275,
           "y": 692,
           "ancho": 35,
           "alto": 35
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_8.png",
+          "x": 234,
+          "y": 103,
+          "ancho": 275,
+          "alto": 364,
+          "t": 1.1
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_9.png",
+          "x": 239,
+          "y": 371,
+          "ancho": 38,
+          "alto": 38,
+          "t": 1.1
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_10.png",
+          "x": 263,
+          "y": 387,
+          "ancho": 39,
+          "alto": 37,
+          "t": 1.1
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_11.png",
+          "x": 250,
+          "y": 424,
+          "ancho": 37,
+          "alto": 41,
+          "t": 1.1
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_12.png",
+          "x": 336,
+          "y": 449,
+          "ancho": 88,
+          "alto": 179,
+          "t": 1.1
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_13.png",
+          "x": 227,
+          "y": 454,
+          "ancho": 76,
+          "alto": 177,
+          "t": 1.1
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_10_14.png",
+          "x": 309,
+          "y": 594,
+          "ancho": 38,
+          "alto": 44,
+          "t": 1.1
         }
       ]
     },
@@ -887,53 +965,60 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_1.png",
           "x": 706,
           "y": 79,
           "ancho": 120,
           "alto": 149
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_2.png",
-          "x": 243,
-          "y": 106,
-          "ancho": 419,
-          "alto": 437
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_2.png",
+          "x": 235,
+          "y": 102,
+          "ancho": 427,
+          "alto": 443
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_3.png",
           "x": 494,
           "y": 116,
           "ancho": 137,
           "alto": 152
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_4.png",
           "x": 899,
           "y": 279,
           "ancho": 149,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_5.png",
-          "x": 599,
-          "y": 289,
-          "ancho": 46,
-          "alto": 54
-        },
-        {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_5.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
           "alto": 132
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_11_7.png",
-          "x": 243,
-          "y": 577,
-          "ancho": 35,
-          "alto": 35
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_6.png",
+          "x": 236,
+          "y": 457,
+          "ancho": 66,
+          "alto": 175
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_7.png",
+          "x": 383,
+          "y": 463,
+          "ancho": 36,
+          "alto": 53
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_11_8.png",
+          "x": 346,
+          "y": 508,
+          "ancho": 77,
+          "alto": 113
         }
       ]
     },
@@ -957,60 +1042,83 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_1.png",
           "x": 706,
           "y": 79,
           "ancho": 120,
           "alto": 149
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_2.png",
           "x": 252,
           "y": 114,
           "ancho": 159,
           "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_3.png",
           "x": 494,
           "y": 122,
           "ancho": 137,
           "alto": 146
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_4.png",
           "x": 899,
           "y": 279,
           "ancho": 149,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_5.png",
-          "x": 345,
-          "y": 315,
-          "ancho": 317,
-          "alto": 228
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_5.png",
+          "x": 242,
+          "y": 300,
+          "ancho": 420,
+          "alto": 242
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_6.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
           "alto": 132
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_7.png",
-          "x": 506,
-          "y": 549,
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_7.png",
+          "x": 227,
+          "y": 444,
+          "ancho": 37,
+          "alto": 35
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_8.png",
+          "x": 239,
+          "y": 575,
           "ancho": 36,
+          "alto": 39
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_9.png",
+          "x": 565,
+          "y": 583,
+          "ancho": 35,
           "alto": 36
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_12_8.png",
-          "x": 313,
-          "y": 594,
-          "ancho": 35,
-          "alto": 36
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_10.png",
+          "x": 252,
+          "y": 114,
+          "ancho": 159,
+          "alto": 190,
+          "t": 0.56
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_12_11.png",
+          "x": 243,
+          "y": 300,
+          "ancho": 274,
+          "alto": 176,
+          "t": 0.56
         }
       ]
     },
@@ -1034,46 +1142,53 @@
       },
       "coordenada_escena": [
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_1.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_13_1.png",
           "x": 706,
           "y": 79,
           "ancho": 120,
           "alto": 149
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_2.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_13_2.png",
           "x": 252,
           "y": 114,
           "ancho": 159,
           "alto": 190
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_3.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_13_3.png",
           "x": 494,
           "y": 122,
           "ancho": 137,
           "alto": 146
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_4.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_13_4.png",
           "x": 899,
           "y": 279,
           "ancho": 149,
           "alto": 157
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_5.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_13_5.png",
           "x": 235,
-          "y": 317,
+          "y": 309,
           "ancho": 281,
-          "alto": 163
+          "alto": 174
         },
         {
-          "imagen": "imagenes/Clase_1_1/D19n_Escena_13_6.png",
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_13_6.png",
           "x": 1086,
           "y": 339,
           "ancho": 125,
           "alto": 132
+        },
+        {
+          "imagen": "imagenes/Clase_1_1/D19o_Escena_13_7.png",
+          "x": 387,
+          "y": 568,
+          "ancho": 35,
+          "alto": 37
         }
       ]
     }
