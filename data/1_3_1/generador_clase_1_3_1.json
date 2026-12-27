@@ -34,7 +34,7 @@
           "pregunta": "¿qué?",
           "pregunta_gu": "શું?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "આ ગીત",
@@ -62,7 +62,7 @@
           "pregunta": "gusta",
           "pregunta_gu": "ગમે છે",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "ગમે છે",

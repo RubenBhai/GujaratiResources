@@ -11,7 +11,7 @@
           "pregunta": "¿de quién?",
           "pregunta_gu": "કોનું?",
           "obligatorio": "SI",
-          "orden": 1,
+          "orden": 2,
           "opciones": [
             {
               "gu": "મારો",
@@ -34,7 +34,7 @@
           "pregunta": "¿qué?",
           "pregunta_gu": "શું?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "છોકરો",
@@ -52,7 +52,7 @@
           "pregunta": "es",
           "pregunta_gu": "છે?",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 1,
           "opciones": [
             {
               "gu": "છે",
@@ -71,7 +71,7 @@
           "pregunta": "¿de quién?",
           "pregunta_gu": "કોનું?",
           "obligatorio": "SI",
-          "orden": 1,
+          "orden": 2,
           "opciones": [
             {
               "gu": "મારી",
@@ -94,7 +94,7 @@
           "pregunta": "¿qué?",
           "pregunta_gu": "શું?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "છોકરી",
@@ -117,7 +117,7 @@
           "pregunta": "es",
           "pregunta_gu": "છે?",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 1,
           "opciones": [
             {
               "gu": "છે",
@@ -136,7 +136,7 @@
           "pregunta": "¿de quién?",
           "pregunta_gu": "કોનું?",
           "obligatorio": "SI",
-          "orden": 1,
+          "orden": 2,
           "opciones": [
             {
               "gu": "મારું",
@@ -159,7 +159,7 @@
           "pregunta": "¿qué?",
           "pregunta_gu": "શું?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "નામ",
@@ -182,7 +182,7 @@
           "pregunta": "es",
           "pregunta_gu": "છે?",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 1,
           "opciones": [
             {
               "gu": "છે",

@@ -1,6 +1,34 @@
 {
  "entregas": [
   {
+   "v": 141,
+   "f": "2026-12-26",
+   "titulo": "Todo lo nuevo",
+   "aviso": {
+    "t": "Todo lo nuevo",
+    "s": "Míralo y óyelo en 8 minutos.",
+    "h": "recorrido.html"
+   },
+   "general": [
+    {
+     "i": "✨",
+     "q": "Todo lo nuevo, en diapositivas con voz: 29 temas en 8 minutos. Puedes ir directo al que quieras.",
+     "h": "recorrido.html"
+    },
+    {
+     "i": "🗣️",
+     "q": "Las voces: lo que dice una mujer, ahora suena con voz de mujer; lo que dice un hombre, con voz de hombre.",
+     "h": "transforma.html"
+    },
+    {
+     "i": "🔓",
+     "q": "Al terminar cada lección, ahora siempre ves qué más ya puedes abrir.",
+     "h": "leccion_fin.html?leccion=1.2.1"
+    }
+   ],
+   "lecciones": []
+  },
+  {
    "v": 140,
    "f": "2026-12-26",
    "titulo": "El dictado de cada palabra",

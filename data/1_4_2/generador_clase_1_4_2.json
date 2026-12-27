@@ -39,7 +39,7 @@
           "pregunta": "¿qué?",
           "pregunta_gu": "શું?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "પાઠ",
@@ -67,7 +67,7 @@
           "pregunta": "leyó",
           "pregunta_gu": "વાંચ્યો",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "વાંચ્યો",
@@ -114,7 +114,7 @@
           "pregunta": "¿qué?",
           "pregunta_gu": "શું?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "એક વાત",
@@ -142,7 +142,7 @@
           "pregunta": "dijo",
           "pregunta_gu": "કહી",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "કહી",

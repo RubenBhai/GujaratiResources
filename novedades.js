@@ -32,12 +32,15 @@
   var av = document.getElementById('novedades');
   if (av) cargar().then(function (d) {
     var e = d.entregas[0]; if (!e || +(leer('novedades_vista') || 0) >= e.v) return;
+    if (e.aviso) return aviso(e, e.aviso.h, e.aviso.t, e.aviso.s);   // 26-dic-2026: el recorrido «Todo lo nuevo» se le ofrece a todos, también a quien perdió su progreso
     if (!leer('ultima_posicion') && !(P && e.lecciones.some(function (x) { return P.completa(x.l); }))) return;   // quien empieza hoy no necesita saber qué cambió
     var n = e.lecciones.filter(function (x) { return toca(x.l); }).length;
-    av.innerHTML = '<div class="nv-aviso"><a href="novedades.html"><span class="nv-i">✨</span><span class="nv-t"><b>Mejoramos las lecciones</b><span>' +
-      (n > 1 ? 'Hay algo nuevo en ' + n + ' lecciones que ya estudiaste.' : 'Mira qué cambió. Tu progreso sigue igual.') + '</span></span><span>→</span></a><button type="button" aria-label="Cerrar">✕</button></div>';
-    av.querySelector('button').onclick = function () { poner('novedades_vista', String(e.v)); av.innerHTML = ''; };
+    aviso(e, 'novedades.html', 'Mejoramos las lecciones', n > 1 ? 'Hay algo nuevo en ' + n + ' lecciones que ya estudiaste.' : 'Mira qué cambió. Tu progreso sigue igual.');
   }).catch(function () {});
+  function aviso(e, h, t, s) {
+    av.innerHTML = '<div class="nv-aviso"><a href="' + E(h) + '"><span class="nv-i">✨</span><span class="nv-t"><b>' + E(t) + '</b><span>' + E(s) + '</span></span><span>→</span></a><button type="button" aria-label="Cerrar">✕</button></div>';
+    av.querySelector('button').onclick = function () { poner('novedades_vista', String(e.v)); av.innerHTML = ''; };
+  }
 
   /* ── Página ── */
   var app = document.getElementById('nv-app');

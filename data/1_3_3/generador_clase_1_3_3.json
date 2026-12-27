@@ -34,7 +34,7 @@
           "pregunta": "¿cómo?",
           "pregunta_gu": "કેવો?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "સરસ",
@@ -62,7 +62,7 @@
           "pregunta": "estuvo",
           "pregunta_gu": "હતો",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "હતો",
@@ -109,7 +109,7 @@
           "pregunta": "¿dónde?",
           "pregunta_gu": "ક્યાં?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "ત્યાં",
@@ -137,7 +137,7 @@
           "pregunta": "estaba",
           "pregunta_gu": "હતા",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "હતા",

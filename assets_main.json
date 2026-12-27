@@ -83,8 +83,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798317695096,
-      "size": 37968
+      "lastModified": 1798346295205,
+      "size": 37676
     },
     {
       "url": "contenido.js",
@@ -393,8 +393,8 @@
     },
     {
       "url": "juego.html",
-      "lastModified": 1795810621220,
-      "size": 3613
+      "lastModified": 1798346295214,
+      "size": 3628
     },
     {
       "url": "juego.js",
@@ -408,8 +408,8 @@
     },
     {
       "url": "leccion_fin.js",
-      "lastModified": 1798317695168,
-      "size": 9359
+      "lastModified": 1798346295214,
+      "size": 9507
     },
     {
       "url": "leccion_intro.html",
@@ -543,8 +543,8 @@
     },
     {
       "url": "novedades.js",
-      "lastModified": 1798317695085,
-      "size": 6093
+      "lastModified": 1798346295215,
+      "size": 6347
     },
     {
       "url": "pfd.html",
@@ -600,6 +600,21 @@
       "url": "real.js",
       "lastModified": 1798317695180,
       "size": 15314
+    },
+    {
+      "url": "recorrido.css",
+      "lastModified": 1798346295138,
+      "size": 5400
+    },
+    {
+      "url": "recorrido.html",
+      "lastModified": 1798346295139,
+      "size": 1266
+    },
+    {
+      "url": "recorrido.js",
+      "lastModified": 1798346295139,
+      "size": 10667
     },
     {
       "url": "repaso.html",
@@ -1148,8 +1163,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798339542131,
-      "size": 8675
+      "lastModified": 1798346295213,
+      "size": 9439
     },
     {
       "url": "data/petalos.js",
@@ -1160,6 +1175,11 @@
       "url": "data/pinata.js",
       "lastModified": 1794604186268,
       "size": 4675
+    },
+    {
+      "url": "data/recorrido.json",
+      "lastModified": 1798346295080,
+      "size": 23848
     },
     {
       "url": "data/sello.js",

@@ -81,7 +81,7 @@
           "pregunta": "listo",
           "pregunta_gu": "તૈયાર",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "તૈયાર",
@@ -94,7 +94,7 @@
           "pregunta": "no",
           "pregunta_gu": "નથી",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "નથી",

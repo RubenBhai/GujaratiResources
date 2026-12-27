@@ -39,7 +39,7 @@
           "pregunta": "¿cuándo?",
           "pregunta_gu": "ક્યારે?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "હમણાં જ",
@@ -67,7 +67,7 @@
           "pregunta": "llegó",
           "pregunta_gu": "આવી",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "આવી",
@@ -114,7 +114,7 @@
           "pregunta": "¿a dónde?",
           "pregunta_gu": "ક્યાં?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "નોકરીએ",
@@ -142,7 +142,7 @@
           "pregunta": "fue",
           "pregunta_gu": "ગયા",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "ગયા",

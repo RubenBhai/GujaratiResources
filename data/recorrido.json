@@ -1,0 +1,1101 @@
+{
+ "v": 141,
+ "f": "2026-12-26",
+ "titulo": "Todo lo nuevo",
+ "slides": [
+  {
+   "id": "portada",
+   "t": "Todo lo nuevo",
+   "audio": "audios/recorrido/portada.mp3",
+   "dur": 12.86,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¡Hola! Soy Lucía.",
+     "ini": 0.25,
+     "fin": 1.72,
+     "img": "portada"
+    },
+    {
+     "q": "T",
+     "t": "Y yo, Tomás. ¡Y tenemos una gran noticia: ya terminamos el curso de lectura!",
+     "ini": 2.1,
+     "fin": 7.64,
+     "img": "mapa0"
+    },
+    {
+     "q": "L",
+     "t": "Y eso es solo el comienzo. ¡Mira todo lo que ahora puedes lograr!",
+     "ini": 8.02,
+     "fin": 12.36,
+     "img": "portada"
+    }
+   ]
+  },
+  {
+   "id": "etapa",
+   "t": "El curso de lectura, completo",
+   "audio": "audios/recorrido/etapa.mp3",
+   "dur": 9.54,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Son quince lecciones, contando los tres repasos. Y ya están todas.",
+     "ini": 0.25,
+     "fin": 4.68,
+     "img": "etapa"
+    },
+    {
+     "q": "L",
+     "t": "Cuando la terminas, ya conoces todas las letras del gujarati.",
+     "ini": 5.06,
+     "fin": 9.04,
+     "img": "etapa2"
+    }
+   ],
+   "abrir": {
+    "t": "Ver las lecciones",
+    "h": "contenido.html"
+   },
+   "para": "Para leer"
+  },
+  {
+   "id": "mapa",
+   "t": "Mucho más que aprender a leer",
+   "audio": "audios/recorrido/mapa.mp3",
+   "dur": 18.43,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Pero esto ya va mucho más allá de leer. Aquí también hablas, escuchas, escribes y conversas.",
+     "ini": 0.25,
+     "fin": 7.1,
+     "img": "mapa1"
+    },
+    {
+     "q": "L",
+     "t": "Preparas tu predicación, y tu comentario para la reunión. ¡Y hasta tienes un traductor!",
+     "ini": 7.48,
+     "fin": 12.78,
+     "img": "mapa2"
+    },
+    {
+     "q": "T",
+     "t": "Te lo mostramos todo. Déjalo correr, o toca la flecha para avanzar.",
+     "ini": 13.16,
+     "fin": 17.93,
+     "img": "mapa3"
+    }
+   ]
+  },
+  {
+   "id": "trad1",
+   "t": "Nuestro traductor",
+   "audio": "audios/recorrido/trad1.mp3",
+   "dur": 15.22,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Empecemos por algo que quizás todavía no conoces: nuestro propio traductor, de español a gujarati.",
+     "ini": 0.25,
+     "fin": 7.36,
+     "img": "trad0"
+    },
+    {
+     "q": "T",
+     "t": "Está abierto para todos, dentro de la app. Y lo hicimos para nosotros: con las palabras de nuestras publicaciones.",
+     "ini": 7.74,
+     "fin": 14.72,
+     "img": "trad1",
+     "foco": [
+      7.8,
+      56.2,
+      84.4,
+      8.5
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Abrir el traductor",
+    "h": "https://gujaratitraining-production.up.railway.app/traductor"
+   },
+   "para": "Para traducir"
+  },
+  {
+   "id": "trad2",
+   "t": "¿Habla un hermano o una hermana?",
+   "audio": "audios/recorrido/trad2.mp3",
+   "dur": 16.96,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Primero te pregunta quién habla, porque en gujarati no se dice igual. «Vine a la reunión». Él dice:",
+     "ini": 0.25,
+     "fin": 7.23,
+     "img": "trad2a",
+     "foco": [
+      3.5,
+      44,
+      93.1,
+      10.7
+     ]
+    },
+    {
+     "q": "G",
+     "t": "હું સભામાં આવ્યો.",
+     "ini": 7.53,
+     "fin": 8.54,
+     "img": "trad2a",
+     "foco": [
+      3.5,
+      44,
+      93.1,
+      10.7
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Y ella dice:",
+     "ini": 8.84,
+     "fin": 9.75,
+     "img": "trad2b",
+     "foco": [
+      3.5,
+      44,
+      93.1,
+      10.7
+     ]
+    },
+    {
+     "q": "G",
+     "t": "હું સભામાં આવી.",
+     "ini": 10.05,
+     "fin": 11.05,
+     "img": "trad2b",
+     "foco": [
+      3.5,
+      44,
+      93.1,
+      10.7
+     ]
+    },
+    {
+     "q": "L",
+     "t": "También le dices si es para la reunión, para la predicación o para un mensaje.",
+     "ini": 11.35,
+     "fin": 16.46,
+     "img": "trad2c",
+     "foco": [
+      3.5,
+      60.3,
+      93.1,
+      10.7
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Probarlo",
+    "h": "https://gujaratitraining-production.up.railway.app/traductor"
+   },
+   "para": "Para traducir"
+  },
+  {
+   "id": "trad3",
+   "t": "Para tu comentario",
+   "audio": "audios/recorrido/trad3.mp3",
+   "dur": 13.0,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿Vas a comentar en la reunión? Escríbelo en español, y sale en gujarati con las palabras del estudio de esa semana.",
+     "ini": 0.25,
+     "fin": 6.97,
+     "img": "trad3a",
+     "foco": [
+      3.5,
+      71,
+      93.1,
+      39.7
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Después lo revisa con nuestras publicaciones, y te explica qué corrigió y por qué.",
+     "ini": 7.35,
+     "fin": 12.5,
+     "img": "trad3b",
+     "foco": [
+      3.5,
+      47.4,
+      93.1,
+      58.8
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Escribir mi comentario",
+    "h": "https://gujaratitraining-production.up.railway.app/traductor"
+   },
+   "para": "Para traducir"
+  },
+  {
+   "id": "trad4",
+   "t": "Sabes lo que vas a decir",
+   "audio": "audios/recorrido/trad4.mp3",
+   "dur": 11.37,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Dice lo que querías decir? Toca «¿Qué dice exactamente?», y lo ves palabra por palabra.",
+     "ini": 0.25,
+     "fin": 6.76,
+     "img": "trad4a",
+     "foco": [
+      3.5,
+      26.2,
+      93.1,
+      55.5
+     ]
+    },
+    {
+     "q": "T",
+     "t": "¿Ya tienes una traducción? Pégala, y te ayuda a mejorarla.",
+     "ini": 7.14,
+     "fin": 10.87,
+     "img": "trad4b",
+     "foco": [
+      3.5,
+      32.9,
+      93.1,
+      43.7
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Abrir el traductor",
+    "h": "https://gujaratitraining-production.up.railway.app/traductor"
+   },
+   "para": "Para traducir"
+  },
+  {
+   "id": "frases",
+   "t": "Más frases para usar",
+   "audio": "audios/recorrido/frases.mp3",
+   "dur": 14.03,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "El curso de frases creció: hay frases para predicar, para conversar y para comentar en la reunión.",
+     "ini": 0.25,
+     "fin": 6.72,
+     "img": "fr1"
+    },
+    {
+     "q": "T",
+     "t": "Por ejemplo, para comentar.",
+     "ini": 7.1,
+     "fin": 8.95,
+     "img": "fr2"
+    },
+    {
+     "q": "G",
+     "t": "ઈસુ હંમેશાં મહેનત કરતા.",
+     "ini": 9.25,
+     "fin": 10.96,
+     "img": "fr2"
+    },
+    {
+     "q": "L",
+     "t": "«Jesús siempre trabajaba duro».",
+     "ini": 11.26,
+     "fin": 13.53,
+     "img": "fr2"
+    }
+   ],
+   "abrir": {
+    "t": "Abrir las frases",
+    "h": "frases.html"
+   },
+   "para": "Para hablar"
+  },
+  {
+   "id": "tarjetas",
+   "t": "Tarjetas de la semana",
+   "audio": "audios/recorrido/tarjetas.mp3",
+   "dur": 12.21,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Las tarjetas rápidas ya son veinte. Y en las «Tarjetas de la semana» está escrito cómo se pronuncia cada frase.",
+     "ini": 0.25,
+     "fin": 7.68,
+     "img": "tar2",
+     "foco": [
+      20.5,
+      83.4,
+      39.7,
+      6.6
+     ]
+    },
+    {
+     "q": "T",
+     "t": "También puedes imprimirlas, recortarlas y doblarlas.",
+     "ini": 8.06,
+     "fin": 11.71,
+     "img": "tar3",
+     "foco": [
+      50.3,
+      53.8,
+      42.6,
+      10
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Abrir las tarjetas",
+    "h": "tarjetas.html#semana"
+   },
+   "para": "Para predicar"
+  },
+  {
+   "id": "maestros",
+   "t": "Diálogos maestros",
+   "audio": "audios/recorrido/maestros.mp3",
+   "dur": 12.8,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Y los «Diálogos maestros»: veinte conversaciones con personas hindúes y musulmanas, en su propio vocabulario.",
+     "ini": 0.25,
+     "fin": 7.41,
+     "img": "mae1"
+    },
+    {
+     "q": "T",
+     "t": "Cada una trae su diálogo, sus palabras y sus frases, con audio.",
+     "ini": 7.79,
+     "fin": 12.3,
+     "img": "mae2"
+    }
+   ],
+   "abrir": {
+    "t": "Abrir los diálogos",
+    "h": "dialogos.html"
+   },
+   "para": "Para predicar"
+  },
+  {
+   "id": "tip",
+   "t": "El tip de La Atalaya",
+   "audio": "audios/recorrido/tip.mp3",
+   "dur": 13.16,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "El tip de La Atalaya estrena formato: las palabras y las frases clave del estudio, con sus párrafos.",
+     "ini": 0.25,
+     "fin": 6.94,
+     "img": "tip1"
+    },
+    {
+     "q": "L",
+     "t": "En verde, lo que ya sabes leer. Y las frases clave te sirven para tu comentario.",
+     "ini": 7.32,
+     "fin": 12.66,
+     "img": "tip2"
+    }
+   ],
+   "abrir": {
+    "t": "Ver el tip",
+    "h": "tip.html"
+   },
+   "para": "Para la reunión"
+  },
+  {
+   "id": "dialogos",
+   "t": "Los diálogos se mueven",
+   "audio": "audios/recorrido/dialogos.mp3",
+   "dur": 18.64,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Los diálogos de las lecciones ahora se mueven: las personas hacen gestos, se miran y cambian de cara.",
+     "ini": 0.25,
+     "fin": 6.87,
+     "img": "dial1"
+    },
+    {
+     "q": "T",
+     "t": "Y hablan con emoción. Escucha a Vina, cuando ve un regalo.",
+     "ini": 7.25,
+     "fin": 11.21,
+     "img": "dial1"
+    },
+    {
+     "q": "G",
+     "t": "વાહ, કેટલી સરસ ભેટ! તેમને બહુ ગમશે.",
+     "ini": 11.51,
+     "fin": 14.89,
+     "img": "dial2"
+    },
+    {
+     "q": "L",
+     "t": "«¡Qué lindo regalo! Le va a gustar mucho».",
+     "ini": 15.19,
+     "fin": 18.14,
+     "img": "dial3"
+    }
+   ],
+   "abrir": {
+    "t": "Ver un diálogo",
+    "h": "video.html?leccion=1.3.3&next=video_interactivo.html&modo=desafio"
+   },
+   "para": "Para conversar"
+  },
+  {
+   "id": "leccion",
+   "t": "Más en cada lección",
+   "audio": "audios/recorrido/leccion.mp3",
+   "dur": 20.47,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Cada lección trae más. Una parte se llama «Así lo vas a oír»: es como lo dice la gente en la calle.",
+     "ini": 0.25,
+     "fin": 7.11,
+     "img": "lec1"
+    },
+    {
+     "q": "L",
+     "t": "Otra se llama «¿Qué contestas?»: te preguntan algo y tú respondes, como en una conversación de verdad.",
+     "ini": 7.49,
+     "fin": 13.96,
+     "img": "lec2"
+    },
+    {
+     "q": "T",
+     "t": "Y en cada una hay un video de JW.ORG en gujarati, con preguntas.",
+     "ini": 14.34,
+     "fin": 19.97,
+     "img": "lec3"
+    }
+   ],
+   "abrir": {
+    "t": "Ver qué cambió",
+    "h": "novedades.html"
+   },
+   "para": "Para conversar"
+  },
+  {
+   "id": "real",
+   "t": "Gujarati real",
+   "audio": "audios/recorrido/real.mp3",
+   "dur": 19.82,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Esto es nuevo: «Gujarati real». Son personas de Gujarat, hablando a su manera.",
+     "ini": 0.25,
+     "fin": 5.84,
+     "img": "real1"
+    },
+    {
+     "q": "G",
+     "t": "હા મજામા બિલકુલ તમે કેમ છો",
+     "ini": 6.14,
+     "fin": 9.71,
+     "img": "real1"
+    },
+    {
+     "q": "L",
+     "t": "«Sí, muy bien. ¿Y usted, cómo está?».",
+     "ini": 10.01,
+     "fin": 12.86,
+     "img": "real3"
+    },
+    {
+     "q": "T",
+     "t": "Primero escuchas sin texto, y después lo ves. Así te acostumbras a cómo hablan de verdad.",
+     "ini": 13.24,
+     "fin": 19.32,
+     "img": "real3"
+    }
+   ],
+   "abrir": {
+    "t": "Escuchar",
+    "h": "real.html"
+   },
+   "para": "Para entender lo que oyes",
+   "credito": "Voz real: IndicVoices (AI4Bharat) · CC BY 4.0"
+  },
+  {
+   "id": "bloques",
+   "t": "Bloques y clases maestras",
+   "audio": "audios/recorrido/bloques.mp3",
+   "dur": 17.05,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Los bloques de construcción pasaron de seis a ciento setenta y ocho, todos con audio.",
+     "ini": 0.25,
+     "fin": 5.59,
+     "img": "bl1",
+     "foco": [
+      2.6,
+      65.4,
+      60.7,
+      6.1
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Y las clases maestras, de dos a catorce: tocas una ficha, y lo que cambia se pinta de verde.",
+     "ini": 5.97,
+     "fin": 12.28,
+     "img": "cl1",
+     "foco": [
+      32.7,
+      52.2,
+      33.6,
+      10.6
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Y «Palabra, frase y diálogo» ya cubre toda la primera etapa.",
+     "ini": 12.66,
+     "fin": 16.55,
+     "img": "pfd1"
+    }
+   ],
+   "abrir": {
+    "t": "Ver las clases maestras",
+    "h": "clases.html"
+   },
+   "para": "Para armar tus frases"
+  },
+  {
+   "id": "cualva",
+   "t": "¿Cuál va?",
+   "audio": "audios/recorrido/cualva.mp3",
+   "dur": 11.42,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "También es nuevo «¿Cuál va?»: treinta y cuatro grupos de palabras que se confunden.",
+     "ini": 0.25,
+     "fin": 5.25,
+     "img": "cv1"
+    },
+    {
+     "q": "T",
+     "t": "Primero ves la diferencia. Después, una oración con un hueco, y tú eliges.",
+     "ini": 5.63,
+     "fin": 10.92,
+     "img": "cv2"
+    }
+   ],
+   "abrir": {
+    "t": "Practicar",
+    "h": "cualva.html"
+   },
+   "para": "Para no confundirte"
+  },
+  {
+   "id": "estudio",
+   "t": "La gramática, a fondo",
+   "audio": "audios/recorrido/estudio.mp3",
+   "dur": 17.4,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿Quieres estudiar a fondo la estructura del idioma? En «Para estudiar en serio» está la gramática: ochenta y siete temas cortos.",
+     "ini": 0.25,
+     "fin": 7.99,
+     "img": "est0"
+    },
+    {
+     "q": "L",
+     "t": "Va de la oración simple a la compleja, con el vocabulario de la predicación y las reuniones. Y cada tema termina con una práctica.",
+     "ini": 8.37,
+     "fin": 16.9,
+     "img": "est1"
+    }
+   ],
+   "abrir": {
+    "t": "Ver el curso de gramática",
+    "h": "estudio.html"
+   },
+   "para": "Para entender cómo funciona"
+  },
+  {
+   "id": "curiosos",
+   "t": "Para curiosos",
+   "audio": "audios/recorrido/curiosos.mp3",
+   "dur": 14.42,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Y para los curiosos hay una sección con las palabras, los verbos y las frases que más se repiten en nuestros libros y videos.",
+     "ini": 0.25,
+     "fin": 7.44,
+     "img": "cur1"
+    },
+    {
+     "q": "L",
+     "t": "No hay que aprenderlo de memoria: es para mirar con calma, y ver qué conviene aprender primero.",
+     "ini": 7.82,
+     "fin": 13.92,
+     "img": "cur2"
+    }
+   ],
+   "abrir": {
+    "t": "Mirar con calma",
+    "h": "curiosos.html"
+   },
+   "para": "Para entender cómo funciona"
+  },
+  {
+   "id": "dictado",
+   "t": "El dictado de cada palabra",
+   "audio": "audios/recorrido/dictado.mp3",
+   "dur": 11.9,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "En cada palabra, toca el lápiz: escuchas una oración con esa palabra, y la armas.",
+     "ini": 0.25,
+     "fin": 6.03,
+     "img": "dict1",
+     "foco": [
+      79,
+      81.3,
+      14.4,
+      10
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Hay más de cuatrocientas oraciones, y te salen solo las que ya puedes leer.",
+     "ini": 6.41,
+     "fin": 11.4,
+     "img": "dict2"
+    }
+   ],
+   "abrir": {
+    "t": "Probarlo",
+    "h": "leccion_palabra.html?leccion=1.1.2&item=1"
+   },
+   "para": "Para leer y escuchar"
+  },
+  {
+   "id": "plana",
+   "t": "Tu escritura",
+   "audio": "audios/recorrido/plana.mp3",
+   "dur": 11.58,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Cuando escribas una letra, toca «Evaluar». Ahora cuenta la forma, no que pases por cada punto.",
+     "ini": 0.25,
+     "fin": 6.71,
+     "img": "plana1",
+     "foco": [
+      64.7,
+      91.8,
+      30.4,
+      9.5
+     ]
+    },
+    {
+     "q": "L",
+     "t": "El resultado sale sobre tu dibujo, con una pista para mejorar.",
+     "ini": 7.09,
+     "fin": 11.08,
+     "img": "plana2",
+     "foco": [
+      7.4,
+      68.8,
+      85.1,
+      20.2
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Escribir una letra",
+    "h": "leccion_letra.html?leccion=1.1.1"
+   },
+   "para": "Para escribir"
+  },
+  {
+   "id": "hasta",
+   "t": "Solo lo que ya puedes leer",
+   "audio": "audios/recorrido/hasta.mp3",
+   "dur": 14.79,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "En los recursos para practicar, elige hasta qué lección llegaste.",
+     "ini": 0.25,
+     "fin": 4.34,
+     "img": "hasta1",
+     "foco": [
+      6.4,
+      51.7,
+      87.2,
+      9.3
+     ]
+    },
+    {
+     "q": "L",
+     "t": "El librito te dice qué ya puedes leer. La estrella, qué es de tus lecciones.",
+     "ini": 4.72,
+     "fin": 10.32,
+     "img": "hasta2",
+     "foco": [
+      40.3,
+      80.6,
+      31.3,
+      5.5
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Y con «Solo lo de mis lecciones», ves nada más lo tuyo.",
+     "ini": 10.7,
+     "fin": 14.29,
+     "img": "hasta3",
+     "foco": [
+      2.6,
+      69,
+      53.5,
+      9.3
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Elegir mi lección",
+    "h": "bloques.html"
+   },
+   "para": "A tu ritmo"
+  },
+  {
+   "id": "suger",
+   "t": "Las lecciones te guían",
+   "audio": "audios/recorrido/suger.mp3",
+   "dur": 13.43,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Las lecciones ahora te sugieren qué herramientas puedes aprovechar, justo con lo que acabas de aprender.",
+     "ini": 0.25,
+     "fin": 6.54,
+     "img": "sug1"
+    },
+    {
+     "q": "T",
+     "t": "En las notas, busca «Para ampliar». Y al terminar una lección, mira qué ya puedes abrir.",
+     "ini": 6.92,
+     "fin": 12.93,
+     "img": "sug2"
+    }
+   ],
+   "abrir": {
+    "t": "Ver un ejemplo",
+    "h": "leccion_notas.html?leccion=1.3.3"
+   },
+   "para": "A tu ritmo"
+  },
+  {
+   "id": "progreso",
+   "t": "Tu progreso, a la vista",
+   "audio": "audios/recorrido/progreso.mp3",
+   "dur": 9.83,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Tu progreso se ve en todas partes: qué terminaste, por dónde vas y qué te falta.",
+     "ini": 0.25,
+     "fin": 5.93,
+     "img": "prog1",
+     "foco": [
+      3.1,
+      33.8,
+      93.8,
+      26.5
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Con «Continuar», vuelves justo a donde quedaste.",
+     "ini": 6.31,
+     "fin": 9.33,
+     "img": "prog2",
+     "foco": [
+      3.1,
+      49.7,
+      93.8,
+      14.2
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Seguir con mi lección",
+    "h": "contenido.html"
+   },
+   "para": "A tu ritmo"
+  },
+  {
+   "id": "marcar",
+   "t": "¿Se perdió tu progreso?",
+   "audio": "audios/recorrido/marcar.mp3",
+   "dur": 13.4,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Y no te preocupes si con las actualizaciones se perdió tu progreso: ahora lo puedes marcar tú.",
+     "ini": 0.25,
+     "fin": 5.84,
+     "img": "prog3"
+    },
+    {
+     "q": "L",
+     "t": "En «Lo que ya estudié», elige la última lección que terminaste, ¡y listo! No tienes que repetir nada.",
+     "ini": 6.22,
+     "fin": 12.9,
+     "img": "marc",
+     "foco": [
+      6.9,
+      38.1,
+      86.2,
+      11.1
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Marcar mi progreso",
+    "h": "guia.html#ya-estudie"
+   },
+   "para": "A tu ritmo"
+  },
+  {
+   "id": "empiezo",
+   "t": "¿No sabes por dónde empezar?",
+   "audio": "audios/recorrido/empiezo.mp3",
+   "dur": 18.4,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿No sabes por dónde empezar? Haz el test de nivel: son unos tres minutos.",
+     "ini": 0.25,
+     "fin": 4.83,
+     "img": "prog4"
+    },
+    {
+     "q": "L",
+     "t": "Va de lo más fácil a lo más difícil, y se detiene en la primera lección que todavía no tienes firme. Por ahí sigues.",
+     "ini": 5.21,
+     "fin": 13.19,
+     "img": "emp1"
+    },
+    {
+     "q": "T",
+     "t": "Y la guía te dice cuál es tu siguiente paso, y qué te conviene practicar.",
+     "ini": 13.57,
+     "fin": 17.9,
+     "img": "emp2",
+     "foco": [
+      2.6,
+      31.3,
+      94.9,
+      66.4
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Hacer el test de nivel",
+    "h": "test_nivel.html"
+   },
+   "para": "A tu ritmo"
+  },
+  {
+   "id": "viene",
+   "t": "La historia apenas comienza",
+   "audio": "audios/recorrido/viene.mp3",
+   "dur": 22.02,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Y ahora, lo más emocionante: lo que viene. ¡La historia apenas comienza!",
+     "ini": 0.25,
+     "fin": 5.76,
+     "img": "his1"
+    },
+    {
+     "q": "L",
+     "t": "Llegan vecinos nuevos al barrio… ¿Quiénes serán?",
+     "ini": 6.14,
+     "fin": 9.65,
+     "img": "his2"
+    },
+    {
+     "q": "T",
+     "t": "¿Y qué hará Seema con todo lo que está aprendiendo?",
+     "ini": 10.03,
+     "fin": 12.82,
+     "img": "his3"
+    },
+    {
+     "q": "L",
+     "t": "¿Y Bharat? ¿Volverá a la reunión?",
+     "ini": 13.2,
+     "fin": 15.56,
+     "img": "his4"
+    },
+    {
+     "q": "T",
+     "t": "Te vas a emocionar con ellos. Y en cada repaso, ¡el protagonista vas a ser tú!",
+     "ini": 15.94,
+     "fin": 21.52,
+     "img": "his5"
+    }
+   ],
+   "para": "Muy pronto"
+  },
+  {
+   "id": "etapas",
+   "t": "Cuatro etapas más",
+   "audio": "audios/recorrido/etapas.mp3",
+   "dur": 25.43,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Primero vas a pedir, a contar lo que hiciste y a dar tus razones… ¡hasta tener tu primera conversación completa en gujarati!",
+     "ini": 0.25,
+     "fin": 8.78,
+     "img": "ven1"
+    },
+    {
+     "q": "T",
+     "t": "Después conversarás con confianza, comentarás la Biblia y La Atalaya… ¡y entenderás discursos, entrevistas y películas!",
+     "ini": 9.16,
+     "fin": 17.1,
+     "img": "ven2"
+    },
+    {
+     "q": "L",
+     "t": "Y una guía personal: le dirás qué quieres lograr, y te llevará paso a paso. ¡Lo mejor está por llegar!",
+     "ini": 17.48,
+     "fin": 24.93,
+     "img": "ven3"
+    }
+   ],
+   "abrir": {
+    "t": "Ver las próximas etapas",
+    "h": "contenido.html"
+   },
+   "para": "Muy pronto"
+  },
+  {
+   "id": "meta",
+   "t": "En el idioma de su corazón",
+   "audio": "audios/recorrido/meta.mp3",
+   "dur": 28.37,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿Y para qué todo esto? Piensa en la próxima puerta que vas a tocar.",
+     "ini": 0.25,
+     "fin": 4.44,
+     "img": "meta1"
+    },
+    {
+     "q": "L",
+     "t": "Alguien te abre… y oye el mensaje de esperanza en su propio idioma.",
+     "ini": 4.82,
+     "fin": 9.73,
+     "img": "meta2"
+    },
+    {
+     "q": "G",
+     "t": "આજે અમે તમારા માટે ઈશ્વર તરફથી એક સરસ સંદેશો લઈને આવ્યા છીએ",
+     "ini": 10.03,
+     "fin": 14.11,
+     "img": "meta2"
+    },
+    {
+     "q": "T",
+     "t": "«Hoy traemos para usted un hermoso mensaje de parte de Dios». ¡Y se lo dices tú!",
+     "ini": 14.41,
+     "fin": 19.69,
+     "img": "meta3"
+    },
+    {
+     "q": "L",
+     "t": "Cuando le hablas a una persona en su idioma, le llegas al corazón. Por eso vale la pena cada palabra que aprendes.",
+     "ini": 20.07,
+     "fin": 27.87,
+     "img": "meta4"
+    }
+   ],
+   "abrir": {
+    "t": "Aprender esta frase",
+    "h": "frases_presenta.html?set=predicar"
+   },
+   "para": "Por eso lo hacemos"
+  },
+  {
+   "id": "cierre",
+   "t": "Un poquito cada día",
+   "audio": "audios/recorrido/cierre.mp3",
+   "dur": 25.71,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Así que ya lo sabes: esto es mucho más que un curso de lectura. Hablas, entiendes, predicas y comentas en gujarati.",
+     "ini": 0.25,
+     "fin": 8.54,
+     "img": "mapa3"
+    },
+    {
+     "q": "L",
+     "t": "No tienes que verlo todo hoy. Toca «Continuar», y sigue con tu lección.",
+     "ini": 8.92,
+     "fin": 13.53,
+     "img": "fin1",
+     "foco": [
+      3.1,
+      49.7,
+      93.8,
+      14.2
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Un poquito cada día. ¡Nos vemos en el curso!",
+     "ini": 13.91,
+     "fin": 17.26,
+     "img": "meta4"
+    },
+    {
+     "q": "L",
+     "t": "Y recuerda nuestro sitio: www.piensaengujarati.com.",
+     "ini": 17.64,
+     "fin": 22.81,
+     "img": "portada"
+    },
+    {
+     "q": "G",
+     "t": "હા, ફરી મળીશું. આવજો!",
+     "ini": 23.11,
+     "fin": 25.21,
+     "img": "portada"
+    }
+   ],
+   "abrir": {
+    "t": "Ir al curso",
+    "h": "contenido.html"
+   }
+  }
+ ]
+}

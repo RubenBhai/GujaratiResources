@@ -11,7 +11,7 @@
           "pregunta": "¿quién o qué?",
           "pregunta_gu": "કોણ?",
           "obligatorio": "SI",
-          "orden": 1,
+          "orden": 2,
           "opciones": [
             {
               "gu": "રોહન",
@@ -39,7 +39,7 @@
           "pregunta": "¿dónde está?",
           "pregunta_gu": "ક્યાં છે?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 1,
           "opciones": [
             {
               "gu": "ક્યાં છે",
@@ -71,7 +71,7 @@
           "pregunta": "¿dónde?",
           "pregunta_gu": "ક્યાં?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "ક્યાં",
@@ -94,7 +94,7 @@
           "pregunta": "vive",
           "pregunta_gu": "રહો છો",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 2,
           "opciones": [
             {
               "gu": "રહો છો",

@@ -149,7 +149,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     if (prox.texto) document.getElementById('btn-siguiente-leccion').textContent = prox.texto;   // p. ej. «Ir al menú →»
     // Próxima lección aún sin letras (p.ej. 1.1.4 en preparación): no mostrar "Aprenderás 0 letras nuevas"
     if(!prox.letras || !prox.letras.length){
-      document.querySelector('.proxima-box').style.display = 'none';
+      document.getElementById('proxima-texto').closest('.proxima-box').style.display = 'none';   // por su contenido: desde la v118 la primera .proxima-box es «🔓 ya puedes abrir» y se escondía esa (26-dic-2026)
       return;
     }
     document.getElementById('proxima-texto').textContent = 'Aprenderás ' + prox.cantidad_letras + ' letras nuevas:';

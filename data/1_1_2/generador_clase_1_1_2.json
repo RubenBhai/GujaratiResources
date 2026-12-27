@@ -11,16 +11,16 @@
           "pregunta": "¿de quién?",
           "pregunta_gu": "કોનું?",
           "obligatorio": "SI",
-          "orden": 1,
+          "orden": 2,
           "opciones": [
             {
               "gu": "મારો",
-              "es": "mío",
+              "es": "mi",
               "audio": "audios/clase_1_1/audio_m_maaro.mp3"
             },
             {
               "gu": "અમારો",
-              "es": "nuestro",
+              "es": "nuestro(a)",
               "audio": "audios/clase_1_1/audio_m_amaaro.mp3"
             }
           ]
@@ -29,21 +29,21 @@
           "pregunta": "¿qué?",
           "pregunta_gu": "શું?",
           "obligatorio": "SI",
-          "orden": 2,
+          "orden": 3,
           "opciones": [
             {
               "gu": "છોકરો",
-              "es": "el niño",
+              "es": "niño",
               "audio": "audios/clase_1_1/audio_m_chokro.mp3"
             },
             {
               "gu": "સહારો",
-              "es": "el apoyo",
+              "es": "apoyo",
               "audio": "audios/clase_1_1/audio_m_sahaaro.mp3"
             },
             {
               "gu": "મોકો",
-              "es": "la oportunidad",
+              "es": "oportunidad",
               "audio": "audios/clase_1_1/audio_m_moko.mp3"
             }
           ]
@@ -52,7 +52,7 @@
           "pregunta": "es",
           "pregunta_gu": "છે?",
           "obligatorio": "SI",
-          "orden": 3,
+          "orden": 1,
           "opciones": [
             {
               "gu": "છે",
