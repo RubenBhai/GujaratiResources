@@ -39,7 +39,7 @@ function construir(data){
   /* ── Cabecera fija ── */
   document.getElementById('page-title').textContent = (data.badge || '') + ' · Piensa en Gujarati';
   document.getElementById('nav-atras').href = data.atras || 'contenido.html';
-  document.getElementById('nav-home').href  = data.home  || 'contenido.html';
+  document.getElementById('nav-home').href  = 'contenido.html';
   document.getElementById('badge').textContent   = data.badge || '';
   document.getElementById('titulo').textContent  = data.titulo || '';
   document.getElementById('subtitulo').innerHTML = data.subtitulo_html || '';
@@ -87,13 +87,13 @@ function construir(data){
   /* ── Botón principal ── */
   if(leccionActiva){
     var btn = document.createElement('a');
-    btn.className   = 'btn-empezar sec-izq ord-final';
+    btn.className   = 'btn-empezar sec-izq';
     btn.id          = 'btn-empezar';
     btn.href        = 'leccion_loader.html?leccion=' + leccionActiva.codigo_leccion;
     var nom = /R$/.test(leccionActiva.codigo_leccion) ? 'el repaso' : 'la Lección ' + leccionActiva.numero;
     btn.textContent = (window.Progreso && Progreso.empezada(leccionActiva.codigo_leccion) ? 'Seguir con ' : 'Empezar con ') + nom + ' →';
     if(activaHecha){ btn.href = data.atras || 'contenido.html'; btn.textContent = '✔ Módulo terminado · Elegir otro →'; }   // ya las hizo todas (26-dic-2026)
-    colIzq.appendChild(btn);
+    document.querySelector('.intro-header').appendChild(btn);   // arriba: antes estaba al fondo, después de todas las letras (27-dic-2026)
   }
 }
 

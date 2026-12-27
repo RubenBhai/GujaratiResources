@@ -28,7 +28,7 @@ const sfx    = document.getElementById('sfx');
 /* Estado */
 let SESIONES = [], sIdx = 0;
 let OTRAS = [];   /* palabras de las demás oraciones de la lección: fichas para despistar */
-let construido = [], actual = null, bloqueado = false, falloEnEsta = false;
+let actual = null;
 
 function shuffle(a){ return a.slice().sort(function(){ return Math.random() - 0.5; }); }
 function sinPuntuacion(s){ return s.replace(/[?!.,¿¡]/g, ''); }
@@ -49,15 +49,8 @@ function bancoLocal(){
 function nuevaOracion(){
   if (sIdx >= SESIONES.length){ irAFin(); return; }
   actual = SESIONES[sIdx];
-  construido = []; bloqueado = false; falloEnEsta = false;
 
   document.getElementById('badge').textContent = 'Dictado · Oración ' + (sIdx + 1) + ' de ' + SESIONES.length;
-  var fb = document.getElementById('feedback');
-  fb.textContent = ''; fb.className = 'feedback';
-  var build = document.getElementById('build');
-  build.className = 'build-zone vacia'; build.innerHTML = '';
-  mostrarBotones('comprobar');
-
   /* Fichas: palabras de la oración + hasta 3 distractores del banco local */
   var correctas = actual.oracion_completa.split(/\s+/).filter(Boolean);
   var banco = bancoLocal();
@@ -69,19 +62,19 @@ function nuevaOracion(){
   });
   var fichas = shuffle(correctas.concat(extra));
 
-  var bank = document.getElementById('bank');
-  bank.innerHTML = '';
-  fichas.forEach(function(gu, idx){
-    var chip = document.createElement('button');
-    chip.className = 'ficha-dictado gu';
-    chip.textContent = gu;
-    chip.dataset.idx = idx;
-    chip.onclick = function(){ tocar(chip, gu); };
-    bank.appendChild(chip);
-  });
-  renderBuild();
+  var L = document.getElementById;
+  window.scrollTo(0, 0); L.call(document, 'instruccion').hidden = sIdx > 0;   /* la explicación, solo en la primera */
+  Fichas.armar({ zona: L.call(document, 'build'), banco: L.call(document, 'bank'), aviso: L.call(document, 'feedback'), acciones: L.call(document, 'acciones'),
+    correctas: correctas, fichas: fichas, ficha: 'ficha-dictado gu', puesta: 'ficha-puesta gu', usada: 'usada', vacia: 'vacia',
+    traduccion: actual.espanol || '', oir: actual.audio_oracion_completa ? reproducir : null,
+    tocar: function(){ var btn = document.getElementById('btn-escuchar'); if(btn) btn.classList.remove('sonando'); player.onended = null; },
+    bien: function(){ sfx.src = SND_OK; sfx.play().catch(function(){}); },
+    mal: function(){ sfx.src = SND_ERR; sfx.play().catch(function(){}); },
+    seguir: siguiente, saltar: siguiente });
   setTimeout(reproducir, 400);
 }
+
+function siguiente(){ sIdx++; nuevaOracion(); }
 
 function reproducir(){
   if (!actual || !actual.audio_oracion_completa) return;
@@ -90,99 +83,6 @@ function reproducir(){
   player.src = actual.audio_oracion_completa;
   player.play().catch(function(){});
   player.onended = function(){ player.onended = null; if(btn) btn.classList.remove('sonando'); };
-}
-
-function tocar(chip, gu){
-  if (bloqueado) return;
-  var btn = document.getElementById('btn-escuchar'); if(btn) btn.classList.remove('sonando');
-  player.onended = null;
-  chip.classList.add('usada');
-  construido.push({ gu: gu, idx: chip.dataset.idx });
-  renderBuild();
-}
-
-function renderBuild(){
-  var zone = document.getElementById('build');
-  if (zone.classList.contains('con-espanol')) return;
-  zone.innerHTML = '';
-  if (construido.length === 0){ zone.classList.add('vacia'); return; }
-  zone.classList.remove('vacia');
-  construido.forEach(function(item, i){
-    var c = document.createElement('button');
-    c.className = 'ficha-puesta gu';
-    c.textContent = item.gu;
-    c.onclick = function(){ quitar(i); };
-    zone.appendChild(c);
-  });
-}
-
-function quitar(i){
-  if (bloqueado) return;
-  var item = construido[i];
-  var chip = document.querySelector('#bank .ficha-dictado[data-idx="' + item.idx + '"]');
-  if (chip) chip.classList.remove('usada');
-  construido.splice(i, 1);
-  renderBuild();
-}
-
-function limpiar(){
-  if (bloqueado) return;
-  construido = [];
-  document.querySelectorAll('#bank .ficha-dictado').forEach(function(c){ c.classList.remove('usada'); });
-  renderBuild();
-}
-
-function mostrarEspanol(txt){
-  var zone = document.getElementById('build');
-  zone.classList.remove('vacia');
-  zone.classList.add('con-espanol');
-  zone.textContent = txt;
-}
-
-function mostrarBotones(cual){
-  document.getElementById('btn-comprobar').style.display = (cual === 'comprobar') ? 'block' : 'none';
-  document.getElementById('mini-fila').style.display     = (cual === 'reintentar') ? 'flex' : 'none';
-}
-
-function comprobar(){
-  if (bloqueado || construido.length === 0 || !actual) return;
-  var intento  = construido.map(function(x){ return x.gu; });
-  var correcto = actual.oracion_completa.split(/\s+/).filter(Boolean);
-  var ok = intento.length === correcto.length && intento.every(function(g, i){ return g === correcto[i]; });
-  var fb = document.getElementById('feedback');
-
-  if (ok){
-    bloqueado = true;
-    fb.textContent = ''; fb.className = 'feedback';
-    mostrarEspanol(actual.espanol || '');
-    sfx.src = SND_OK; sfx.play().catch(function(){});
-    if (actual.audio_oracion_completa){
-      setTimeout(function(){ player.src = actual.audio_oracion_completa; player.play().catch(function(){}); }, 650);
-    }
-    sIdx++;
-    setTimeout(nuevaOracion, 2200);
-  } else {
-    bloqueado = true; falloEnEsta = true;
-    fb.textContent = '✗ No es lo que dice el audio';
-    fb.className = 'feedback err';
-    sfx.src = SND_ERR; sfx.play().catch(function(){});
-    mostrarBotones('reintentar');
-  }
-}
-
-function reintentar(){
-  bloqueado = false;
-  limpiar();
-  var fb = document.getElementById('feedback');
-  fb.textContent = ''; fb.className = 'feedback';
-  mostrarBotones('comprobar');
-  setTimeout(reproducir, 300);
-}
-
-function saltar(){
-  bloqueado = false;
-  sIdx++;
-  nuevaOracion();
 }
 
 function irAFin(){

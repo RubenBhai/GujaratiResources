@@ -21,9 +21,9 @@ let SND_OK        = '';
 let SND_ERR       = '';
 let actual        = null;
 let colaOraciones = [];
-let construido    = [];
 let score         = 0;
-let bloqueado     = false;   /* true mientras se muestra el acierto: evita doble toque en Comprobar */
+let TOTAL         = 0;       /* cuántas oraciones trae la ronda completa */
+const CLAVE       = 'compone:' + _leccionRaw;
 
 function shuffle(a){ return a.slice().sort(function(){ return Math.random() - 0.5; }); }
 
@@ -44,6 +44,7 @@ function elegirOracion(){
 }
 
 function iniciarCola(){
+  score = 0; document.getElementById('score').textContent = 0;
   var mezclada = shuffle(ORACIONES.slice());
   if(actual && mezclada.length > 1 && mezclada[0].id === actual.id){
     mezclada.push(mezclada.shift());
@@ -61,105 +62,32 @@ function construirSopa(oracion){
   return shuffle(correctas.concat(distractores));
 }
 
+function guardarPunto(){   /* si sale a la mitad, al volver puede seguir por ahí (no en la práctica de una nota) */
+  if(_flash.length) return;
+  var faltan = (actual ? [actual] : []).concat(colaOraciones).map(function(o){ return o.id; });
+  if(faltan.length && faltan.length < TOTAL) Seguir.guardar(CLAVE, { faltan: faltan, score: score, total: TOTAL }); else Seguir.borrar(CLAVE);
+}
+
 function nuevaRonda(){
   actual = elegirOracion();
+  guardarPunto();
+  var zona = document.getElementById('build-zone'), banco = document.getElementById('word-bank'), aviso = document.getElementById('feedback'), acc = document.getElementById('acciones');
   if(!actual){
     if(!_flash.length && window.Progreso) Progreso.hecho();   // terminó todas (no solo las de una nota)
-    var btn = document.getElementById('btn-check');
-    btn.textContent = 'Regresar';
-    btn.onclick     = function(){ history.back(); };
-    document.getElementById('feedback').textContent  = '¡Completaste todos los ejercicios!';
-    document.getElementById('feedback').className    = 'feedback ok';
-    document.getElementById('word-bank').innerHTML   = '';
-    document.getElementById('build-zone').innerHTML  = '';
-    document.getElementById('build-zone').classList.add('empty');
-    document.getElementById('target-es').textContent = '—';
+    aviso.textContent = '¡Completaste todos los ejercicios!'; aviso.className = 'fi-aviso ok';
+    banco.innerHTML = ''; banco.hidden = true; zona.style.display = 'none'; document.getElementById('cuenta').textContent = '';
+    document.querySelector('.target-label').textContent = 'Terminaste'; document.getElementById('target-es').textContent = '🏆';
+    Fichas.barra(acc, [['Practicar de nuevo', function(){ zona.style.display = ''; document.querySelector('.target-label').textContent = 'Forma esta oración en gujarati'; iniciarCola(); nuevaRonda(); }], ['Regresar', function(){ history.back(); }, true]]);
     return;
   }
-  construido = [];
-  bloqueado  = false;
-  document.getElementById('feedback').textContent  = '';
-  document.getElementById('feedback').className    = 'feedback';
+  document.getElementById('cuenta').textContent = (TOTAL - colaOraciones.length) + ' de ' + TOTAL + ' · ';
   document.getElementById('target-es').textContent = actual.espanol;
-
-  var sopa = construirSopa(actual);
-  var bank = document.getElementById('word-bank');
-  bank.innerHTML = '';
-  sopa.forEach(function(gu, idx){
-    var chip        = document.createElement('button');
-    chip.className  = 'word-chip gu';
-    chip.textContent = gu;
-    chip.dataset.gu  = gu;
-    chip.dataset.idx = idx;
-    chip.onclick     = function(){ tocarPalabra(chip, gu); };
-    bank.appendChild(chip);
-  });
-  renderBuild();
-}
-
-function tocarPalabra(chip, gu){
-  if(bloqueado) return;
-  chip.classList.add('used');
-  construido.push({ gu: gu, chipIdx: chip.dataset.idx });
-  reproducir(gu);
-  renderBuild();
-}
-
-function renderBuild(){
-  var zone = document.getElementById('build-zone');
-  zone.innerHTML = '';
-  if(construido.length === 0){ zone.classList.add('empty'); return; }
-  zone.classList.remove('empty');
-  construido.forEach(function(item, i){
-    var c        = document.createElement('button');
-    c.className  = 'chip-built gu';
-    c.textContent = item.gu;
-    c.onclick    = function(){ quitarPalabra(i); };
-    zone.appendChild(c);
-  });
-}
-
-function quitarPalabra(i){
-  if(bloqueado) return;
-  var item = construido[i];
-  var chip = document.querySelector('.word-chip[data-idx="' + item.chipIdx + '"]');
-  if(chip) chip.classList.remove('used');
-  construido.splice(i, 1);
-  renderBuild();
-}
-
-function limpiar(){
-  if(bloqueado) return;
-  construido = [];
-  document.querySelectorAll('.word-chip').forEach(function(c){ c.classList.remove('used'); });
-  document.getElementById('feedback').textContent = '';
-  document.getElementById('feedback').className   = 'feedback';
-  renderBuild();
-}
-
-function comprobar(){
-  if(bloqueado || construido.length === 0) return;
-  var intento  = construido.map(function(x){ return x.gu; });
-  var correcto = actual.palabras;
-  var fb       = document.getElementById('feedback');
-
-  var igual = intento.length === correcto.length &&
-              intento.every(function(g, i){ return g === correcto[i]; });
-
-  if(igual){
-    bloqueado = true;
-    fb.innerHTML  = '✓ ¡Correcto! <span class="traduccion gu">' + correcto.join(' ') + '</span>';
-    fb.className  = 'feedback ok';
-    sfx.src = SND_OK; sfx.play().catch(function(){});
-    score++;
-    document.getElementById('score').textContent = score;
-    setTimeout(nuevaRonda, 1800);
-  } else {
-    fb.textContent = '✗ Inténtalo de nuevo';
-    fb.className   = 'feedback err';
-    sfx.src = SND_ERR; sfx.play().catch(function(){});
-    setTimeout(limpiar, 1200);
-  }
+  window.scrollTo(0, 0);
+  Fichas.armar({ zona: zona, banco: banco, aviso: aviso, acciones: acc, correctas: actual.palabras, fichas: construirSopa(actual),
+    ficha: 'word-chip gu', puesta: 'chip-built gu', tocar: reproducir,
+    bien: function(primera){ if(primera){ score++; document.getElementById('score').textContent = score; } sfx.src = SND_OK; sfx.play().catch(function(){}); },
+    mal: function(){ sfx.src = SND_ERR; sfx.play().catch(function(){}); },
+    seguir: nuevaRonda, saltar: nuevaRonda });
 }
 
 /* Init */
@@ -178,9 +106,13 @@ fetch(JSON_URL)
 
     SND_OK    = data.sonido_correcto;
     SND_ERR   = data.sonido_incorrecto;
-    if(data.boton_comprobar) document.getElementById('btn-check').textContent = data.boton_comprobar;
-    iniciarCola();
-    nuevaRonda();
+    TOTAL = ORACIONES.length;
+    var p = _flash.length ? null : Seguir.leer(CLAVE), porId = {};
+    ORACIONES.forEach(function(o){ porId[o.id] = o; });
+    var cola = p ? p.faltan.map(function(id){ return porId[id]; }).filter(Boolean) : [];
+    function deNuevo(){ iniciarCola(); nuevaRonda(); }
+    if(p && p.total === TOTAL && cola.length === p.faltan.length && cola.length) Seguir.preguntar('Ibas por la ' + (TOTAL - cola.length + 1) + ' de ' + TOTAL + '. ¿Sigues por ahí?', function(){ colaOraciones = cola; score = p.score || 0; document.getElementById('score').textContent = score; nuevaRonda(); }, deNuevo);
+    else deNuevo();
   })
   .catch(function(){
     document.querySelector('.wrap').innerHTML =

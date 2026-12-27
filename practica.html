@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -16,9 +16,10 @@
 
 <div class="wrap">
   <div class="top-bar">
-    <span class="badge">Práctica con Gemini IA</span>
+    <span class="badge">Práctica</span>
     <a id="nav-guia" href="#" title="Mapa del Curso">🧭</a>
-    <a class="btn-footer" href="#" onclick="history.back(); return false;">De regreso a la clase</a>
+    <a class="btn-footer" href="contenido.html" aria-label="Menú principal">🏠</a>
+    <a class="btn-footer" href="#" onclick="history.back(); return false;">← Atrás</a>
   </div>
   <header>
     <h1 id="page-title">Cargando…</h1>
@@ -35,6 +36,7 @@
     </div>
   </header>
 
+  <div class="aviso-sin-micro">Escucha y repite en voz alta. <button type="button" onclick="conMicro()">🎙 Quiero grabar mi voz</button></div>
   <section class="audio-theater" id="theater"></section>
 </div>
 
@@ -43,6 +45,7 @@
 
 <script src="romanizar.js"></script>
 <script src="suena.js"></script>
+<script src="micro.js"></script>
 <script src="practica.js"></script>
 
 <script src="ultima_posicion.js"></script>

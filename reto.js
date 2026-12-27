@@ -5,7 +5,7 @@ const _leccion    = _leccionRaw.replace(/\./g, '_');
 const JSON_URL    = 'data/' + _leccion + '/reto_clase_' + _leccion + '.json';
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
-document.getElementById('nav-home').href = 'leccion_intro.html?leccion=' + _leccionRaw;
+document.getElementById('nav-home').href = 'contenido.html';
 
 var _btnFlash = document.getElementById('btn-flash-palabras');
 if(_btnFlash) _btnFlash.href = 'reto_flash.html?palabras=' + _leccionRaw;
@@ -92,8 +92,8 @@ function evalMsg(pct){
   if(pct>=91) return {emoji:'🏆', msg:'¡Felicidades!', snd:SND_OK};
   if(pct>=81) return {emoji:'⭐', msg:'Muy bien',       snd:SND_OK};
   if(pct>=71) return {emoji:'👍', msg:'Ya casi lo logras', snd:SND_ERR};
-  if(pct>=61) return {emoji:'💪', msg:'Vas bien...',    snd:SND_ERR};
-  return            {emoji:'🔄', msg:'Reintenta',       snd:SND_ERR};
+  if(pct>=61) return {emoji:'💪', msg:'Vas bien',       snd:SND_ERR};
+  return            {emoji:'💪', msg:'Míralo con calma y prueba otra vez', snd:SND_ERR};
 }
 
 /* ── Conteo de incidencias en texto ── */
@@ -177,6 +177,23 @@ function renderEtiquetas(containerId, elegidos, prefix){
   });
 }
 
+/* La respuesta sobre el texto: cada letra pedida, pintada con su color (la sílaba entera, para no partir la letra) */
+function pintarEnTexto(texto, elegidos){
+  var cuenta = {}, marcas = [];
+  elegidos.forEach(function(el, k){
+    var palabras = [], re = /[^\s,.?!]+/g, m;
+    while((m = re.exec(texto))) if(m[0] === el) palabras.push([m.index, m.index + el.length]);
+    if(!palabras.length){ var i = -1; while((i = texto.indexOf(el, i + 1)) >= 0) palabras.push([i, i + el.length]); }   /* igual que contarIncidencias */
+    palabras.forEach(function(x){ marcas.push([x[0], x[1], k]); });
+  });
+  var caja = document.createDocumentFragment(), silaba = /[\u0A85-\u0A94][\u0A81-\u0A83]*|[\u0A95-\u0AB9]\u0ABC?(?:\u0ACD[\u0A95-\u0AB9])*[\u0ABE-\u0ACD]*[\u0A81-\u0A83]*|[\s\S]/g, p;
+  while((p = silaba.exec(texto))){
+    var a = p.index, z = a + p[0].length, x = marcas.filter(function(q){ return q[0] < z && q[1] > a; })[0], e = document.createElement(x ? 'mark' : 'span');
+    if(x) e.className = 'mk' + x[2]; e.textContent = p[0]; caja.appendChild(e);
+  }
+  return caja;
+}
+
 function resetConteos(prefix){
   Object.keys(conteos).forEach(function(el){
     conteos[el] = 0;
@@ -237,6 +254,8 @@ function verificar(nivel){
   mostrarResultado(Math.round((exactos/elegidos.length)*100), detalle, 'conteo');
 }
 
+function veces(n){ return n + (n === 1 ? ' vez' : ' veces'); }
+
 function verificarRondaN2(){
   var el      = n2Rondas[n2RondaIdx];
   var real    = (sesionData && sesionData.respuesta !== undefined)
@@ -249,11 +268,11 @@ function verificarRondaN2(){
 
   if(n2RondaIdx < n2Rondas.length){
     var t = document.getElementById('n2-texto');
-    if(t){ t.textContent = el+(ok ? '  ✓' : '  ✗ ('+real+')'); t.style.display = ''; }
+    if(t){ t.textContent = ok ? '✓ Se dice '+veces(real) : 'Contaste '+usuario+' y se dice '+veces(real); t.style.display = ''; }
     luego(function(){
       if(t) t.style.display = 'none';
       montarRondaN2();
-    }, 1200);
+    }, 2200);
   } else {
     var t2 = document.getElementById('n2-texto');
     if(t2){ t2.textContent = textoActual; t2.style.display = ''; }
@@ -273,6 +292,8 @@ function montarN3(num, total){
   detenerGrabacionActiva();
   audioChunks     = {};
   n3Elementos     = shuffle(d.elementos).slice(0, 3);
+  document.getElementById('n3-instruccion').textContent = Micro.sin ? 'Lee cada una en voz alta. Al terminar, toca «Ya la dije».' : d.instruccion;
+  document.getElementById('n3-micro').hidden = !Micro.sin;
 
   n3Elementos.forEach(function(el, i){
     var div       = document.createElement('div');
@@ -284,7 +305,8 @@ function montarN3(num, total){
           '<div class="pi-gu">'+el.gujarati+'</div>'+
         '</div>'+
         '<div class="pi-btns">'+
-          '<button class="btn-grabar" id="btn-g-'+i+'" onclick="toggleGrabacion('+i+',\''+el.gujarati+'\')">🎙 Grabar</button>'+
+          (Micro.sin ? '<button class="btn-grabar ya-dije" id="btn-g-'+i+'" onclick="yaLaDije(this)">Ya la dije</button>'
+                     : '<button class="btn-grabar" id="btn-g-'+i+'" onclick="toggleGrabacion('+i+',\''+el.gujarati+'\')">🎙 Grabar</button>')+
         '</div>'+
       '</div>'+
       '<div class="spinner" id="load-'+i+'">⏳ Evaluando...</div>'+
@@ -300,6 +322,11 @@ function montarN3(num, total){
   goTo('s-n3');
 }
 
+/* sin micrófono: la dice en voz alta y sigue */
+function yaLaDije(b){ b.textContent = '✓ Dicha'; b.classList.add('dicha'); }
+function n3SinMicro(){ montarN3(sesionNum, sesionTotal); }
+function n3ConMicro(){ Micro.con(); montarN3(sesionNum, sesionTotal); }
+
 function toggleGrabacion(i, fraseObjetivo){
   var btn = document.getElementById('btn-g-'+i);
   if(recordingId === i){
@@ -312,7 +339,7 @@ function toggleGrabacion(i, fraseObjetivo){
   if(mediaRecorder && mediaRecorder.state === 'recording') mediaRecorder.stop();
   restaurarBotonGrabar(recordingId);   /* el ítem anterior ya no graba: que no quede en "Detener" */
   recordingId = i;
-  navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+  Micro.abrir(n3SinMicro).then(function(stream){
     /* el permiso llegó tarde y el alumno ya salió o tocó otro ítem: cerrar el micrófono */
     if(recordingId !== i){ stream.getTracks().forEach(function(t){ t.stop(); }); return; }
     mediaRecorder = new MediaRecorder(stream);
@@ -325,7 +352,7 @@ function toggleGrabacion(i, fraseObjetivo){
     };
     mediaRecorder.start();
     btn.innerHTML = '🛑 Detener'; btn.classList.add('recording');
-  }).catch(function(){ if(recordingId === i) recordingId = null; alert('Verifica los permisos de tu micrófono.'); });
+  }).catch(function(){ if(recordingId === i) recordingId = null; });
 }
 
 function convertirYEnviar(blob, i, fraseObjetivo){
@@ -367,47 +394,56 @@ function enviarAGemini(audioBase64, mimeType, fraseObjetivo, i){
 
 function verificarN3(){
   playerRef.pause();
+  if(Micro.sin){
+    if(document.querySelectorAll('#n3-lista .ya-dije:not(.dicha)').length){ Micro.decir('Di primero todas en voz alta.'); return; }
+    mostrarResultado(100, n3Elementos.map(function(el){ return {gu:el.gujarati, ok:true}; }), 'voz'); return;
+  }
   var notas=[], detalle=[], todos=true;
   n3Elementos.forEach(function(el, i){
     var notaEl = document.getElementById('nota-'+i);
     if(!notaEl || !notaEl.textContent.includes('/10')){
-      /* Servidor caído en este ítem: cuenta 0 y deja verificar (antes el nivel quedaba sin salida) */
-      if(notaEl && notaEl.textContent.indexOf('No se pudo') !== -1){ notas.push(0); detalle.push({gu:el.gujarati,nota:0,ok:false}); return; }
+    /* Servidor caído en este ítem: no cuenta en la nota y deja verificar */
+      if(notaEl && notaEl.textContent.indexOf('No se pudo') !== -1){ detalle.push({gu:el.gujarati,sin:true,ok:false}); return; }
       todos=false; return;
     }
     var match = notaEl.textContent.match(/(\d+(?:\.\d+)?)\/10/);
     if(match){ var n=parseFloat(match[1]); notas.push(n); detalle.push({gu:el.gujarati,nota:n,ok:n>=7}); }
   });
-  if(!todos || notas.length===0){ alert('Graba y evalúa todos los elementos antes de verificar.'); return; }
+  if(!todos){ Micro.decir('Graba primero todas, y luego toca «Verificar».'); return; }
+  if(notas.length===0){ Micro.decir('No hay conexión para darte la nota. Prueba en un rato.'); return; }
   var pct = Math.round(notas.reduce(function(a,b){return a+b;},0)/notas.length*10);
   mostrarResultado(pct, detalle, 'gemini');
 }
 
 /* ── RESULTADO ── */
 function mostrarResultado(pct, detalle, modo){
-  var ev = evalMsg(pct);
+  var ev = modo === 'voz' ? {emoji:'🗣️', msg:'Bien. Las dijiste en voz alta', snd:SND_OK} : evalMsg(pct);
+  var id = function(x){ return document.getElementById(x); }, bien = detalle.filter(function(d){ return d.ok; }).length, n = detalle.length;
   sfx.src = ev.snd; sfx.play().catch(function(){});
-  document.getElementById('res-emoji').textContent = ev.emoji;
-  document.getElementById('res-msg').textContent   = ev.msg;
-  document.getElementById('res-pct').textContent   = 'Resultado: '+pct+'%';
+  id('res-emoji').textContent = ev.emoji;
+  id('res-msg').textContent   = ev.msg;
+  /* en palabras, no «Resultado: 0%» (27-dic-2026) */
+  id('res-pct').textContent   = modo === 'voz' ? 'Sin micrófono no hay nota, pero la práctica cuenta.' :
+    modo === 'gemini' || modo === 'gemini5' ? 'Tu nota: ' + String(Math.round(pct)/10).replace('.', ',') + ' de 10' :
+    'Acertaste ' + bien + ' de ' + n + (modo === 'dictado' ? ' a la primera' : '');
 
   var html = '';
   detalle.forEach(function(d){
-    var val, estado;
-    if(modo === 'gemini' || modo === 'gemini5'){
-      val = '⭐ '+d.nota+'/10'; estado = d.ok?'df-ok':'df-err';
-    } else if(modo === 'opciones'){
-      val = d.ok?'✓ Correcto':'✗ Incorrecto'; estado = d.ok?'df-ok':'df-err';
-    } else if(modo === 'dictado'){
-      /* antes mostraba "✗ oración / oración" idénticas para una oración acertada tras reintentar */
-      val = d.ok ? '✓ A la primera' : (d.usuario === '(saltada)' ? '✗ Saltada' : '✗ Con reintento');
-      estado = d.ok?'df-ok':'df-err';
-    } else {
-      val = (d.ok?'✓ ':'✗ ')+d.usuario+' / '+d.real; estado = d.ok?'df-ok':'df-err';
-    }
-    html += '<div class="detalle-fila"><span class="df-gu">'+d.gu+'</span><span class="'+estado+'">'+val+'</span></div>';
+    var val;
+    if(modo === 'voz') val = '✓';
+    else if(modo === 'gemini' || modo === 'gemini5') val = d.sin ? 'Sin conexión' : '⭐ '+d.nota+' de 10';
+    else if(modo === 'opciones') val = d.ok?'✓ Correcto':'✗ Incorrecto';
+    else if(modo === 'dictado') val = d.ok ? '✓ A la primera' : d.usuario === '(saltada)' ? 'Saltada' : d.usuario === '(vista)' ? 'Viste la respuesta' : 'En otro intento';
+    else { var v = nivelActual === 2 ? 'se dice '+veces(d.real) : 'hay '+d.real; val = d.ok ? '✓ '+v.charAt(0).toUpperCase()+v.slice(1) : 'Contaste '+d.usuario+' y '+v; }
+    html += '<div class="detalle-fila"><span class="df-gu">'+d.gu+'</span><span class="'+(d.ok?'df-ok':'df-err')+'">'+val+'</span></div>';
   });
-  document.getElementById('res-detalle').innerHTML = html;
+  id('res-detalle').innerHTML = html;
+  id('res-oir').hidden = !(modo === 'conteo' && nivelActual === 2);
+  id('res-texto').hidden = !(modo === 'conteo' && nivelActual === 1);
+  if(!id('res-texto').hidden){
+    var caja = id('res-texto-gu'), quienes = detalle.map(function(d){ return d.gu; }); caja.textContent = ''; caja.appendChild(pintarEnTexto(textoActual, quienes));
+    document.querySelectorAll('#res-detalle .df-gu').forEach(function(e, k){ e.classList.add('mk'+k); });
+  }
 
   var haySiguiente = sesionNum < sesionTotal;
   var btnSig       = document.getElementById('btn-siguiente-sesion');
@@ -425,7 +461,7 @@ function mostrarResultado(pct, detalle, modo){
   // BUG CORREGIDO: era 'data.sonido_victoria' (fuera de scope) → 'DATA.sonido_victoria'
   if(pct >= 81){
     if(window.Progreso) Progreso.hecho();
-    revisarVictoria(pct, DATA.sonido_victoria, DATA.programa_efecto_victoria, _leccion);
+    if(modo !== 'voz') revisarVictoria(pct, DATA.sonido_victoria, DATA.programa_efecto_victoria, _leccion);
   }
 }
 
@@ -441,8 +477,7 @@ function repetirSesion(){
 
 /* ── NIVEL 4 · DICTADO DE ORACIONES ── */
 var n4Sesiones=[], n4Idx=0, n4Aciertos=0, n4Detalle=[];
-var n4Construido=[], n4Actual=null, n4Bloqueado=false;
-var n4FalloEnEsta=false;   /* true si el estudiante ya se equivocó en la oración actual */
+var n4Actual=null;
 
 function sinPuntuacion(s){ return s.replace(/[?!.,¿¡]/g, ''); }
 
@@ -474,15 +509,7 @@ function n4NuevaOracion(){
     return;
   }
   n4Actual     = n4Sesiones[n4Idx];
-  n4Construido = [];
-  n4Bloqueado  = false;
-  n4FalloEnEsta = false;
-
   document.getElementById('n4-progreso').textContent = 'Oración '+(n4Idx+1)+' de '+n4Sesiones.length;
-  document.getElementById('n4-feedback').textContent = '';
-  document.getElementById('n4-feedback').className   = 'pregunta-feedback';
-  n4RestaurarPlaceholder();           /* borra el español y deja el texto/color original */
-  n4MostrarBotones('comprobar');      /* solo el botón Comprobar visible */
 
   /* Fichas: palabras de la oración + distractores del banco global, sin repetir */
   var correctas = n4Actual.oracion_completa.split(/\s+/).filter(Boolean);
@@ -492,17 +519,18 @@ function n4NuevaOracion(){
   var extra = shuffle(banco.filter(function(p){ return _base.indexOf(sinPuntuacion(p))===-1; })).slice(0,3);
   var fichas = shuffle(correctas.concat(extra));
 
-  var bank = document.getElementById('n4-bank');
-  bank.innerHTML='';
-  fichas.forEach(function(gu, idx){
-    var chip = document.createElement('button');
-    chip.className='ficha-dictado gu';
-    chip.textContent=gu;
-    chip.dataset.idx=idx;
-    chip.onclick=function(){ n4Tocar(chip, gu); };
-    bank.appendChild(chip);
-  });
-  n4RenderBuild();
+  function anota(primera, intento){ n4Detalle.push({gu:n4Actual.oracion_completa, ok:primera, usuario:intento, real:correctas.join(' ')}); }
+  function sigue(){ n4Idx++; n4NuevaOracion(); }
+  var id = function(x){ return document.getElementById(x); };
+  window.scrollTo(0, 0); id('n4-instruccion').hidden = n4Idx > 0;
+  Fichas.armar({ zona:id('n4-build'), banco:id('n4-bank'), aviso:id('n4-feedback'), acciones:id('n4-acciones'),
+    correctas:correctas, fichas:fichas, ficha:'ficha-dictado gu', puesta:'ficha-puesta gu', usada:'usada', vacia:'vacia',
+    traduccion:n4Actual.espanol||'', oir:n4Actual.audio_oracion_completa ? n4Reproducir : null,
+    tocar:function(){ var b=id('n4-play'); if(b) b.classList.remove('sonando'); playerRef.onended=null; },
+    bien:function(primera){ sfx.src=SND_OK; sfx.play().catch(function(){}); if(primera) n4Aciertos++; },   /* cuenta como acierto solo si no hubo fallo previo */
+    mal:function(){ sfx.src=SND_ERR; sfx.play().catch(function(){}); },
+    resuelta:function(primera, vista, intento){ anota(primera, vista ? '(vista)' : intento || '—'); },
+    seguir:sigue, saltar:function(){ anota(false, '(saltada)'); sigue(); } });
   luego(n4Reproducir, 400);
 }
 
@@ -513,142 +541,6 @@ function n4Reproducir(){
   playerRef.src=n4Actual.audio_oracion_completa;
   playerRef.play().catch(function(){});
   playerRef.onended=function(){ playerRef.onended=null; if(btn) btn.classList.remove('sonando'); };
-}
-
-function n4Tocar(chip, gu){
-  if(n4Bloqueado) return;
-  var btn=document.getElementById('n4-play'); if(btn) btn.classList.remove('sonando');
-  playerRef.onended=null;
-  chip.classList.add('usada');
-  n4Construido.push({gu:gu, idx:chip.dataset.idx});
-  n4RenderBuild();
-}
-
-function n4RenderBuild(){
-  var zone=document.getElementById('n4-build');
-  if(zone.classList.contains('con-espanol')) return;   /* no tocar mientras muestra el español */
-  zone.innerHTML='';
-  if(n4Construido.length===0){ zone.classList.add('vacia'); return; }
-  zone.classList.remove('vacia');
-  n4Construido.forEach(function(item,i){
-    var c=document.createElement('button');
-    c.className='ficha-puesta gu';
-    c.textContent=item.gu;
-    c.onclick=function(){ n4Quitar(i); };
-    zone.appendChild(c);
-  });
-}
-
-function n4Quitar(i){
-  if(n4Bloqueado) return;
-  var item=n4Construido[i];
-  var chip=document.querySelector('#n4-bank .ficha-dictado[data-idx="'+item.idx+'"]');
-  if(chip) chip.classList.remove('usada');
-  n4Construido.splice(i,1);
-  n4RenderBuild();
-}
-
-function n4Limpiar(){
-  if(n4Bloqueado) return;
-  n4Construido=[];
-  document.querySelectorAll('#n4-bank .ficha-dictado').forEach(function(c){ c.classList.remove('usada'); });
-  n4RenderBuild();
-}
-
-function n4Comprobar(){
-  if(n4Bloqueado || n4Construido.length===0 || !n4Actual) return;
-  var intento=n4Construido.map(function(x){ return x.gu; });
-  var correcto=n4Actual.oracion_completa.split(/\s+/).filter(Boolean);
-  var ok = intento.length===correcto.length && intento.every(function(g,i){ return g===correcto[i]; });
-
-  var fb=document.getElementById('n4-feedback');
-
-  if(ok){
-    n4Bloqueado=true;
-    fb.textContent=''; fb.className='pregunta-feedback';
-    /* El español aparece en el cuadro, en amarillo */
-    n4MostrarEspanol(n4Actual.espanol||'');
-    sfx.src=SND_OK; sfx.play().catch(function(){});
-
-    /* Cuenta como acierto SOLO si no hubo fallo previo en esta oración */
-    if(!n4FalloEnEsta) n4Aciertos++;
-    n4Detalle.push({gu:n4Actual.oracion_completa, ok:!n4FalloEnEsta,
-                    usuario:intento.join(' ')||'—', real:correcto.join(' ')});
-
-    /* Suena la oración completa, y luego avanza (borrando el español antes) */
-    if(n4Actual.audio_oracion_completa){
-      luego(function(){ playerRef.src=n4Actual.audio_oracion_completa; playerRef.play().catch(function(){}); }, 650);
-    }
-    n4Idx++;
-    luego(n4NuevaOracion, 2200);
-  } else {
-    /* Falla: no avanza. Suena error y aparecen Reintentar / Saltar. */
-    n4Bloqueado=true;
-    n4FalloEnEsta=true;
-    fb.textContent='✗ No es lo que dice el audio';
-    fb.className='pregunta-feedback err';
-    sfx.src=SND_ERR; sfx.play().catch(function(){});
-    n4MostrarBotones('reintentar');
-  }
-}
-
-function n4Reintentar(){
-  n4Bloqueado=false;
-  n4Limpiar();                         /* devuelve las fichas al banco */
-  document.getElementById('n4-feedback').textContent='';
-  document.getElementById('n4-feedback').className='pregunta-feedback';
-  n4MostrarBotones('comprobar');
-  luego(n4Reproducir, 300);       /* vuelve a sonar la oración */
-}
-
-function n4Saltar(){
-  /* Cuenta como fallo y pasa a la siguiente */
-  var correcto=n4Actual.oracion_completa.split(/\s+/).filter(Boolean);
-  n4Detalle.push({gu:n4Actual.oracion_completa, ok:false,
-                  usuario:'(saltada)', real:correcto.join(' ')});
-  n4Idx++;
-  n4NuevaOracion();
-}
-
-/* ── Placeholder: mostrar español (amarillo) / restaurar original ──
-   El texto original vive en el CSS como ::before de .vacia.
-   Para mostrar el español, inyectamos un hijo real y ocultamos el ::before
-   con la clase 'con-espanol'; al restaurar, quitamos todo y vuelve el ::before. */
-function n4MostrarEspanol(texto){
-  var zone=document.getElementById('n4-build');
-  zone.innerHTML='';
-  zone.classList.remove('vacia');
-  zone.classList.add('con-espanol');
-  var span=document.createElement('div');
-  span.className='dictado-espanol';
-  span.textContent=texto;
-  zone.appendChild(span);
-}
-
-function n4RestaurarPlaceholder(){
-  var zone=document.getElementById('n4-build');
-  zone.classList.remove('con-espanol');
-  zone.innerHTML='';
-  zone.classList.add('vacia');       /* reaparece el ::before original con su color */
-}
-
-/* ── Mostrar el par de botones correcto según el momento ── */
-function n4MostrarBotones(modo){
-  var comprobar=document.getElementById('n4-comprobar');
-  var limpiar  =document.getElementById('n4-limpiar');
-  var reintentar=document.getElementById('n4-reintentar');
-  var saltar   =document.getElementById('n4-saltar');
-  if(modo==='reintentar'){
-    if(comprobar) comprobar.style.display='none';
-    if(limpiar)   limpiar.style.display='none';
-    if(reintentar) reintentar.style.display='';
-    if(saltar)     saltar.style.display='';
-  } else {
-    if(comprobar) comprobar.style.display='';
-    if(limpiar)   limpiar.style.display='';
-    if(reintentar) reintentar.style.display='none';
-    if(saltar)     saltar.style.display='none';
-  }
 }
 
 /* ── NIVEL 5 ── */
@@ -709,7 +601,7 @@ function toggleGrabacionN5(i){
   if(mediaRecorder && mediaRecorder.state==='recording') mediaRecorder.stop();
   restaurarBotonGrabar(recordingId);   /* el ítem anterior ya no graba */
   recordingId='n5-'+i;
-  navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+  Micro.abrir().then(function(stream){
     if(recordingId !== 'n5-'+i){ stream.getTracks().forEach(function(t){t.stop();}); return; }   /* permiso tardío: ya no toca grabar */
     mediaRecorder=new MediaRecorder(stream);
     audioChunks[i]=[];
@@ -721,7 +613,7 @@ function toggleGrabacionN5(i){
     };
     mediaRecorder.start();
     btn.innerHTML='🛑 Detener'; btn.classList.add('recording');
-  }).catch(function(){ if(recordingId === 'n5-'+i) recordingId=null; alert('Verifica los permisos de tu micrófono.');});
+  }).catch(function(){ if(recordingId === 'n5-'+i) recordingId=null;});
 }
 
 function convertirYEnviarN5(blob,i,correcta,pregunta){
@@ -771,7 +663,7 @@ function verificarN5(){
     var match=notaEl.textContent.match(/(\d+(?:\.\d+)?)\/10/);
     if(match){var n=parseFloat(match[1]);notas.push(n);detalle.push({gu:p.pregunta,nota:n,ok:n>=7});}
   });
-  if(!todos||notas.length===0){alert('Graba y evalúa todas las preguntas antes de verificar.');return;}
+  if(!todos||notas.length===0){Micro.decir('Graba primero todas, y luego toca «Verificar».');return;}
   mostrarResultado(Math.round(notas.reduce(function(a,b){return a+b;},0)/notas.length*10),detalle,'gemini5');
 }
 

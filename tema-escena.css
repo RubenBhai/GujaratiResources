@@ -1,0 +1,49 @@
+/* tema-escena.css (Claude, 27-dic-2026) — diálogo de entrada, diálogo interactivo y lectura guiada: todo en una pantalla y sin brincos.
+   Del recorrido de estudiante. Aquí solo lo común; cada pantalla conserva su tema. */
+[hidden] { display:none !important; }
+/* los botones redondos llevan su nombre debajo */
+.lang-btn { flex-direction:column; gap:1px; height:52px !important; min-width:0 !important; padding:4px 6px !important; border-radius:14px; line-height:1.1; }
+.lang-btn .lb-i { font-size:1.02rem; line-height:1.2; } .lang-btn .lb-t { font-size:.75rem; font-weight:600; }
+.sub-suena { width:100%; text-align:center; } .sub-suena .suena { margin:0 !important; } .sin-suena .sub-suena { display:none; }
+.subtitulos .es-texto, .subtitulos .sub-avatar { font-size:1rem; } .sub-linea { flex:1; } .sub-linea .sub-avatar, .sub-linea .sub-textos, .sub-linea .es-texto { display:inline; white-space:normal; }
+.nav-bar.solo-movil { position:sticky; top:0; z-index:100; background:rgba(44,36,32,.94); border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; } .nav-bar.solo-movil .nav-btn { flex:none; padding:8px 14px; font-size:.9rem; font-weight:600; } .nav-bar.solo-movil .nav-btn.home { font-size:1.1rem; }
+.vd-ayudas .ay-barra { padding:0; }
+#btn-play .bp-t { display:none; }
+@media (min-width:1024px) { .nav-bar.solo-movil { display:none; } .lang-row { flex:1; } .lang-row .lang-btn { flex:1; } }
+@media (orientation:landscape) and (max-height:600px) { .lang-btn { height:44px !important; } .lang-btn .lb-t { display:none; } #btn-play .bp-t { display:none !important; } .vd-ayudas, .sub-suena { display:none !important; } }
+
+/* tu turno (la primera pantalla no tenía estilo para el título y la presentación) */
+.pantalla-turnos .badge { display:inline-block; background:rgba(184,134,61,.18); color:var(--saffron); padding:8px 20px; border-radius:50px; font-size:.85rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; } .pantalla-turnos h1 { font-family:Fraunces,serif; font-size:1.6rem; text-align:center; line-height:1.25; } .pantalla-turnos .lead { color:var(--ink-soft); font-size:1.05rem; line-height:1.5; text-align:center; } .pantalla-turnos .lead-destaque { color:var(--saffron); }
+.turno-botones { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; align-items:center; width:100%; } .turno-botones .btn-grabar { flex:1 1 150px; min-height:48px; padding:10px 14px; white-space:nowrap; } .turno-botones .btn-guia { min-height:48px; padding:8px 14px; font-size:.95rem; } .btn-grabar.sin-micro { background:var(--verde); }
+.turno-box .estado-turno:empty { display:none; } .burbuja.sin-texto { visibility:hidden; }
+.avatar-card .nombre { font-family:'Source Sans 3',sans-serif; font-size:1.15rem; font-weight:700; } .avatar-card .nombre-gu { font-size:1.1rem; margin-top:-8px; } .avatar-card .veces { font-size:1rem; color:var(--ink-soft); margin-top:-6px; }
+@media (max-width:1023px) and (orientation:portrait) {
+  body { padding-bottom:0; }
+  .nav-bar { padding:8px 14px; gap:8px; } .nav-bar .nav-btn { min-height:44px; display:inline-flex; align-items:center; }
+  .nav-bottom-row #btn-volver { display:none; }
+  .wrap { padding:8px 14px 10px; gap:8px; }
+  .lead { display:block; -webkit-line-clamp:unset; overflow:visible; font-size:1.02rem; line-height:1.42; }
+  .subtitulos { min-height:var(--alto-sub, 46px); padding:7px 14px; margin-top:0; } .sub-suena { min-height:var(--alto-suena, 0px); font-size:1rem; }
+  .lang-row { flex:1; gap:4px !important; margin:0 !important; } .lang-row .lang-btn { flex:1; }
+  /* diálogo de entrada: la escena va primero y no se mueve; debajo, la presentación (antes) o los controles y el texto (mientras suena) */
+  .pantalla-video { min-height:100vh; min-height:100svh; display:flex; flex-direction:column; } .pantalla-video .wrap { flex:1; width:100%; }
+  .pantalla-video .vd-ayudas { order:0; } .pantalla-video .progress { order:1; } .pantalla-video .escena { order:2; width:min(100%, var(--escena-ancho, 100%)); } .pantalla-video .fila-controles { order:3; gap:6px !important; flex-wrap:nowrap !important; }
+  .pantalla-video h1 { order:4; font-size:1.35rem; } .pantalla-video .lead { order:5; } .pantalla-video .subtitulos { order:4; } .pantalla-video .sub-suena { order:5; }
+  .pantalla-video .nav-bottom-row { order:9; margin-top:auto; position:sticky; bottom:0; padding:6px 0; background:linear-gradient(to top, var(--bg) 85%, transparent); } .pantalla-video .nav-bottom-row .btn-fin { flex:1 1 auto !important; min-height:50px; }
+  .pantalla-video #badge { display:none; }
+  .pantalla-video:not(.video-iniciado) .lang-row, .pantalla-video:not(.video-iniciado) .subtitulos, .pantalla-video:not(.video-iniciado) .sub-suena { display:none; }
+  .pantalla-video.video-iniciado h1, .pantalla-video.video-iniciado .lead, .pantalla-video.video-iniciado #btn-play:disabled { display:none; }
+  .pantalla-video:not(.video-iniciado) .controls, .pantalla-video:not(.video-iniciado) #btn-play { width:100% !important; } .pantalla-video:not(.video-iniciado) #btn-play { min-height:52px; font-size:1.05rem; } .pantalla-video:not(.video-iniciado) #btn-play .bp-t { display:inline; }
+  .pantalla-video.video-iniciado .btn-play, .pantalla-video.video-iniciado .btn-replay { width:52px; height:52px; padding:0; }
+  /* lectura guiada: el texto se desliza dentro de su cuadro, la pantalla no */
+  .pantalla-lectura { height:100vh; height:100svh; display:flex; flex-direction:column; overflow:hidden; } .pantalla-lectura .wrap { flex:1; min-height:0; width:100%; }
+  .pantalla-lectura .escena-lectura { flex:1 1 0; min-height:120px; max-height:none; padding:12px 14px; } .pantalla-lectura .parrafo-lectura { font-size:1.4rem; line-height:2.05; }
+  .pantalla-lectura #badge { display:none; } .pantalla-lectura h1 { font-size:1.35rem; } .pantalla-lectura.video-iniciado h1, .pantalla-lectura.video-iniciado .lead { display:none; } .pantalla-lectura .fila-controles { flex-wrap:nowrap !important; gap:8px !important; }
+  .pantalla-lectura .nav-bottom-row .btn-fin { min-height:50px; }
+  @media (max-height:700px) { .pantalla-lectura h1 { display:none; } }
+  /* diálogo interactivo */
+  .pantalla-turnos .escena-wrap { width:min(100%, var(--escena-ancho, 100%)); margin:0 auto; } .pantalla-turnos .screen { gap:8px; }
+  .pantalla-turnos .turno-box { padding:10px 12px; gap:8px; border-radius:16px; } .pantalla-turnos .guia-box { padding:8px 10px; } .pantalla-turnos .guia-gu { font-size:1.25rem; line-height:1.4; } .pantalla-turnos .guia-es { font-size:1rem; }
+  .pantalla-turnos #s-conversar .progress { order:1; } .pantalla-turnos #s-conversar .escena-wrap { order:2; } .pantalla-turnos #s-conversar .turno-box { order:3; } .pantalla-turnos #s-conversar .lang-row { order:4; width:100%; flex:none; } .pantalla-turnos #s-conversar .subtitulos { order:5; } .pantalla-turnos #s-conversar .sub-suena { order:6; } .pantalla-turnos #s-conversar #btn-iniciar { order:3; width:100%; min-height:52px; }
+  .pantalla-turnos.en-turno .subtitulos, .pantalla-turnos.en-turno .sub-suena, .pantalla-turnos.en-turno .lang-row { display:none; }
+}

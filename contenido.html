@@ -26,6 +26,7 @@
     </div>
   </a>
   <div style="display:flex; gap:8px; align-items:center;">
+    <button id="musicToggle" class="btn-home" onclick="toggleMusic()" aria-label="Música de fondo" title="Música de fondo">🔇</button>
     <a href="cache_admin.html" class="btn-home" title="Almacenamiento" aria-label="Almacenamiento">🗄️</a>
     <a href="index.html" class="btn-home">← Inicio</a>
   </div></header>
@@ -584,7 +585,6 @@
 <audio id="bgMusic" loop preload="none">
   <source src="audios/musica/contenido_musica_ambiente.mp3" type="audio/mpeg">
 </audio>
-<button id="musicToggle" onclick="toggleMusic()" aria-label="Música de fondo">🔇</button>
 
 <script src="novedades.js"></script>
 <script src="contenido.js"></script>

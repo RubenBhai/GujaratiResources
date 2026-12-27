@@ -11,11 +11,15 @@ const JSON_URL    = 'data/' + _leccion + '/leccion_palabra_' + _leccion + '.json
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
 
-function setSpeed(s){
+/* «Lento» se queda como lo dejaste: comparte la memoria del botón «Audio lento» de las demás pantallas (27-dic-2026) */
+function setSpeed(s, callado){
   currentSpeed = s;
+  if(!callado) try { localStorage.setItem('audio_lento', s < 1 ? '1' : '0'); } catch(e) {}
   document.getElementById('btn-normal').classList.toggle('active', s === 1.0);
   document.getElementById('btn-slow').classList.toggle('active',   s === 0.75);
 }
+
+try { if(localStorage.getItem('audio_lento') === '1') setSpeed(0.75, true); } catch(e) {}
 
 // Le pide al service worker que baje estos medios en segundo plano (ver
 // "PRECARGA" en sw.js). Sin service worker (o sin red) no hace nada.
@@ -56,7 +60,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       actual.gujarati + ' — ' + actual.significado + ' · Piensa en Gujarati';
     document.getElementById('badge').textContent = 'Vocabulario ' + idx + ' de ' + total;
 
-    document.getElementById('nav-home').href     = data.home;
+    document.getElementById('nav-home').href     = 'contenido.html';
 
     var urlPractica = data.practicar + '&palabra=' + encodeURIComponent(actual.gujarati);
     document.getElementById('nav-practicar').href = urlPractica;
@@ -89,7 +93,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     var img    = document.getElementById('img-palabra');
     img.src    = actual.imagen;
     img.alt    = actual.gujarati;
-    img.onclick = function(){ window.location.href = siguienteUrl; };
+    img.onclick = function(){ document.getElementById('btn-play').click(); };   // tocar el dibujo repite la palabra; solo «Siguiente» avanza
 
     // Precarga: cuando esta imagen ya está (o a los 5 s), el SW baja en segundo
     // plano la imagen y los audios de las 2 palabras siguientes. Al avanzar ya
@@ -102,6 +106,14 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       precargar(urls);
     }
     img.addEventListener('load', function(){ setTimeout(lanzarPrecarga, 800); });
+    // si la nota 💡 ocupa un renglón de más, el dibujo se achica lo justo para que «Siguiente» se vea sin deslizar
+    function caber(){
+      img.style.maxHeight = ''; if(innerWidth > 700) return;
+      var de_mas = document.documentElement.scrollHeight - innerHeight;
+      if(de_mas > 0 && de_mas <= 60) img.style.maxHeight = Math.max(130, img.clientHeight - de_mas) + 'px';
+    }
+    img.addEventListener('load', caber); window.addEventListener('resize', caber);
+    new MutationObserver(caber).observe(document.querySelector('.frame-vocab-audio'), {childList:true, subtree:true});
     setTimeout(lanzarPrecarga, 5000);
 
     /* El icono ⛶ abre la imagen actual en modo 16:9, sin avanzar */
@@ -124,10 +136,9 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     }
 
     document.getElementById('btn-siguiente').href   = siguienteUrl;
-    document.getElementById('btn-sigleccion').href  = data.siguiente_leccion;
 
     setTimeout(function(){
-      player.src = actual.audioM;
+      player.src = actual.audioM; player.playbackRate = currentSpeed;
       player.play().catch(function(){});
     }, 400);
   })

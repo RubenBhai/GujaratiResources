@@ -62,7 +62,7 @@ function montarPreguntas(lista){
 fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
   .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); })
   .then(function(data){
-    if(data.home) document.getElementById('nav-home').href = data.home;
+    document.getElementById('nav-home').href = 'contenido.html';
 
     texto('badge',  data.badge);
     texto('titulo', data.titulo);

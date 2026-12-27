@@ -2,13 +2,15 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <title>Preparando la lección · Piensa en Gujarati</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Noto+Serif+Gujarati:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tema-leccion_loader.css">
 </head>
 <body>
+
+<a class="elec-atras" href="contenido.html" data-atras>← Atrás</a>
 
 <div class="loader-card">
 
@@ -40,7 +42,7 @@
       </span>
     </button>
 
-    <button type="button" class="elec-btn elec-liberar" onclick="elecLiberarEspacio()">
+    <button type="button" class="elec-btn elec-liberar" id="elec-liberar" onclick="elecLiberarEspacio()" hidden>
       🗑️ Liberar el espacio de esta lección
     </button>
   </div>
@@ -50,6 +52,7 @@
 
   <!-- ZONA CENTRAL B: progreso (barra). Visible al descargar. -->
   <div class="zona-progreso" id="zona-progreso">
+    <button type="button" class="elec-cambiar" id="elec-cambiar" hidden>Cambiar: bajarla o verla en línea</button>
     <div class="loader-estado" id="loader-estado">Preparando...</div>
     <div class="progress-wrap" id="progress-wrap">
       <div class="progress-bar-bg">
@@ -64,6 +67,7 @@
 
 </div>
 
+<script src="nav_atras.js"></script>
 <script src="ultima_posicion.js"></script>
 <script src="leccion_loader.js"></script>
 

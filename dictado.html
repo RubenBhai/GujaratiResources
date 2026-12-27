@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -14,7 +14,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" href="#" onclick="history.back(); return false;">← Volver</a>
-  <a class="nav-btn home" href="index.html" aria-label="Inicio">🏠</a>
+  <a class="nav-btn home" href="contenido.html" aria-label="Menú principal">🏠</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <span class="nav-btn nav-phantom">&nbsp;</span>
 </nav>
@@ -27,14 +27,9 @@
   <div class="zona" id="ejercicio">
     <button class="btn-escuchar" id="btn-escuchar" onclick="reproducir()" aria-label="Escuchar">🔊</button>
     <div class="build-zone vacia" id="build"></div>
-    <div class="feedback" id="feedback"></div>
+    <div class="fi-aviso" id="feedback" role="status"></div>
     <div class="bank" id="bank"></div>
-
-    <button class="btn-main" id="btn-comprobar" onclick="comprobar()">Comprobar</button>
-    <div class="mini-fila" id="mini-fila" style="display:none;">
-      <button class="btn-mini" onclick="reintentar()">🔄 Reintentar</button>
-      <button class="btn-mini saltar" onclick="saltar()">Saltar →</button>
-    </div>
+    <div class="fi-barra" id="acciones"></div>
   </div>
 
   <!-- Zona de fin -->

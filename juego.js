@@ -14,7 +14,7 @@ const _moduloCorto   = _partesLeccion[0] + '.' + _partesLeccion[1];
 const _leccionCorta  = _partesLeccion[2];
 
 document.getElementById('nav-mapa').href       = 'guia_navegacion.html?leccion='  + _leccionRaw;
-document.getElementById('nav-home').href       = 'leccion_intro.html?leccion='     + _leccionRaw;
+document.getElementById('nav-home').href       = 'contenido.html';
 document.getElementById('nav-practica').href   = 'practica.html?modulo='           + _moduloCorto + '&leccion=' + _leccionCorta;
 document.getElementById('btn-finalizar').href  = 'leccion_notas.html?leccion='     + _leccionRaw;
 
@@ -22,22 +22,23 @@ let letters       = [];
 let extras        = [];
 let LetrasYFrases = [];
 
-/* Genera N índices aleatorios del array master, evitando repetición inmediata */
-function indicesAleatorios(cantidad){
-  var MAX_INTENTOS = 12;
-  var total = LetrasYFrases.length;
-  var out   = [];
-  for(var i = 0; i < cantidad; i++){
-    var idx      = Math.floor(Math.random() * total);
-    var intentos = 0;
-    while(out.length > 0 && idx === out[out.length - 1] && intentos < MAX_INTENTOS){
-      idx = Math.floor(Math.random() * total);
-      intentos++;
-    }
-    out.push(idx);
-  }
-  return out;
+/* ── Tandas (27-dic-2026, del recorrido de estudiante) ──
+   Antes: de 56 a 78 rondas seguidas, al azar, con cartas repetidas y otras que no salían. Ahora: tandas de 12 sin repetir, primero lo nuevo,
+   se leen y se parean las MISMAS, y al final de cada una se puede seguir la lección o pedir «Otra tanda». Se recuerda dónde iba. */
+const TANDA = 12, CLAVE = 'juego:' + _leccionRaw;
+let orden = [], tandas = [], tanda = 0;
+function repartir(){   /* las letras nuevas primero, luego sílabas y palabras; el resto corto se une a la última tanda */
+  var n = letters.length;
+  orden  = shuffle(letters.map(function(x, i){ return i; })).concat(shuffle(extras.map(function(x, i){ return n + i; })));
 }
+function cortar(){
+  tandas = [];
+  for(var i = 0; i < orden.length; i += TANDA) tandas.push(orden.slice(i, i + TANDA));
+  if(tandas.length > 1 && tandas[tandas.length - 1].length < 6){ var r = tandas.pop(); tandas[tandas.length - 1] = tandas[tandas.length - 1].concat(r); }
+}
+function guardarPunto(fase, i, bien){ Seguir.guardar(CLAVE, { orden: orden, tanda: tanda, fase: fase, i: i, bien: bien || 0, n: LetrasYFrases.length }); }
+function cartas(){ return tandas[tanda].map(function(i){ return LetrasYFrases[i]; }); }
+var rotuloTanda = function(){ return tandas.length > 1 ? ' · tanda ' + (tanda + 1) + ' de ' + tandas.length : ''; };
 
 function shuffle(a){ return a.slice().sort(function(){ return Math.random() - 0.5; }); }
 
@@ -91,23 +92,24 @@ function goTo(id){
 
 
 /* ===== FASE B ===== */
-let B_TOTAL = 20;   /* se recalcula al cargar el JSON */
+let B_TOTAL = TANDA;   /* lo que trae la tanda */
 var bIdx = 0, bQueue = [], bTimer = null;
 var imagenesB = [], audiosB = [];
 
 function initB(){
-  bIdx    = 0;
-  var idx = indicesAleatorios(B_TOTAL);
-  bQueue  = idx.map(function(i){ return LetrasYFrases[i]; });
+  bIdx    = Math.min(desdeB, tandas[tanda].length - 1); desdeB = 0;
+  bQueue  = cartas(); B_TOTAL = bQueue.length;
   imagenesB = bQueue.map(function(o){ return o.img; });
   audiosB   = bQueue.map(function(o){ return o.audio; });
   bShowCard();
 }
+var desdeB = 0, desdeC = null;   /* por dónde seguir, si salió a la mitad */
 
 function bShowCard(){
   if(bTimer) clearTimeout(bTimer);
   var item = bQueue[bIdx];
-  document.getElementById('b-progress').textContent = (bIdx + 1) + ' de ' + B_TOTAL;
+  document.getElementById('b-progress').textContent = (bIdx + 1) + ' de ' + B_TOTAL + rotuloTanda();
+  guardarPunto('b', bIdx);
   var card = document.getElementById('b-card');
   var ans  = document.getElementById('b-answer');
   var bar  = document.getElementById('b-timer');
@@ -137,6 +139,9 @@ function bReveal(item){
   player.src = audiosB[bIdx]; player.playbackRate = 1.0; player.play().catch(function(){});   /* sin gesto previo el navegador puede bloquearlo */
 }
 
+/* Tocar la tarjeta repite el audio; solo «Siguiente» pasa a la otra */
+function bOir(){ if(bTimer){ clearTimeout(bTimer); bTimer = null; } bReveal(bQueue[bIdx]); }
+
 function bPrev(){
   player.pause(); player.currentTime = 0;
   if(bIdx > 0){ bIdx--; bShowCard(); }
@@ -150,25 +155,43 @@ function bNext(){
 }
 
 /* ===== FASE C ===== */
-let C_ROUNDS = 20;  /* se recalcula al cargar el JSON */
+let C_ROUNDS = TANDA;
 var cQueue = [], cIdx = 0, cScore = 0;
 var cCurrentItem = null, cLayout = [], cLocked = false;
 var cTimer = null, cFallo = false;   /* cFallo: hubo error en la ronda actual → no suma */
 var imagenesC = [], audiosC = [];
 
 function initC(){
-  var idx = indicesAleatorios(C_ROUNDS);
-  cQueue  = idx.map(function(i){ return LetrasYFrases[i]; });
+  cQueue  = shuffle(cartas()); C_ROUNDS = cQueue.length;
   imagenesC = cQueue.map(function(o){ return o.img; });
   audiosC   = cQueue.map(function(o){ return o.audio; });
-  cIdx = 0; cScore = 0; cLocked = false;
-  document.getElementById('c-score').textContent = '0';
+  cIdx = desdeC ? Math.min(desdeC.i, C_ROUNDS - 1) : 0; cScore = desdeC ? desdeC.bien : 0; desdeC = null; cLocked = false;
+  document.getElementById('c-score').textContent = cScore;
   document.getElementById('c-total').textContent = C_ROUNDS;
   cShowRound();
 }
 
+/* Fin de la tanda: seguir la lección, u otra tanda */
+function finTanda(){
+  var hechas = Math.min(cIdx, C_ROUNDS); if(window.Progreso && hechas === C_ROUNDS) Progreso.hecho('juego:c');   /* «Saltar» no cuenta como hecho */
+  var ultima = tanda >= tandas.length - 1, el = function(id){ return document.getElementById(id); };
+  el('fin-titulo').textContent = tandas.length > 1 ? 'Tanda ' + (tanda + 1) + ' de ' + tandas.length + ' lista' : '¡Juego completado!';
+  el('fin-frase').textContent  = (hechas ? 'Acertaste ' + cScore + ' de ' + hechas + ' a la primera.' : '') + (ultima ? ' Ya viste todas las de esta lección.' : ' Puedes seguir la lección o hacer otra tanda.');
+  el('btn-otra').textContent   = ultima ? '🔄 Repetir el juego' : 'Otra tanda →';
+  if(ultima) Seguir.borrar(CLAVE); else { tanda++; guardarPunto('b', 0); tanda--; }
+  goTo('screen-fin');
+}
+
+function otraTanda(){
+  if(tanda < tandas.length - 1) tanda++;
+  else { repartir(); cortar(); tanda = 0; }
+  goTo('screen-b');
+}
+
 function cShowRound(){
-  if(cIdx >= C_ROUNDS){ if(window.Progreso) Progreso.hecho('juego:c'); goTo('screen-fin'); return; }
+  if(cIdx >= C_ROUNDS){ finTanda(); return; }
+  guardarPunto('c', cIdx, cScore);
+  document.getElementById('c-ronda').textContent = (cIdx + 1) + ' de ' + C_ROUNDS + rotuloTanda();
   cLocked      = false;
   cFallo       = false;
   cCurrentItem = cQueue[cIdx];
@@ -220,8 +243,6 @@ function matchTap(btnIdx){
   }
 }
 
-function reiniciar(){ goTo('screen-b'); }
-
 /* ===== ARRANQUE ===== */
 fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
   .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); })
@@ -229,17 +250,16 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     letters       = data.letters;
     extras        = data.extras;
     LetrasYFrases = letters.concat(extras);
-    B_TOTAL       = data.rondas_b || LetrasYFrases.length;
-    C_ROUNDS      = data.rondas_c || LetrasYFrases.length;
-
-    var _faseInicial = _params.get('fase');
-    
-    // Si piden la fase C por URL vamos allá, de lo contrario iniciamos en la B
-    if (_faseInicial === 'c') {
-      goTo('screen-c');
-    } else {
-      goTo('screen-b'); 
-    }
+    var faseUrl = _params.get('fase'), p = Seguir.leer(CLAVE);
+    /* lo guardado vale si la lección trae las mismas cartas */
+    var vale = p && p.n === LetrasYFrases.length && p.orden && p.orden.length === p.n && !p.orden.some(function(i){ return !(i >= 0 && i < p.n); });
+    function deNuevo(){ repartir(); cortar(); tanda = 0; goTo(faseUrl === 'c' ? 'screen-c' : 'screen-b'); }
+    if(!vale){ deNuevo(); return; }
+    orden = p.orden; cortar(); tanda = Math.min(p.tanda, tandas.length - 1);
+    if(faseUrl === 'b' || faseUrl === 'c'){ goTo('screen-' + faseUrl); return; }   /* eligió la fase en el mapa */
+    if(p.fase === 'b' && !p.i && !tanda){ goTo('screen-b'); return; }
+    Seguir.preguntar(p.i || p.fase === 'c' ? 'Ibas por la ' + (p.i + 1) + ' de ' + tandas[tanda].length + (p.fase === 'c' ? ' del pareo' : '') + rotuloTanda().replace(' ·', ', en la') + '. ¿Sigues por ahí?' : 'Te toca la tanda ' + (tanda + 1) + ' de ' + tandas.length + '. ¿Sigues por ahí?',
+      function(){ if(p.fase === 'c'){ desdeC = { i: p.i, bien: p.bien || 0 }; goTo('screen-c'); } else { desdeB = p.i; goTo('screen-b'); } }, deNuevo);
   })
   .catch(function(){
     document.body.innerHTML =

@@ -89,7 +89,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
   .then(function(data){
     document.getElementById('page-title').textContent = 'Lección ' + data.leccion + ' · Piensa en Gujarati';
     document.getElementById('nav-anterior').href = data.anterior;
-    document.getElementById('nav-home').href     = data.home;
+    document.getElementById('nav-home').href     = 'contenido.html';
 
     var empezarUrl = data.empezar || ('leccion_letra.html?leccion=' + _leccionRaw + '&item=1');
     document.getElementById('nav-empezar').href = empezarUrl;
@@ -116,7 +116,8 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       var botonera    = document.createElement('div');
       botonera.className = 'botonera-pantalla';    // antes: style.cssText inline
       botonera.appendChild(crearBoton(pantalla.boton_principal,   'btn-words',    empezarUrl));
-      botonera.appendChild(crearBoton(pantalla.boton_secundario,  'btn-next-lec', empezarUrl));
+      var sec = pantalla.boton_secundario;   // «Siguiente lección» estaba pegado a «Siguiente» y de un toque sacaba de la lección: ahora está en el mapa 🧭
+      if(sec && !(sec.tipo === 'href' && /^leccion_intro/.test(sec.destino || ''))) botonera.appendChild(crearBoton(sec, 'btn-next-lec', empezarUrl));
       wrap.appendChild(botonera);
 
       contenedor.appendChild(wrap);
@@ -152,7 +153,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     function activarMusica(){
       playing = true;
-      btnMusic.innerHTML = '🔊';
+      btnMusic.innerHTML = '🔊 Música';
       btnMusic.classList.remove('music-off');    // color restaurado por CSS base
       music.play().then(function(){ fadeTo(TARGET_VOL); }).catch(function(){});
       try { localStorage.setItem('musica_pref', 'on'); } catch(e) {}
@@ -161,7 +162,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     btnMusic.onclick = function(){
       if(playing){
         playing = false;
-        btnMusic.innerHTML = '🔇';
+        btnMusic.innerHTML = '🔇 Música';
         btnMusic.classList.add('music-off');      // antes: btnMusic.style.color = '...'
         fadeTo(0);
         setTimeout(function(){ if(!playing){ music.pause(); music.volume = 0; } }, 600);

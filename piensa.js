@@ -10,6 +10,7 @@ const _params     = new URLSearchParams(location.search);
 const _leccionRaw = _params.get('leccion') || '1.1.1';
 const _leccion    = _leccionRaw.replace(/\./g, '_');
 const JSON_URL    = 'data/' + _leccion + '/piensa_clase_' + _leccion + '.json';
+const CLAVE       = 'piensa:' + _leccionRaw + (_params.get('solo') ? ':' + _params.get('solo') : '');
 
 var _navMapa = document.getElementById('nav-mapa');
 if (_navMapa) _navMapa.href = 'guia_navegacion.html?leccion=' + _leccionRaw;
@@ -25,6 +26,7 @@ const zEstimulo = document.getElementById('estimulo-zona');
 const zWidget   = document.getElementById('preg-widget');
 const elEnunciado = document.getElementById('preg-enunciado');
 const elFeedback  = document.getElementById('feedback');
+const elAcciones  = document.getElementById('acciones');
 
 /* ── Estado ── */
 let DATA         = null;
@@ -38,9 +40,6 @@ let falloEnEsta   = false;
 let resuelta      = false;   /* evita que un doble toque avance dos veces */
 
 let avanceActual  = function(){};   /* qué hacer cuando se resuelve la pregunta actual */
-
-/* Estado del modo ORDENAR */
-let construido = [];
 
 /* Estado del estímulo VIDEO */
 let videoEl        = null;
@@ -74,6 +73,11 @@ function detenerMedios(){
 }
 
 /* ── Flujo principal ── */
+function retomar(){   /* «Sigues por la 6 de 14» (27-dic-2026) */
+  var p = Seguir.leer(CLAVE); if(!p) return empezar();
+  aciertos = p.aciertos || 0; totalPregs = p.pregs || 0; cargarActividad(p.i);
+}
+
 function empezar(){
   actIdx     = 0;
   aciertos   = 0;
@@ -87,13 +91,12 @@ function cargarActividad(idx){
   actIdx  = idx;
 
   if(idx >= ACTIVIDADES.length){ irAFin(); return; }
+  if(idx > 0) Seguir.guardar(CLAVE, { i: idx, total: ACTIVIDADES.length, aciertos: aciertos, pregs: totalPregs }); else Seguir.borrar(CLAVE);
   actActual = ACTIVIDADES[idx];
 
   document.getElementById('top-fill').style.width = Math.round((idx / ACTIVIDADES.length) * 100) + '%';
 
-  elFeedback.textContent = '';
-  elFeedback.className    = 'feedback';
-  zWidget.innerHTML       = '';
+  limpiarZonaPregunta();
   elEnunciado.textContent = '';
 
   var est = actActual.estimulo || {};
@@ -226,7 +229,8 @@ function trasPreguntaSecuencial(){
 function limpiarZonaPregunta(){
   zWidget.innerHTML = '';
   elFeedback.textContent = '';
-  elFeedback.className   = 'feedback';
+  elFeedback.className   = 'fi-aviso';
+  elAcciones.hidden = true; elAcciones.innerHTML = '';
 }
 
 function mostrarPregunta(preg, avanceFn){
@@ -234,7 +238,7 @@ function mostrarPregunta(preg, avanceFn){
   falloEnEsta  = false;
   resuelta     = false;
   totalPregs++;
-  limpiarZonaPregunta();
+  limpiarZonaPregunta(); elEnunciado.after(elFeedback);
   elEnunciado.textContent = preg.enunciado || '';
 
   if(preg.modo === 'ordenar')     widgetOrdenar(preg);
@@ -243,98 +247,39 @@ function mostrarPregunta(preg, avanceFn){
 }
 
 /* ── Resolución compartida ── */
-function acierto(traduccionGu){
+function acierto(){
   if(resuelta) return;
   resuelta = true;
   if(!falloEnEsta) aciertos++;
-  elFeedback.className   = 'feedback ok';
-  elFeedback.innerHTML   = traduccionGu
-    ? '✓ ¡Correcto! <span class="traduccion gu">' + traduccionGu + '</span>'
-    : '✓ ¡Correcto!';
+  elFeedback.className   = 'fi-aviso ok';
+  elFeedback.textContent = '✓ ¡Correcto!';
   sfx.src = SND_OK; sfx.play().catch(function(){});
-  setTimeout(function(){ avanceActual(); }, traduccionGu ? 1600 : 1000);
+  elAcciones.hidden = false; Fichas.barra(elAcciones, [['Siguiente →', function(){ avanceActual(); }, true]]);   /* antes cambiaba sola en 1 s */
 }
 
 function marcarFallo(){
   falloEnEsta = true;
-  elFeedback.textContent = '✗ Inténtalo de nuevo';
-  elFeedback.className    = 'feedback err';
+  elFeedback.textContent = '✗ Esa no es. Prueba con otra.';
+  elFeedback.className    = 'fi-aviso err';
   sfx.src = SND_ERR; sfx.play().catch(function(){});
 }
 
-/* ── MODO ORDENAR (sopa de palabras) ── */
+/* ── MODO ORDENAR (fichas): el motor es fichas.js ── */
 function widgetOrdenar(preg){
-  construido = [];
-  var correctas    = (preg.respuesta || []).slice();
-  var distractores = (preg.distractores || []).slice();
-  var sopa = shuffle(correctas.concat(distractores));
-
+  var est = actActual.estimulo || {}, url = est.audio && (!est.tipo || est.tipo === 'audio') ? est.audio : '';
   zWidget.innerHTML =
     '<div class="build-zone empty" id="build-zone"></div>' +
-    '<div class="word-bank" id="word-bank"></div>' +
-    '<button class="btn-main" id="btn-comprobar">Comprobar</button>' +
-    '<button class="btn-sec"  id="btn-limpiar">🔄 Limpiar</button>';
-
-  var bank = document.getElementById('word-bank');
-  sopa.forEach(function(gu, idx){
-    var chip = document.createElement('button');
-    chip.className   = 'word-chip gu';
-    chip.textContent = gu;
-    chip.dataset.idx = idx;
-    chip.onclick     = function(){ ordenarTocar(chip, gu); };
-    bank.appendChild(chip);
-  });
-
-  document.getElementById('btn-comprobar').onclick = function(){ ordenarComprobar(preg); };
-  document.getElementById('btn-limpiar').onclick   = ordenarLimpiar;
-  ordenarRender();
-}
-
-function ordenarTocar(chip, gu){
-  if(resuelta) return;
-  chip.classList.add('used');
-  construido.push({ gu: gu, idx: chip.dataset.idx });
-  ordenarRender();
-}
-
-function ordenarRender(){
-  var zone = document.getElementById('build-zone');
-  if(!zone) return;
-  zone.innerHTML = '';
-  if(construido.length === 0){ zone.classList.add('empty'); return; }
-  zone.classList.remove('empty');
-  construido.forEach(function(item, i){
-    var c = document.createElement('button');
-    c.className   = 'chip-built gu';
-    c.textContent = item.gu;
-    c.onclick     = function(){ ordenarQuitar(i); };
-    zone.appendChild(c);
-  });
-}
-
-function ordenarQuitar(i){
-  if(resuelta) return;
-  var item = construido[i];
-  var chip = document.querySelector('#word-bank .word-chip[data-idx="' + item.idx + '"]');
-  if(chip) chip.classList.remove('used');
-  construido.splice(i, 1);
-  ordenarRender();
-}
-
-function ordenarLimpiar(){
-  if(resuelta) return;   /* el setTimeout del fallo no debe borrar una oración ya acertada */
-  construido = [];
-  document.querySelectorAll('#word-bank .word-chip').forEach(function(c){ c.classList.remove('used'); });
-  ordenarRender();
-}
-
-function ordenarComprobar(preg){
-  if(resuelta || construido.length === 0) return;
-  var intento  = construido.map(function(x){ return x.gu; });
-  var correcto = preg.respuesta || [];
-  var ok = intento.length === correcto.length && intento.every(function(g, i){ return g === correcto[i]; });
-  if(ok){ acierto(correcto.join(' ')); }
-  else { marcarFallo(); setTimeout(ordenarLimpiar, 1100); }
+    '<div class="word-bank" id="word-bank"></div>';
+  var zona = document.getElementById('build-zone');
+  zona.after(elFeedback); elAcciones.hidden = false;
+  function sigue(){ elEnunciado.after(elFeedback); avanceActual(); }
+  Fichas.armar({ zona: zona, banco: document.getElementById('word-bank'), aviso: elFeedback, acciones: elAcciones,
+    correctas: (preg.respuesta || []).slice(), fichas: shuffle((preg.respuesta || []).concat(preg.distractores || [])),
+    ficha: 'word-chip gu', puesta: 'chip-built gu', traduccion: preg.traduccion || '',
+    oir: url ? function(){ reproducirAudio(url, document.getElementById('est-audio-btn')); } : null,
+    bien: function(primera){ if(primera) aciertos++; sfx.src = SND_OK; sfx.play().catch(function(){}); },
+    mal: function(){ sfx.src = SND_ERR; sfx.play().catch(function(){}); },
+    resuelta: function(){ resuelta = true; }, seguir: sigue, saltar: sigue });
 }
 
 /* ── MODO IMAGEN (hasta 4 imágenes; bandera 'correcta') ── */
@@ -376,7 +321,7 @@ function opcionElegir(btn, esCorrecta){
   if(esCorrecta){
     document.querySelectorAll('#preg-widget .opt-btn').forEach(function(b){ b.disabled = true; });
     btn.classList.add('correct');
-    acierto('');
+    acierto();
   } else {
     btn.classList.add('wrong');
     btn.disabled = true;   /* se descarta esta; puede elegir otra */
@@ -386,6 +331,7 @@ function opcionElegir(btn, esCorrecta){
 
 /* ── FIN ── */
 function irAFin(){
+  Seguir.borrar(CLAVE);
   if(window.Progreso && _params.get('solo') !== 'nuevas') Progreso.hecho();
   detenerMedios();
   document.getElementById('top-fill').style.width = '100%';
@@ -407,6 +353,11 @@ fetch(JSON_URL)
     if(st) st.textContent = ACTIVIDADES.length;
     if(data.titulo)  document.getElementById('inicio-titulo').textContent = data.titulo;
     if(data.intro)   document.getElementById('inicio-intro').textContent  = data.intro;
+    var p = Seguir.leer(CLAVE), be = document.getElementById('btn-empezar');
+    if(p && p.total === ACTIVIDADES.length && p.i > 0 && p.i < p.total){   // salió a la mitad: seguir por ahí o empezar de nuevo
+      be.textContent = 'Seguir por la ' + (p.i + 1) + ' de ' + p.total + ' →'; be.onclick = retomar;
+      var bn = document.createElement('button'); bn.className = 'btn-sec'; bn.textContent = 'Empezar de nuevo'; bn.onclick = empezar; be.after(bn);
+    }
     if(ACTIVIDADES.length === 0){
       document.getElementById('btn-empezar').disabled = true;
       document.getElementById('inicio-intro').textContent = 'Esta lección todavía no tiene actividades de "Piensa".';

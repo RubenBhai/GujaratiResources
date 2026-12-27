@@ -471,3 +471,8 @@ h1 {
   .oracion-gu { font-size: 1.35rem; }
   body { padding-bottom: 120px; }
 }
+
+/* 27-dic-2026 (Rubén, 12:48: «hasta 2 líneas para no tener que desplazar horizontalmente»): las opciones bajan de renglón */
+.celdas { flex-wrap:wrap; justify-content:center; gap:8px; overflow:visible; background:none; padding-bottom:0; }
+.col-oblig, .col-opcional { font-size:.8rem; } .celda .celda-es { font-size:.9rem; }
+@media (max-width:700px) { .celda { padding:8px 10px; min-width:60px; gap:3px; } .celda .celda-gu { font-size:1.28rem; line-height:1.25; } .celda .suena { font-size:.85rem; line-height:1.2; } }

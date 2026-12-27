@@ -576,3 +576,11 @@ a, button {
 
 /* Área táctil mínima de 44px (pauta de accesibilidad móvil) */
 .btn-home { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; }
+
+
+/* 27-dic-2026: la música va en la barra de arriba; flotando tapaba el botón de «Continuar» */
+#musicToggle.btn-home { position: static; width: auto; height: auto; min-width: 44px; padding: 8px 12px; border-radius: 50px; font-size: 1rem; box-shadow: none; backdrop-filter: none; justify-content: center; }
+#musicToggle.btn-home:hover { transform: none; box-shadow: none; }
+/* 27-dic-2026: los resúmenes en gujarati se leían mal (13 px y medio transparentes) */
+.lec-sub, .modulo-sub { font-size: 1rem; color: rgba(234, 224, 204, 0.82); line-height: 1.45; }
+@media (max-width: 480px) { .header-sub { display: none; } .header-name { font-size: 1.05rem; line-height: 1.2; } .site-header { padding-left: 14px; padding-right: 14px; } .site-header .btn-home { padding: 8px 11px; white-space: nowrap; } }

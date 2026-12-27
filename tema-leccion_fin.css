@@ -424,3 +424,11 @@ h1 {
 .abre-por { font-size: .88rem; color: var(--verde-sabio); margin-top: 2px; }
 .abre-n { color: var(--naranja-acento); font-weight: 700; }
 .abre-mas { display: block; text-align: center; margin-top: 10px; color: var(--naranja-acento); font-weight: 600; text-decoration: none; }
+
+
+/* 27-dic-2026: «Siguiente lección» arriba (estaba 4 pantallas abajo), el resumen plegado y «Repetir» al final */
+details.aprendido-box > summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; color: var(--rojo-ladrillo); min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 8px; list-style: none; }
+details.aprendido-box > summary::-webkit-details-marker { display: none; } details.aprendido-box > summary::after { content: '▾'; transition: transform .2s; } details.aprendido-box[open] > summary::after { transform: rotate(180deg); }
+details.aprendido-box:not([open]) { padding: 10px 14px; } details.aprendido-box[open] > summary { margin-bottom: 14px; }
+.btn-repetir { color: var(--marron-texto); opacity: .8; text-decoration: underline; text-underline-offset: 3px; padding: 12px; min-height: 44px; } .kahevat-label { font-size: 1rem; text-transform: none; letter-spacing: 0; }
+.wrap > div:first-child { font-size: 3.6rem; }

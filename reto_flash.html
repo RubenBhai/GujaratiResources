@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -16,7 +16,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" href="#" onclick="history.back(); return false;">← Salir</a>
-  <a class="nav-btn home" id="nav-home" href="index.html" aria-label="Inicio">🏠</a>
+  <a class="nav-btn home" id="nav-home" href="contenido.html" aria-label="Menú principal">🏠</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <span class="nav-btn nav-phantom">&nbsp;</span>
 </nav>
@@ -39,7 +39,7 @@
       <div class="game-progress" id="b-progress">1 de 10</div>
       <div class="game-answer b-answer-flex" id="b-answer"></div>
     </div>
-    <div class="game-card" id="b-card" onclick="bNext()">&#2724;</div>
+    <div class="game-card" id="b-card" onclick="bOir()" role="button" aria-label="Oír">&#2724;</div>
     <div class="timer-wrap"><div class="timer-bar" id="b-timer"></div></div>
     <div class="nav-row-320c">
       <button class="btn-nav-prev btn-disabled" id="btn-b-prev" onclick="bPrev()">← Anterior</button>
@@ -83,8 +83,8 @@
       <div class="resultado-msg"   id="res-msg"></div>
       <div class="resultado-pct"   id="res-pct"></div>
     </div>
-    <button class="btn-main" onclick="reiniciarTodo()">🔄 Repetir</button>
-    <button class="btn-main" id="btn-continuar" onclick="history.back()">✓ Continuar lección</button>
+    <button class="btn-main" id="btn-continuar" onclick="history.back()">Continuar la lección →</button>
+    <button class="btn-sec" onclick="reiniciarTodo()">🔄 Repetir</button>
   </div>
 
 </div>
@@ -96,6 +96,7 @@
 <script src="suena.js"></script>
 <script src="reto_flash.js"></script>
 
+<script src="parte.js"></script>
 <script src="ultima_posicion.js"></script>
 </body>
 </html>

@@ -106,3 +106,10 @@ h1 {
 .aprendido-tabla td {
   padding: 16px 12px;
 }
+
+/* 27-dic-2026: una sola columna, como en el celular. En dos, «Siguiente lección» quedaba abajo y las tarjetas se pisaban */
+body { justify-content: flex-start; }
+.wrap { display: flex; flex-direction: column; align-items: center; max-width: 720px; }
+.wrap > div:first-child { align-self: center; margin-bottom: 0; }
+h1, .subtitle { text-align: center; } .btn-sec, .btn-fin { margin-top: 0; }
+.aprendido-box, .proxima-box { display: block; text-align: center; } .abre-box { text-align: left; } .aprendido-letras, .proxima-letras { justify-content: center; }

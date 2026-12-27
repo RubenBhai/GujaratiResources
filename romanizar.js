@@ -201,7 +201,7 @@
     var p = /^[ા-ૌ]/.test(fin) ? ini.slice(-1) : ''; if (!p) return leida + reglas('મા' + fin).slice(2);
     return leida.replace(new RegExp('(ċh|l\u0307l|ch|ll|sh|rⁿ|[' + LETRA.replace('\\u0307', '') + ']\u0307?)$'), '') + reglas('મા' + p + fin).slice(2);
   }
-  function marca(t) { return t.replace(/ḷ/g, 'lʳ'); }                                       // ળ: ni l ni r
+  function marca(t) { return t.replace(/ḷ/g, 'lʳ').replace(/Ḷ/g, 'Lʳ'); }                                       // ળ: ni l ni r
   function mayus(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
 
   function frase(t) {

@@ -71,10 +71,9 @@ a, button { transition:all 0.25s ease; }
   color:var(--paper); cursor:pointer; font-size:1.2rem; display:flex; align-items:center;
   justify-content:center; flex-shrink:0; box-shadow:0 3px 10px rgba(168,54,42,0.3); }
 /* Enlace ✍️ al dictado de la palabra (antes sin estilo: 20x20px) */
-.btn-dictado { flex-shrink:0; width:44px; height:44px; border-radius:50%; display:flex;
-  align-items:center; justify-content:center; text-decoration:none; font-size:1.2rem;
-  background:var(--surface-light); border:1px solid var(--border); }
-.btn-dictado:hover { border-color:var(--saffron); transform:scale(1.08); }
+.btn-dictado { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:6px 14px; border-radius:var(--radio-full); text-decoration:none; font-size:0.82rem; font-weight:700;
+  white-space:nowrap; color:var(--paper); background:var(--surface-light); border:1px solid var(--border); }
+.btn-dictado:hover { border-color:var(--saffron); color:var(--saffron); }
 
 .btn-play:hover  { background:var(--sindoor-deep); transform:scale(1.08); box-shadow:0 4px 16px rgba(168,54,42,0.5); }
 .btn-play.playing { background:var(--olive); animation:pulse-play 1.5s ease-in-out infinite; }
@@ -156,3 +155,11 @@ a, button { transition:all 0.25s ease; }
 @media (orientation:landscape) {
   .wide-overlay img { width:100%; }
 }
+
+
+/* ── 27-dic-2026 · «Siguiente» se ve siempre: la imagen cede el alto que falte ── */
+@media (max-width:700px) and (max-height:820px) {
+  body { padding-bottom:6px; } .wrap { padding:12px 12px 10px; gap:10px; } .frame-vocab-img img { max-height:calc(100vh - 478px); min-height:150px; } .frame-vocab-audio-top { padding:10px 14px; } .frame-vocab-pron { line-height:1.45; } .frame-vocab-audio-bottom { padding:8px 10px; } .botones-inferiores { margin-top:2px; }
+}
+@media (max-width:700px) and (max-height:700px) { .wrap { padding-top:8px; gap:8px; } .badge { padding:4px 14px; font-size:.78rem; } .frame-vocab-img img { max-height:calc(100vh - 440px); } .frame-vocab-pron { font-size:1rem; } .btn-speed { padding:6px 12px; } .btn-main, .btn-sec { padding:12px; } }
+.frame-vocab-audio .suena-suelta { padding-inline:16px; }

@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -16,7 +16,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" id="nav-anterior" href="#">← Anterior</a>
-  <a class="nav-btn home" id="nav-home" href="#" aria-label="Inicio">🏠</a>
+  <a class="nav-btn home" id="nav-home" href="contenido.html" aria-label="Menú principal">🏠</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <a class="nav-btn" id="nav-backwards" href="#" title="Repetir por partes" style="display:none;">🎤</a>
   <a class="nav-btn" id="nav-practicar" href="#">Practicar →</a>
@@ -34,20 +34,17 @@
     <div class="frame-vocab-audio-top">
       <div class="frame-vocab-pron" id="pronunciacion">💡</div>
       <button class="btn-play" id="btn-play" aria-label="Escuchar la palabra">▶</button>
-      <a class="btn-dictado" id="btn-dictado" href="#" title="Dictado de esta palabra" aria-label="Dictado de esta palabra" style="display:none;">✍️</a>
     </div>
     <div class="frame-vocab-audio-bottom">
       <button class="btn-speed active" id="btn-normal" onclick="setSpeed(1.0)">▶ Normal</button>
       <button class="btn-speed"        id="btn-slow"   onclick="setSpeed(0.75)">🐢 Lento</button>
+      <a class="btn-dictado" id="btn-dictado" href="#" title="Dictado con esta palabra" style="display:none;">✍️ Dictado</a>
     </div>
   </div>
 
   <div class="botones-inferiores">
     <a class="btn-sec" id="btn-practicar-pronunciacion" href="#" style="display:none;">🎙 A practicar la pronunciación</a>
-    <div class="btn-row">
-      <a class="btn-sec btn-flex" id="btn-sigleccion" href="#">⏭️ Siguiente lección</a>
-      <a class="btn-main btn-flex" id="btn-siguiente" href="#">Siguiente →</a>
-    </div>
+    <a class="btn-main" id="btn-siguiente" href="#">Siguiente →</a>
   </div>
 </div>
 
@@ -63,6 +60,7 @@
     <button type="button" class="wide-cerrar" id="wide-cerrar" aria-label="Salir de pantalla completa" title="Salir">✕</button>
   </div>
 
+<script src="parte.js"></script>
 <script src="ultima_posicion.js"></script>
 </body>
 </html>

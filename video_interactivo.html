@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -10,13 +10,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Serif+Gujarati:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tema-video-interactivo.css">
 <link rel="stylesheet" href="tema-video-interactivo_desktop.css" media="(min-width: 1024px)">
+<link rel="stylesheet" href="tema-escena.css">
 </head>
-<body>
+<body class="pantalla-turnos">
 
 <nav class="nav-bar">
-  <span class="nav-btn nav-phantom">&nbsp;</span>
-  <a class="nav-btn home" id="nav-home" href="index.html" aria-label="Volver a la lección">🏠</a>
-  <span class="nav-btn nav-phantom">&nbsp;</span>
+  <a class="nav-btn" id="nav-volver" href="#">← Atrás</a>
+  <a class="nav-btn home" id="nav-home" aria-label="Menú principal" href="contenido.html">🏠</a>
+  <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
 </nav>
 
 <div class="wrap">
@@ -35,11 +36,11 @@
     <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
 
     <div class="lang-row">
-      <button class="lang-btn active" id="lang-esp"          onclick="toggleIdioma('esp')" aria-label="Mostrar u ocultar el español">E</button>
-      <button class="lang-btn active" id="lang-guj"          onclick="toggleIdioma('guj')" aria-label="Mostrar u ocultar el gujarati">ગ</button>
-      <button class="lang-btn active" id="toggle-burbujas"   onclick="toggleBurbujasTexto()" title="Mostrar/ocultar las burbujas de diálogo" aria-label="Mostrar u ocultar las burbujas de diálogo">💬</button>
-      <button class="lang-btn"        id="toggle-avatar-icono" onclick="toggleAvatarIcono()"   title="Mostrar/ocultar ícono de avatar" aria-label="Mostrar u ocultar el ícono de avatar">👤</button>
-      <button class="lang-btn"        id="toggle-marcador"   onclick="toggleMarcadorActivo()"  title="Mostrar/ocultar marcador de quien habla" aria-label="Mostrar u ocultar el marcador de quien habla">🎯</button>
+      <button class="lang-btn active" id="lang-esp"          onclick="toggleIdioma('esp')" aria-label="Mostrar u ocultar el español"><span class="lb-i">E</span><span class="lb-t">Español</span></button>
+      <button class="lang-btn active" id="lang-guj"          onclick="toggleIdioma('guj')" aria-label="Mostrar u ocultar el gujarati"><span class="lb-i">ગ</span><span class="lb-t">Gujarati</span></button>
+      <button class="lang-btn active" id="toggle-burbujas"   onclick="toggleBurbujasTexto()" title="Mostrar/ocultar las burbujas de diálogo" aria-label="Mostrar u ocultar las burbujas de diálogo"><span class="lb-i">💬</span><span class="lb-t">Globos</span></button>
+      <button class="lang-btn"        id="toggle-avatar-icono" onclick="toggleAvatarIcono()"   title="Mostrar/ocultar ícono de avatar" aria-label="Mostrar u ocultar el ícono de avatar"><span class="lb-i">👤</span><span class="lb-t">Retrato</span></button>
+      <button class="lang-btn"        id="toggle-marcador"   onclick="toggleMarcadorActivo()"  title="Mostrar/ocultar marcador de quien habla" aria-label="Mostrar u ocultar el marcador de quien habla"><span class="lb-i">🎯</span><span class="lb-t">Quién</span></button>
     </div>
 
     <div class="escena-wrap">
@@ -51,12 +52,10 @@
     </div>
 
     <div class="subtitulos" id="subtitulos">
-      <span class="sub-avatar" id="sub-avatar"></span>
-      <span class="sub-textos" id="sub-textos">
-        <span class="es-texto" id="sub-es"></span>
-      </span>
+      <span class="sub-linea"><span class="sub-avatar" id="sub-avatar"></span><span class="sub-textos" id="sub-textos"><span class="es-texto" id="sub-es"></span></span></span>
       <span class="sub-mensaje-escucha" id="sub-mensaje-escucha">🎧 Escucha atentamente el diálogo</span>
     </div>
+    <div class="sub-suena" id="sub-suena"><i id="sub-suena-ancla" hidden></i></div>
 
     <!-- Turno del estudiante -->
     <div class="turno-box" id="turno-box">
@@ -69,7 +68,11 @@
         <button class="btn-guia" id="btn-guia-es" onclick="toggleGuiaES()">Ayuda ESP</button>
         <button class="btn-guia" id="btn-guia-gu" onclick="toggleGuiaGUJ()">Ayuda GUJ</button>
       </div>
-      <button class="btn-grabar" id="btn-grabar" onclick="toggleGrabacion()">🎙 Grabar mi voz</button>
+      <div class="turno-botones">
+        <button class="btn-guia" id="btn-oir-turno" onclick="oirTurno()">🔊 Oírla</button>
+        <button class="btn-grabar" id="btn-grabar" onclick="toggleGrabacion()">🎙 Grabar mi voz</button>
+        <button class="btn-guia" id="btn-saltar-turno" onclick="saltarTurno()">Saltar →</button>
+      </div>
       <div class="estado-turno" id="estado-turno"></div>
     </div>
 
@@ -84,9 +87,9 @@
       <div class="resultado-pct"   id="res-pct"></div>
       <div class="resultado-sub"   id="res-sub"></div>
     </div>
-    <button class="btn-play btn-play-oro"    id="btn-replay-dialogo" onclick="reproducirDialogo()">▶ Ver el diálogo completo</button>
+    <button class="btn-fin"                  onclick="volverAFin()">Seguir la lección →</button>
+    <button class="btn-play btn-play-neutro" id="btn-replay-dialogo" onclick="reproducirDialogo()">▶ Ver el diálogo completo</button>
     <button class="btn-play btn-play-neutro" onclick="reiniciarTodo()">🔄 Practicar de nuevo</button>
-    <button class="btn-fin"                  onclick="volverAFin()">✓ Volver a la lección</button>
   </div>
 
 </div>
@@ -96,6 +99,8 @@
 
 <script src="romanizar.js"></script>
 <script src="suena.js"></script>
+<script src="escena_alto.js"></script>
+<script src="micro.js"></script>
 <script src="video_interactivo.js"></script>
 
 <script src="ultima_posicion.js"></script>

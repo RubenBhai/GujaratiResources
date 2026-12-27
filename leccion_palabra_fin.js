@@ -12,7 +12,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     var total = (data.palabras && data.palabras.length) ? data.palabras.length : 1;
 
     // 1. Navegación en header
-    document.getElementById('nav-home').href  = data.home || 'index.html';
+    document.getElementById('nav-home').href  = 'contenido.html';
     document.getElementById('nav-vocab').href = 'leccion_palabra.html?leccion=' + _leccionRaw + '&item=' + total;
 
     // 2. Botón Siguiente → Toma el destino final de la lección (ej. juego.html?leccion=1.1.1)

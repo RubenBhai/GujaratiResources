@@ -33,32 +33,17 @@ var imagenesCacheadas = [];
 var spritesColocados  = [];  // registro para reposicionar en cada frame
 var spritesPendientes = [];  // 25-dic-2026: trozos con "t" (2 o 3 cuadros en una línea): entran a los t segundos de empezar la línea
 
-function precargarImagenes(){
-  var urls = [];
-  SECUENCIAS.forEach(function(sec){ if(sec.imagenFondo) urls.push(sec.imagenFondo); });
-  DIALOGOS.forEach(function(d){ if(d.imagenFondo) urls.push(d.imagenFondo); });
-  DIALOGOS.forEach(function(d){
-    if(d.coordenada_escena && d.coordenada_escena.length){
-      d.coordenada_escena.forEach(function(s){ if(s.imagen) urls.push(s.imagen); });
-    }
-  });
-  Object.keys(AVATARES).forEach(function(key){ if(AVATARES[key].imagen) urls.push(AVATARES[key].imagen); });
-  if(RESALTADOR_URL) urls.push(RESALTADOR_URL);
-  urls = urls.filter(function(u, i){ return urls.indexOf(u) === i; });
-
-  var promesas = urls.map(function(url){
-    return new Promise(function(resolve){
-      var img = new Image();
-      img.onload  = function(){ dimensionesImagen[url] = { w: img.naturalWidth, h: img.naturalHeight }; resolve(); };
-      img.onerror = resolve;
-      img.src     = url;
-      imagenesCacheadas.push(img);
-    });
-  });
-  var limite = new Promise(function(resolve){ setTimeout(resolve, 8000); });
-  return Promise.race([ Promise.all(promesas), limite ]);
+/* En el orden en que salen: primero el fondo, luego cada dibujo con el segundo en que hace falta (antes: los 111 a la vez y, a los 8 s, a sonar sin ellos) */
+function precargarImagenes(avisa){
+  var L = [];
+  SECUENCIAS.concat(DIALOGOS).forEach(function(x, i){ if(x.imagenFondo) L.push({ url: x.imagenFondo, t: 0 }); });
+  L = L.slice(0, 1);   // solo se usa el fondo inicial
+  if(RESALTADOR_URL) L.push({ url: RESALTADOR_URL, t: 0 });
+  Object.keys(AVATARES).forEach(function(key){ if(AVATARES[key].imagen) L.push({ url: AVATARES[key].imagen, t: 0 }); });
+  DIALOGOS.forEach(function(d){ (d.coordenada_escena || []).forEach(function(s){ if(s.imagen) L.push({ url: s.imagen, t: (d.ini || 0) + (s.t || 0) }); }); });
+  imagenesCacheadas = L;   // se conservan: el navegador no las suelta
+  return BajarEscena(L, dimensionesImagen, avisa);
 }
-
 function construirEscena(){
   escena.innerHTML = '';
 
@@ -428,7 +413,6 @@ function aplicarModoIdiomaSubtitulos(){
 
 function reproducir(){
   document.body.classList.add('video-iniciado');
-  document.getElementById('btn-empezar').textContent = 'Empezar →';
 
   if(mostradas.some(function(m){ return m; })){
     fill.style.width = '0%';
@@ -442,7 +426,7 @@ function reproducir(){
     cancelAnimationFrame(rafId);
     document.getElementById('btn-play').disabled = false;
     document.getElementById('btn-pause').style.display = 'none';
-    alert('No se pudo reproducir el audio.');
+    Micro.decir('No se pudo oír el audio. Revisa tu conexión.');
   });
 
   document.getElementById('btn-play').disabled = true;
@@ -654,14 +638,16 @@ fetch('data/' + _leccion + '/dialogo_' + _leccion + '.json')
     aplicarModoIdiomaSubtitulos();
     configurarBotonFin();
 
-    var btnPlay          = document.getElementById('btn-play');
-    var textoPlayOriginal = btnPlay.textContent;
-    btnPlay.disabled     = true;
-    btnPlay.textContent  = 'Cargando…';
-    precargarImagenes().then(function(){
-      aplicarRatioEscena();   // ya conocemos el tamano natural del fondo
-      btnPlay.disabled    = false;
-      btnPlay.textContent = textoPlayOriginal;
+    /* ▶ se enciende cuando ya se puede ver, y mientras tanto dice cuánto va (27-dic-2026) */
+    var btnPlay = document.getElementById('btn-play'), listoHtml = btnPlay.innerHTML;
+    btnPlay.disabled    = true;
+    btnPlay.textContent = 'Bajando la conversación…';
+    function repartir(){ EscenaAlto.reservar({ textos: DIALOGOS.map(function(d){ return { gu: d.gujarati, es: d.espanol, quien: (d.avatar || '').charAt(0).toUpperCase() + (d.avatar || '').slice(1) }; }), despues: function(){ reposicionarSprites(); _onResize(); } }); }
+    repartir();
+    precargarImagenes(function(p){ btnPlay.textContent = 'Bajando la conversación… ' + p + ' %'; if(dimensionesImagen[fondoActualUrl] && !escena.classList.contains('con-ratio')){ aplicarRatioEscena(); repartir(); } }).then(function(){
+      aplicarRatioEscena(); repartir();   // ya conocemos el tamano natural del fondo
+      btnPlay.disabled  = false;
+      btnPlay.innerHTML = listoHtml;
     });
   })
   .catch(function(){
@@ -670,6 +656,8 @@ fetch('data/' + _leccion + '/dialogo_' + _leccion + '.json')
   });
 
 // ── Botón ← Lección (va al FINAL del archivo, después de declarar audio y rafId) ──
+document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + (_params.get('leccion') || '1.1.1');
+document.getElementById('nav-volver').onclick = function(){ document.getElementById('btn-volver').click(); return false; };
 var _btnVolver = document.getElementById('btn-volver');
 if(_btnVolver){
   _btnVolver.onclick = function(){

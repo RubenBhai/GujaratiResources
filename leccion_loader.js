@@ -203,7 +203,11 @@
           return;
         }
 
-        // FASE 3: mostrar la pantalla de elección con el tamaño.
+        // FASE 3: la elección. Se pregunta la primera vez; después se recuerda (27-dic-2026: preguntaba lo mismo en cada lección).
+        // «Cambiar» queda a la vista unos segundos, y si es una mejora de algo ya bajado, se vuelve a preguntar.
+        _guardado = pend.bytesTotal - pend.bytesPendientes;
+        var forma = recordada();
+        if(forma && !(forma === 'linea' && _guardado > 0)) { conRecordada(forma, pend); return; }
         mostrarEleccion(pend);
       })
       .catch(function(){
@@ -215,6 +219,17 @@
 
   /* ══════ FASE 3: pantalla de elección y sus acciones ══════ */
   var _remoteData = null, _remoteAssets = [], _localManifestAssets = [];
+
+  var _guardado = 0;   // bytes de esta lección que ya están en el teléfono
+  function recordada(){ try { var f = localStorage.getItem('forma_lecciones'); return f === 'linea' || f === 'bajar' ? f : null; } catch(e){ return null; } }
+  function recordar(f){ try { localStorage.setItem('forma_lecciones', f); } catch(e){} }
+  function conRecordada(forma, pend){
+    var b = document.getElementById('elec-cambiar'), t;
+    verZona('progreso'); setProgreso(0, 1); b.hidden = false;
+    estadoEl.textContent = forma === 'linea' ? 'Entrando en línea…' : 'Bajando la lección (' + mb(pend.bytesPendientes) + ' MB)…';
+    b.onclick = function(){ clearTimeout(t); b.hidden = true; mostrarEleccion(pend); };
+    t = setTimeout(function(){ b.hidden = true; if(forma === 'linea') window.elecSoloEnLinea(); else window.elecDescargar(); }, 1800);
+  }
 
   function mb(bytes){ return (bytes / 1024 / 1024).toFixed(1); }
 
@@ -233,11 +248,13 @@
       if(li && tamanoEl){ li.textContent = 'Lo nuevo pesa '; li.appendChild(tamanoEl); }
       if(av && !av.textContent) av.textContent = 'Tu progreso sigue guardado.';
     }
+    var lib = document.getElementById('elec-liberar'); if(lib) lib.hidden = !(_guardado > 0);   // solo si hay algo que liberar
     verZona('eleccion');
   }
 
   // Botón 1: descargar todo para uso sin internet
   window.elecDescargar = function(){
+    recordar('bajar');
     verZona('progreso');
     estadoEl.textContent = 'Descargando...';
     setProgreso(0, _remoteAssets.length);
@@ -268,6 +285,7 @@
 
   // Botón 2: solo en línea — no descarga; el SW trae cada recurso al vuelo
   window.elecSoloEnLinea = function(){
+    recordar('linea');
     verZona('progreso');
     estadoEl.textContent = 'Entrando en modo en línea...';
     setProgreso(1, 1);
@@ -298,7 +316,7 @@
     _localManifestAssets = [];
     // Actualizar el tamaño mostrado y avisar, sin recrear la pantalla
     if(tamanoEl) tamanoEl.textContent = mb(pend.bytesPendientes) + ' MB';
-    if(aviso) aviso.textContent = '✓ Espacio liberado';
+    if(aviso) aviso.textContent = '✓ Espacio liberado'; _guardado = 0; document.getElementById('elec-liberar').hidden = true;
     setTimeout(function(){ if(aviso) aviso.textContent = ''; }, 2500);
   };
 })();

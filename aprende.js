@@ -19,6 +19,7 @@ navMapa.href = 'guia_navegacion.html?leccion=' + LECCION;
 
 const _leccion    = LECCION.replace(/\./g, '_');
 const STORAGE_KEY = 'srs_' + LECCION;
+const PASOS       = 'leccion_pensarEnGUJ.html?leccion=' + LECCION;
 const JSON_URL    = 'data/' + _leccion + '/aprende_clase_' + _leccion + '.json';
 const SND_OK      = 'audios/clase_1_1/Clase_1_1_Correcto.mp3';
 const SND_ERR     = 'audios/clase_1_1/Clase_1_1_Incorrecto.mp3';
@@ -87,25 +88,13 @@ function actualizarStats(){
   var dominados = itemsDominados().length;
   document.getElementById('stat-nuevos').textContent    = nuevos;
   document.getElementById('stat-repaso').textContent    = repasos;
-  document.getElementById('stat-dominados').textContent = dominados;
+  document.getElementById('stat-dominados').textContent = ITEMS.length - nuevos - repasos;   /* las tres suman todas: antes, al estar al día, las tres marcaban 0 */
 
-  var btnEmpezar = document.getElementById('btn-empezar');
-  btnEmpezar.textContent = 'Empezar →';
-  var pendientesFuturos = ITEMS.filter(function(it){
-    var st = estadoItem(it.id);
-    return st.nivel >= 0 && st.nivel < NIVEL_DOMINADO && st.proximoRepaso > Date.now();
-  });
-  if(nuevos === 0 && repasos === 0 && pendientesFuturos.length > 0){
-    var proximos   = pendientesFuturos.map(function(it){ return estadoItem(it.id).proximoRepaso; });
-    var minProximo = Math.min.apply(null, proximos);
-    var minutos    = Math.round((minProximo - Date.now()) / 60000);
-    var tiempoMsg  = minutos < 60 ? 'en ' + Math.max(1, minutos) + ' min'
-                   : minutos < 1440 ? 'en ' + Math.round(minutos / 60) + ' h'
-                   : 'en ' + Math.round(minutos / 1440) + (Math.round(minutos / 1440) === 1 ? ' día' : ' días');
-    btnEmpezar.textContent = '¡Al día! Próximo repaso ' + tiempoMsg + ' →';
-  } else if(nuevos === 0 && repasos === 0 && dominados > 0){
-    btnEmpezar.textContent = '¡Todo dominado! →';   // nada pendiente: Empezar muestra "Estás al día"
-  }
+  var alDia = document.getElementById('al-dia'), btnEmpezar = document.getElementById('btn-empezar'), nada = ITEMS.length > 0 && nuevos === 0 && repasos === 0;
+  alDia.hidden = !nada;
+  alDia.textContent = dominados === ITEMS.length ? '¡Ya te sabes todas las palabras de esta lección!' : '¡Estás al día! Vuelve mañana para afianzarlas.';
+  btnEmpezar.textContent = nada ? 'Volver a los pasos finales →' : 'Empezar →';
+  btnEmpezar.onclick = nada ? function(){ location.href = PASOS; } : empezarSesion;
 }
 
 /* ---------- Matriz y Vector de Combinaciones ---------- */
@@ -610,9 +599,12 @@ function irAFin(){
   var h2 = document.querySelector('#screen-fin h2');
   if(h2) h2.textContent = (sesionCombosHechos === 0 && sesionPracticados === 0) ? '¡Estás al día!' : '¡Sesión completada!';
   document.getElementById('top-fill').style.width           = '100%';
-  document.getElementById('fin-practicados').textContent    = sesionPracticados;
-  document.getElementById('fin-aciertos').textContent       = sesionAciertos;
-  document.getElementById('fin-dominados').textContent      = itemsDominados().length;
+  /* en palabras (27-dic-2026): antes decía «Dominados en total 0» aunque hubiera acertado 15 de 16 */
+  var saben = ITEMS.length - itemsNuevos().length - itemsParaRepasar().length, quedan = saben < ITEMS.length;
+  document.getElementById('fin-frase').textContent  = sesionPracticados ? 'Hoy acertaste ' + sesionAciertos + ' de ' + sesionPracticados + '.' : 'No hay nada pendiente por ahora.';
+  document.getElementById('fin-cuando').textContent = quedan ? 'Ya sabes ' + saben + ' de ' + ITEMS.length + '.' : itemsDominados().length === ITEMS.length ? '¡Ya te sabes todas las palabras de esta lección!' : 'Vuelve mañana para afianzarlas.';
+  document.getElementById('fin-pasos').href   = PASOS;
+  document.getElementById('fin-seguir').hidden = !quedan;
   mostrar('screen-fin');
 }
 

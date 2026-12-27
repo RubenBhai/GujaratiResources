@@ -159,3 +159,14 @@ body {
 .btn-volver { min-height: 44px; box-sizing: border-box; }
 .link-item  { min-height: 44px; box-sizing: border-box;
               display: flex; align-items: center; justify-content: center; }
+
+
+/* 27-dic-2026 · «aquí vas», y saltar a otra lección con una pregunta antes */
+.link-item.gn-aqui { outline: 3px solid #D69E2E; outline-offset: 1px; background-color: #FFFBEB; color: #744210; }
+.link-item.gn-aqui::before { content: 'Aquí vas ·\00a0'; font-weight: 700; }
+.gn-saltar { grid-column: 1 / -1; justify-self: center; background: none; border: 1px solid #A0AEC0; color: #4A5568; border-radius: 50px; min-height: 48px; padding: 10px 22px; font: 600 1rem/1.2 inherit; font-family: inherit; cursor: pointer; }
+.gn-pregunta { position: fixed; inset: 0; z-index: 400; display: grid; place-items: center; padding: 20px; background: rgba(20,24,34,.7); }
+.gn-pregunta > div { width: 100%; max-width: 400px; background: #fff; color: #2D3748; border-radius: 22px; padding: 24px 20px; text-align: center; box-shadow: 0 18px 50px rgba(0,0,0,.35); }
+.gn-pregunta h3 { margin: 0 0 10px; font-size: 1.35rem; } .gn-pregunta p { margin: 0 0 18px; line-height: 1.5; font-size: 1.05rem; }
+.gn-pregunta button { display: block; width: 100%; min-height: 52px; border-radius: 50px; border: 1px solid #A0AEC0; background: #fff; color: #4A5568; font: inherit; font-weight: 600; cursor: pointer; }
+.gn-pregunta button:first-of-type { background: #2F855A; border-color: transparent; color: #fff; margin-bottom: 10px; }

@@ -536,3 +536,24 @@ a, button {
 .trophy-icon      { font-size:3rem; }
 .error-carga      { text-align:center; color:var(--ink-soft); padding:40px; }
 
+
+/* 27-dic-2026: todo el juego cabe en la pantalla, también en teléfonos chicos; verde = seguir */
+.btn-main, .btn-sec { font-family:inherit; }
+.btn-sigue { background:var(--verde); box-shadow:0 4px 14px rgba(74,107,83,.3); }
+.btn-sigue:hover { background:#3D5A45; }
+#fin-frase { font-size:1.15rem; }
+@media (max-width:700px) {
+  body { padding-bottom:6px; }
+  .wrap { padding-top:14px; padding-bottom:10px; gap:12px; }
+  .subtitle { line-height:1.4; }
+  .game-card { width:min(260px, 100%, calc(100vh - 430px)); min-width:150px; }
+  .match-btn { aspect-ratio:auto; height:clamp(96px, calc((100vh - 456px) / 2), 170px); }
+  .match-letters { gap:10px; }
+  .match-prompt { min-height:1.6rem; font-size:1.1rem; }
+}
+@media (max-width:700px) and (max-height:720px) {
+  .wrap > .badge, .badge-score-row .badge { display:none; }
+  .wrap { gap:9px; padding-top:10px; }
+  .btn-nav-prev, .btn-nav-next, .btn-sec, .btn-main { padding:12px; }
+  .game-answer { height:34px; }
+}

@@ -137,8 +137,7 @@ function configurarCanvasPlana(img, segmentosJSON, sonidoVictoria, programaEfect
                        pistaParaPlana(segmentosEscalados, trazos, resultado, canvas.clientWidth),
                        resultado.porcentaje >= UMBRAL_VICTORIA);
       yaEvaluado = true;
-      document.getElementById('btn-escuchar').click();
-      revisarVictoria(resultado.porcentaje, sonidoVictoria, programaEfectoVictoria, _leccion);
+      revisarVictoria(resultado.porcentaje, sonidoVictoria, programaEfectoVictoria, _leccion, function(){ document.getElementById('btn-escuchar').click(); });   /* primero la música, después la letra */
     };
 
     btnVer.style.display = '';
@@ -240,7 +239,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       .then(function(segmentos){ configurarCanvasPlana(img, segmentos, data.sonido_victoria, data.programa_efecto_victoria, actual.audio); })
       .catch(function(){ configurarCanvasPlana(img, null, data.sonido_victoria, data.programa_efecto_victoria, actual.audio); });
 
-    document.getElementById('nav-home').href    = data.home;
+    document.getElementById('nav-home').href    = 'contenido.html';
     document.getElementById('nav-palabras').href = data.ir_a_palabras;
     document.getElementById('nav-anterior').href = 'leccion_letra.html?leccion=' + _leccionRaw + '&item=' + idx;
 

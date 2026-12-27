@@ -109,7 +109,7 @@
     .then(function (d) {
       D = d;
       document.getElementById('nav-salir').href = d.salir;
-      document.getElementById('nav-home').href = d.home;
+      document.getElementById('nav-home').href = 'contenido.html';
       document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + LEC;
       window.addEventListener('hashchange', ruta); ruta();
     })

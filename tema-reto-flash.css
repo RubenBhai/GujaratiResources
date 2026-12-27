@@ -212,7 +212,7 @@ h2 { font-family:'Fraunces',serif; font-size:1.4rem; text-align:center; }
 .btn-row          { display:flex; gap:10px; width:100%; }
 .btn-flex         { flex:1; }
 .btn-volver-c     { background:var(--surface); color:var(--ink-soft); box-shadow:0 4px 14px rgba(0,0,0,0.15); border:1px solid var(--border); }
-#btn-continuar    { background:var(--sindoor); }
+#btn-continuar    { background:var(--verde); }   /* verde = seguir, en todas las pantallas (27-dic-2026) */
 .guj-card-content { display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1; }
 .guj-sig          { color:var(--saffron); font-weight:800; margin-top:6px; line-height:1.15; font-family:'Source Sans 3',sans-serif; }
 .error-carga      { text-align:center; color:var(--ink-soft); padding:40px 20px; }
@@ -294,3 +294,7 @@ h2 { font-family:'Fraunces',serif; font-size:1.4rem; text-align:center; }
 .repaso-grid.bajito .repaso-celda, .repaso-grid.grid-palabras.bajito .repaso-celda { aspect-ratio:auto; height:var(--celda-alto); }
 .repaso-grid.grid-palabras.bajito .repaso-celda { padding-bottom:12px; }
 .btn-detener.btn-sigue, .btn-detener.btn-sigue:hover { background:var(--verde); }
+
+/* 27-dic-2026: el pareo cabe entero en la pantalla */
+@media (max-width:700px) { body { padding-bottom:8px; } .match-letters { gap:10px; } .match-btn { aspect-ratio:auto; height:clamp(92px, calc((100vh - 436px) / 2), 174px); } }
+@media (max-width:700px) and (max-height:720px) { #screen-c > .badge { display:none; } }

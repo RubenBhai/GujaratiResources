@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -16,14 +16,14 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" href="#" onclick="history.back(); return false;">← Salir</a>
-  <a class="nav-btn home" href="index.html" aria-label="Inicio">🏠</a>
+  <a class="nav-btn home" href="contenido.html" aria-label="Menú principal">🏠</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <span class="nav-btn nav-phantom">&nbsp;</span>
 </nav>
 
 <div class="wrap">
   <span class="badge">Compón oraciones</span>
-  <div class="score-pill">Aciertos: <span id="score">0</span></div>
+  <div class="score-pill"><span id="cuenta"></span>Aciertos: <span id="score">0</span></div>
 
   <div class="target-card">
     <div class="target-label">Forma esta oración en gujarati</div>
@@ -31,13 +31,9 @@
   </div>
 
   <div class="build-zone empty" id="build-zone"></div>
-
+  <div class="fi-aviso" id="feedback" role="status"></div>
   <div class="word-bank" id="word-bank"></div>
-
-  <button class="btn-main" id="btn-check" onclick="comprobar()">Comprobar</button>
-  <button class="btn-sec" onclick="limpiar()">🔄 Limpiar</button>
-
-  <div class="feedback" id="feedback"></div>
+  <div class="fi-barra" id="acciones"></div>
 </div>
 
 <audio id="player"></audio>
@@ -46,6 +42,7 @@
 <script src="romanizar.js"></script>
 <script src="suena.js"></script>
 <script src="fichas.js"></script>
+<script src="seguir.js"></script>
 <script src="compone.js"></script>
 
 <script src="ultima_posicion.js"></script>

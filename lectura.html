@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -10,25 +10,33 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Serif+Gujarati:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tema-lectura.css">
 <link rel="stylesheet" href="tema-lectura_desktop.css" media="(min-width: 1024px)">
+<link rel="stylesheet" href="tema-escena.css">
 </head>
-<body>
+<body class="pantalla-lectura">
+
+<nav class="nav-bar solo-movil">
+  <a class="nav-btn" id="nav-volver" href="#">← Atrás</a>
+  <a class="nav-btn home" href="contenido.html" aria-label="Menú principal">🏠</a>
+  <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
+</nav>
 
 <div class="wrap">
+  <div class="vd-ayudas" data-ay-aqui></div>
   <span class="badge" id="badge">Lectura en eco</span>
   <h1 id="titulo">Práctica de Lectura</h1>
   <p class="lead" id="intro">Sigue el texto con el dedo y lee en voz baja sincronizado con el audio.</p>
 
   <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
 
-  <div style="display:flex; gap:16px; align-items:center; justify-content:center; flex-wrap:wrap; width:100%;">
+  <div class="fila-controles" style="display:flex; gap:16px; align-items:center; justify-content:center; flex-wrap:wrap; width:100%;">
     <div class="controls" style="width:auto; display:flex; gap:8px;">
       <button class="btn-play" id="btn-play" onclick="reproducir()" aria-label="Reproducir la lectura">▶</button>
       <button class="btn-replay" id="btn-pause" onclick="togglePausa()" aria-label="Pausar o continuar" style="display:none;">⏸</button>
     </div>
 
     <div class="lang-row">
-      <button class="lang-btn active" id="lang-esp" onclick="toggleIdioma('esp')" title="Mostrar/ocultar traducción" aria-label="Mostrar u ocultar la traducción">E</button>
-      <button class="lang-btn active" id="btn-velocidad" onclick="toggleVelocidad()" title="Velocidad de reproducción">1x</button>
+      <button class="lang-btn active" id="lang-esp" onclick="toggleIdioma('esp')" title="Mostrar/ocultar traducción" aria-label="Mostrar u ocultar la traducción"><span class="lb-i">E</span><span class="lb-t">Español</span></button>
+      <button class="lang-btn" id="btn-velocidad" onclick="toggleVelocidad()" title="Más lento o normal"><span class="lb-i">🐢</span><span class="lb-t">Lento</span></button>
     </div>
   </div>
 
@@ -44,6 +52,7 @@
     </span>
     <span class="sub-mensaje-escucha" id="sub-mensaje-escucha" style="display:none;">🎧 Sigue la lectura en gujarati</span>
   </div>
+  <div class="sub-suena" id="sub-suena"><i id="sub-suena-ancla" hidden></i></div>
 
   <div class="nav-bottom-row">
     <button class="nav-btn" id="btn-volver">&larr; Lecci&oacute;n</button>
@@ -56,6 +65,7 @@
 
 <script src="romanizar.js"></script>
 <script src="suena.js"></script>
+<script src="escena_alto.js"></script>
 <script src="lectura.js"></script>
 
 <script src="ultima_posicion.js"></script>

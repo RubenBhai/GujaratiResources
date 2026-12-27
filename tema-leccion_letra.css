@@ -265,3 +265,14 @@ a, button { transition: all 0.25s ease; }
 /* ── ERROR DE CARGA ── */
 .error-carga { text-align:center; color:var(--ink-soft); padding:40px; }
 
+
+
+/* ── 27-dic-2026 · todo en la pantalla, sin deslizar, también en teléfonos chicos ── */
+@media (max-width:700px) and (max-height:820px) {
+  body { padding-bottom:8px; } .wrap { padding-top:14px; gap:14px; } .bottom-actions { padding-bottom:10px; }
+  .cuadrante-letra { padding:16px; min-height:140px; } #q1-letra { font-size:7.6rem; } .cuadrante-detalle { line-height:1.5; padding:14px 18px; } .ay-aclara { margin:10px auto; }
+}
+@media (max-width:700px) and (max-height:700px) {
+  .wrap { padding-top:10px; gap:10px; } .badge { padding:5px 16px; } .cuadrante-letra { padding:10px; min-height:104px; } #q1-letra { font-size:5.8rem; }
+  .cuadrante-detalle { font-size:1.02rem; line-height:1.4; padding:10px 14px; min-height:0; } .btn-fin, .btn-sec { padding:12px; } .bottom-actions { gap:8px; } .ay-aclara { font-size:.95rem !important; margin:6px auto !important; }
+}

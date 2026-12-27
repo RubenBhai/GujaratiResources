@@ -132,14 +132,16 @@ function toggleIdioma(cual) {
   }
 }
 
-function toggleVelocidad() {
+/* «Lento» comparte la memoria de «Audio lento» de las demás pantallas */
+function toggleVelocidad(callado) {
   idxVelocidad = (idxVelocidad + 1) % VELOCIDADES.length;
+  if (callado !== true) try { localStorage.setItem('audio_lento', idxVelocidad ? '1' : '0'); } catch (e) {}
   var val = VELOCIDADES[idxVelocidad];
   // Al asignar src, el navegador repone playbackRate = defaultPlaybackRate:
   // fijamos ambos para que 0.75x elegido antes de ▶ se respete.
   audio.defaultPlaybackRate = val;
   audio.playbackRate = val;
-  document.getElementById('btn-velocidad').textContent = val + 'x';
+  document.getElementById('btn-velocidad').classList.toggle('active', idxVelocidad === 1);
 }
 
 function aplicarModoSubtitulos() {
@@ -161,7 +163,6 @@ function aplicarModoSubtitulos() {
 
 function reproducir() {
   document.body.classList.add('video-iniciado');
-  document.getElementById('btn-empezar').textContent = 'Empezar →';
 
   fragmentoObjetivoFin = null;
 
@@ -227,7 +228,10 @@ function seguirLectura() {
           el.classList.add('activo');
           segmentoActual = i;
 
-          el.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
+          /* se desliza solo el cuadro del texto; la pantalla no se mueve (27-dic-2026) */
+          var caja = document.getElementById('escena-lectura');
+          if (caja.scrollHeight > caja.clientHeight + 4) caja.scrollTo({ top: el.offsetTop - (caja.clientHeight - el.offsetHeight) / 2, behavior: 'smooth' });
+          else el.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
         }
 
         // ── El audio solo actualiza la barra si NO hay un fragmento siendo apuntado con el mouse ──
@@ -324,6 +328,8 @@ fetch('data/' + _leccion + '/lectura_' + _leccion + '.json')
     if (info.intro)     document.getElementById('intro').textContent  = info.intro;
 
     construirParrafo();
+    EscenaAlto.reservar({ textos: DATA.segmentos.map(function(x) { return { gu: x.gujarati, es: x.espanol }; }) });
+    try { if (localStorage.getItem('audio_lento') === '1') toggleVelocidad(true); } catch (e) {}
     aplicarModoSubtitulos();
     configurarBotonFin();
   })
@@ -333,6 +339,8 @@ fetch('data/' + _leccion + '/lectura_' + _leccion + '.json')
   });
 
 // ── Botón Volver ──
+document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + (_params.get('leccion') || '1.1.1');
+document.getElementById('nav-volver').onclick = function() { document.getElementById('btn-volver').click(); return false; };
 var _btnVolver = document.getElementById('btn-volver');
 if (_btnVolver) {
   _btnVolver.onclick = function() {

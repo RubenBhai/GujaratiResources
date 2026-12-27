@@ -7,7 +7,9 @@ const _leccion    = (_params.get('leccion') || '1.1.1').replace(/\./g, '_');
 const _leccionRaw = _params.get('leccion') || '1.1.1';
 
 var _navHome = document.getElementById('nav-home');
-if (_navHome) _navHome.href = 'leccion_pensarEnGUJ.html?leccion=' + _leccionRaw;
+if (_navHome) _navHome.href = 'contenido.html';
+document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
+document.getElementById('nav-volver').onclick = function(){ if(history.length > 1) history.back(); else volverAFin(); return false; };
 
 const audio    = document.getElementById('audio');
 const sfx      = document.getElementById('sfx');
@@ -61,35 +63,15 @@ var burbujasTextoActivo   = true;
 
 var PAUSA_TRAS_GRABAR_MS = 1800;
 
-// ── Precarga global de assets ──
-function precargarImagenes(){
-  var urls = [];
-
-  DIALOGOS.forEach(function(d){ if(d.imagenFondo) urls.push(d.imagenFondo); });
-  DIALOGOS.forEach(function(d){
-    if(d.coordenada_escena && d.coordenada_escena.length){
-      d.coordenada_escena.forEach(function(s){ if(s.imagen) urls.push(s.imagen); });
-    }
-  });
-
-
-  DIALOGOS.forEach(function(d){ if(d.imagenFondo) urls.push(d.imagenFondo); });
-  Object.keys(AVATARES).forEach(function(key){ if(AVATARES[key].imagen) urls.push(AVATARES[key].imagen); });
-  if(RESALTADOR_URL) urls.push(RESALTADOR_URL);
-  urls = urls.filter(function(u, i){ return urls.indexOf(u) === i; });
-
-  var promesas = urls.map(function(url){
-    return new Promise(function(resolve){
-      var img = new Image();
-      img.onload  = function(){ dimensionesImagen[url] = { w: img.naturalWidth, h: img.naturalHeight }; resolve(); };
-      img.onerror = resolve;
-      img.src     = url;
-      imagenesCacheadas.push(img);
-    });
-  });
-  var limite = new Promise(function(resolve){ setTimeout(resolve, 8000); });
-  return Promise.race([ Promise.all(promesas), limite ]);
- 
+// ── Precarga: en el orden en que salen los dibujos (escena_alto.js) ──
+function precargarImagenes(avisa){
+  var L = [];
+  DIALOGOS.some(function(d){ if(d.imagenFondo) L.push({ url: d.imagenFondo, t: 0 }); return !!d.imagenFondo; });
+  Object.keys(AVATARES).forEach(function(key){ if(AVATARES[key].imagen) L.push({ url: AVATARES[key].imagen, t: 0 }); });
+  if(RESALTADOR_URL) L.push({ url: RESALTADOR_URL, t: 0 });
+  DIALOGOS.forEach(function(d){ (d.coordenada_escena || []).forEach(function(s){ if(s.imagen) L.push({ url: s.imagen, t: (d.ini || 0) + (s.t || 0) }); }); });
+  imagenesCacheadas = L;
+  return BajarEscena(L, dimensionesImagen, avisa);
 }
 
 // ── Cross-fade de fondo ──
@@ -346,8 +328,11 @@ function evalMsg(pct){
   if(pct >= 81) return { emoji:'⭐', msg:'Muy bien' };
   if(pct >= 71) return { emoji:'👍', msg:'Ya casi lo logras' };
   if(pct >= 61) return { emoji:'💪', msg:'Vas bien...' };
-  return               { emoji:'🔄', msg:'Sigue practicando' };
+  return               { emoji:'💪', msg:'Vas avanzando. Escúchala y repite' };
 }
+
+function enLetras(k){ k = String(k || ''); return k.charAt(0).toUpperCase() + k.slice(1); }
+function veces(n){ return n + (n === 1 ? ' vez' : ' veces'); }
 
 // ── Montaje de avatares ──
 function montarAvatares(){
@@ -363,7 +348,8 @@ function montarAvatares(){
     card.onkeydown = function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); elegirAvatar(key); } };
     card.innerHTML =
       '<div class="foto" style="background-image:url(\'' + av.imagen + '\'); background-color:' + av.color + ';"></div>' +
-      '<div class="nombre gu" style="color:' + av.color + ';">' + av.nombre + '</div>';
+      '<div class="nombre">' + enLetras(key) + '</div><div class="nombre-gu gu" style="color:' + av.color + ';">' + av.nombre + '</div>' +
+      '<div class="veces">habla ' + veces(DIALOGOS.filter(function(d){ return d.avatar === key; }).length) + '</div>';
     grid.appendChild(card);
   });
 }
@@ -373,6 +359,21 @@ function elegirAvatar(key){
   turnosEstudiante = DIALOGOS.filter(function(d){ return d.avatar === key; }).length;
   construirEscena();
   goTo('s-conversar');
+  repartirAltos();
+}
+
+/* La escena toma lo que dejan el subtítulo, el «suena como» y el cuadro de «tu turno» más largos: así nada brinca (27-dic-2026) */
+function repartirAltos(){
+  EscenaAlto.reservar({
+    textos: DIALOGOS.filter(function(d){ return d.avatar !== avatarElegido; }).map(function(d){ return { gu: d.gujarati, es: d.espanol, quien: enLetras(d.avatar) }; }),
+    turno: function(ancho){
+      var box = document.getElementById('turno-box'), c = box.cloneNode(true), h = 0; c.removeAttribute('id'); c.style.cssText = 'display:flex;position:absolute;visibility:hidden;left:0;top:0;width:' + ancho + 'px'; document.body.appendChild(c);
+      var gu = c.querySelector('.guia-gu'), es = c.querySelector('.guia-es'); c.querySelectorAll('.suena').forEach(function(x){ x.remove(); });
+      DIALOGOS.forEach(function(d){ if(d.avatar !== avatarElegido) return; gu.textContent = d.gujarati; es.textContent = d.espanol; var s = window.SuenaComo && !document.documentElement.classList.contains('sin-suena') ? window.SuenaComo(d.gujarati) : null; if(s) gu.after(s); h = Math.max(h, c.offsetHeight); if(s) s.remove(); });
+      c.remove(); return h;
+    },
+    despues: function(){ aplicarRatioEscena(); reposicionarTodo(); }
+  });
 }
 
 // ── Construcción de escena ──
@@ -443,8 +444,7 @@ function construirEscena(){
    'audio' también, si el primer turno es del alumno. Se "desbloquean" aquí,
    en el toque de Comenzar, con un play() silenciado + pause(). */
 function desbloquearAudios(){
-  var lista = [sfx];
-  if(DIALOGOS[0] && DIALOGOS[0].avatar === avatarElegido) lista.push(audio);
+  var lista = [sfx, audio];   // los dos: ahora el permiso del micrófono se pide antes de la primera frase
   lista.forEach(function(a){
     try {
       if(!a.getAttribute('src')) a.src = SND_OK;
@@ -473,12 +473,20 @@ function restaurarBotonIniciar(){
 }
 
 function iniciarConversacion(){
-  document.getElementById('btn-iniciar').style.display = 'none';
   desbloquearAudios();
-  runToken++;
-  idxActual = 0;
-  avanzar();
+  function empezar(){
+    document.getElementById('btn-iniciar').style.display = 'none';
+    runToken++; idxActual = 0; dichas = 0;
+    avanzar();
+  }
+  /* El micrófono se revisa UNA vez, aquí (27-dic-2026). Antes salía un cartel del navegador en cada turno, y al final «0 %» */
+  if(Micro.sin){ empezar(); return; }
+  var b = document.getElementById('btn-iniciar'); b.disabled = true;
+  Micro.abrir(function(){ b.disabled = false; desbloquearAudios(); empezar(); }).then(function(s){
+    s.getTracks().forEach(function(t){ t.stop(); }); b.disabled = false; empezar();
+  }).catch(function(){ b.disabled = false; });
 }
+var dichas = 0;   // frases que dijo en voz alta sin grabar
 
 function pintarBurbuja(i, gujarati, espanol){
   var d    = DIALOGOS[i];
@@ -497,7 +505,7 @@ function pintarBurbuja(i, gujarati, espanol){
   var av    = AVATARES[d.avatar] || {};
   var color = av.color  || '#5F6E4F';
   var img   = av.imagen || '';
-  b.className = 'burbuja ' + (d.lado || 'izq') + ' visible activa';
+  b.className = 'burbuja ' + (d.lado || 'izq') + ' visible activa' + (gujarati ? '' : ' sin-texto');   // en «tu turno» el globo vacío era una mancha sobre el dibujo
 
   var avEl = b.querySelector('.avatar');
   if(avEl){
@@ -532,6 +540,7 @@ function detenerAudio(){
 
 function avanzar(){
   detenerAudio();
+  document.body.classList.toggle('en-turno', idxActual < DIALOGOS.length && DIALOGOS[idxActual].avatar === avatarElegido);
   if(idxActual >= DIALOGOS.length){ finalizar(); return; }
   var d = DIALOGOS[idxActual];
 
@@ -592,9 +601,23 @@ function mostrarTurnoEstudiante(d){
   document.getElementById('estado-turno').textContent = '';
 
   var btn = document.getElementById('btn-grabar');
-  btn.innerHTML = '🎙 Grabar mi voz';
+  btn.innerHTML = Micro.sin ? 'Ya la dije →' : '🎙 Grabar mi voz';
+  btn.classList.toggle('sin-micro', Micro.sin);
   btn.classList.remove('recording');
   btn.disabled = false;
+  document.getElementById('btn-saltar-turno').hidden = Micro.sin;
+  document.querySelector('.turno-titulo').textContent = Micro.sin ? '🗣️ Tu turno: óyela y dila' : '🎙 ¡Tu turno! Di esta frase:';
+}
+
+/* Oír la frase modelo antes de decirla */
+function oirTurno(){
+  if(grabando || pidiendoMic) return;
+  audio.onended = null; audio.onerror = null; audio.src = DIALOGOS[idxActual].audio; audio.play().catch(function(){});
+}
+function saltarTurno(){
+  if(grabando || pidiendoMic || idxActual !== pasoActual) return;
+  document.getElementById('turno-box').style.display = 'none';
+  idxActual++; avanzar();
 }
 
 function toggleGuiaES(){
@@ -611,6 +634,8 @@ function toggleGuiaGUJ(){
 
 function toggleGrabacion(){
   var btn = document.getElementById('btn-grabar');
+  if(Micro.sin){ dichas++; saltarTurno(); return; }
+  if(!grabando) detenerAudio();
   if(grabando){
     grabando = false;
     btn.innerHTML = '🎙 Grabar mi voz';
@@ -624,13 +649,8 @@ function toggleGrabacion(){
     return;
   }
   if(pidiendoMic) return;
-  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder){
-    alert('Este navegador no permite grabar audio.');
-    ofrecerSaltarTurno();
-    return;
-  }
   pidiendoMic = true;
-  navigator.mediaDevices.getUserMedia({ audio: true }).then(function(stream){
+  Micro.abrir(function(){ mostrarTurnoEstudiante(DIALOGOS[idxActual]); }).then(function(stream){
     pidiendoMic = false;
     try { mediaRecorder = new MediaRecorder(stream); }
     catch(e){ stream.getTracks().forEach(function(t){ t.stop(); }); throw e; }   // no dejar el micrófono abierto
@@ -657,27 +677,8 @@ function toggleGrabacion(){
     btn.innerHTML  = '🛑 Detener';
     btn.classList.add('recording');
   }).catch(function(){
-    pidiendoMic = false;
-    alert('Verifica los permisos de tu micrófono.');
-    ofrecerSaltarTurno();
+    pidiendoMic = false;   // el aviso lo da micro.js, y deja seguir sin grabar
   });
-}
-
-/* Si no se puede grabar o evaluar (backend caído, sin permiso de micrófono),
-   el alumno puede seguir la conversación en vez de quedarse atascado. */
-function ofrecerSaltarTurno(){
-  var est = document.getElementById('estado-turno');
-  if(est.querySelector('.btn-saltar')) return;
-  var saltar = document.createElement('button');
-  saltar.className   = 'btn-guia btn-saltar';
-  saltar.textContent = 'Saltar este turno →';
-  saltar.onclick = function(){
-    if(grabando || pidiendoMic) return;
-    document.getElementById('turno-box').style.display = 'none';
-    if(idxActual === pasoActual){ idxActual++; avanzar(); }
-  };
-  est.appendChild(document.createElement('br'));
-  est.appendChild(saltar);
 }
 
 function enviarTurno(blob){
@@ -707,6 +708,7 @@ function enviarTurno(blob){
       d.gujaratiTranscrito = transcrito;
 
       var bIdx = burbujaDeDialogo[idxActual];
+      burbujas[bIdx].classList.remove('sin-texto');
       burbujas[bIdx].querySelector('.gu-texto').textContent = transcrito;
       burbujas[bIdx].querySelector('.es-texto').textContent = d.espanol;
 
@@ -719,31 +721,31 @@ function enviarTurno(blob){
       if(idxActual === pasoActual){ idxActual++; setTimeout(avanzar, PAUSA_TRAS_GRABAR_MS); }
     })
     .catch(function(){
-      document.getElementById('estado-turno').textContent = '⚠️ No se pudo procesar. Intenta de nuevo.';
+      document.getElementById('estado-turno').textContent = 'No hubo conexión para revisarla. Prueba otra vez o toca «Saltar».';
       document.getElementById('btn-grabar').disabled = false;
-      ofrecerSaltarTurno();
     });
   };
 }
 
 function finalizar(){
-  if(window.Progreso) Progreso.hecho();
+  var hechas = notasEstudiante.length, quien = enLetras(avatarElegido), id = function(x){ return document.getElementById(x); };
+  if(window.Progreso && hechas + dichas > 0) Progreso.hecho();   // si saltó todos los turnos, no cuenta como hecho (27-dic-2026)
   ponerPendientes(Infinity); pararVigia();
-  document.getElementById('progress-fill').style.width = '100%';
-  var pct;
-  if(notasEstudiante.length === 0){
-    pct = 0;
+  document.body.classList.remove('en-turno');
+  id('progress-fill').style.width = '100%';
+  if(hechas){
+    var prom = notasEstudiante.reduce(function(a, b){ return a + b; }, 0) / hechas, ev = evalMsg(Math.round(prom * 10));
+    id('res-emoji').textContent = ev.emoji; id('res-msg').textContent = ev.msg;
+    id('res-pct').textContent = 'Tu pronunciación: ' + String(Math.round(prom * 10) / 10).replace('.', ',') + ' de 10';
+    id('res-sub').textContent = 'Grabaste ' + hechas + ' de tus ' + turnosEstudiante + ' frases como ' + quien + '.';
+  } else if(dichas){
+    id('res-emoji').textContent = '🗣️'; id('res-msg').textContent = '¡Bien! Hiciste la conversación';
+    id('res-pct').textContent = 'Dijiste ' + dichas + ' de tus ' + turnosEstudiante + ' frases como ' + quien + '.';
+    id('res-sub').textContent = 'Sin micrófono no hay nota, pero la práctica cuenta.';
   } else {
-    var prom = notasEstudiante.reduce(function(a, b){ return a + b; }, 0) / notasEstudiante.length;
-    pct = Math.round(prom * 10);
+    id('res-emoji').textContent = '👂'; id('res-msg').textContent = 'Escuchaste la conversación';
+    id('res-pct').textContent = 'Cuando quieras, prueba a decir las frases de ' + quien + '.'; id('res-sub').textContent = '';
   }
-  var ev = evalMsg(pct);
-  document.getElementById('res-emoji').textContent = ev.emoji;
-  document.getElementById('res-msg').textContent   = ev.msg;
-  document.getElementById('res-pct').textContent   = 'Tu pronunciación: ' + pct + '%';
-  document.getElementById('res-sub').textContent   =
-    'Participaste ' + notasEstudiante.length + ' de ' + turnosEstudiante +
-    ' veces como ' + (AVATARES[avatarElegido] ? AVATARES[avatarElegido].nombre : '');
 
   var subAv = document.getElementById('sub-avatar');
   var subEs = document.getElementById('sub-es');
@@ -756,7 +758,7 @@ function finalizar(){
 function reiniciarTodo(){
   runToken++;
   detenerAudio();
-  avatarElegido        = null;
+  avatarElegido        = null; dichas = 0; document.body.classList.remove('en-turno');
   idxActual            = 0;
   notasEstudiante      = [];
   audioBlobsEstudiante = {};
@@ -867,11 +869,11 @@ fetch('data/' + _leccion + '/dialogo_' + _leccion + '.json')
     var btnIniciar          = document.getElementById('btn-iniciar');
     var textoIniciarOriginal = btnIniciar.textContent;
     btnIniciar.disabled     = true;
-    btnIniciar.textContent  = 'Cargando…';
-    precargarImagenes().then(function(){
+    btnIniciar.textContent  = 'Bajando la conversación…';
+    precargarImagenes(function(p){ btnIniciar.textContent = 'Bajando la conversación… ' + p + ' %'; if(dimensionesImagen[fondoActualUrl] && !_escenaWrap.classList.contains('con-ratio')){ aplicarRatioEscena(); if(avatarElegido) repartirAltos(); } }).then(function(){
       // Si el alumno eligió personaje antes de que cargara el fondo, la
       // proporción no se pudo aplicar entonces: aplicarla ahora.
-      aplicarRatioEscena(); reposicionarTodo();
+      aplicarRatioEscena(); reposicionarTodo(); if(avatarElegido) repartirAltos();
       btnIniciar.disabled    = false;
       btnIniciar.textContent = textoIniciarOriginal;
     });

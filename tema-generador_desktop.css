@@ -75,14 +75,13 @@
     margin-bottom: 12px;
   }
 
-  /* Mantenemos la fila horizontal deslizable también en desktop */
+  /* Las opciones bajan de renglón, igual que en el celular (27-dic-2026) */
   .celdas {
     display: flex;
     flex-direction: row;
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    flex-wrap: wrap;
     gap: 12px;
-    padding-bottom: 10px;
+    padding-bottom: 4px;
   }
 
   .celda {

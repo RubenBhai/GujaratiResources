@@ -136,3 +136,6 @@
   #screen-fin #btn-finalizar { grid-area: btn1; }
   #screen-fin .btn-sec { grid-area: btn2; }
 }
+
+/* 27-dic-2026 */
+@media (min-width:1024px) { #screen-c .wrap { grid-template-areas: "score" "title" "ronda" "letters" "prompt" "btns"; grid-template-rows:auto; row-gap:12px; } #c-ronda { grid-area:ronda; } .match-btn { max-height:34vh; width:100%; } }

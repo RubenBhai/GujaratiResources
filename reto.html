@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -19,7 +19,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" href="#" onclick="history.back(); return false;">← Salir</a>
-  <a class="nav-btn home" id="nav-home" href="index.html" aria-label="Inicio">🏠</a>
+  <a class="nav-btn home" id="nav-home" href="contenido.html" aria-label="Menú principal">🏠</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <span class="nav-btn nav-phantom">&nbsp;</span>
 </nav>
@@ -73,11 +73,12 @@
     <h2>Reconoce letras y vocales</h2>
     <p class="lead" id="n1-instruccion"></p>
     <div class="texto-frame gu" id="n1-texto"></div>
-    <p class="sesion-info">Toca cada etiqueta cada vez que encuentres ese elemento en el texto</p>
-    <div class="etiquetas" id="n1-etiquetas"></div>
-    <div class="btn-row">
-      <button class="btn-sec" onclick="resetConteos('n1')">🔄 Reiniciar</button>
-      <button class="btn-main" onclick="verificar(1)">Verificar</button>
+    <div class="n1-abajo">
+      <div class="etiquetas" id="n1-etiquetas"></div>
+      <div class="btn-row">
+        <button class="btn-sec" onclick="resetConteos('n1')">🔄 Reiniciar</button>
+        <button class="btn-main" onclick="verificar(1)">Verificar</button>
+      </div>
     </div>
     <button class="btn-sec" onclick="goTo('s-inicio')">← Menú de niveles</button>
   </div>
@@ -107,6 +108,7 @@
     <h2>Pronuncia letras y palabras</h2>
     <p class="lead" id="n3-instruccion"></p>
     <div class="pronuncia-lista" id="n3-lista"></div>
+    <button class="btn-sec" id="n3-micro" hidden onclick="n3ConMicro()">🎙 Quiero grabar mi voz</button>
     <button class="btn-main" id="btn-verificar-n3" onclick="verificarN3()">Verificar</button>
     <button class="btn-sec" onclick="goTo('s-inicio')">← Menú de niveles</button>
   </div>
@@ -121,13 +123,9 @@
       <button type="button" class="btn-escuchar-reto" id="n4-play" onclick="n4Reproducir()">🎧 Escuchar</button>
     </div>
     <div class="build-dictado vacia" id="n4-build"></div>
+    <div class="fi-aviso" id="n4-feedback" role="status"></div>
     <div class="bank-dictado" id="n4-bank"></div>
-    <button class="btn-comprobar-reto" id="n4-comprobar" onclick="n4Comprobar()">Comprobar</button>
-    <button class="btn-limpiar-reto" id="n4-limpiar" onclick="n4Limpiar()">🔄 Limpiar</button>
-    <button class="btn-comprobar-reto" id="n4-reintentar" onclick="n4Reintentar()" style="display:none;">🔁 Reintentar</button>
-    <button class="btn-limpiar-reto" id="n4-saltar" onclick="n4Saltar()" style="display:none;">⏭️ Saltar</button>
-    <div class="pregunta-feedback" id="n4-feedback"></div>
-    <button class="btn-sec" onclick="goTo('s-inicio')">← Menú de niveles</button>
+    <div class="fi-barra" id="n4-acciones"></div>
   </div>
 
   <!-- NIVEL 5 -->
@@ -190,6 +188,8 @@
       <div class="resultado-msg"   id="res-msg"></div>
       <div class="resultado-pct"   id="res-pct"></div>
       <div class="resultado-detalle" id="res-detalle"></div>
+      <button type="button" class="btn-audio-ref res-oir" id="res-oir" hidden onclick="playAudioRef('n2', 1.0)">🔊 Oír otra vez</button>
+      <div id="res-texto" hidden><p class="sesion-info">Aquí están:</p><div class="texto-frame gu" id="res-texto-gu"></div></div>
     </div>
     <button class="btn-main" id="btn-siguiente-sesion" onclick="siguienteSesion()">Siguiente sesión →</button>
     <button class="btn-sec"  id="btn-cambiar-nivel"    onclick="goTo('s-inicio')">← Menú de niveles</button>
@@ -202,6 +202,7 @@
 <audio id="sfx"></audio>
 
 <script src="fichas.js"></script>
+<script src="micro.js"></script>
 <script src="reto.js"></script>
 
 <script src="ultima_posicion.js"></script>

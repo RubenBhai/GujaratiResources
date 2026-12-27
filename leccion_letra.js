@@ -39,10 +39,10 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     document.getElementById('q1-letra').textContent   = actual.consonante;
     document.getElementById('q2-detalle').innerHTML = '<p>' + (actual.detalle || '') + '</p>';
-    // La tarjeta lleva al mismo sitio que "Siguiente" (la plana), para no saltarse planas ni vocales
-    document.getElementById('frame-cuadrantes').onclick = function(){ window.location.href = actual.plana || siguienteUrl; };
+    // Tocar la letra la repite; solo «Siguiente» pasa de pantalla (27-dic-2026: antes llevaba a la plana y muchos se la saltaban sin querer)
+    document.getElementById('frame-cuadrantes').onclick = function(){ document.getElementById('btn-escuchar').click(); };
 
-    document.getElementById('nav-home').href    = data.home;
+    document.getElementById('nav-home').href    = 'contenido.html';
     document.getElementById('nav-palabras').href = data.ir_a_palabras;
 
     var siguienteUrl = (idx < total)
@@ -60,7 +60,6 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     document.getElementById('btn-practicar').href       = 'reto_flash.html?json=' + actual.reto_flash_json;
     document.getElementById('btn-siguiente').href       = actual.plana;
-    document.getElementById('btn-siguiente-leccion').href = data.siguiente_leccion;
 
     var btnNota = document.getElementById('btn-nota-especial');
     if(actual.nota_especial){

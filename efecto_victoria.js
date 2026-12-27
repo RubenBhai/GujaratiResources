@@ -9,7 +9,7 @@
 
      <script src="efecto_victoria.js"></script>
      ...
-     revisarVictoria(resultado.porcentaje, data.sonido_victoria, data.programa_efecto_victoria, _leccion);
+     revisarVictoria(resultado.porcentaje, data.sonido_victoria, data.programa_efecto_victoria, _leccion, function(){ …lo que suena después… });
 
    Convención que debe cumplir el archivo del efecto (ej. data/pinata.js):
    debe definir una función global llamada exactamente ejecutarEfectoVictoria(),
@@ -21,16 +21,21 @@
 
 var UMBRAL_VICTORIA = 80;
 
-function revisarVictoria(porcentaje, sonidoUrl, nombrePrograma, leccionFolder) {
-  if (typeof porcentaje !== 'number' || porcentaje < UMBRAL_VICTORIA) return;
-  if (!nombrePrograma || !leccionFolder) return; // sin programa o sin lección, no hay qué cargar
+/* despues (opcional, 27-dic-2026): lo que suena luego (el nombre de la letra). Antes sonaban a la vez y la música lo tapaba. */
+function revisarVictoria(porcentaje, sonidoUrl, nombrePrograma, leccionFolder, despues) {
+  var dicho = false, voz = despues && document.getElementById('player'), luego = function(){ if (!dicho && despues) { dicho = true; if (voz) voz.muted = false; despues(); } };
+  if (typeof porcentaje !== 'number' || porcentaje < UMBRAL_VICTORIA) return luego();
+  if (!nombrePrograma || !leccionFolder) return luego(); // sin programa o sin lección, no hay qué cargar
 
   if (sonidoUrl) {
+    /* iPhone: un audio solo puede sonar más tarde si su primer play() fue dentro del toque. Se le da permiso ahora, en silencio */
+    if (voz) try { voz.muted = true; if (!voz.getAttribute('src')) voz.src = sonidoUrl; var q = voz.play(); if (q && q.then) q.then(function(){ if (!dicho) { voz.pause(); voz.muted = false; } }, function(){ voz.muted = false; }); } catch (e) { voz.muted = false; }
     try {
       var audio = new Audio(sonidoUrl);
-      audio.play().catch(function(){});
-    } catch (e) {}
-  }
+      audio.onended = luego; audio.onerror = luego; setTimeout(luego, 4000);   // si la música no termina o no carga, la letra suena igual
+      audio.play().catch(luego);
+    } catch (e) { luego(); }
+  } else luego();
 
   var url = 'data/' + nombrePrograma + '.js';
   // Si este mismo efecto ya se cargó en la página, reutilizarlo en vez de

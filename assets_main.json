@@ -7,19 +7,24 @@
       "size": 3813
     },
     {
+      "url": "ampliar.js",
+      "lastModified": 1798405003141,
+      "size": 3690
+    },
+    {
       "url": "aprende.html",
-      "lastModified": 1798393277504,
-      "size": 5337
+      "lastModified": 1798405003146,
+      "size": 5105
     },
     {
       "url": "aprende.js",
-      "lastModified": 1798317695087,
-      "size": 25785
+      "lastModified": 1798405003147,
+      "size": 25883
     },
     {
       "url": "backwards.html",
-      "lastModified": 1798393277505,
-      "size": 2634
+      "lastModified": 1798405003147,
+      "size": 2610
     },
     {
       "url": "backwards.js",
@@ -53,13 +58,13 @@
     },
     {
       "url": "cantar_jw.html",
-      "lastModified": 1798393277507,
-      "size": 3262
+      "lastModified": 1798405003148,
+      "size": 3258
     },
     {
       "url": "cantar_jw.js",
-      "lastModified": 1798317695093,
-      "size": 4649
+      "lastModified": 1798405003149,
+      "size": 4642
     },
     {
       "url": "clases.html",
@@ -83,18 +88,18 @@
     },
     {
       "url": "compone.html",
-      "lastModified": 1798398479110,
-      "size": 2002
+      "lastModified": 1798405003150,
+      "size": 1942
     },
     {
       "url": "compone.js",
-      "lastModified": 1798317695096,
-      "size": 7515
+      "lastModified": 1798405003150,
+      "size": 6699
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798398479111,
-      "size": 37953
+      "lastModified": 1798405003151,
+      "size": 37999
     },
     {
       "url": "contenido.js",
@@ -103,13 +108,13 @@
     },
     {
       "url": "contenido_modulo.html",
-      "lastModified": 1798317695098,
-      "size": 1990
+      "lastModified": 1798405003152,
+      "size": 1953
     },
     {
       "url": "contenido_modulo.js",
-      "lastModified": 1798377345557,
-      "size": 9660
+      "lastModified": 1798405003153,
+      "size": 9748
     },
     {
       "url": "continuar.js",
@@ -153,23 +158,28 @@
     },
     {
       "url": "dictado.html",
-      "lastModified": 1798398479121,
-      "size": 2416
+      "lastModified": 1798405003154,
+      "size": 2131
     },
     {
       "url": "dictado.js",
-      "lastModified": 1798339542131,
-      "size": 11610
+      "lastModified": 1798405003155,
+      "size": 8911
     },
     {
       "url": "efecto_victoria.js",
-      "lastModified": 1794605400257,
-      "size": 2781
+      "lastModified": 1798405003156,
+      "size": 3710
     },
     {
       "url": "en_frases.js",
       "lastModified": 1797892338387,
       "size": 4378
+    },
+    {
+      "url": "escena_alto.js",
+      "lastModified": 1798405003142,
+      "size": 5352
     },
     {
       "url": "especial_a_abierta_vs_cerrada.html",
@@ -218,13 +228,13 @@
     },
     {
       "url": "fichas.js",
-      "lastModified": 1798398479108,
-      "size": 3029
+      "lastModified": 1798405003156,
+      "size": 12890
     },
     {
       "url": "frases.html",
-      "lastModified": 1798317695160,
-      "size": 1494
+      "lastModified": 1798405003157,
+      "size": 1457
     },
     {
       "url": "frases.js",
@@ -233,8 +243,8 @@
     },
     {
       "url": "frases_backwards.html",
-      "lastModified": 1798393277519,
-      "size": 2139
+      "lastModified": 1798405003158,
+      "size": 2102
     },
     {
       "url": "frases_backwards.js",
@@ -253,8 +263,8 @@
     },
     {
       "url": "frases_compone.html",
-      "lastModified": 1798393277520,
-      "size": 1925
+      "lastModified": 1798405003159,
+      "size": 1888
     },
     {
       "url": "frases_compone.js",
@@ -263,8 +273,8 @@
     },
     {
       "url": "frases_dictado.html",
-      "lastModified": 1798393277520,
-      "size": 2327
+      "lastModified": 1798405003159,
+      "size": 2290
     },
     {
       "url": "frases_dictado.js",
@@ -273,8 +283,8 @@
     },
     {
       "url": "frases_flex.html",
-      "lastModified": 1798393277521,
-      "size": 2216
+      "lastModified": 1798405003160,
+      "size": 2179
     },
     {
       "url": "frases_flex.js",
@@ -288,8 +298,8 @@
     },
     {
       "url": "frases_hub.html",
-      "lastModified": 1798317695162,
-      "size": 1367
+      "lastModified": 1798405003161,
+      "size": 1330
     },
     {
       "url": "frases_hub.js",
@@ -298,8 +308,8 @@
     },
     {
       "url": "frases_karaoke.html",
-      "lastModified": 1798393277522,
-      "size": 2022
+      "lastModified": 1798405003162,
+      "size": 1985
     },
     {
       "url": "frases_karaoke.js",
@@ -313,8 +323,8 @@
     },
     {
       "url": "frases_presenta.html",
-      "lastModified": 1798393277523,
-      "size": 1256
+      "lastModified": 1798405003162,
+      "size": 1219
     },
     {
       "url": "frases_presenta.js",
@@ -323,8 +333,8 @@
     },
     {
       "url": "frases_pronuncia.html",
-      "lastModified": 1798393277523,
-      "size": 1523
+      "lastModified": 1798405003163,
+      "size": 1486
     },
     {
       "url": "frases_pronuncia.js",
@@ -333,8 +343,8 @@
     },
     {
       "url": "frases_reto.html",
-      "lastModified": 1798393277524,
-      "size": 5166
+      "lastModified": 1798405003164,
+      "size": 5129
     },
     {
       "url": "frases_reto.js",
@@ -348,8 +358,8 @@
     },
     {
       "url": "generador.html",
-      "lastModified": 1798393277525,
-      "size": 2135
+      "lastModified": 1798405003165,
+      "size": 2111
     },
     {
       "url": "generador.js",
@@ -368,18 +378,18 @@
     },
     {
       "url": "guia_navegacion.css",
-      "lastModified": 1794605400262,
-      "size": 4108
+      "lastModified": 1798405003165,
+      "size": 5419
     },
     {
       "url": "guia_navegacion.html",
-      "lastModified": 1798317695165,
-      "size": 3287
+      "lastModified": 1798405003166,
+      "size": 3232
     },
     {
       "url": "guia_navegacion.js",
-      "lastModified": 1798377345559,
-      "size": 7490
+      "lastModified": 1798405003167,
+      "size": 9101
     },
     {
       "url": "guia_navegacion_common.css",
@@ -408,143 +418,148 @@
     },
     {
       "url": "juego.html",
-      "lastModified": 1798393277527,
-      "size": 3698
+      "lastModified": 1798405003168,
+      "size": 3857
     },
     {
       "url": "juego.js",
-      "lastModified": 1798317695167,
-      "size": 11342
+      "lastModified": 1798405003168,
+      "size": 14261
     },
     {
       "url": "leccion_fin.html",
-      "lastModified": 1798393277528,
-      "size": 3237
+      "lastModified": 1798405003169,
+      "size": 3243
     },
     {
       "url": "leccion_fin.js",
-      "lastModified": 1798346295214,
-      "size": 9507
+      "lastModified": 1798405003170,
+      "size": 9480
     },
     {
       "url": "leccion_intro.html",
-      "lastModified": 1798393277528,
-      "size": 1514
+      "lastModified": 1798405003171,
+      "size": 1594
     },
     {
       "url": "leccion_intro.js",
-      "lastModified": 1798317695168,
-      "size": 8170
+      "lastModified": 1798405003172,
+      "size": 8414
     },
     {
       "url": "leccion_letra.html",
-      "lastModified": 1798393277529,
-      "size": 2251
+      "lastModified": 1798405003173,
+      "size": 2139
     },
     {
       "url": "leccion_letra.js",
-      "lastModified": 1798317695169,
-      "size": 4602
+      "lastModified": 1798405003174,
+      "size": 4563
     },
     {
       "url": "leccion_loader.html",
-      "lastModified": 1798317695170,
-      "size": 2812
+      "lastModified": 1798405003175,
+      "size": 3024
     },
     {
       "url": "leccion_loader.js",
-      "lastModified": 1798317695171,
-      "size": 14947
+      "lastModified": 1798405003176,
+      "size": 16412
     },
     {
       "url": "leccion_notas.html",
-      "lastModified": 1798393277530,
-      "size": 1468
+      "lastModified": 1798405003177,
+      "size": 1520
     },
     {
       "url": "leccion_notas.js",
-      "lastModified": 1798317695172,
-      "size": 16533
+      "lastModified": 1798405003178,
+      "size": 17325
     },
     {
       "url": "leccion_palabra.html",
-      "lastModified": 1798393277531,
-      "size": 3100
+      "lastModified": 1798405003178,
+      "size": 2949
     },
     {
       "url": "leccion_palabra.js",
-      "lastModified": 1798339542132,
-      "size": 7741
+      "lastModified": 1798405003179,
+      "size": 8691
     },
     {
       "url": "leccion_palabra_fin.html",
-      "lastModified": 1795810621224,
-      "size": 2240
+      "lastModified": 1798405003180,
+      "size": 2258
     },
     {
       "url": "leccion_palabra_fin.js",
-      "lastModified": 1798317695173,
-      "size": 2705
+      "lastModified": 1798405003181,
+      "size": 2696
     },
     {
       "url": "leccion_palabra_intro.html",
-      "lastModified": 1798393277531,
-      "size": 1863
+      "lastModified": 1798405003182,
+      "size": 1881
     },
     {
       "url": "leccion_palabra_intro.js",
-      "lastModified": 1798317695174,
-      "size": 2590
+      "lastModified": 1798405003183,
+      "size": 2597
     },
     {
       "url": "leccion_pensarEnGUJ.html",
-      "lastModified": 1797905622045,
-      "size": 2384
+      "lastModified": 1798405003184,
+      "size": 2421
     },
     {
       "url": "leccion_pensarEnGUJ.js",
-      "lastModified": 1798317695174,
-      "size": 3619
+      "lastModified": 1798405003185,
+      "size": 3626
     },
     {
       "url": "leccion_plana.html",
-      "lastModified": 1798393277532,
-      "size": 2416
+      "lastModified": 1798405003187,
+      "size": 2471
     },
     {
       "url": "leccion_plana.js",
-      "lastModified": 1798317695175,
-      "size": 11905
+      "lastModified": 1798405003188,
+      "size": 11967
     },
     {
       "url": "leccion_vocal.html",
-      "lastModified": 1798393277533,
-      "size": 4661
+      "lastModified": 1798405003188,
+      "size": 4306
     },
     {
       "url": "leccion_vocal.js",
-      "lastModified": 1798317695176,
-      "size": 17490
+      "lastModified": 1798405003189,
+      "size": 17974
     },
     {
       "url": "lectura.html",
-      "lastModified": 1798393277534,
-      "size": 2796
+      "lastModified": 1798405003190,
+      "size": 3389
     },
     {
       "url": "lectura.js",
-      "lastModified": 1798317695177,
-      "size": 12520
+      "lastModified": 1798405003190,
+      "size": 13439
     },
     {
       "url": "main_loader.html",
-      "lastModified": 1794604187596,
-      "size": 2289
+      "lastModified": 1798405003191,
+      "size": 2199
     },
     {
       "url": "main_loader.js",
       "lastModified": 1794605400281,
       "size": 6415
+    },
+    {
+      "url": "micro.js",
+      "lastModified": 1798405003143,
+      "size": 4875
     },
     {
       "url": "nav_atras.js",
@@ -560,6 +575,11 @@
       "url": "novedades.js",
       "lastModified": 1798377345560,
       "size": 6561
+    },
+    {
+      "url": "parte.js",
+      "lastModified": 1798405003144,
+      "size": 2959
     },
     {
       "url": "pfd.html",
@@ -583,13 +603,13 @@
     },
     {
       "url": "piensa.html",
-      "lastModified": 1798398479125,
-      "size": 2830
+      "lastModified": 1798405003192,
+      "size": 2910
     },
     {
       "url": "piensa.js",
-      "lastModified": 1798317695179,
-      "size": 16549
+      "lastModified": 1798405003193,
+      "size": 16068
     },
     {
       "url": "practica - copia.html",
@@ -598,13 +618,13 @@
     },
     {
       "url": "practica.html",
-      "lastModified": 1798393277536,
-      "size": 1942
+      "lastModified": 1798405003193,
+      "size": 2144
     },
     {
       "url": "practica.js",
-      "lastModified": 1798317695179,
-      "size": 12970
+      "lastModified": 1798405003194,
+      "size": 13374
     },
     {
       "url": "real.html",
@@ -633,38 +653,43 @@
     },
     {
       "url": "repaso.html",
-      "lastModified": 1798393277540,
-      "size": 1252
+      "lastModified": 1798405003195,
+      "size": 1261
     },
     {
       "url": "repaso.js",
-      "lastModified": 1797390515854,
-      "size": 9062
+      "lastModified": 1798405003196,
+      "size": 9072
     },
     {
       "url": "reto.html",
-      "lastModified": 1798398479125,
-      "size": 10390
+      "lastModified": 1798405003196,
+      "size": 10252
     },
     {
       "url": "reto.js",
-      "lastModified": 1798317695181,
-      "size": 37608
+      "lastModified": 1798405003197,
+      "size": 35729
     },
     {
       "url": "reto_flash.html",
-      "lastModified": 1798398479126,
-      "size": 4293
+      "lastModified": 1798405003198,
+      "size": 4335
     },
     {
       "url": "reto_flash.js",
-      "lastModified": 1798398479127,
-      "size": 23573
+      "lastModified": 1798405003199,
+      "size": 24164
     },
     {
       "url": "romanizar.js",
-      "lastModified": 1798393277503,
-      "size": 24481
+      "lastModified": 1798405003199,
+      "size": 24504
+    },
+    {
+      "url": "seguir.js",
+      "lastModified": 1798405003144,
+      "size": 2401
     },
     {
       "url": "server.js",
@@ -673,8 +698,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798398479127,
-      "size": 22219
+      "lastModified": 1798405003200,
+      "size": 26193
     },
     {
       "url": "tarjetas.html",
@@ -703,8 +728,8 @@
     },
     {
       "url": "tema-aprende.css",
-      "lastModified": 1794604187605,
-      "size": 11386
+      "lastModified": 1798405003202,
+      "size": 12843
     },
     {
       "url": "tema-aprende_desktop.css",
@@ -728,8 +753,8 @@
     },
     {
       "url": "tema-cantar-jw.css",
-      "lastModified": 1794604187608,
-      "size": 5513
+      "lastModified": 1798405003202,
+      "size": 5450
     },
     {
       "url": "tema-cantar-jw_desktop.css",
@@ -748,8 +773,8 @@
     },
     {
       "url": "tema-contenido.css",
-      "lastModified": 1794605400290,
-      "size": 12241
+      "lastModified": 1798405003203,
+      "size": 13047
     },
     {
       "url": "tema-contenido_desktop.css",
@@ -758,8 +783,8 @@
     },
     {
       "url": "tema-contenido_modulo.css",
-      "lastModified": 1794605400291,
-      "size": 7633
+      "lastModified": 1798405003204,
+      "size": 7828
     },
     {
       "url": "tema-contenido_modulo_desktop.css",
@@ -780,6 +805,11 @@
       "url": "tema-dictado_desktop.css",
       "lastModified": 1794604187612,
       "size": 1714
+    },
+    {
+      "url": "tema-escena.css",
+      "lastModified": 1798405003145,
+      "size": 7150
     },
     {
       "url": "tema-especial_a_abierta_vs_cerrada.css",
@@ -813,13 +843,13 @@
     },
     {
       "url": "tema-generador.css",
-      "lastModified": 1794605400294,
-      "size": 10508
+      "lastModified": 1798405003205,
+      "size": 11033
     },
     {
       "url": "tema-generador_desktop.css",
-      "lastModified": 1794604187615,
-      "size": 4093
+      "lastModified": 1798405003205,
+      "size": 3902
     },
     {
       "url": "tema-index.css",
@@ -833,28 +863,28 @@
     },
     {
       "url": "tema-juego.css",
-      "lastModified": 1794604187616,
-      "size": 13163
+      "lastModified": 1798405003206,
+      "size": 14130
     },
     {
       "url": "tema-juego_desktop.css",
-      "lastModified": 1794605400294,
-      "size": 3848
+      "lastModified": 1798405003207,
+      "size": 4102
     },
     {
       "url": "tema-leccion_fin.css",
-      "lastModified": 1797878720928,
-      "size": 11308
+      "lastModified": 1798405003208,
+      "size": 12284
     },
     {
       "url": "tema-leccion_fin_desktop.css",
-      "lastModified": 1794604187618,
-      "size": 2070
+      "lastModified": 1798405003209,
+      "size": 2526
     },
     {
       "url": "tema-leccion_intro.css",
-      "lastModified": 1794605400296,
-      "size": 8519
+      "lastModified": 1798405003209,
+      "size": 9073
     },
     {
       "url": "tema-leccion_intro_desktop.css",
@@ -863,8 +893,8 @@
     },
     {
       "url": "tema-leccion_letra.css",
-      "lastModified": 1794605400298,
-      "size": 7238
+      "lastModified": 1798405003210,
+      "size": 8119
     },
     {
       "url": "tema-leccion_letra_desktop.css",
@@ -873,13 +903,13 @@
     },
     {
       "url": "tema-leccion_loader.css",
-      "lastModified": 1794604187620,
-      "size": 4501
+      "lastModified": 1798405003211,
+      "size": 5053
     },
     {
       "url": "tema-leccion_palabra.css",
-      "lastModified": 1794605400299,
-      "size": 8239
+      "lastModified": 1798405003212,
+      "size": 9144
     },
     {
       "url": "tema-leccion_palabra_desktop.css",
@@ -918,8 +948,8 @@
     },
     {
       "url": "tema-leccion_plana.css",
-      "lastModified": 1797538607594,
-      "size": 6666
+      "lastModified": 1798405003212,
+      "size": 7341
     },
     {
       "url": "tema-leccion_plana_desktop.css",
@@ -928,8 +958,8 @@
     },
     {
       "url": "tema-leccion_vocal.css",
-      "lastModified": 1797538607596,
-      "size": 9934
+      "lastModified": 1798405003213,
+      "size": 11302
     },
     {
       "url": "tema-leccion_vocal_desktop.css",
@@ -968,8 +998,8 @@
     },
     {
       "url": "tema-practica.css",
-      "lastModified": 1794605400307,
-      "size": 6386
+      "lastModified": 1798405003214,
+      "size": 7405
     },
     {
       "url": "tema-practica_desktop.css",
@@ -983,8 +1013,8 @@
     },
     {
       "url": "tema-reto-flash.css",
-      "lastModified": 1798398479129,
-      "size": 15239
+      "lastModified": 1798405003214,
+      "size": 15618
     },
     {
       "url": "tema-reto-flash_desktop.css",
@@ -993,13 +1023,13 @@
     },
     {
       "url": "tema-reto.css",
-      "lastModified": 1794604187642,
-      "size": 15778
+      "lastModified": 1798405003215,
+      "size": 17413
     },
     {
       "url": "tema-reto_desktop.css",
-      "lastModified": 1794605400308,
-      "size": 7419
+      "lastModified": 1798405003216,
+      "size": 8097
     },
     {
       "url": "tema-tarjetas.css",
@@ -1028,8 +1058,8 @@
     },
     {
       "url": "tema-video-jw.css",
-      "lastModified": 1794604187644,
-      "size": 5555
+      "lastModified": 1798405003217,
+      "size": 5495
     },
     {
       "url": "tema-video-jw_desktop.css",
@@ -1083,33 +1113,33 @@
     },
     {
       "url": "video.html",
-      "lastModified": 1798393277548,
-      "size": 3098
+      "lastModified": 1798405003218,
+      "size": 3936
     },
     {
       "url": "video.js",
-      "lastModified": 1798317695185,
-      "size": 26753
+      "lastModified": 1798405003219,
+      "size": 27246
     },
     {
       "url": "video_interactivo.html",
-      "lastModified": 1798393277548,
-      "size": 4971
+      "lastModified": 1798405003220,
+      "size": 5740
     },
     {
       "url": "video_interactivo.js",
-      "lastModified": 1798317695186,
-      "size": 36020
+      "lastModified": 1798405003220,
+      "size": 38986
     },
     {
       "url": "video_jw.html",
-      "lastModified": 1798393277549,
-      "size": 2337
+      "lastModified": 1798405003221,
+      "size": 2333
     },
     {
       "url": "video_jw.js",
-      "lastModified": 1798317695187,
-      "size": 5115
+      "lastModified": 1798405003221,
+      "size": 5108
     },
     {
       "url": "ya_estudie.js",
@@ -1188,8 +1218,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798398479120,
-      "size": 10959
+      "lastModified": 1798405003153,
+      "size": 11556
     },
     {
       "url": "data/petalos.js",

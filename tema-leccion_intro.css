@@ -277,8 +277,7 @@ h1 {
 
 /* ── RESPONSIVE ── */
 @media (max-width: 480px) {
-  /* padding-bottom: deja sitio al botón flotante de música para que no tape el botón principal */
-  body { animation: none; padding-bottom: 84px; }
+  body { animation: none; padding-bottom: 24px; }
   .nav-bar { margin: 10px 10px 0; padding: 6px; gap: 2px; }
   .nav-btn { padding: 10px 10px; letter-spacing: 0; min-width: 44px; justify-content: center; }
   /* Tabla de 4 columnas ("Resumen"): que quepa a 360-390px; a 320px, scroll interno en vez de recorte */
@@ -294,3 +293,9 @@ h1 {
 @media (max-width: 340px) {
   .nav-btn { padding: 10px 6px; }
 }
+
+
+/* 27-dic-2026: la música ya no flota encima del texto: va arriba, junto a «Cómo suena» */
+.intro-ayudas { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; padding: 10px 14px 0; }
+.intro-ayudas .ay-barra { display: flex; width: auto; margin: 0; padding: 0; } .intro-ayudas .ay-barra[hidden] { display: none; }
+.intro-ayudas #musicToggle { position: static; order: 2; width: auto; height: auto; min-height: 36px; padding: 0 14px; border-radius: 999px; font: 600 .86rem/1 'Source Sans 3', system-ui, sans-serif; background: transparent; box-shadow: none; border: 1px solid rgba(190,138,58,.65); color: inherit; }

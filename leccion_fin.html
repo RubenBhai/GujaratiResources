@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -16,7 +16,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" id="nav-anterior" href="#">← Anterior</a>
-  <a class="nav-btn home" id="nav-home" href="#">🏠 Inicio</a>
+  <a class="nav-btn home" id="nav-home" aria-label="Menú principal" href="contenido.html">🏠 Menú</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <span class="nav-btn disabled">Siguiente →</span>
 </nav>
@@ -29,13 +29,19 @@
 
   <p class="subtitle" id="subtitle"></p>
 
-  <a class="btn-sec" id="btn-repetir" href="#">← Repetir lección</a>
+  <a class="btn-fin" id="btn-siguiente-leccion" href="#">Siguiente lección →</a>
 
-  <div class="aprendido-box">
-    <div class="aprendido-label">✨ Lo que aprendiste</div>
+  <div class="proxima-box">
+    <div class="proxima-label">📚 En la siguiente lección</div>
+    <div class="proxima-texto" id="proxima-texto"></div>
+    <div class="proxima-letras" id="proxima-letras"></div>
+  </div>
+
+  <details class="aprendido-box">
+    <summary>✨ Ver lo que aprendiste</summary>
     <div class="aprendido-letras" id="letras-aprendidas"></div>
     <table class="aprendido-tabla" id="tabla-aprendido"></table>
-  </div>
+  </details>
 
   <div class="kahevat-box" id="kahevat-box" hidden>
     <div class="kahevat-label">🪔 કહેવત · Refrán de la lección</div>
@@ -54,15 +60,10 @@
     <div class="abre-lista" id="abre-lista"></div>
     <a class="abre-mas" id="abre-mas" href="contenido.html#carril" hidden></a>
   </div>
-  <div class="proxima-box">
-    <div class="proxima-label">📚 En la siguiente lección</div>
-    <div class="proxima-texto" id="proxima-texto"></div>
-    <div class="proxima-letras" id="proxima-letras"></div>
-  </div>
-
-  <a class="btn-fin" id="btn-siguiente-leccion" href="#">Siguiente lección →</a>
 
   <a class="btn-sec" id="btn-tip" href="tip.html">💡 Ver el tip de La Atalaya de esta semana</a>
+
+  <a class="btn-repetir" id="btn-repetir" href="#">Repetir esta lección</a>
 
 </div>
 

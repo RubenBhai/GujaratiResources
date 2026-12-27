@@ -34,10 +34,42 @@
     ['.obs b[lang=gu], .es > [lang=gu], .chip [lang=gu], p b[lang=gu]', 'i']
   ];
   /* textos que viven en varias piezas: [contenedor, qué leer, dónde poner la línea] */
-  var JUNTAS = [['#kfrase', '.kgu', '#kfrase'], ['#parrafo-contenedor', '.segmento.activo', '#escena-lectura']];
+  var JUNTAS = [['#kfrase', '.kgu', '#kfrase'], ['#parrafo-contenedor', '.segmento.activo', '#sub-suena-ancla']];
   /* explicaciones donde el gujarati está escrito sin marca, en medio del español: se agrega detrás de cada trozo */
   var CORRIDO = '.cv-txt, .cv-nota, .dm-sec-nota, .cu-caja p, .ft > span:not(.gu):not(.peq), .bq-caja, .es-p, .es-ojo, .info-box p, .nota-texto, .abre-sub';
-  var SUELTA = { leccion_palabra: ['#img-palabra[alt]', '.frame-vocab-audio-top'], video: ['.burbuja.visible:not(.saliente) .gu-texto', '#subtitulos'], video_interactivo: ['.burbuja.visible:not(.saliente) .gu-texto', '#subtitulos'], practica: ['.dialogue-line.active .gujarati-text', '.gujarati-frame'] };   // [texto, después de quién]; en «Aprende palabras» la palabra es el texto alternativo de su imagen: la nota 💡 trae más gujarati
+  /* 27-dic-2026 (recorrido de estudiante, con el ✓ de Rubén): en la introducción y en las notas la ayuda no va dentro de la frase, sino chica y en su propio renglón debajo.
+     En las tablas, solo si la fila no trae ya su columna de sonido. */
+  var PARRAFO = PAG === 'leccion_notas' ? '.nota-texto' : PAG === 'leccion_intro' ? '.info-box, .table-wrap' : '';
+  function piezas(b) {
+    var L = [], w = D.createTreeWalker(b, 4), n, m, re = /[\u0a80-\u0aff\u200c\u200d][\u0a80-\u0aff\u200c\u200d ,]*[\u0a80-\u0aff\u200c\u200d]/g;
+    while ((n = w.nextNode())) {
+      if (n.parentElement.closest('.suena') || b.matches('.info-box p') && n.parentElement.matches('.info-box p > span:not([class])')) continue; re.lastIndex = 0;
+      while ((m = re.exec(n.data))) { var t = m[0].trim(), tras = n.data.slice(m.index + m[0].length) + (n.nextSibling ? n.nextSibling.textContent : n.parentElement !== b && n.parentElement.nextSibling ? n.parentElement.nextSibling.textContent : ''); if (t.split(/[ ,]+/).some(esPalabra) && L.indexOf(t) < 0 && !/^\s*[+=]/.test(tras) && !yaEscrita(t, tras)) L.push(t); }
+    }
+    return L;
+  }
+  function yaEscrita(t, tras) {   // «નિ (ni)», «ક્ષા (kshaa)»: la fila ya dice cómo suena; «શુદ્ધ (puro)» no: eso es lo que significa
+    var m = tras.match(/^\s*\(\s*['"]?([a-z]+)\d?['"]?\s*[,)]/); if (!m) return false;
+    function hueso(x) { return x.normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase().replace(/ch/g, 'c').replace(/kh/g, 'k').replace(/th/g, 't').replace(/dh/g, 'd').replace(/bh/g, 'b').replace(/gh/g, 'g').replace(/jh?/g, 'll').replace(/[aeiouhy]/g, '').replace(/v/g, ''); }
+    return /(aa|ii|uu)/.test(m[1]) || hueso(m[1]) === hueso(R(t));
+  }
+  function parrafos() {
+    if (!PARRAFO) return 0; var n = 0;
+    D.querySelectorAll(PARRAFO).forEach(function (c) {
+      var tabla = c.matches('.table-wrap'), B = tabla ? c.querySelectorAll('td') : c.querySelectorAll('p, li'), suena = tabla && /suena|sonido|pronun/i.test([].map.call(c.querySelectorAll('th'), function (h) { return h.textContent; }).join(' '));
+      [].forEach.call(B.length ? B : [c], function (b) {
+        var L = piezas(b); if (tabla && b.classList.contains('gu') && (suena || /\+/.test(b.textContent))) L = [];
+        if (!tabla) { var card = c.closest('.nota-card'), ya = card ? [].map.call(card.querySelectorAll('.nota-gu, .ejemplo-gu'), function (g) { return texto(g); }) : []; L = L.filter(function (t) { return ya.indexOf(t) < 0; }); }
+        var k = L.join('|'); if (b.__suena && b.__suena.isConnected && b.__suena.getAttribute('data-de') === k) { n++; return; }
+        if (b.__suena) { b.__suena.remove(); b.__suena = null; } if (!L.length) return;
+        var s = D.createElement('span'); s.className = 'suena suena-p'; s.lang = 'gu-Latn'; s.setAttribute('data-de', k);
+        L.forEach(function (t, i) { if (i) s.append(' · '); var r = min(R(t).replace(/[.]$/, ''), t); if (L.length > 1) { var g = D.createElement('span'); g.className = 'suena-g'; g.lang = 'gu'; g.textContent = t; s.append(g, ' '); } var x = D.createElement('b'); x.textContent = r; s.append(x); });
+        b.appendChild(s); b.__suena = s; n++;
+      });
+    });
+    return n;
+  }
+  var SUELTA = { leccion_palabra: ['#img-palabra[alt]', '.frame-vocab-audio-top'], video: ['.burbuja.visible:not(.saliente) .gu-texto', '#sub-suena-ancla'], video_interactivo: ['.burbuja.visible:not(.saliente) .gu-texto', '#sub-suena-ancla'], practica: ['.dialogue-line.active .gujarati-text', '.gujarati-frame'] };   // [texto, después de quién]; en «Aprende palabras» la palabra es el texto alternativo de su imagen: la nota 💡 trae más gujarati
 
   /* Las lecciones de letras se quedan como están (Rubén, 27-dic): allí la જ se escribe «ja» y la હ «ha». Para no confundirlas, estas tres llevan una aclaración. */
   var ACLARA = { 'હ': ['j', 'jamón', 'હું'], 'જ': ['ll', 'lluvia', 'જીવન'], 'ઝ': ['ll', 'lluvia', 'ઝાડ'] };
@@ -90,16 +122,18 @@
     return /^[\s"'’»]*\(\s*['"]?([a-zṭḍṇḷ-]*(aa|ii|uu|ⁿ|jh|kh|gh|th|dh|bh)[a-zṭḍṇḷⁿ-]*|h[aeiou]n?)['"]?\s*[,)]/.test(t);
   }
   function repasar() {
-    var hechos = new Set(), n = 0;
+    var hechos = new Set(), n = parrafos();
     REGLAS.forEach(function (g) {
       D.querySelectorAll(g[0]).forEach(function (el) {
         if (hechos.has(el)) return; hechos.add(el); if (g[1] === 'x') { el.querySelectorAll('.gu').forEach(function (h) { hechos.add(h); }); return; }
+        if (PARRAFO && el.closest(PARRAFO) && !(PAG === 'leccion_intro' && g[0] === '.info-box p > span:not([class])')) return;
         if (el.closest('.suena, [data-sin-suena]') || g[1] === 'i' && el.parentElement && el.parentElement.closest('.gu')) return;
         var real = el.querySelector(':scope > .real'); if (real) { el = real; hechos.add(el); }
         poner(el, g[1]); if (el.__suena) n++;
       });
     });
     D.querySelectorAll(CORRIDO).forEach(function (el) {
+      if (PARRAFO && el.closest(PARRAFO)) return;
       [].slice.call(el.childNodes).forEach(function (t) {
         if (t.nodeType !== 3 || !/[\u0a80-\u0aff]/.test(t.data) || t.__visto === t.data) return;
         var re = /[\u0a80-\u0aff\u200c\u200d][\u0a80-\u0aff\u200c\u200d ,]*[\u0a80-\u0aff\u200c\u200d]|[\u0a80-\u0aff]/g, m, fin = t;
@@ -138,9 +172,11 @@
     var tocar = HTMLMediaElement.prototype.play;
     HTMLMediaElement.prototype.play = function () { try { ajustar(this); if (this.tagName === 'AUDIO' && !NO_VOZ.test(this.src)) mostrar('lento'); } catch (e) {} return tocar.apply(this, arguments); };
   }
-  var CON_AUDIO = /^(tarjetas|tip|bloques|cualva|dialogos|transforma|pfd|pfd_repaso|aprende|compone|generador|piensa|repaso|leccion_notas|video|video_interactivo|dictado|backwards|reto|juego|leccion_letra|leccion_vocal|leccion_plana|reto_flash|frases_(presenta|dictado|flex|compone|backwards|reto)|especial_.*)$/;
+  var CON_AUDIO = /^(tarjetas|tip|bloques|cualva|dialogos|transforma|pfd|pfd_repaso|aprende|compone|generador|piensa|repaso|leccion_notas|video|video_interactivo|dictado|backwards|reto|juego|leccion_letra|leccion_plana|reto_flash|frases_(presenta|dictado|flex|compone|backwards|reto)|especial_.*)$/;
 
+  window.SuenaComo = function (t) { return crear('b', t); };   // para medir cuánto ocupa (escena_alto.js)
   /* ── los botones ── */
+  window.AudioLento = { mostrar: function () { if (barra || D.readyState !== 'loading') mostrar('lento'); else D.addEventListener('DOMContentLoaded', function () { mostrar('lento'); }); } };
   var barra, B = {};
   function mostrar(cual) { if (!barra) armar(); if (B[cual]) { B[cual].hidden = false; barra.hidden = false; if (cual === 'suena') B.clase.hidden = false; } }
   function pintar() {
@@ -165,6 +201,7 @@
     '.suena,.frase-rom{font-family:"Suena","Source Sans 3",system-ui,sans-serif}' +
     '.suena{font-weight:400;font-style:normal;letter-spacing:0;text-transform:none;color:inherit;-webkit-text-fill-color:currentColor;opacity:.82;line-height:1.4;white-space:pre-line}' +
     '.suena b{font-weight:600;color:inherit}.suena small{font-size:.86em;opacity:.8}.suena-b,.suena-c{display:block}.suena-b{font-size:1rem;margin:4px 0 6px}.barra-inner>.suena,.dialogue-line .suena{text-align:center}.suena-br{display:inline!important}.suena-br:before{content:"\\A";white-space:pre}.sin-suena .suena-br{display:none!important}.suena-c{font-size:.82rem;margin:1px 0 2px}.suena-i{font-size:.9em;font-style:italic;margin-left:.25em}' +
+    '.suena-p{display:block;font-size:15px!important;font-weight:400;line-height:1.5;margin-top:6px;opacity:.92}td>.suena{display:block;font-size:15px!important;line-height:1.35}.suena-g{font-family:"Noto Serif Gujarati",serif;opacity:.85}html{touch-action:manipulation}' +
     '.ay-aclara{display:block;text-align:center;font-size:1.05rem;line-height:1.5;margin:14px auto 16px;max-width:34em;opacity:1}.ay-aclara .ay-gu{font-family:"Noto Serif Gujarati",serif;font-size:1.15em}' +
     '.sin-suena .suena,.sin-suena .frase-rom{display:none!important}' +
     '.ay-barra{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:10px 16px 0;margin:0 auto;width:100%;box-sizing:border-box}.ay-barra[hidden],.ay-b[hidden]{display:none!important}' +

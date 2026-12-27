@@ -145,3 +145,7 @@
 .nav-phantom { opacity:0; pointer-events:none; }
 .nav-oculto  { display:none; }
 .error-carga { text-align:center; color:var(--ink-soft); padding:40px; }
+
+/* 27-dic-2026: el botón de la lección que toca va arriba, junto al título */
+.lec-sub, .lec-sub strong { font-size: 1rem; }
+.intro-header .btn-empezar { margin-top: 8px; max-width: 460px; }

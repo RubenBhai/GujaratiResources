@@ -135,6 +135,11 @@
     grid-row: 1 / span 2;
   }
 
+  /* Nivel 1 (27-dic-2026): los contadores y los botones van juntos, debajo del texto */
+  .n1-abajo { grid-column: 2; grid-row: 3 / span 4; align-self: start; position: static; background: none; padding: 0; }
+  #s-n1 .n1-abajo .btn-row { max-width: none; margin-top: 0; }
+  #n1-texto { font-size: 1.7rem; max-height: 56vh; overflow-y: auto; margin-bottom: 0 !important; }
+
   #n1-etiquetas, #n2-etiquetas {
     grid-row: 3 / span 4;
     align-self: start;
@@ -289,3 +294,5 @@
   }
   
 }
+/* 27-dic-2026: si el resultado es alto, que se vea desde arriba */
+@media (min-width:1024px) { .wrap { justify-content:safe center; } #s-resultado .texto-frame { max-height:34vh; overflow-y:auto; } #s-resultado .resultado-card { padding:22px 28px; } #s-resultado .resultado-emoji { font-size:3rem; } }

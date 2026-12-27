@@ -9,8 +9,6 @@
   document.getElementById('link-palabras').href    = 'leccion_palabra_intro.html?leccion=' + _lec;
 
   document.getElementById('link-juego-a').href = 'juego.html?leccion=' + _lec;
-  document.getElementById('link-juego-b').href = 'juego.html?leccion=' + _lec + '&fase=b';
-  document.getElementById('link-juego-c').href = 'juego.html?leccion=' + _lec + '&fase=c';
 
   document.getElementById('link-practica').href =
     'practica.html?modulo=' + _partes[0] + '.' + _partes[1] + '&leccion=' + _partes[2];
@@ -27,7 +25,7 @@
   /* ── Visibilidad controlada por JSON ── */
   var SECCIONES = {
     'tema-alfabeto': ['link-consonantes', 'link-vocales', 'link-palabras'],
-    'tema-juegos':   ['link-juego-a', 'link-juego-b', 'link-juego-c'],
+    'tema-juegos':   ['link-juego-a'],
     'tema-practica': ['link-practica'],
     'tema-pensar':   ['link-aprende', 'link-compone', 'link-lectura', 'link-reto', 'link-pensar', 'link-generar', 'link-dialogo']
   };
@@ -94,6 +92,24 @@
     el.textContent = (P.completa(_lec) ? '✔ Terminaste esta lección' : 'Vas avanzando') + (c.hechas ? ' · ' + c.hechas + ' de ' + c.total + ' actividades ✓' : '');
   }
   setTimeout(marcas, 0); window.addEventListener('pageshow', marcas);
+  /* «Aquí vas»: la parte donde quedó */
+  function aquiVas(){
+    var P = window.Progreso, g = P && P.lugar(_lec), c = g && P.partes(g.url); c = c && c.clave.replace(/^juego:.*/, 'juego:a'); if(!c) return;
+    document.querySelectorAll('.guia-container .link-item').forEach(function(a){ var p = P.partes(a.getAttribute('href') || ''); a.classList.toggle('gn-aqui', !!p && p.clave === c); });
+  }
+  setTimeout(aquiVas, 0);
+  /* Saltar a la otra lección (27-dic-2026): estaba pegado a «Siguiente» en cada letra, y un toque equivocado sacaba de la lección. Aquí, y con una pregunta antes */
+  fetch('data/' + _folder + '/leccion_letra_' + _folder + '.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    var u = d && d.siguiente_leccion, m = u && u.match(/leccion=([\d.]+R?)/), b = document.getElementById('saltar-leccion'); if(!m || !b) return;
+    var n = /R$/.test(m[1]) ? 'al repaso del módulo ' + m[1].replace(/\.R$/, '') : 'a la lección ' + m[1];
+    b.textContent = '⏭ Saltar ' + n; b.hidden = false;
+    b.onclick = function(){
+      if(window.Progreso && Progreso.completa(_lec)){ location.href = u; return; }
+      var c = document.createElement('div'); c.className = 'gn-pregunta'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-modal', 'true');
+      c.innerHTML = '<div><h3></h3><p>Todavía no terminas esta. Puedes volver cuando quieras: lo que hiciste queda guardado.</p><button type="button">Quedarme en esta</button><button type="button">Sí, saltar</button></div>';
+      c.querySelector('h3').textContent = '¿Saltar ' + n + '?'; var x = c.querySelectorAll('button'); x[0].onclick = function(){ c.remove(); }; x[1].onclick = function(){ location.href = u; }; document.body.appendChild(c); x[0].focus({ preventScroll: true });
+    };
+  }).catch(function(){});
   function novedades(){   // «✨ Lo nuevo en esta lección», para quien ya la estudió; cada línea se va al abrirla
     var N = window.Novedades, cont = document.querySelector('.guia-container'), viejo = document.getElementById('nv-mapa'); if(!N || !cont) return;
     N.cargar().then(function(){

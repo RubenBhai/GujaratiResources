@@ -129,7 +129,7 @@ function bShowCard(){
 
   card.innerHTML = htmlConSignificado(item, 1.8);
   if(bCardBaseFont===null) bCardBaseFont = parseFloat(getComputedStyle(card).fontSize);
-  card.style.fontSize = (item.letter.length>=4 ? bCardBaseFont*0.6 : bCardBaseFont)+'px';
+  caber(card, bCardBaseFont);
   card.classList.remove('reveal');
   ans.textContent=''; ans.classList.remove('visible');
 
@@ -143,6 +143,16 @@ function bShowCard(){
   }); });
   bTimer = setTimeout(function(){ bReveal(item); }, 2000);
 }
+
+/* La letra se achica solo si no cabe a lo ancho (27-dic-2026). Antes bastaba con 4 signos: justo las sílabas nuevas con letra unida salían al 60 % */
+function caber(caja, tam){
+  var g = caja.querySelector('.guj-card-content > div'), w; if(!g) return;
+  caja.style.fontSize = tam + 'px'; g.style.cssText = 'white-space:nowrap;display:inline-block';
+  w = caja.clientWidth - 24; if(g.offsetWidth > w && w > 0) caja.style.fontSize = Math.floor(tam * w / g.offsetWidth) + 'px';
+}
+
+/* Tocar la tarjeta repite el audio; solo «Siguiente» pasa a la otra */
+function bOir(){ if(bTimer){ clearTimeout(bTimer); bTimer = null; } bReveal(bQueue[bIdx]); }
 
 function bReveal(item){
   document.getElementById('b-card').classList.add('reveal');
@@ -202,10 +212,10 @@ function cShowRound(){
     var btn       = document.createElement('button');
     btn.className = 'match-btn';
     btn.id        = 'mb-'+i;
-    if(pool[i].letter.length>=4) btn.style.fontSize='3rem';
     btn.innerHTML = htmlConSignificado(pool[i], 1.2);
     btn.onclick   = (function(idx){ return function(){ matchTap(idx); }; })(i);
     cont.appendChild(btn);
+    caber(btn, parseFloat(getComputedStyle(btn).fontSize));
   }
   document.getElementById('c-prompt').innerHTML='&nbsp;';
   var rondaIdx = cIdx;   /* si la ronda ya cambió (acierto rápido) o se salió de C (← Volver), no reproducir */
@@ -447,7 +457,7 @@ function mostrarResultadoFinal(){
     var pct=Math.round((cScore/C_ROUNDS)*100), ev=evalMsgJuego(pct);
     document.getElementById('res-emoji').textContent=ev.emoji;
     document.getElementById('res-msg').textContent  =ev.msg;
-    document.getElementById('res-pct').textContent  ='Correctas: '+cScore+' / '+C_ROUNDS+' ('+pct+'%)';
+    document.getElementById('res-pct').textContent  ='Acertaste '+cScore+' de '+C_ROUNDS+' a la primera';
   } else {
     document.getElementById('res-emoji').textContent='🎉';
     document.getElementById('res-msg').textContent  ='¡Bien hecho!';

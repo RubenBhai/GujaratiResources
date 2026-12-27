@@ -103,7 +103,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     }, 350);
 
     document.getElementById('nav-anterior').onclick = function(){ history.back(); return false; };
-    document.getElementById('nav-home').href    = 'leccion_intro.html?leccion=' + _leccionRaw;
+    document.getElementById('nav-home').href    = 'contenido.html';
     document.getElementById('btn-repetir').href = 'leccion_intro.html?leccion=' + _leccionRaw;
     document.getElementById('nav-mapa').href    = 'guia_navegacion.html?leccion=' + _leccionRaw;
 

@@ -127,3 +127,10 @@ a, button { transition:all 0.25s ease; }
 
 /* ── ERROR DE CARGA ── */
 .error-carga { text-align:center; color:var(--ink-soft); padding:40px; }
+
+
+/* ── 27-dic-2026 · el cuadro para escribir se ajusta al alto del teléfono: «Evaluar» y «Continuar» se ven siempre ── */
+@media (max-width:700px) and (max-height:820px) { body { padding-bottom:8px; } .wrap { padding-top:14px; gap:12px; } .bottom-actions { padding-bottom:10px; } .frame-img { max-width:min(340px, calc(100vh - 400px)); } }
+@media (max-width:700px) and (max-height:700px) { .wrap { padding-top:10px; gap:10px; } .info-box { padding:8px 14px; font-size:.98rem; } .info-box br { display:none; } .frame-img { max-width:min(340px, calc(100vh - 340px)); } }
+
+@media (max-width:700px) { .bottom-actions { max-width:min(340px, calc(100% - 40px)); } }

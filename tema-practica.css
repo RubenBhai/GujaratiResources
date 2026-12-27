@@ -192,3 +192,10 @@
     opacity: 0.75;
     margin-right: 2px;
   }
+
+
+/* 27-dic-2026 */
+.aviso-sin-micro { display:none; text-align:center; font-size:1.05rem; margin:8px 0; } .aviso-sin-micro button { background:none; border:none; color:inherit; text-decoration:underline; text-underline-offset:3px; font:inherit; min-height:44px; cursor:pointer; }
+.sin-micro .aviso-sin-micro { display:block; } .sin-micro .btn-record, .sin-micro .btn-play-self { display:none; }
+@media (max-width:700px) { body { padding:8px 14px 12px; } .top-bar { padding:6px 0; } header { padding-bottom:10px; margin-bottom:12px; } .dialogue-line { padding:14px 16px; } .gujarati-frame { min-height:110px; margin-bottom:8px; } .nav-row { margin-top:12px; } .spanish-text { margin-bottom:12px; } .btn { font-size:.95rem; } .btn-next-practice { background:#4A6B53; color:#fff; } }
+@media (max-width:700px) and (max-height:700px) { .subtitle-row > span:first-child, .subtitle-row .separador, .speed-label { display:none; } h1 { font-size:1.15rem; } .gujarati-frame { min-height:84px; } .speed-bar { margin-top:6px; } }

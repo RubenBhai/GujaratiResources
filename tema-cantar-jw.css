@@ -92,3 +92,5 @@ h1 { font-family:'Fraunces',serif; font-size:1.7rem; text-align:center; line-hei
 .btn-main:hover { background:var(--verde-h); }
 
 .error-carga { text-align:center; color:var(--ink-soft); padding:40px; }
+
+.chip-es { font-size: 1rem; }

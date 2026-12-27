@@ -21,8 +21,9 @@ if(navGuia && modulo && leccion){
   navGuia.href = 'guia_navegacion.html?leccion=' + modulo + '.' + leccion;
 }
 
-function setSpeed(speed){
+function setSpeed(speed, callado){
   currentSpeed = speed;
+  if(callado !== true) try { localStorage.setItem('audio_lento', speed < 1 ? '1' : '0'); } catch(e) {}   // la misma memoria que «Audio lento»
   masterPlayer.playbackRate = speed;
   document.querySelectorAll('.btn-speed').forEach(btn => btn.classList.remove('active'));
   const labels = { 0.75: '🐢 0.75x', 1.0: '▶ 1x', 1.25: '⚡ 1.25x' };
@@ -30,6 +31,8 @@ function setSpeed(speed){
     if(btn.innerText === labels[speed]) btn.classList.add('active');
   });
 }
+
+try { if(localStorage.getItem('audio_lento') === '1') setSpeed(0.75, true); } catch(e) {}
 
 if(!modulo || !leccion){
   document.getElementById('theater').innerHTML =
@@ -146,7 +149,7 @@ function construirInterfaz(leccionData){
       + `<p class="eval-transcripcion" id="trans-${lineId}"></p>`
       + `<p class="eval-consejo" id="consejo-${lineId}"></p>`
       + `</div>`
-      + `<div class="nav-row">${btnBack}${btnPrev}${btnNext}</div>`;
+      + `<div class="nav-row">${total > 1 ? btnPrev : btnBack}${btnNext}</div>`   // «← Atrás» ya está arriba;
 
     theater.appendChild(div);
   });
@@ -208,7 +211,7 @@ function toggleRecord(lineId, fraseObjetivo){
     if(recordingLineId === lineId){ recordingLineId = null; return; }
   }
   recordingLineId = lineId;
-  navigator.mediaDevices.getUserMedia({ audio: true }).then(stream => {
+  Micro.abrir(sinMicro).then(stream => {
     mediaRecorder = new MediaRecorder(stream);
     audioChunks[lineId] = [];
     mediaRecorder.ondataavailable = e => {
@@ -225,10 +228,13 @@ function toggleRecord(lineId, fraseObjetivo){
     mediaRecorder.start();
     btn.innerHTML = '🛑 Detener';
     btn.classList.add('recording');
-  }).catch(() => {
-    alert('Verifica los permisos de tu micrófono en los ajustes del dispositivo.');
-  });
+  }).catch(() => { recordingLineId = null; });   // el aviso lo da micro.js
 }
+
+/* Sin micrófono: escuchar y repetir, sin botones que no sirven */
+function sinMicro(){ document.body.classList.toggle('sin-micro', Micro.sin); }
+function conMicro(){ Micro.con(); sinMicro(); }
+sinMicro();
 
 function playRecorded(lineId){
   const playBtn = document.getElementById(`play-${lineId}`);
@@ -236,7 +242,7 @@ function playRecorded(lineId){
     selfPlayer.src = playBtn.dataset.url;
     selfPlayer.load();
     selfPlayer.play().catch(() => {
-      alert('Asegúrate de que el switch físico de silencio de tu dispositivo no esté activado.');
+      Micro.decir('Si no te oyes, quita el modo silencio del teléfono.');
     });
   }
 }
@@ -278,7 +284,7 @@ function enviarAlTeatroIA(audioBase64, mimeType, fraseObjetivo, lineId){
   })
   .catch(err => {
     console.error('Error conectando al backend:', err);
-    alert('Hubo un detalle al recibir la nota de Gemini. Inténtalo de nuevo.');
+    Micro.decir('No hubo conexión para darte la nota. Prueba otra vez.');
   })
   .finally(() => {
     if(spinner) spinner.style.display = 'none';

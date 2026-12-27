@@ -12,7 +12,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     var empezarUrl = data.empezar || ('leccion_palabra.html?leccion=' + _leccionRaw + '&item=1');
 
-    document.getElementById('nav-home').href     = data.home;
+    document.getElementById('nav-home').href     = 'contenido.html';
     document.getElementById('nav-anterior').href = data.anterior;
     document.getElementById('nav-empezar').href  = empezarUrl;
     document.getElementById('btn-empezar').href  = empezarUrl;

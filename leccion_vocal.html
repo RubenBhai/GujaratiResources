@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -16,7 +16,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" id="nav-anterior" href="#">&larr; Anterior</a>
-  <a class="nav-btn home" id="nav-home" href="#" aria-label="Inicio">&#127968;</a>
+  <a class="nav-btn home" id="nav-home" href="contenido.html" aria-label="Menú principal">&#127968;</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <a class="nav-btn" id="nav-palabras" href="#">Ir a palabras</a>
 </nav>
@@ -70,29 +70,20 @@
 <!-- tipo: vocal -->
 <div class="bottom-actions" id="bottom-vocal" style="display:none;">
   <button class="btn-sec btn-sec-btn" id="btn-escuchar-vocal">&#128266; Escuchar</button>
-  <div class="btn-row">
-    <a class="btn-sec btn-flex" id="btn-sigleccion-vocal" href="#">&#9197; Sig. lección</a>
-    <a class="btn-fin btn-flex btn-mt0" id="btn-siguiente-vocal" href="#">Siguiente &rarr;</a>
-  </div>
+  <a class="btn-fin btn-mt0" id="btn-siguiente-vocal" href="#">Siguiente &rarr;</a>
 </div>
 
 <!-- tipo: matra -->
 <div class="bottom-actions" id="bottom-matra" style="display:none;">
   <a class="btn-fin btn-fin-sindoor btn-mt0" id="btn-nota-especial" href="#" style="display:none;">&#128161; &iexcl;Nota especial!</a>
-  <div class="btn-row">
-    <a class="btn-sec btn-flex" id="btn-sigleccion-matra" href="#">&#9197; Sig. lección</a>
-    <a class="btn-fin btn-flex btn-mt0" id="btn-siguiente-matra" href="#">Siguiente &rarr;</a>
-  </div>
+  <a class="btn-fin btn-mt0" id="btn-siguiente-matra" href="#">Siguiente &rarr;</a>
 </div>
 
 <!-- tipo: con_matra -->
 <div class="bottom-actions" id="bottom-conmatra" style="display:none;">
   <button class="btn-sec btn-sec-btn btn-mt0" id="btn-secuencia"></button>
   <a class="btn-fin btn-fin-sindoor btn-mt0" id="btn-practicar-cm" href="#">&#127908; A practicar la lectura</a>
-  <div class="btn-row">
-    <a class="btn-sec btn-flex" id="btn-sigleccion-cm" href="#">&#9197; Sig. lección</a>
-    <a class="btn-fin btn-flex btn-mt0" id="btn-siguiente-cm" href="#">Siguiente &rarr;</a>
-  </div>
+  <a class="btn-fin btn-mt0" id="btn-siguiente-cm" href="#">Siguiente &rarr;</a>
 </div>
 
 <!-- tipo: plana -->
@@ -109,8 +100,10 @@
 <script src="suena.js"></script>
 <script src="efecto_victoria.js"></script>
 <script src="evaluacion_trazos.js"></script>
+<script src="ampliar.js"></script>
 <script src="leccion_vocal.js"></script>
 
+<script src="parte.js"></script>
 <script src="ultima_posicion.js"></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -16,7 +16,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" href="#" onclick="history.back(); return false;">← Salir</a>
-  <a class="nav-btn home" href="index.html" aria-label="Inicio">🏠</a>
+  <a class="nav-btn home" href="contenido.html" aria-label="Menú principal">🏠</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <span class="nav-btn nav-phantom">&nbsp;</span>
 </nav>
@@ -32,10 +32,11 @@
     <div class="stat-box">
       <div class="stat-item"><span class="stat-num" id="stat-nuevos">0</span><span class="stat-label">Por aprender</span></div>
       <div class="stat-item"><span class="stat-num" id="stat-repaso">0</span><span class="stat-label">Para repasar</span></div>
-      <div class="stat-item"><span class="stat-num" id="stat-dominados">0</span><span class="stat-label">Dominados</span></div>
+      <div class="stat-item"><span class="stat-num" id="stat-dominados">0</span><span class="stat-label">Ya las sabes</span></div>
     </div>
+    <p class="subtitle al-dia" id="al-dia" hidden></p>
     <button class="btn-main" id="btn-empezar" onclick="empezarSesion()">Empezar →</button>
-    <button class="btn-sec" onclick="reiniciarProgreso()">🔄 Reiniciar mi progreso</button>
+    <button class="btn-reiniciar" onclick="reiniciarProgreso()">Borrar mi progreso y empezar de cero</button>
   </div>
 
   <!-- APRENDER (plantar) -->
@@ -94,13 +95,10 @@
   <div class="screen" id="screen-fin">
     <div class="trophy">🏆</div>
     <h2>¡Sesión completada!</h2>
-    <div class="resumen-box">
-      <div class="resumen-row"><span>Ítems practicados</span><span class="val" id="fin-practicados">0</span></div>
-      <div class="resumen-row"><span>Aciertos</span><span class="val" id="fin-aciertos">0</span></div>
-      <div class="resumen-row"><span>Dominados en total</span><span class="val" id="fin-dominados">0</span></div>
-    </div>
-    <button class="btn-main" onclick="location.reload()">Seguir aprendiendo →</button>
-    <a class="btn-sec" href="#" onclick="history.back(); return false;">Volver al menú</a>
+    <p class="fin-frase" id="fin-frase"></p>
+    <p class="subtitle" id="fin-cuando"></p>
+    <a class="btn-main" id="fin-pasos" href="#">Volver a los pasos finales →</a>
+    <button class="btn-sec" id="fin-seguir" onclick="location.reload()">Seguir aprendiendo</button>
   </div>
 
 </div>

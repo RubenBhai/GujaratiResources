@@ -142,8 +142,7 @@ function configurarCanvasPlana(img, segmentosJSON, sonidoVictoria, programaEfect
                        pistaParaPlana(seg, trazos, res, canvas.clientWidth),
                        res.porcentaje >= UMBRAL_VICTORIA);
       yaEvaluado = true;
-      document.getElementById('btn-escuchar-plana').click();
-      revisarVictoria(res.porcentaje, sonidoVictoria, programaEfectoVictoria, _leccion);
+      revisarVictoria(res.porcentaje, sonidoVictoria, programaEfectoVictoria, _leccion, function(){ document.getElementById('btn-escuchar-plana').click(); });
     };
 
     btnVer.style.display = '';
@@ -227,8 +226,9 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     var total  = pasos.length;
     var idx    = Math.min(Math.max(_item, 1), total);
     var actual = pasos[idx - 1];
+    if(actual.tipo !== 'matra' && window.AudioLento) AudioLento.mostrar();   /* en las láminas no suena nada: sin botón «Audio lento» */
 
-    document.getElementById('nav-home').href    = data.home;
+    document.getElementById('nav-home').href    = 'contenido.html';
     document.getElementById('nav-palabras').href = data.ir_a_palabras;
     document.getElementById('nav-anterior').href = (idx > 1)
       ? ('leccion_vocal.html?leccion=' + _leccionRaw + '&item=' + (idx - 1))
@@ -248,12 +248,11 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       document.getElementById('q1-vocal').textContent       = actual.gujarati;
       document.getElementById('q2-vocal').innerHTML = '<p>' + (actual.detalle || '') + '</p>';
       document.getElementById('frame-vocal').style.display  = '';
-      document.getElementById('frame-vocal').onclick = function(){ window.location.href = siguienteUrl; };
+      document.getElementById('frame-vocal').onclick = function(){ document.getElementById('btn-escuchar-vocal').click(); };   // tocarla la repite; solo «Siguiente» avanza
 
       var btnEsc = document.getElementById('btn-escuchar-vocal');
       btnEsc.onclick = function(){ playSimple(actual.audio, btnEsc, '&#128266; Escuchar'); };
       document.getElementById('btn-siguiente-vocal').href  = siguienteUrl;
-      document.getElementById('btn-sigleccion-vocal').href = data.siguiente_leccion;
       document.getElementById('bottom-vocal').style.display = '';
 
       setTimeout(function(){ player.src = actual.audio; player.play().catch(function(){}); }, 400);
@@ -266,11 +265,10 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       var img = document.getElementById('img-380');
       img.src = actual.imagen; img.alt = 'Matra ' + actual.matra;
       img.onerror = function(){ img.style.opacity = '0.3'; img.title = 'Imagen no encontrada'; };
-      img.onclick = function(){ window.location.href = siguienteUrl; };
       document.getElementById('frame-380').style.display = '';
+      Ampliar.poner(document.getElementById('frame-380'), img);   // ⛶, y tocar la lámina la agranda
 
       document.getElementById('btn-siguiente-matra').href  = siguienteUrl;
-      document.getElementById('btn-sigleccion-matra').href = data.siguiente_leccion;
 
       var btnNota = document.getElementById('btn-nota-especial');
       if(actual.nota_especial){
@@ -297,7 +295,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       });
       var frameEq = document.getElementById('frame-conmatra');
       frameEq.style.display = '';
-      frameEq.onclick = function(){ window.location.href = siguienteUrl; };
+      frameEq.onclick = function(){ btnSec.click(); };   // tocarlas repite la secuencia; solo «Siguiente» avanza
       // Palabras largas (p.ej. નમસ્તે): si alguna no cabe en su celda, pasar a la versión compacta.
       // Se mide otra vez al cargar la fuente gujarati, que cambia los anchos.
       function ajustarEcuaciones(){
@@ -316,7 +314,11 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       var btnSec    = document.getElementById('btn-secuencia');
       btnSec.innerHTML = textoBase;
       var seqIdx = 0;
+      /* La casilla que suena se enciende (27-dic-2026). Si hay menos audios que casillas (1.4.3, જ્ઞ), no se puede saber cuál es: no se enciende ninguna */
+      var parejas = eqs.length === actual.audios_secuencia.length;
+      function encender(i){ frameEq.querySelectorAll('.eq-celda').forEach(function(c, k){ c.classList.toggle('suena-ya', parejas && k === i); }); }
       function reproducirSiguiente(){
+        encender(seqIdx);
         if(seqIdx >= actual.audios_secuencia.length){
           btnSec.classList.remove('playing');
           btnSec.innerHTML = textoBase;
@@ -327,7 +329,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
         player.playbackRate = 1.0;
         player.onended = function(){
           seqIdx++;
-          setTimeout(function(){ if(miSeq === seqToken) reproducirSiguiente(); }, 350);
+          setTimeout(function(){ if(miSeq === seqToken) reproducirSiguiente(); }, 850);   /* antes 350 ms: iban pegadas */
         };
         // Si un audio no carga, se corta la secuencia y se restaura el botón
         // (solo si sigue siendo la secuencia vigente: un AbortError de una pulsación anterior no cuenta)
@@ -348,7 +350,6 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
       document.getElementById('btn-practicar-cm').href   = 'reto_flash.html?json=' + actual.reto_flash_json;
       document.getElementById('btn-siguiente-cm').href   = siguienteUrl;
-      document.getElementById('btn-sigleccion-cm').href  = data.siguiente_leccion;
       document.getElementById('bottom-conmatra').style.display = '';
 
     /* ── plana ── */

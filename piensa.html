@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -14,7 +14,7 @@
 
 <nav class="nav-bar">
   <a class="nav-btn" href="#" onclick="history.back(); return false;">← Salir</a>
-  <a class="nav-btn home" href="index.html" aria-label="Inicio">🏠</a>
+  <a class="nav-btn home" href="contenido.html" aria-label="Menú principal">🏠</a>
   <a class="nav-btn" id="nav-mapa" href="#" title="Mapa del Curso">🧭</a>
   <span class="nav-btn nav-phantom">&nbsp;</span>
 </nav>
@@ -36,8 +36,9 @@
     <div class="estimulo-zona" id="estimulo-zona"></div>
     <div class="pregunta-zona" id="pregunta-zona">
       <div class="pregunta-enunciado" id="preg-enunciado"></div>
-      <div class="pregunta-widget"    id="preg-widget" style="width:100%; display:flex; flex-direction:column; align-items:center; gap:18px;"></div>
-      <div class="feedback" id="feedback"></div>
+      <div class="fi-aviso" id="feedback" role="status"></div>
+      <div class="pregunta-widget"    id="preg-widget" style="width:100%; display:flex; flex-direction:column; align-items:center; gap:14px;"></div>
+      <div class="fi-barra" id="acciones" hidden></div>
     </div>
   </div>
 
@@ -61,6 +62,7 @@
 <script src="romanizar.js"></script>
 <script src="suena.js"></script>
 <script src="fichas.js"></script>
+<script src="seguir.js"></script>
 <script src="piensa.js"></script>
 
 <script src="ultima_posicion.js"></script>

@@ -18,6 +18,7 @@ document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _le
 
 let TOTAL = 0;
 let S_BLOQUES = -1;   // número de la pantalla de bloques (-1: esta lección no tiene)
+let N_NOTAS = 0;      // cuántas notas trae la lección
 let S_AMPLIAR = -1;   // número de la pantalla «Para ampliar» (-1: no sale)
 
 function ir(n){
@@ -25,7 +26,8 @@ function ir(n){
   document.getElementById('s' + n).classList.add('active');
   document.getElementById('top-fill').style.width = Math.round((n / (TOTAL - 1)) * 100) + '%';
   // En la pantalla de bloques la dirección lleva #bloques: al volver de un bloque («← Atrás») se abre aquí mismo.
-  var hash = (n === S_BLOQUES) ? '#bloques' : (n === S_AMPLIAR) ? '#ampliar' : '';
+  var hash = (n === S_BLOQUES) ? '#bloques' : (n === S_AMPLIAR) ? '#ampliar' : (n >= 1 && n <= N_NOTAS) ? '#n' + n : '';   // #n3: al volver de «¡Vamos a practicar!» se abre la misma nota
+  if(n > 1 && n <= N_NOTAS) Seguir.guardar('notas:' + _leccionRaw, { i: n }); else if(n > N_NOTAS || n === 1) Seguir.borrar('notas:' + _leccionRaw);
   if(location.hash !== hash){
     try { history.replaceState(null, '', location.pathname + location.search + hash); } catch(e) {}
   }
@@ -208,12 +210,12 @@ Promise.all([
     var deLeccion = ((todo[1] && todo[1].lecciones) || []).filter(function(x){ return x.leccion === _leccionRaw; })[0];
     var bloquesLeccion = (deLeccion && deLeccion.bloques) || [];
     document.getElementById('nav-salir').href    = data.salir;
-    document.getElementById('nav-home').href     = data.home;
+    document.getElementById('nav-home').href     = 'contenido.html';
     document.getElementById('nav-terminar').href = data.terminar || ('leccion_pensarEnGUJ.html?leccion=' + _leccionRaw);
     if(data.terminar_texto) document.getElementById('nav-terminar').textContent = data.terminar_texto;
 
     var notas      = data.notas;
-    var totalNotas = notas.length;
+    var totalNotas = notas.length; N_NOTAS = totalNotas;
     var amp = paraAmpliar();
     S_AMPLIAR = amp ? totalNotas + 1 : -1;
     S_BLOQUES = bloquesLeccion.length ? totalNotas + 1 + (amp ? 1 : 0) : -1;
@@ -321,6 +323,10 @@ Promise.all([
 
     if(location.hash === '#bloques' && S_BLOQUES > 0) ir(S_BLOQUES);   // vuelve de un bloque
     if(location.hash === '#oido') document.querySelectorAll('.screen').forEach(function(s){ if(s.textContent.indexOf('Así lo vas a oír') >= 0 && /^s\d+$/.test(s.id)) ir(+s.id.slice(1)); });   // desde Novedades (26-dic-2026)
+    var p = Seguir.leer('notas:' + _leccionRaw), aNota = location.hash.match(/^#n(\d+)$/);
+    if(p && !(p.i > 1 && p.i <= totalNotas)) p = null;
+    if(aNota) ir(Math.min(Math.max(p ? p.i : +aNota[1], 1), totalNotas));   // la última que miró
+    else if(!location.hash && p) Seguir.preguntar('Ibas por la nota ' + p.i + ' de ' + totalNotas + '. ¿Sigues por ahí?', function(){ ir(p.i); }, function(){ Seguir.borrar('notas:' + _leccionRaw); });
     if(location.hash === '#ampliar' && S_AMPLIAR > 0) ir(S_AMPLIAR);   // vuelve de un tema, una clase o un bloque
   })
   .catch(function(){
