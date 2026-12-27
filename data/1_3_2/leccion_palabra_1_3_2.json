@@ -13,7 +13,29 @@
       "imagen": "imagenes/Clase_1_1/img_maate.jpg",
       "pronunciacion": "મા-ટે<br>તમારા માટે = para usted",
       "audioH": "audios/clase_1_1/audio_h_maate.mp3",
-      "audioM": "audios/clase_1_1/audio_m_maate.mp3"
+      "audioM": "audios/clase_1_1/audio_m_maate.mp3",
+      "oraciones": [
+        {
+          "gu": "શા માટે મોડું થયું?",
+          "es": "¿Por qué se hizo tarde?",
+          "audio": "audios/bloques/blq_mate_2.mp3"
+        },
+        {
+          "gu": "આ પુસ્તિકા તમારા માટે છે.",
+          "es": "Este folleto es para usted.",
+          "audio": "audios/clase_1_1/frase_1_3_R_06.mp3"
+        },
+        {
+          "gu": "આવ, તારા માટે નાસ્તો બનાવું.",
+          "es": "Ven, te preparo algo de merendar.",
+          "audio": "audios/pfd/pfd_t3_d1_12.mp3"
+        },
+        {
+          "gu": "મેં તમારા માટે ચા બનાવી.",
+          "es": "Hice té para usted.",
+          "audio": "audios/cualva/cv_mate_lidhe_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "એટલે",
@@ -22,7 +44,29 @@
       "imagen": "imagenes/Clase_1_1/img_etle.jpg",
       "pronunciacion": "એટ-લે<br>એટલે કે = es decir",
       "audioH": "audios/clase_1_1/audio_h_etle.mp3",
-      "audioM": "audios/clase_1_1/audio_m_etle.mp3"
+      "audioM": "audios/clase_1_1/audio_m_etle.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈશ્વરનું રાજ્ય એટલે શું?",
+          "es": "¿Qué es el Reino de Dios?",
+          "audio": "audios/bloques/blq_etle_ke_2.mp3"
+        },
+        {
+          "gu": "પ્રચાર એટલે લોકોને ખુશખબર જણાવવી.",
+          "es": "Predicar es dar a conocer las buenas noticias a la gente.",
+          "audio": "audios/bloques/blq_etle_ke_5.mp3"
+        },
+        {
+          "gu": "હું બીમાર હતો, એટલે આવ્યો નહિ.",
+          "es": "Estaba enfermo, por eso no vine.",
+          "audio": "audios/bloques/blq_etle_1.mp3"
+        },
+        {
+          "gu": "અમે પરમ દિવસે આવીશું, એટલે કે સોમવારે.",
+          "es": "Vendremos pasado mañana, o sea, el lunes.",
+          "audio": "audios/bloques/blq_etle_ke_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "બધું",
@@ -31,7 +75,29 @@
       "imagen": "imagenes/Clase_1_1/img_badhu(m).jpg",
       "pronunciacion": "બ-ધું",
       "audioH": "audios/clase_1_1/audio_h_badhu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_badhu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_badhu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "બધું સહેલું હશે.",
+          "es": "Todo va a ser fácil.",
+          "audio": "audios/clase_1_1/nota_1_3_R_09.mp3"
+        },
+        {
+          "gu": "બધું સારું થશે.",
+          "es": "Todo va a salir bien.",
+          "audio": "audios/cualva/cv_hashe_thashe_e4.mp3"
+        },
+        {
+          "gu": "બધું યોજના પ્રમાણે થયું.",
+          "es": "Todo salió según el plan.",
+          "audio": "audios/cualva/cv_pramane_jevu_4.mp3"
+        },
+        {
+          "gu": "તો પછી આ બધું ક્યાંથી આવ્યું?",
+          "es": "Entonces, ¿de dónde vino todo esto?",
+          "audio": "audios/dialogos/dm_h5_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ધરતી",
@@ -40,7 +106,19 @@
       "imagen": "imagenes/Clase_1_1/img_dhartii.jpg",
       "pronunciacion": "ધર-તી<br>ધરતી પર = en la tierra",
       "audioH": "audios/clase_1_1/audio_h_dhartii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_dhartii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_dhartii.mp3",
+      "oraciones": [
+        {
+          "gu": "ધરતી પર કાયમ શાંતિ હશે.",
+          "es": "En la tierra habrá paz para siempre.",
+          "audio": "audios/clase_1_1/frase_1_3_R_07.mp3"
+        },
+        {
+          "gu": "આખી ધરતી એક સુંદર બાગ જેવી બનશે.",
+          "es": "Toda la tierra llegará a ser como un jardín hermoso.",
+          "audio": "audios/clase_1_1/frase_1_3_R_05.mp3"
+        }
+      ]
     },
     {
       "gujarati": "કેટલું",
@@ -49,7 +127,29 @@
       "imagen": "imagenes/Clase_1_1/img_ketlu(m).jpg",
       "pronunciacion": "કેટ-લું<br>કેટલો સમય? = ¿cuánto tiempo?",
       "audioH": "audios/clase_1_1/audio_h_ketlu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_ketlu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_ketlu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "વાહ! કેટલું સરસ!",
+          "es": "¡Vaya, qué bien!",
+          "audio": "audios/clase_1_1/dialogo_1_1_2_10.mp3"
+        },
+        {
+          "gu": "એ કેટલું જૂનું છે?",
+          "es": "¿Qué tan antigua es?",
+          "audio": "audios/dialogos/dm_h8_08.mp3"
+        },
+        {
+          "gu": "કેટલા પૈસા આપવા પડે?",
+          "es": "¿Cuánto hay que pagar?",
+          "audio": "audios/dialogos/dm_h9_f01.mp3"
+        },
+        {
+          "gu": "તમે તો કેટલું સરસ ગુજરાતી બોલો છો!",
+          "es": "¡Pero qué bien habla usted gujarati!",
+          "audio": "audios/clase_1_1/dialogo_1_4_R_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મોટું",
@@ -58,7 +158,29 @@
       "imagen": "imagenes/Clase_1_1/img_motu(m).jpg",
       "pronunciacion": "મો-ટું",
       "audioH": "audios/clase_1_1/audio_h_motu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_motu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_motu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "ખરેખર, એ મોટી વાત છે.",
+          "es": "De verdad, eso es admirable.",
+          "audio": "audios/dialogos/dm_m6_07.mp3"
+        },
+        {
+          "gu": "તમારો દીકરો જલદી મોટો થશે.",
+          "es": "Su hijo va a crecer pronto.",
+          "audio": "audios/cualva/cv_hashe_thashe_11.mp3"
+        },
+        {
+          "gu": "તેનો દીકરો હવે મોટો હશે.",
+          "es": "Su hijo ya debe de ser grande.",
+          "audio": "audios/cualva/cv_hashe_thashe_10.mp3"
+        },
+        {
+          "gu": "નાના તેમ જ મોટા, બધા આવ્યા.",
+          "es": "Vinieron todos, chicos y grandes.",
+          "audio": "audios/bloques/blq_jem_3.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વધારે",
@@ -67,7 +189,29 @@
       "imagen": "imagenes/Clase_1_1/img_vadhaare.jpg",
       "pronunciacion": "વ-ધા-રે",
       "audioH": "audios/clase_1_1/audio_h_vadhaare.mp3",
-      "audioM": "audios/clase_1_1/audio_m_vadhaare.mp3"
+      "audioM": "audios/clase_1_1/audio_m_vadhaare.mp3",
+      "oraciones": [
+        {
+          "gu": "તમે વધારે જાણવા માંગો છો?",
+          "es": "¿Quiere saber más?",
+          "audio": "audios/clase_1_1/frase_1_3_R_09.mp3"
+        },
+        {
+          "gu": "વધારે સમય નહિ લાગે, અડધો કલાક.",
+          "es": "No va a tomar mucho: media hora.",
+          "audio": "audios/clase_1_1/dialogo_1_3_2_05.mp3"
+        },
+        {
+          "gu": "જેટલું વધારે વાંચશો, એટલું વધારે શીખશો.",
+          "es": "Cuanto más lea, más va a aprender.",
+          "audio": "audios/bloques/blq_jetlu_etlu_1.mp3"
+        },
+        {
+          "gu": "હા. મારા પતિ વધારે જાણવા માંગે છે.",
+          "es": "Sí. Mi esposo quiere saber más.",
+          "audio": "audios/pfd/pfd_t2_d3_08.mp3"
+        }
+      ]
     },
     {
       "gujarati": "કુટુંબ",
@@ -76,7 +220,29 @@
       "imagen": "imagenes/Clase_1_1/img_kutu(m)b.jpg",
       "pronunciacion": "કુ-ટુંબ",
       "audioH": "audios/clase_1_1/audio_h_kutu(m)b.mp3",
-      "audioM": "audios/clase_1_1/audio_m_kutu(m)b.mp3"
+      "audioM": "audios/clase_1_1/audio_m_kutu(m)b.mp3",
+      "oraciones": [
+        {
+          "gu": "કુટુંબ વિશે. તમને ગમશે.",
+          "es": "Sobre la familia. Le va a gustar.",
+          "audio": "audios/pfd/pfd_t2_d4_05.mp3"
+        },
+        {
+          "gu": "અમારું કુટુંબ સુખી છે.",
+          "es": "Nuestra familia es feliz.",
+          "audio": "audios/cualva/cv_sukh_sukhi_e3.mp3"
+        },
+        {
+          "gu": "દરેક કુટુંબ અલગ છે.",
+          "es": "Cada familia es distinta.",
+          "audio": "audios/cualva/cv_judu_alag_10.mp3"
+        },
+        {
+          "gu": "આ વીડિયો કુટુંબ વિશે છે.",
+          "es": "Este video es sobre la familia.",
+          "audio": "audios/pfd/pfd_t2_d3_05.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વીડિયો",
@@ -85,7 +251,29 @@
       "imagen": "imagenes/Clase_1_1/img_viidiyo.jpg",
       "pronunciacion": "વી-ડિ-યો",
       "audioH": "audios/clase_1_1/audio_h_viidiyo.mp3",
-      "audioM": "audios/clase_1_1/audio_m_viidiyo.mp3"
+      "audioM": "audios/clase_1_1/audio_m_viidiyo.mp3",
+      "oraciones": [
+        {
+          "gu": "આ વીડિયો કુટુંબ વિશે છે.",
+          "es": "Este video es sobre la familia.",
+          "audio": "audios/pfd/pfd_t2_d3_05.mp3"
+        },
+        {
+          "gu": "તમે આ વીડિયો જોયો હશે.",
+          "es": "Seguramente ya vio este video.",
+          "audio": "audios/cualva/cv_kadach_hashe_3.mp3"
+        },
+        {
+          "gu": "વીડિયો? પણ મારી પાસે ટીવી નથી.",
+          "es": "¿Un video? Pero yo no tengo televisor.",
+          "audio": "audios/clase_1_1/dialogo_1_3_2_10.mp3"
+        },
+        {
+          "gu": "તો આ વીડિયો તેમને પણ બતાવજો.",
+          "es": "Entonces muéstrele este video a él también.",
+          "audio": "audios/pfd/pfd_t2_d3_09.mp3"
+        }
+      ]
     },
     {
       "gujarati": "થોડું",
@@ -94,7 +282,29 @@
       "imagen": "imagenes/Clase_1_1/img_thodu(m).jpg",
       "pronunciacion": "થો-ડું<br>થોડું ધીરે = un poco más despacio",
       "audioH": "audios/clase_1_1/audio_h_thodu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_thodu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_thodu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "થોડો આરામ કરી લો.",
+          "es": "Descanse un poco.",
+          "audio": "audios/cualva/cv_devu_levu_e4.mp3"
+        },
+        {
+          "gu": "મને થોડું પાણી જોઈએ છે.",
+          "es": "Necesito un poco de agua.",
+          "audio": "audios/cualva/cv_joie_1.mp3"
+        },
+        {
+          "gu": "સારું. આજથી રોજ રાતે થોડું વાંચીશું.",
+          "es": "Bien. Desde hoy vamos a leer un poco cada noche.",
+          "audio": "audios/dialogos/dm_h8_15.mp3"
+        },
+        {
+          "gu": "થોડું થોડું. હું હજી ગુજરાતી શીખું છું.",
+          "es": "Un poquito. Todavía estoy aprendiendo gujarati.",
+          "audio": "audios/clase_1_1/dialogo_1_4_R_04.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ખોટું",
@@ -103,7 +313,19 @@
       "imagen": "imagenes/Clase_1_1/img_khotu(m).jpg",
       "pronunciacion": "ખો-ટું<br>lo contrario de સાચું · ખોટું બોલવું = mentir",
       "audioH": "audios/clase_1_1/audio_h_khotu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_khotu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_khotu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "ખોટું બોલશો નહિ.",
+          "es": "No diga mentiras.",
+          "audio": "audios/clase_1_1/palabra_1_3_2_03.mp3"
+        },
+        {
+          "gu": "એ સાચું નથી, ખોટું છે.",
+          "es": "No es verdad, es falso.",
+          "audio": "audios/clase_1_1/palabra_1_3_2_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સુધી",
@@ -112,7 +334,29 @@
       "imagen": "imagenes/Clase_1_1/img_sudhii.jpg",
       "pronunciacion": "સુ-ધી<br>ક્યાં સુધી? = ¿hasta cuándo?",
       "audioH": "audios/clase_1_1/audio_h_sudhii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_sudhii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_sudhii.mp3",
+      "oraciones": [
+        {
+          "gu": "સવારથી સાંજ સુધી વરસાદ પડ્યો.",
+          "es": "Llovió de la mañana a la tarde.",
+          "audio": "audios/bloques/blq_sudhi_2.mp3"
+        },
+        {
+          "gu": "સારું. ત્યાં સુધી હું વિચાર કરીશ.",
+          "es": "Bueno. Mientras tanto, lo voy a pensar.",
+          "audio": "audios/pfd/pfd_t3_d2_11.mp3"
+        },
+        {
+          "gu": "હું સાંજ સુધી કામ કરું છું.",
+          "es": "Trabajo hasta la tarde.",
+          "audio": "audios/bloques/blq_sudhi_1.mp3"
+        },
+        {
+          "gu": "મારે આજે રાત સુધી કામ કરવું પડશે.",
+          "es": "Hoy voy a tener que trabajar hasta la noche.",
+          "audio": "audios/bloques/blq_vu_pade_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ધ્યાન",
@@ -121,7 +365,19 @@
       "imagen": "imagenes/Clase_1_1/img_dhyaan.jpg",
       "pronunciacion": "ધ્યાન<br>ધ્યાન આપવું = prestar atención",
       "audioH": "audios/clase_1_1/audio_h_dhyaan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_dhyaan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_dhyaan.mp3",
+      "oraciones": [
+        {
+          "gu": "આ કલમ પર ધ્યાન આપો.",
+          "es": "Preste atención a este versículo.",
+          "audio": "audios/bloques/blq_dhyan_1.mp3"
+        },
+        {
+          "gu": "હું દાદીનું ધ્યાન રાખું છું.",
+          "es": "Yo cuido a la abuela.",
+          "audio": "audios/bloques/blq_dhyan_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મૅસેજ",
@@ -130,7 +386,19 @@
       "imagen": "imagenes/Clase_1_1/img_maesej.jpg",
       "pronunciacion": "મૅ-સેજ",
       "audioH": "audios/clase_1_1/audio_h_maesej.mp3",
-      "audioM": "audios/clase_1_1/audio_m_maesej.mp3"
+      "audioM": "audios/clase_1_1/audio_m_maesej.mp3",
+      "oraciones": [
+        {
+          "gu": "મને મૅસેજ કરજો.",
+          "es": "Mándeme un mensaje.",
+          "audio": "audios/clase_1_1/palabra_1_3_2_04.mp3"
+        },
+        {
+          "gu": "તમને મૅસેજ કરીશ",
+          "es": "Le voy a mandar un mensaje",
+          "audio": "audios/clase_1_1/audio_m_tamne_maesej_kariish.mp3"
+        }
+      ]
     },
     {
       "gujarati": "કૉલ",
@@ -139,7 +407,19 @@
       "imagen": "imagenes/Clase_1_1/img_kawl.jpg",
       "pronunciacion": "કૉલ<br>કૉલ કરવો = llamar por teléfono",
       "audioH": "audios/clase_1_1/audio_h_kawl.mp3",
-      "audioM": "audios/clase_1_1/audio_m_kawl.mp3"
+      "audioM": "audios/clase_1_1/audio_m_kawl.mp3",
+      "oraciones": [
+        {
+          "gu": "મને કૉલ કરજો.",
+          "es": "Llámeme.",
+          "audio": "audios/clase_1_1/palabra_1_3_2_01.mp3"
+        },
+        {
+          "gu": "હું કાલે કૉલ કરીશ.",
+          "es": "Mañana lo llamo.",
+          "audio": "audios/clase_1_1/palabra_1_3_2_05.mp3"
+        }
+      ]
     }
   ]
 }

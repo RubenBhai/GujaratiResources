@@ -1,8 +1,11 @@
 /* ============================================================
    DICTADO — motor independiente
-   Reusa la funcionalidad del Nivel 4 de 'reto'. Lee el MISMO JSON
-   (reto_clase_{leccion}.json → nivel4) y, si viene ?dictado=X, filtra a
-   las oraciones cuyo 'oracion_completa' CONTIENE X (subcadena).
+   Con ?dictado=X (el ✍️ de «Aprende palabras») practica las oraciones DE ESA
+   PALABRA: leccion_palabra_{leccion}.json → palabras[].oraciones [{gu, es, audio}],
+   armadas por recursos/oraciones_palabra/construir.py con todo lo que tiene audio
+   y ya se lee en esa lección (26-dic-2026: antes solo buscaba en las 3 del Reto y
+   148 de 166 palabras no encontraban ninguna).
+   Sin ?dictado, o si la palabra no trae oraciones: las del Nivel 4 de 'reto'.
    Escucha el audio y ordena las fichas. Con evaluación (reintentar/saltar).
 ============================================================ */
 
@@ -11,6 +14,7 @@ const _leccionRaw   = _params.get('leccion') || '1.1.1';
 const _leccion      = _leccionRaw.replace(/\./g, '_');
 const _dictadoFiltro = _params.get('dictado');   /* subcadena a buscar en oracion_completa, o null */
 const JSON_URL      = 'data/' + _leccion + '/reto_clase_' + _leccion + '.json';
+const PALABRAS_URL  = 'data/' + _leccion + '/leccion_palabra_' + _leccion + '.json';
 
 var _navMapa = document.getElementById('nav-mapa');
 if (_navMapa) _navMapa.href = 'guia_navegacion.html?leccion=' + _leccionRaw;
@@ -23,14 +27,19 @@ const sfx    = document.getElementById('sfx');
 
 /* Estado */
 let SESIONES = [], sIdx = 0;
+let OTRAS = [];   /* palabras de las demás oraciones de la lección: fichas para despistar */
 let construido = [], actual = null, bloqueado = false, falloEnEsta = false;
 
 function shuffle(a){ return a.slice().sort(function(){ return Math.random() - 0.5; }); }
 function sinPuntuacion(s){ return s.replace(/[?!.,¿¡]/g, ''); }
 
-/* Banco LOCAL: palabras solo de las oraciones filtradas (no de todo el nivel4) */
+/* Dos fichas que se oyen casi igual (મારા / મારાં, િ / ી, ુ / ૂ) no van juntas: sería una trampa, no un dictado */
+function sonido(s){ return sinPuntuacion(s).replace(/[\u0A82\u0A83\u200C\u200D“”"…]/g, '').replace(/િ/g, 'ી').replace(/ુ/g, 'ૂ'); }
+
+/* Banco LOCAL: palabras de las oraciones que se practican y, si son de una palabra, de las otras de la lección */
 function bancoLocal(){
   var set = {};
+  OTRAS.forEach(function(p){ set[p] = true; });
   SESIONES.forEach(function(s){
     (s.oracion_completa || '').split(/\s+/).forEach(function(p){ if(p) set[p] = true; });
   });
@@ -53,8 +62,11 @@ function nuevaOracion(){
   var correctas = actual.oracion_completa.split(/\s+/).filter(Boolean);
   var banco = bancoLocal();
   /* excluir distractores que solo difieren en puntuación ("છે" vs "છે?"): se oyen igual */
-  var _base = correctas.map(sinPuntuacion);
-  var extra = shuffle(banco.filter(function(p){ return _base.indexOf(sinPuntuacion(p)) === -1; })).slice(0, 3);
+  var _base = correctas.map(sonido);
+  var extra = [];
+  shuffle(banco).forEach(function(p){
+    if (extra.length < 3 && sonido(p) && _base.indexOf(sonido(p)) === -1){ extra.push(p); _base.push(sonido(p)); }
+  });
   var fichas = shuffle(correctas.concat(extra));
 
   var bank = document.getElementById('bank');
@@ -181,8 +193,25 @@ function irAFin(){
 }
 
 /* ── Init ── */
-fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
-  .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); })
+function traer(url){
+  return fetch(url + '?t=' + Date.now(), { cache: 'no-store' }).then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); });
+}
+/* Las oraciones de la palabra, con la forma que usa este motor; null si no hay (se sigue con las del Reto) */
+function deLaPalabra(){
+  if (!_dictadoFiltro) return Promise.resolve(null);
+  return traer(PALABRAS_URL).then(function(d){
+    var propias = null, otras = {};
+    (d.palabras || []).forEach(function(p){
+      var os = p.oraciones || [];
+      if (p.dictado === _dictadoFiltro && os.length) propias = os;
+      else os.forEach(function(o){ (o.gu || '').split(/\s+/).forEach(function(x){ if(x) otras[x] = true; }); });
+    });
+    if (!propias) return null;
+    OTRAS = Object.keys(otras);
+    return { nivel4: { sesiones: propias.map(function(o){ return { oracion_completa: o.gu, espanol: o.es, audio_oracion_completa: o.audio }; }) }, propias: true };
+  }).catch(function(){ return null; });
+}
+deLaPalabra().then(function(d){ return d || traer(JSON_URL); })
   .then(function(data){
     var n4 = data.nivel4 || {};
     var sesiones = n4.sesiones || [];
@@ -191,7 +220,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
        Red de seguridad: si ninguna oración contiene X, se practican todas las
        oraciones del nivel con un aviso, en vez de dejar al alumno sin ejercicio. */
     var sinCoincidencias = false;
-    if (_dictadoFiltro){
+    if (_dictadoFiltro && !data.propias){
       var filtradas = sesiones.filter(function(s){ return (s.oracion_completa || '').indexOf(_dictadoFiltro) !== -1; });
       if (filtradas.length) sesiones = filtradas;
       else if (sesiones.length){

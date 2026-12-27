@@ -116,7 +116,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     btnPlay.onclick = function(){ playVocab(btnPlay, actual.audioH, actual.audioM); };
 
     var btnDictado = document.getElementById('btn-dictado');
-    if (actual.dictado) {
+    if (actual.dictado && (!actual.oraciones || actual.oraciones.length)) {   // sin oraciones de esta palabra, el ✍️ no se ofrece
       btnDictado.href = 'dictado.html?leccion=' + _leccionRaw + '&dictado=' + encodeURIComponent(actual.dictado);
       btnDictado.style.display = '';
     } else {

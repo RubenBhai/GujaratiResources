@@ -1,6 +1,19 @@
 {
  "entregas": [
   {
+   "v": 140,
+   "f": "2026-12-26",
+   "titulo": "El dictado de cada palabra",
+   "general": [
+    {
+     "i": "✍️",
+     "q": "En «Aprende palabras», el ✍️ de cada palabra ya tiene sus propias oraciones para escuchar y armar.",
+     "h": "leccion_palabra.html?leccion=1.1.2&item=1"
+    }
+   ],
+   "lecciones": []
+  },
+  {
    "v": 139,
    "f": "2026-12-26",
    "titulo": "Lecciones 1.1.1 a 1.4.3, mejoradas",

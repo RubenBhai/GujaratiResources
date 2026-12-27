@@ -13,7 +13,19 @@
       "imagen": "imagenes/Clase_1_1/img_mulaakaat.jpg",
       "pronunciacion": "મુ-લા-કાત<br>Lleva la nueva લ",
       "audioH": "audios/clase_1_1/audio_h_mulaakaat.mp3",
-      "audioM": "audios/clase_1_1/audio_m_mulaakaat.mp3"
+      "audioM": "audios/clase_1_1/audio_m_mulaakaat.mp3",
+      "oraciones": [
+        {
+          "gu": "અમારી મુલાકાત સારી રહી.",
+          "es": "Nuestra visita estuvo muy bien.",
+          "audio": "audios/clase_1_1/palabra_1_2_3_01.mp3"
+        },
+        {
+          "gu": "પહેલી મુલાકાત કેવી રહી?",
+          "es": "¿Cómo estuvo la primera visita?",
+          "audio": "audios/clase_1_1/palabra_1_2_3_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "લોકો",
@@ -22,7 +34,29 @@
       "imagen": "imagenes/Clase_1_1/img_loko.jpg",
       "pronunciacion": "લો-કો",
       "audioH": "audios/clase_1_1/audio_h_loko.mp3",
-      "audioM": "audios/clase_1_1/audio_m_loko.mp3"
+      "audioM": "audios/clase_1_1/audio_m_loko.mp3",
+      "oraciones": [
+        {
+          "gu": "લોકો અત્યારે ક્યાં હશે?",
+          "es": "¿Dónde estará la gente ahora?",
+          "audio": "audios/bloques/blq_hashe_4.mp3"
+        },
+        {
+          "gu": "એ દુનિયામાં બધા લોકો સારા હશે.",
+          "es": "En ese mundo todas las personas serán buenas.",
+          "audio": "audios/clase_1_1/frase_1_2_R_10.mp3"
+        },
+        {
+          "gu": "અહીં હિંદી બોલતા લોકો રહે છે.",
+          "es": "Aquí vive gente que habla hindi.",
+          "audio": "audios/bloques/blq_tu_adj_1.mp3"
+        },
+        {
+          "gu": "આપણે નવા લોકો સાથે વાત કરીએ.",
+          "es": "Hablemos con la gente nueva.",
+          "audio": "audios/bloques/blq_vaat_karvi_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "કલમ",
@@ -31,7 +65,29 @@
       "imagen": "imagenes/Clase_1_1/img_kalam.jpg",
       "pronunciacion": "ક-લમ",
       "audioH": "audios/clase_1_1/audio_h_kalam.mp3",
-      "audioM": "audios/clase_1_1/audio_m_kalam.mp3"
+      "audioM": "audios/clase_1_1/audio_m_kalam.mp3",
+      "oraciones": [
+        {
+          "gu": "આ કલમ જરા જુઓ.",
+          "es": "Fíjese en este versículo.",
+          "audio": "audios/frases/predicar/pred-17.mp3"
+        },
+        {
+          "gu": "આ કલમ પર મનન કરો.",
+          "es": "Medite en este versículo.",
+          "audio": "audios/bloques/blq_manan_1.mp3"
+        },
+        {
+          "gu": "મને બાઇબલમાંથી આ કલમ બતાવો.",
+          "es": "Muéstreme este versículo de la Biblia.",
+          "audio": "audios/bloques/blq_manthi_4.mp3"
+        },
+        {
+          "gu": "આ કલમ યાદ કરી લો.",
+          "es": "Apréndase este versículo de memoria.",
+          "audio": "audios/cualva/cv_devu_levu_7.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મદદ",
@@ -40,7 +96,29 @@
       "imagen": "imagenes/Clase_1_1/img_madad.jpg",
       "pronunciacion": "મ-દદ<br>Como en el diálogo: હું શું મદદ કરું?",
       "audioH": "audios/clase_1_1/audio_h_madad.mp3",
-      "audioM": "audios/clase_1_1/audio_m_madad.mp3"
+      "audioM": "audios/clase_1_1/audio_m_madad.mp3",
+      "oraciones": [
+        {
+          "gu": "હું તમને મદદ કરું?",
+          "es": "¿Le ayudo?",
+          "audio": "audios/frases/conversar/conv-30.mp3"
+        },
+        {
+          "gu": "પછી? કોઈએ મદદ કરી?",
+          "es": "¿Y después? ¿Alguien lo ayudó?",
+          "audio": "audios/dialogos/dm_m8_06.mp3"
+        },
+        {
+          "gu": "અમે કાલે મદદ કરીશું.",
+          "es": "Ayudaremos mañana.",
+          "audio": "audios/transforma/tr11_ame_madad_af.mp3"
+        },
+        {
+          "gu": "કોઈ મને મદદ કરો!",
+          "es": "¡Alguien ayúdeme!",
+          "audio": "audios/cualva/cv_koi_kai_3.mp3"
+        }
+      ]
     },
     {
       "gujarati": "બાઇબલ",
@@ -49,7 +127,29 @@
       "imagen": "imagenes/Clase_1_1/img_baaibal.jpg",
       "pronunciacion": "બા-ઇ-બલ<br>Lleva બ dos veces y la લ",
       "audioH": "audios/clase_1_1/audio_h_baaibal.mp3",
-      "audioM": "audios/clase_1_1/audio_m_baaibal.mp3"
+      "audioM": "audios/clase_1_1/audio_m_baaibal.mp3",
+      "oraciones": [
+        {
+          "gu": "તમારી પાસે બાઇબલ છે?",
+          "es": "¿Tiene usted una Biblia?",
+          "audio": "audios/frases/predicar/pred-14.mp3"
+        },
+        {
+          "gu": "બાઇબલ વિશે જાણકારી જોઈએ છે.",
+          "es": "Quiero información sobre la Biblia.",
+          "audio": "audios/clase_1_1/frase_1_2_R_04.mp3"
+        },
+        {
+          "gu": "આપણે બાઇબલ પ્રમાણે જીવીએ છીએ.",
+          "es": "Vivimos según la Biblia.",
+          "audio": "audios/bloques/blq_pramane_2.mp3"
+        },
+        {
+          "gu": "બાઇબલ આપણને મદદ કરે છે.",
+          "es": "La Biblia nos ayuda.",
+          "audio": "audios/frases/predicar/pred-16.mp3"
+        }
+      ]
     },
     {
       "gujarati": "જવાબ",
@@ -58,7 +158,29 @@
       "imagen": "imagenes/Clase_1_1/img_javaab.jpg",
       "pronunciacion": "જ-વાબ<br>સવાલ y જવાબ: pregunta y respuesta",
       "audioH": "audios/clase_1_1/audio_h_javaab.mp3",
-      "audioM": "audios/clase_1_1/audio_m_javaab.mp3"
+      "audioM": "audios/clase_1_1/audio_m_javaab.mp3",
+      "oraciones": [
+        {
+          "gu": "તમારામાંથી કોણ જવાબ આપશે?",
+          "es": "¿Quién de ustedes va a comentar?",
+          "audio": "audios/bloques/blq_manthi_2.mp3"
+        },
+        {
+          "gu": "રવિવારે હું જવાબ આપીશ.",
+          "es": "El domingo voy a comentar.",
+          "audio": "audios/bloques/blq_javab_aapvo_4.mp3"
+        },
+        {
+          "gu": "રોહને તરત જવાબ આપ્યો.",
+          "es": "Rohan contestó enseguida.",
+          "audio": "audios/bloques/blq_javab_aapvo_3.mp3"
+        },
+        {
+          "gu": "તેનો જવાબ જુદો હતો.",
+          "es": "Su respuesta fue diferente.",
+          "audio": "audios/cualva/cv_judu_alag_9.mp3"
+        }
+      ]
     },
     {
       "gujarati": "યાદ",
@@ -67,7 +189,29 @@
       "imagen": "imagenes/Clase_1_1/img_yaad.jpg",
       "pronunciacion": "યાદ<br>મને યાદ છે = me acuerdo",
       "audioH": "audios/clase_1_1/audio_h_yaad.mp3",
-      "audioM": "audios/clase_1_1/audio_m_yaad.mp3"
+      "audioM": "audios/clase_1_1/audio_m_yaad.mp3",
+      "oraciones": [
+        {
+          "gu": "હા, યાદ આવ્યું.",
+          "es": "Sí, me acuerdo.",
+          "audio": "audios/pfd/pfd_t1_d2_02.mp3"
+        },
+        {
+          "gu": "મને કાલે યાદ અપાવજો.",
+          "es": "Recuérdemelo mañana.",
+          "audio": "audios/bloques/blq_yaad_apavvu_1.mp3"
+        },
+        {
+          "gu": "અરે, મને યાદ ન રહ્યું!",
+          "es": "¡Ay, se me olvidó!",
+          "audio": "audios/bloques/blq_are_2.mp3"
+        },
+        {
+          "gu": "આપણે ઈસુના બલિદાનને યાદ કરીએ.",
+          "es": "Recordemos el sacrificio de Jesús.",
+          "audio": "audios/bloques/blq_yaad_karvu_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સવાલ",
@@ -76,7 +220,29 @@
       "imagen": "imagenes/Clase_1_1/img_savaal.jpg",
       "pronunciacion": "સ-વાલ",
       "audioH": "audios/clase_1_1/audio_h_savaal.mp3",
-      "audioM": "audios/clase_1_1/audio_m_savaal.mp3"
+      "audioM": "audios/clase_1_1/audio_m_savaal.mp3",
+      "oraciones": [
+        {
+          "gu": "છોકરાં બહુ સવાલ પૂછે છે.",
+          "es": "Los niños hacen muchas preguntas.",
+          "audio": "audios/bloques/blq_saval_puchhvo_1.mp3"
+        },
+        {
+          "gu": "હા. પણ મને એક સવાલ છે.",
+          "es": "Sí. Pero tengo una pregunta.",
+          "audio": "audios/clase_1_1/dialogo_1_4_3_04.mp3"
+        },
+        {
+          "gu": "મારે તમને એક સવાલ પૂછવો છે.",
+          "es": "Quiero hacerle una pregunta.",
+          "audio": "audios/bloques/blq_saval_puchhvo_2.mp3"
+        },
+        {
+          "gu": "શું હું તમને એક સવાલ પૂછું?",
+          "es": "¿Le puedo hacer una pregunta?",
+          "audio": "audios/pfd/pfd_t1_d1_04.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સુંદર",
@@ -85,7 +251,19 @@
       "imagen": "imagenes/Clase_1_1/img_sundar.jpg",
       "pronunciacion": "સું-દર",
       "audioH": "audios/clase_1_1/audio_h_sundar.mp3",
-      "audioM": "audios/clase_1_1/audio_m_sundar.mp3"
+      "audioM": "audios/clase_1_1/audio_m_sundar.mp3",
+      "oraciones": [
+        {
+          "gu": "એ શહેર સુંદર છે.",
+          "es": "Esa ciudad es hermosa.",
+          "audio": "audios/cualva/cv_aa_e_6.mp3"
+        },
+        {
+          "gu": "શહેર બહુ સુંદર હતું.",
+          "es": "La ciudad era muy hermosa.",
+          "audio": "audios/cualva/cv_hatu_thayu_4.mp3"
+        }
+      ]
     },
     {
       "gujarati": "દુનિયા",
@@ -94,7 +272,29 @@
       "imagen": "imagenes/Clase_1_1/img_duniyaa.jpg",
       "pronunciacion": "દુ-નિ-યા<br>Como વિશ્વ (1.2.1), pero de todos los días",
       "audioH": "audios/clase_1_1/audio_h_duniyaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_duniyaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_duniyaa.mp3",
+      "oraciones": [
+        {
+          "gu": "નવી દુનિયા કેવી હશે?",
+          "es": "¿Cómo será el nuevo mundo?",
+          "audio": "audios/cualva/cv_hashe_thashe_e1.mp3"
+        },
+        {
+          "gu": "દુનિયા પર કોણ રાજ કરે છે?",
+          "es": "¿Quién gobierna el mundo?",
+          "audio": "audios/clase_1_1/frase_1_2_R_09.mp3"
+        },
+        {
+          "gu": "એ દુનિયામાં બધા લોકો સારા હશે.",
+          "es": "En ese mundo todas las personas serán buenas.",
+          "audio": "audios/clase_1_1/frase_1_2_R_10.mp3"
+        },
+        {
+          "gu": "આપણે નવી દુનિયાની રાહ જોઈએ છીએ.",
+          "es": "Esperamos el nuevo mundo.",
+          "audio": "audios/bloques/blq_raah_jovi_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "દિવસ",
@@ -103,7 +303,19 @@
       "imagen": "imagenes/Clase_1_1/img_divas.jpg",
       "pronunciacion": "દિ-વસ<br>Como en el diálogo: દિવસ કેવો રહ્યો?",
       "audioH": "audios/clase_1_1/audio_h_divas.mp3",
-      "audioM": "audios/clase_1_1/audio_m_divas.mp3"
+      "audioM": "audios/clase_1_1/audio_m_divas.mp3",
+      "oraciones": [
+        {
+          "gu": "રોહન, દિવસ કેવો રહ્યો?",
+          "es": "Rohan, ¿qué tal el día?",
+          "audio": "audios/clase_1_1/dialogo_1_2_3_03.mp3"
+        },
+        {
+          "gu": "કેવો સરસ દિવસ છે!",
+          "es": "¡Qué lindo día!",
+          "audio": "audios/bloques/blq_kevu_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "નંબર",
@@ -112,7 +324,19 @@
       "imagen": "imagenes/Clase_1_1/img_nambar.jpg",
       "pronunciacion": "નં-બર<br>Viene del inglés <em>number</em>",
       "audioH": "audios/clase_1_1/audio_h_nambar.mp3",
-      "audioM": "audios/clase_1_1/audio_m_nambar.mp3"
+      "audioM": "audios/clase_1_1/audio_m_nambar.mp3",
+      "oraciones": [
+        {
+          "gu": "તમારો નંબર આપશો?",
+          "es": "¿Me da su número?",
+          "audio": "audios/pfd/pfd_t1_d1_12.mp3"
+        },
+        {
+          "gu": "હા, આ લો મારો નંબર.",
+          "es": "Sí, aquí tiene mi número.",
+          "audio": "audios/pfd/pfd_t1_d1_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "બલિદાન",
@@ -121,7 +345,19 @@
       "imagen": "imagenes/Clase_1_1/img_balidaan.jpg",
       "pronunciacion": "બ-લિ-દાન<br>Lleva las tres letras nuevas: બ, લ y દ",
       "audioH": "audios/clase_1_1/audio_h_balidaan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_balidaan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_balidaan.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈસુએ પોતાનું બલિદાન આપ્યું.",
+          "es": "Jesús dio su vida en sacrificio.",
+          "audio": "audios/clase_1_1/palabra_1_2_3_03.mp3"
+        },
+        {
+          "gu": "આપણે ઈસુના બલિદાનને યાદ કરીએ.",
+          "es": "Recordemos el sacrificio de Jesús.",
+          "audio": "audios/bloques/blq_yaad_karvu_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "દરવાજો",
@@ -130,7 +366,19 @@
       "imagen": "imagenes/Clase_1_1/img_darvaajo.jpg",
       "pronunciacion": "દર-વા-જો",
       "audioH": "audios/clase_1_1/audio_h_darvaajo.mp3",
-      "audioM": "audios/clase_1_1/audio_m_darvaajo.mp3"
+      "audioM": "audios/clase_1_1/audio_m_darvaajo.mp3",
+      "oraciones": [
+        {
+          "gu": "આ દરવાજો નવો છે.",
+          "es": "Esta puerta es nueva.",
+          "audio": "audios/clase_1_1/palabra_1_2_3_04.mp3"
+        },
+        {
+          "gu": "દરવાજે શું કહેવું, એ તમને બતાવું.",
+          "es": "Le muestro qué decir en la puerta.",
+          "audio": "audios/bloques/blq_int_inf_3.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સૌથી",
@@ -139,7 +387,24 @@
       "imagen": "imagenes/Clase_1_1/img_sauthii.jpg",
       "pronunciacion": "સૌ-થી<br>Lleva la matra ૌ · સૌથી સારું = lo mejor",
       "audioH": "audios/clase_1_1/audio_h_sauthii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_sauthii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_sauthii.mp3",
+      "oraciones": [
+        {
+          "gu": "યહોવા સૌથી મહાન છે.",
+          "es": "Jehová es el más grande.",
+          "audio": "audios/bloques/blq_saudhi_1.mp3"
+        },
+        {
+          "gu": "આ મારી સૌથી સારી દોસ્ત છે.",
+          "es": "Esta es mi mejor amiga.",
+          "audio": "audios/bloques/blq_saudhi_3.mp3"
+        },
+        {
+          "gu": "આ શહેરમાં સૌથી સારી દુકાન કઈ છે?",
+          "es": "¿Cuál es la mejor tienda de esta ciudad?",
+          "audio": "audios/bloques/blq_saudhi_2.mp3"
+        }
+      ]
     }
   ]
 }

@@ -13,7 +13,29 @@
       "imagen": "imagenes/Clase_1_1/img_praarthanaa.jpg",
       "pronunciacion": "પ્રા-ર્થ-ના<br>પ્રાર્થના કરવી = orar",
       "audioH": "audios/clase_1_1/audio_h_praarthanaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_praarthanaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_praarthanaa.mp3",
+      "oraciones": [
+        {
+          "gu": "બાળકો પ્રાર્થના કરે છે",
+          "es": "Los niños oran",
+          "audio": "audios/clase_1_1/audio_m_baallko_praarthanaa_kare_chhe.mp3"
+        },
+        {
+          "gu": "યહોવા પ્રાર્થના સાંભળે છે",
+          "es": "Jehová escucha la oración",
+          "audio": "audios/clase_1_1/audio_m_yahovaa_praarthanaa_saa(m)bhalle_chhe.mp3"
+        },
+        {
+          "gu": "ચાલો, પહેલાં પ્રાર્થના કરીએ.",
+          "es": "Vamos, primero oremos.",
+          "audio": "audios/pfd/pfd_t3_d3_13.mp3"
+        },
+        {
+          "gu": "અમે તમારા માટે પ્રાર્થના કરીશું.",
+          "es": "Vamos a orar por usted.",
+          "audio": "audios/bloques/blq_prarthana_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મિત્ર",
@@ -22,7 +44,19 @@
       "imagen": "imagenes/Clase_1_1/img_mitra.jpg",
       "pronunciacion": "મિ-ત્ર<br>મિત્રો = amigos · al hablar se usa más દોસ્ત",
       "audioH": "audios/clase_1_1/audio_h_mitra.mp3",
-      "audioM": "audios/clase_1_1/audio_m_mitra.mp3"
+      "audioM": "audios/clase_1_1/audio_m_mitra.mp3",
+      "oraciones": [
+        {
+          "gu": "તે મારો મિત્ર છે.",
+          "es": "Él es mi amigo.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_01.mp3"
+        },
+        {
+          "gu": "મેં મારા મિત્રને એક બાઇબલ ભેટ આપ્યું.",
+          "es": "Le regalé una Biblia a mi amigo.",
+          "audio": "audios/clase_1_1/frase_1_4_R_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શાસ્ત્ર",
@@ -31,7 +65,19 @@
       "imagen": "imagenes/Clase_1_1/img_shaastra.jpg",
       "pronunciacion": "શા-સ્ત્ર<br>પવિત્ર શાસ્ત્ર = las Santas Escrituras · શાસ્ત્રવચન = texto bíblico",
       "audioH": "audios/clase_1_1/audio_h_shaastra.mp3",
-      "audioM": "audios/clase_1_1/audio_m_shaastra.mp3"
+      "audioM": "audios/clase_1_1/audio_m_shaastra.mp3",
+      "oraciones": [
+        {
+          "gu": "શાસ્ત્ર શું કહે છે?",
+          "es": "¿Qué dicen las Escrituras?",
+          "audio": "audios/clase_1_1/palabra_1_4_2_12.mp3"
+        },
+        {
+          "gu": "અને શાસ્ત્રમાંથી શું બતાવું?",
+          "es": "¿Y qué muestro de las Escrituras?",
+          "audio": "audios/pfd/pfd_t3_d4_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વર્ષ",
@@ -40,7 +86,19 @@
       "imagen": "imagenes/Clase_1_1/img_varss.jpg",
       "pronunciacion": "વ-ર્ષ<br>ઘણાં વર્ષો = muchos años",
       "audioH": "audios/clase_1_1/audio_h_varss.mp3",
-      "audioM": "audios/clase_1_1/audio_m_varss.mp3"
+      "audioM": "audios/clase_1_1/audio_m_varss.mp3",
+      "oraciones": [
+        {
+          "gu": "બે વર્ષ પહેલાં પરેશભાઈ સુરત આવ્યા.",
+          "es": "Paresh llegó a Surat hace dos años.",
+          "audio": "audios/clase_1_1/frase_1_4_R_10.mp3"
+        },
+        {
+          "gu": "હા. અમે પચાસ વર્ષ સાથે રહ્યાં.",
+          "es": "Sí. Vivimos juntos cincuenta años.",
+          "audio": "audios/dialogos/dm_h6_05.mp3"
+        }
+      ]
     },
     {
       "gujarati": "નિર્ણય",
@@ -49,7 +107,29 @@
       "imagen": "imagenes/Clase_1_1/img_nirnay.jpg",
       "pronunciacion": "નિ-ર્ણય<br>નિર્ણય લેવો = tomar una decisión",
       "audioH": "audios/clase_1_1/audio_h_nirnay.mp3",
-      "audioM": "audios/clase_1_1/audio_m_nirnay.mp3"
+      "audioM": "audios/clase_1_1/audio_m_nirnay.mp3",
+      "oraciones": [
+        {
+          "gu": "આખરે મેં નિર્ણય લઈ લીધો.",
+          "es": "Por fin tomé la decisión.",
+          "audio": "audios/bloques/blq_nirnay_1.mp3"
+        },
+        {
+          "gu": "તમે આ નિર્ણય કેમ લીધો?",
+          "es": "¿Por qué tomó esta decisión?",
+          "audio": "audios/pfd/pfd_t3_d3_07.mp3"
+        },
+        {
+          "gu": "સારો નિર્ણય લેવા માટે પ્રાર્થના કરો.",
+          "es": "Para tomar una buena decisión, ore.",
+          "audio": "audios/bloques/blq_nirnay_2.mp3"
+        },
+        {
+          "gu": "હા! મેં એક નિર્ણય લીધો છે.",
+          "es": "¡Sí! Tomé una decisión.",
+          "audio": "audios/pfd/pfd_t3_d3_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પવિત્ર",
@@ -58,7 +138,19 @@
       "imagen": "imagenes/Clase_1_1/img_pavitra.jpg",
       "pronunciacion": "પ-વિ-ત્ર",
       "audioH": "audios/clase_1_1/audio_h_pavitra.mp3",
-      "audioM": "audios/clase_1_1/audio_m_pavitra.mp3"
+      "audioM": "audios/clase_1_1/audio_m_pavitra.mp3",
+      "oraciones": [
+        {
+          "gu": "યહોવા પવિત્ર છે.",
+          "es": "Jehová es santo.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_02.mp3"
+        },
+        {
+          "gu": "બાઇબલ પવિત્ર પુસ્તક છે.",
+          "es": "La Biblia es un libro sagrado.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "આમંત્રણ",
@@ -67,7 +159,19 @@
       "imagen": "imagenes/Clase_1_1/img_aama(m)tran.jpg",
       "pronunciacion": "આ-મં-ત્રણ<br>આમંત્રણ આપવું = invitar",
       "audioH": "audios/clase_1_1/audio_h_aama(m)tran.mp3",
-      "audioM": "audios/clase_1_1/audio_m_aama(m)tran.mp3"
+      "audioM": "audios/clase_1_1/audio_m_aama(m)tran.mp3",
+      "oraciones": [
+        {
+          "gu": "આમંત્રણ માટે આભાર.",
+          "es": "Gracias por la invitación.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_03.mp3"
+        },
+        {
+          "gu": "આ આમંત્રણ તમારા માટે છે.",
+          "es": "Esta invitación es para usted.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_08.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ચર્ચા",
@@ -76,7 +180,19 @@
       "imagen": "imagenes/Clase_1_1/img_charchaa.jpg",
       "pronunciacion": "ચ-ર્ચા<br>ચર્ચા કરવી = conversar sobre algo",
       "audioH": "audios/clase_1_1/audio_h_charchaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_charchaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_charchaa.mp3",
+      "oraciones": [
+        {
+          "gu": "આજે આપણે ત્રણ ફકરાની ચર્ચા કરીશું.",
+          "es": "Hoy vamos a analizar tres párrafos.",
+          "audio": "audios/bloques/blq_charcha_1.mp3"
+        },
+        {
+          "gu": "અમે કુટુંબ તરીકે આ લેખની ચર્ચા કરી.",
+          "es": "En familia analizamos este artículo.",
+          "audio": "audios/bloques/blq_charcha_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વિષય",
@@ -85,7 +201,19 @@
       "imagen": "imagenes/Clase_1_1/img_vissay.jpg",
       "pronunciacion": "વિ-ષય<br>આજનો વિષય = el tema de hoy",
       "audioH": "audios/clase_1_1/audio_h_vissay.mp3",
-      "audioM": "audios/clase_1_1/audio_m_vissay.mp3"
+      "audioM": "audios/clase_1_1/audio_m_vissay.mp3",
+      "oraciones": [
+        {
+          "gu": "આજનો વિષય કયો છે?",
+          "es": "¿Cuál es el tema de hoy?",
+          "audio": "audios/clase_1_1/palabra_1_4_2_13.mp3"
+        },
+        {
+          "gu": "હવે અભ્યાસ કરીશું? આજનો વિષય પ્રાર્થના છે.",
+          "es": "¿Ahora hacemos el estudio? El tema de hoy es la oración.",
+          "audio": "audios/clase_1_1/dialogo_1_4_2_01.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ત્રણ",
@@ -94,7 +222,19 @@
       "imagen": "imagenes/Clase_1_1/img_tran.jpg",
       "pronunciacion": "ત્રણ",
       "audioH": "audios/clase_1_1/audio_h_tran.mp3",
-      "audioM": "audios/clase_1_1/audio_m_tran.mp3"
+      "audioM": "audios/clase_1_1/audio_m_tran.mp3",
+      "oraciones": [
+        {
+          "gu": "મારે ત્રણ બાળકો છે.",
+          "es": "Tengo tres hijos.",
+          "audio": "audios/cualva/cv_tener_3_8.mp3"
+        },
+        {
+          "gu": "આજે આપણે ત્રણ ફકરાની ચર્ચા કરીશું.",
+          "es": "Hoy vamos a analizar tres párrafos.",
+          "audio": "audios/bloques/blq_charcha_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ધર્મ",
@@ -103,7 +243,19 @@
       "imagen": "imagenes/Clase_1_1/img_dharm.jpg",
       "pronunciacion": "ધ-ર્મ<br>મારો ધર્મ = mi religión",
       "audioH": "audios/clase_1_1/audio_h_dharm.mp3",
-      "audioM": "audios/clase_1_1/audio_m_dharm.mp3"
+      "audioM": "audios/clase_1_1/audio_m_dharm.mp3",
+      "oraciones": [
+        {
+          "gu": "તમારો ધર્મ કયો છે?",
+          "es": "¿Cuál es su religión?",
+          "audio": "audios/clase_1_1/palabra_1_4_2_04.mp3"
+        },
+        {
+          "gu": "તમે કયો ધર્મ પાળો છો?",
+          "es": "¿Qué religión practica?",
+          "audio": "audios/clase_1_1/palabra_1_4_2_09.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શિષ્ય",
@@ -112,7 +264,19 @@
       "imagen": "imagenes/Clase_1_1/img_shissy.jpg",
       "pronunciacion": "શિ-ષ્ય<br>ઈસુના શિષ્યો = los discípulos de Jesús",
       "audioH": "audios/clase_1_1/audio_h_shissy.mp3",
-      "audioM": "audios/clase_1_1/audio_m_shissy.mp3"
+      "audioM": "audios/clase_1_1/audio_m_shissy.mp3",
+      "oraciones": [
+        {
+          "gu": "પિતર ઈસુના શિષ્ય હતા.",
+          "es": "Pedro era discípulo de Jesús.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_05.mp3"
+        },
+        {
+          "gu": "તેઓ ઈસુના શિષ્યો હતા.",
+          "es": "Eran discípulos de Jesús.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ભાષા",
@@ -121,7 +285,19 @@
       "imagen": "imagenes/Clase_1_1/img_bhaassaa.jpg",
       "pronunciacion": "ભા-ષા<br>ગુજરાતી ભાષા = el idioma gujarati · ભાષાંતર = traducción",
       "audioH": "audios/clase_1_1/audio_h_bhaassaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_bhaassaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_bhaassaa.mp3",
+      "oraciones": [
+        {
+          "gu": "તમે કઈ ભાષા બોલો છો?",
+          "es": "¿Qué idioma habla?",
+          "audio": "audios/clase_1_1/palabra_1_4_2_14.mp3"
+        },
+        {
+          "gu": "ગુજરાતી બહુ મીઠી ભાષા છે.",
+          "es": "El gujarati es un idioma muy dulce.",
+          "audio": "audios/clase_1_1/frase_1_4_R_08.mp3"
+        }
+      ]
     },
     {
       "gujarati": "અર્થ",
@@ -130,7 +306,19 @@
       "imagen": "imagenes/Clase_1_1/img_arth.jpg",
       "pronunciacion": "અ-ર્થ<br>આનો અર્થ શું થાય? = ¿qué significa esto?",
       "audioH": "audios/clase_1_1/audio_h_arth.mp3",
-      "audioM": "audios/clase_1_1/audio_m_arth.mp3"
+      "audioM": "audios/clase_1_1/audio_m_arth.mp3",
+      "oraciones": [
+        {
+          "gu": "આ નામનો અર્થ શું થાય?",
+          "es": "¿Qué significa este nombre?",
+          "audio": "audios/bloques/blq_artha_2.mp3"
+        },
+        {
+          "gu": "એનો અર્થ એ નથી કે તે નારાજ છે.",
+          "es": "Eso no quiere decir que esté molesto.",
+          "audio": "audios/bloques/blq_artha_3.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ખ્રિસ્ત",
@@ -139,7 +327,19 @@
       "imagen": "imagenes/Clase_1_1/img_khrist.jpg",
       "pronunciacion": "ખ્રિ-સ્ત<br>ઈસુ ખ્રિસ્ત = Jesucristo · ખ્રિસ્તી = cristiano",
       "audioH": "audios/clase_1_1/audio_h_khrist.mp3",
-      "audioM": "audios/clase_1_1/audio_m_khrist.mp3"
+      "audioM": "audios/clase_1_1/audio_m_khrist.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈસુ ખ્રિસ્ત ઈશ્વરના દીકરા છે.",
+          "es": "Jesucristo es el Hijo de Dios.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_06.mp3"
+        },
+        {
+          "gu": "ખ્રિસ્ત આપણા માટે મરણ પામ્યા.",
+          "es": "Cristo murió por nosotros.",
+          "audio": "audios/clase_1_1/palabra_1_4_2_11.mp3"
+        }
+      ]
     }
   ]
 }

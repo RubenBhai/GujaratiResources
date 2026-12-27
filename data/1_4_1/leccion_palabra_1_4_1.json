@@ -13,7 +13,29 @@
       "imagen": "imagenes/Clase_1_1/img_ghannu(m).jpg",
       "pronunciacion": "ઘ-ણું<br>ઘણા = muchos · ઘણી વાર = muchas veces",
       "audioH": "audios/clase_1_1/audio_h_ghannu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_ghannu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_ghannu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "ભરત ઘણું શીખ્યો.",
+          "es": "Bharat aprendió mucho.",
+          "audio": "audios/clase_1_1/nota_1_4_R_10.mp3"
+        },
+        {
+          "gu": "મા, મને ઘણી ભૂખ લાગી છે!",
+          "es": "¡Mamá, tengo mucha hambre!",
+          "audio": "audios/pfd/pfd_t3_d1_11.mp3"
+        },
+        {
+          "gu": "નમસ્તે, ભરતભાઈ! તમને મળીને ઘણો આનંદ થયો.",
+          "es": "¡Hola, Bharat! Mucho gusto en conocerlo.",
+          "audio": "audios/clase_1_1/dialogo_1_4_2_13.mp3"
+        },
+        {
+          "gu": "અમે તો ભગવાનને ઘણાં નામે બોલાવીએ છીએ.",
+          "es": "Nosotros llamamos a Dios con muchos nombres.",
+          "audio": "audios/dialogos/dm_h7_03.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઘર",
@@ -22,7 +44,29 @@
       "imagen": "imagenes/Clase_1_1/img_ghar.jpg",
       "pronunciacion": "ઘર<br>ઘરે = en casa, a casa · ઘરમાં = dentro de la casa",
       "audioH": "audios/clase_1_1/audio_h_ghar.mp3",
-      "audioM": "audios/clase_1_1/audio_m_ghar.mp3"
+      "audioM": "audios/clase_1_1/audio_m_ghar.mp3",
+      "oraciones": [
+        {
+          "gu": "આ પહેલું ઘર છે?",
+          "es": "¿Esta es la primera casa?",
+          "audio": "audios/pfd/pfd_t3_d5_10.mp3"
+        },
+        {
+          "gu": "તમારું ઘર ક્યાં છે?",
+          "es": "¿Dónde está su casa?",
+          "audio": "audios/cualva/cv_pregunta_2.mp3"
+        },
+        {
+          "gu": "તેમનું ઘર નાનું હતું.",
+          "es": "Su casa era pequeña.",
+          "audio": "audios/cualva/cv_hatu_thayu_8.mp3"
+        },
+        {
+          "gu": "અમારું ઘર શહેરથી દૂર છે.",
+          "es": "Nuestra casa está lejos de la ciudad.",
+          "audio": "audios/bloques/blq_sathe_dur_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મૅગેઝિન",
@@ -31,7 +75,19 @@
       "imagen": "imagenes/Clase_1_1/img_maegejhin.jpg",
       "pronunciacion": "મૅ-ગે-ઝિન",
       "audioH": "audios/clase_1_1/audio_h_maegejhin.mp3",
-      "audioM": "audios/clase_1_1/audio_m_maegejhin.mp3"
+      "audioM": "audios/clase_1_1/audio_m_maegejhin.mp3",
+      "oraciones": [
+        {
+          "gu": "આ મૅગેઝિન વાંચજો.",
+          "es": "Lea esta revista.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_01.mp3"
+        },
+        {
+          "gu": "આ મૅગેઝિન તમારા માટે છે.",
+          "es": "Esta revista es para usted.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_06.mp3"
+        }
+      ]
     },
     {
       "gujarati": "કાઢવું",
@@ -40,7 +96,29 @@
       "imagen": "imagenes/Clase_1_1/img_kaaddhvu(m).jpg",
       "pronunciacion": "કાઢ-વું<br>સમય કાઢવો = sacar tiempo · શોધી કાઢવું = descubrir",
       "audioH": "audios/clase_1_1/audio_h_kaaddhvu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_kaaddhvu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_kaaddhvu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "તેણે જવાબ શોધી કાઢ્યો.",
+          "es": "Él dio con la respuesta.",
+          "audio": "audios/bloques/blq_i_kadhvu_2.mp3"
+        },
+        {
+          "gu": "મેં ચાવી શોધી કાઢી.",
+          "es": "Encontré la llave.",
+          "audio": "audios/bloques/blq_i_kadhvu_1.mp3"
+        },
+        {
+          "gu": "તેમણે મારા માટે સમય કાઢ્યો.",
+          "es": "Él sacó tiempo para mí.",
+          "audio": "audios/bloques/blq_samay_kadhvo_2.mp3"
+        },
+        {
+          "gu": "રોહને પોતાનું રમકડું શોધી કાઢ્યું.",
+          "es": "Rohan encontró su juguete.",
+          "audio": "audios/bloques/blq_i_kadhvu_3.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ગોઠવણ",
@@ -49,7 +127,24 @@
       "imagen": "imagenes/Clase_1_1/img_gotthvann.jpg",
       "pronunciacion": "ગોઠ-વણ<br>પ્રચારની ગોઠવણ = el arreglo para predicar",
       "audioH": "audios/clase_1_1/audio_h_gotthvann.mp3",
-      "audioM": "audios/clase_1_1/audio_m_gotthvann.mp3"
+      "audioM": "audios/clase_1_1/audio_m_gotthvann.mp3",
+      "oraciones": [
+        {
+          "gu": "અમે પ્રચારની ગોઠવણ કરી છે.",
+          "es": "Hicimos los arreglos para la predicación.",
+          "audio": "audios/bloques/blq_gothvan_1.mp3"
+        },
+        {
+          "gu": "શનિવારે સાથે જમવાની ગોઠવણ કરીએ.",
+          "es": "Organicemos una comida juntos el sábado.",
+          "audio": "audios/bloques/blq_gothvan_2.mp3"
+        },
+        {
+          "gu": "પ્રચારમાં જવાની ગોઠવણ કેવી હોય છે?",
+          "es": "¿Cómo es el arreglo para ir a predicar?",
+          "audio": "audios/pfd/pfd_t3_d2_05.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઝાડ",
@@ -58,7 +153,19 @@
       "imagen": "imagenes/Clase_1_1/img_jhaadd.jpg",
       "pronunciacion": "ઝાડ",
       "audioH": "audios/clase_1_1/audio_h_jhaadd.mp3",
-      "audioM": "audios/clase_1_1/audio_m_jhaadd.mp3"
+      "audioM": "audios/clase_1_1/audio_m_jhaadd.mp3",
+      "oraciones": [
+        {
+          "gu": "ઝાડ નીચે બેસો.",
+          "es": "Siéntese debajo del árbol.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_02.mp3"
+        },
+        {
+          "gu": "આ ઝાડ બહુ મોટું છે.",
+          "es": "Este árbol es muy grande.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "અઘરું",
@@ -67,7 +174,29 @@
       "imagen": "imagenes/Clase_1_1/img_aghru(m).jpg",
       "pronunciacion": "અઘ-રું",
       "audioH": "audios/clase_1_1/audio_h_aghru(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_aghru(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_aghru(m).mp3",
+      "oraciones": [
+        {
+          "gu": "પહેલાં તો મને ગુજરાતી અઘરું લાગ્યું.",
+          "es": "Al principio, el gujarati me pareció difícil.",
+          "audio": "audios/clase_1_1/frase_1_4_R_02.mp3"
+        },
+        {
+          "gu": "મને જાહેરમાં બોલવું અઘરું લાગે છે.",
+          "es": "Se me hace difícil hablar en público.",
+          "audio": "audios/bloques/blq_aghru_1.mp3"
+        },
+        {
+          "gu": "હિસાબ ન રાખવો... એ અઘરું છે.",
+          "es": "No llevar la cuenta... Eso es difícil.",
+          "audio": "audios/dialogos/dm_m7_09.mp3"
+        },
+        {
+          "gu": "થોડો અઘરો લાગ્યો, પણ મને ગમ્યો.",
+          "es": "Me pareció un poco difícil, pero me gustó.",
+          "audio": "audios/clase_1_1/dialogo_1_4_1_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "અઠવાડિયું",
@@ -76,7 +205,24 @@
       "imagen": "imagenes/Clase_1_1/img_atthvaaddiyu(m).jpg",
       "pronunciacion": "અઠ-વા-ડિ-યું<br>આ અઠવાડિયે = esta semana",
       "audioH": "audios/clase_1_1/audio_h_atthvaaddiyu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_atthvaaddiyu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "અમે ગયા અઠવાડિયે પણ આવ્યા હતા.",
+          "es": "La semana pasada también vinimos.",
+          "audio": "audios/cualva/cv_lei_he_leido_7.mp3"
+        },
+        {
+          "gu": "ગયા અઠવાડિયે અમે સાથે પ્રચારકાર્યમાં ભાગ લીધો.",
+          "es": "La semana pasada participamos juntos en la predicación.",
+          "audio": "audios/clase_1_1/frase_1_4_R_03.mp3"
+        },
+        {
+          "gu": "તે દર અઠવાડિયે મને ફોન કરે છે.",
+          "es": "Me llama cada semana.",
+          "audio": "audios/cualva/cv_karu_rahyo_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઘેટું",
@@ -85,7 +231,19 @@
       "imagen": "imagenes/Clase_1_1/img_ghettu(m).jpg",
       "pronunciacion": "ઘે-ટું<br>ઘેટાં = ovejas · ઘેટાંપાળક = pastor",
       "audioH": "audios/clase_1_1/audio_h_ghettu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_ghettu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_ghettu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "ઘેટું ક્યાં ગયું?",
+          "es": "¿Adónde se fue la oveja?",
+          "audio": "audios/clase_1_1/palabra_1_4_1_03.mp3"
+        },
+        {
+          "gu": "ઘેટું ઘરે પાછું આવ્યું.",
+          "es": "La oveja volvió a casa.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_08.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઊઠવું",
@@ -94,7 +252,29 @@
       "imagen": "imagenes/Clase_1_1/img_uutthvu(m).jpg",
       "pronunciacion": "ઊઠ-વું<br>સવારે વહેલા ઊઠવું = levantarse temprano",
       "audioH": "audios/clase_1_1/audio_h_uutthvu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_uutthvu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_uutthvu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "હું વહેલી ઊઠી.",
+          "es": "Me levanté temprano.",
+          "audio": "audios/cualva/cv_hu_me_e2.mp3"
+        },
+        {
+          "gu": "હું વહેલો ઊઠ્યો.",
+          "es": "Me levanté temprano.",
+          "audio": "audios/cualva/cv_hu_me_9.mp3"
+        },
+        {
+          "gu": "રોશની ખુશીથી બોલી ઊઠી.",
+          "es": "Roshni exclamó de alegría.",
+          "audio": "audios/bloques/blq_i_uthvu_1.mp3"
+        },
+        {
+          "gu": "બાળક અચાનક ચીસ પાડી ઊઠ્યું.",
+          "es": "El niño de pronto pegó un grito.",
+          "audio": "audios/bloques/blq_i_uthvu_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મોઢું",
@@ -103,7 +283,19 @@
       "imagen": "imagenes/Clase_1_1/img_moddhu(m).jpg",
       "pronunciacion": "મો-ઢું<br>મોઢે = de memoria",
       "audioH": "audios/clase_1_1/audio_h_moddhu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_moddhu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_moddhu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "મોઢું ખોલો.",
+          "es": "Abra la boca.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_09.mp3"
+        },
+        {
+          "gu": "મોઢું ધોઈ લો.",
+          "es": "Lávese la cara.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_04.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પાઠ",
@@ -112,7 +304,19 @@
       "imagen": "imagenes/Clase_1_1/img_paatth.jpg",
       "pronunciacion": "પાઠ",
       "audioH": "audios/clase_1_1/audio_h_paatth.mp3",
-      "audioM": "audios/clase_1_1/audio_m_paatth.mp3"
+      "audioM": "audios/clase_1_1/audio_m_paatth.mp3",
+      "oraciones": [
+        {
+          "gu": "મેં પાઠ વાંચ્યો.",
+          "es": "Leí la lección.",
+          "audio": "audios/clase_1_1/nota_1_4_R_03.mp3"
+        },
+        {
+          "gu": "સરસ! તમને પાઠ કેવો લાગ્યો?",
+          "es": "¡Qué bien! ¿Qué le pareció la lección?",
+          "audio": "audios/clase_1_1/dialogo_1_4_1_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સંગઠન",
@@ -121,7 +325,19 @@
       "imagen": "imagenes/Clase_1_1/img_sa(m)gatthan.jpg",
       "pronunciacion": "સંગ-ઠન<br>યહોવાનું સંગઠન = la organización de Jehová",
       "audioH": "audios/clase_1_1/audio_h_sa(m)gatthan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_sa(m)gatthan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_sa(m)gatthan.mp3",
+      "oraciones": [
+        {
+          "gu": "આ યહોવાનું સંગઠન છે.",
+          "es": "Esta es la organización de Jehová.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_05.mp3"
+        },
+        {
+          "gu": "સંગઠન આપણને મદદ કરે છે.",
+          "es": "La organización nos ayuda.",
+          "audio": "audios/clase_1_1/palabra_1_4_1_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઠીક",
@@ -130,7 +346,29 @@
       "imagen": "imagenes/Clase_1_1/img_tthiik.jpg",
       "pronunciacion": "ઠીક<br>ઠીક છે = está bien, de acuerdo",
       "audioH": "audios/clase_1_1/audio_h_tthiik.mp3",
-      "audioM": "audios/clase_1_1/audio_m_tthiik.mp3"
+      "audioM": "audios/clase_1_1/audio_m_tthiik.mp3",
+      "oraciones": [
+        {
+          "gu": "હા, ઠીક છે!",
+          "es": "¡Sí, está bien!",
+          "audio": "audios/clase_1_1/dialogo_1_4_1_16.mp3"
+        },
+        {
+          "gu": "અરે! તમે ઠીક છો?",
+          "es": "¡Ay! ¿Está bien?",
+          "audio": "audios/clase_1_1/dialogo_1_4_1_06.mp3"
+        },
+        {
+          "gu": "ઠીક છે, હું કાલે આવીશ.",
+          "es": "Está bien, mañana vengo.",
+          "audio": "audios/bloques/blq_thik_chhe_1.mp3"
+        },
+        {
+          "gu": "ઠીક છે... ચાલો, બારણું ખખડાવું.",
+          "es": "Está bien... Bueno, voy a tocar la puerta.",
+          "audio": "audios/pfd/pfd_t3_d5_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઝડપથી",
@@ -139,7 +377,24 @@
       "imagen": "imagenes/Clase_1_1/img_jhaddapthii.jpg",
       "pronunciacion": "ઝ-ડપ-થી<br>ઝડપી = rápido (como adjetivo)",
       "audioH": "audios/clase_1_1/audio_h_jhaddapthii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_jhaddapthii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_jhaddapthii.mp3",
+      "oraciones": [
+        {
+          "gu": "બાળકો ઝડપથી શીખે છે.",
+          "es": "Los niños aprenden rápido.",
+          "audio": "audios/cualva/cv_shikhvu_e2.mp3"
+        },
+        {
+          "gu": "મનિષાબેન, મારું દિલ ઝડપથી ધબકે છે.",
+          "es": "Manisha, el corazón me late rápido.",
+          "audio": "audios/pfd/pfd_t3_d5_01.mp3"
+        },
+        {
+          "gu": "ચિંતા ન કરો. તમે ઝડપથી શીખો છો!",
+          "es": "No se preocupe. ¡Usted aprende rápido!",
+          "audio": "audios/clase_1_1/dialogo_1_4_1_14.mp3"
+        }
+      ]
     }
   ]
 }

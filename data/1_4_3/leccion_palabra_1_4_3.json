@@ -13,7 +13,19 @@
       "imagen": "imagenes/Clase_1_1/img_mammii.jpg",
       "pronunciacion": "મ-મ્મી",
       "audioH": "audios/clase_1_1/audio_h_mammii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_mammii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_mammii.mp3",
+      "oraciones": [
+        {
+          "gu": "મમ્મી, પાંચ મિનિટ!",
+          "es": "¡Mamá, cinco minutos!",
+          "audio": "audios/dialogos/dm_h2_06.mp3"
+        },
+        {
+          "gu": "જય! મમ્મીનું કહેવું માન.",
+          "es": "¡Jay! Hazle caso a tu mamá.",
+          "audio": "audios/dialogos/dm_h2_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પપ્પા",
@@ -22,7 +34,19 @@
       "imagen": "imagenes/Clase_1_1/img_pappaa.jpg",
       "pronunciacion": "પ-પ્પા",
       "audioH": "audios/clase_1_1/audio_h_pappaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_pappaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_pappaa.mp3",
+      "oraciones": [
+        {
+          "gu": "હા, પપ્પા. જાઉં છું.",
+          "es": "Sí, papá. Ya voy.",
+          "audio": "audios/dialogos/dm_h2_08.mp3"
+        },
+        {
+          "gu": "પપ્પા, યહોવા એટલે ઈશ્વરનું નામ. માસીએ મને શીખવ્યું!",
+          "es": "Papá, Jehová es el nombre de Dios. ¡La tía me lo enseñó!",
+          "audio": "audios/dialogos/dm_h8_14.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સાક્ષી",
@@ -31,7 +55,19 @@
       "imagen": "imagenes/Clase_1_1/img_saakssii.jpg",
       "pronunciacion": "સા-ક્ષી<br>યહોવાના સાક્ષીઓ = los testigos de Jehová",
       "audioH": "audios/clase_1_1/audio_h_saakssii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_saakssii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_saakssii.mp3",
+      "oraciones": [
+        {
+          "gu": "અમે યહોવાના સાક્ષીઓ છીએ.",
+          "es": "Somos testigos de Jehová.",
+          "audio": "audios/cualva/cv_ame_aapne_1.mp3"
+        },
+        {
+          "gu": "પરેશભાઈ અને વીણાબેન યહોવાના સાક્ષીઓ છે.",
+          "es": "Paresh y Vina son testigos de Jehová.",
+          "audio": "audios/clase_1_1/frase_1_4_R_11.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ચોક્કસ",
@@ -40,7 +76,29 @@
       "imagen": "imagenes/Clase_1_1/img_chokkas.jpg",
       "pronunciacion": "ચો-ક્કસ",
       "audioH": "audios/clase_1_1/audio_h_chokkas.mp3",
-      "audioM": "audios/clase_1_1/audio_m_chokkas.mp3"
+      "audioM": "audios/clase_1_1/audio_m_chokkas.mp3",
+      "oraciones": [
+        {
+          "gu": "હા, ચોક્કસ! આવજો!",
+          "es": "¡Sí, claro! ¡Hasta luego!",
+          "audio": "audios/clase_1_1/dialogo_1_4_R_16.mp3"
+        },
+        {
+          "gu": "તમે ચોક્કસ સારું કરશો.",
+          "es": "Seguro que lo va a hacer bien.",
+          "audio": "audios/pfd/pfd_t3_d5_09.mp3"
+        },
+        {
+          "gu": "શું તમે આવશો? ચોક્કસ!",
+          "es": "¿Va a venir? ¡Claro!",
+          "audio": "audios/bloques/blq_chokkas_3.mp3"
+        },
+        {
+          "gu": "આવતા રવિવારે હું ચોક્કસ આવીશ.",
+          "es": "El próximo domingo vengo sin falta.",
+          "audio": "audios/clase_1_1/frase_1_4_R_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પૃથ્વી",
@@ -49,7 +107,19 @@
       "imagen": "imagenes/Clase_1_1/img_pruthvii.jpg",
       "pronunciacion": "પૃ-થ્વી<br>પૃથ્વી પર = en la Tierra",
       "audioH": "audios/clase_1_1/audio_h_pruthvii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_pruthvii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_pruthvii.mp3",
+      "oraciones": [
+        {
+          "gu": "આપણી પૃથ્વી કોણે બનાવી?",
+          "es": "¿Quién hizo nuestra Tierra?",
+          "audio": "audios/clase_1_1/palabra_1_4_3_01.mp3"
+        },
+        {
+          "gu": "પૃથ્વી સુંદર બાગ બનશે.",
+          "es": "La Tierra llegará a ser un hermoso jardín.",
+          "audio": "audios/clase_1_1/palabra_1_4_3_06.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વ્યક્તિ",
@@ -58,7 +128,19 @@
       "imagen": "imagenes/Clase_1_1/img_vyakti.jpg",
       "pronunciacion": "વ્ય-ક્તિ<br>es femenina aunque se hable de un hombre: સારી વ્યક્તિ",
       "audioH": "audios/clase_1_1/audio_h_vyakti.mp3",
-      "audioM": "audios/clase_1_1/audio_m_vyakti.mp3"
+      "audioM": "audios/clase_1_1/audio_m_vyakti.mp3",
+      "oraciones": [
+        {
+          "gu": "તે સારી વ્યક્તિ છે.",
+          "es": "Es una buena persona.",
+          "audio": "audios/clase_1_1/palabra_1_4_3_07.mp3"
+        },
+        {
+          "gu": "વીણાબેન બહુ પ્રેમાળ વ્યક્તિ છે.",
+          "es": "Vina es una persona muy cariñosa.",
+          "audio": "audios/clase_1_1/frase_1_4_R_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ફક્ત",
@@ -67,7 +149,19 @@
       "imagen": "imagenes/Clase_1_1/img_fakt.jpg",
       "pronunciacion": "ફ-ક્ત",
       "audioH": "audios/clase_1_1/audio_h_fakt.mp3",
-      "audioM": "audios/clase_1_1/audio_m_fakt.mp3"
+      "audioM": "audios/clase_1_1/audio_m_fakt.mp3",
+      "oraciones": [
+        {
+          "gu": "મારી પાસે ફક્ત પાંચ મિનિટ છે.",
+          "es": "Solo tengo cinco minutos.",
+          "audio": "audios/bloques/blq_phakt_1.mp3"
+        },
+        {
+          "gu": "આ કામ ફક્ત તમે જ કરી શકો.",
+          "es": "Solo usted puede hacer este trabajo.",
+          "audio": "audios/bloques/blq_phakt_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ભક્તિ",
@@ -76,7 +170,19 @@
       "imagen": "imagenes/Clase_1_1/img_bhakti.jpg",
       "pronunciacion": "ભ-ક્તિ<br>યહોવાની ભક્તિ કરવી = adorar a Jehová",
       "audioH": "audios/clase_1_1/audio_h_bhakti.mp3",
-      "audioM": "audios/clase_1_1/audio_m_bhakti.mp3"
+      "audioM": "audios/clase_1_1/audio_m_bhakti.mp3",
+      "oraciones": [
+        {
+          "gu": "પહેલાં હું જૂઠા દેવોની ભક્તિ કરતી હતી.",
+          "es": "Antes yo adoraba a dioses falsos.",
+          "audio": "audios/bloques/blq_bhakti_2.mp3"
+        },
+        {
+          "gu": "મારા દાદા પણ ઈશ્વરની ભક્તિ કરતા હતા.",
+          "es": "Mi abuelo también adoraba a Dios.",
+          "audio": "audios/bloques/blq_bhakti_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મહત્વ",
@@ -85,7 +191,19 @@
       "imagen": "imagenes/Clase_1_1/img_mahatv.jpg",
       "pronunciacion": "મ-હ-ત્વ<br>મહત્વનું = importante · en las publicaciones también se escribe મહત્ત્વ",
       "audioH": "audios/clase_1_1/audio_h_mahatv.mp3",
-      "audioM": "audios/clase_1_1/audio_m_mahatv.mp3"
+      "audioM": "audios/clase_1_1/audio_m_mahatv.mp3",
+      "oraciones": [
+        {
+          "gu": "આ બહુ મહત્વનું છે.",
+          "es": "Esto es muy importante.",
+          "audio": "audios/clase_1_1/palabra_1_4_3_02.mp3"
+        },
+        {
+          "gu": "પ્રાર્થનાનું મહત્વ શું છે?",
+          "es": "¿Qué importancia tiene la oración?",
+          "audio": "audios/clase_1_1/palabra_1_4_3_08.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પત્ની",
@@ -94,7 +212,19 @@
       "imagen": "imagenes/Clase_1_1/img_patnii.jpg",
       "pronunciacion": "પ-ત્ની",
       "audioH": "audios/clase_1_1/audio_h_patnii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_patnii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_patnii.mp3",
+      "oraciones": [
+        {
+          "gu": "મેં તેની પત્ની સાથે વાત કરી.",
+          "es": "Hablé con la esposa de él.",
+          "audio": "audios/cualva/cv_tenu_potanu_12.mp3"
+        },
+        {
+          "gu": "નમસ્તે, ભરતભાઈ! હું પરેશ. વીણા મારી પત્ની છે.",
+          "es": "¡Hola, Bharat! Soy Paresh. Vina es mi esposa.",
+          "audio": "audios/clase_1_1/dialogo_1_4_3_01.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શબ્દ",
@@ -103,7 +233,19 @@
       "imagen": "imagenes/Clase_1_1/img_shabd.jpg",
       "pronunciacion": "શ-બ્દ<br>શબ્દો = palabras",
       "audioH": "audios/clase_1_1/audio_h_shabd.mp3",
-      "audioM": "audios/clase_1_1/audio_m_shabd.mp3"
+      "audioM": "audios/clase_1_1/audio_m_shabd.mp3",
+      "oraciones": [
+        {
+          "gu": "આ શબ્દનો અર્થ શું છે?",
+          "es": "¿Qué significa esta palabra?",
+          "audio": "audios/clase_1_1/palabra_1_4_3_03.mp3"
+        },
+        {
+          "gu": "મને આ શબ્દ ખબર નથી.",
+          "es": "No sé esta palabra.",
+          "audio": "audios/clase_1_1/palabra_1_4_3_09.mp3"
+        }
+      ]
     },
     {
       "gujarati": "છેલ્લા",
@@ -112,7 +254,19 @@
       "imagen": "imagenes/Clase_1_1/img_chhellaa.jpg",
       "pronunciacion": "છે-લ્લા<br>છેલ્લા દિવસો = los últimos días",
       "audioH": "audios/clase_1_1/audio_h_chhellaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_chhellaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_chhellaa.mp3",
+      "oraciones": [
+        {
+          "gu": "આ છેલ્લા દિવસો છે.",
+          "es": "Estos son los últimos días.",
+          "audio": "audios/clase_1_1/palabra_1_4_3_04.mp3"
+        },
+        {
+          "gu": "છેલ્લા ફકરામાં શું છે?",
+          "es": "¿Qué hay en el último párrafo?",
+          "audio": "audios/clase_1_1/palabra_1_4_3_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મુશ્કેલી",
@@ -121,7 +275,19 @@
       "imagen": "imagenes/Clase_1_1/img_mushkelii.jpg",
       "pronunciacion": "મુ-શ્કે-લી<br>મુશ્કેલ = difícil (= અઘરું)",
       "audioH": "audios/clase_1_1/audio_h_mushkelii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_mushkelii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_mushkelii.mp3",
+      "oraciones": [
+        {
+          "gu": "મેં યહોવાને મારી મુશ્કેલી કહી.",
+          "es": "Le conté mi problema a Jehová.",
+          "audio": "audios/clase_1_1/frase_1_4_R_15.mp3"
+        },
+        {
+          "gu": "મુશ્કેલીમાં પણ તે શ્રદ્ધા રાખે છે.",
+          "es": "Aun en las dificultades tiene fe.",
+          "audio": "audios/bloques/blq_shraddha_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સ્વર્ગ",
@@ -130,7 +296,19 @@
       "imagen": "imagenes/Clase_1_1/img_svarg.jpg",
       "pronunciacion": "સ્વ-ર્ગ",
       "audioH": "audios/clase_1_1/audio_h_svarg.mp3",
-      "audioM": "audios/clase_1_1/audio_m_svarg.mp3"
+      "audioM": "audios/clase_1_1/audio_m_svarg.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈસુ સ્વર્ગમાં ગયા.",
+          "es": "Jesús fue al cielo.",
+          "audio": "audios/clase_1_1/palabra_1_4_3_11.mp3"
+        },
+        {
+          "gu": "ઈશ્વર સ્વર્ગમાં રહે છે.",
+          "es": "Dios vive en el cielo.",
+          "audio": "audios/clase_1_1/palabra_1_4_3_05.mp3"
+        }
+      ]
     },
     {
       "gujarati": "આજ્ઞા",
@@ -139,7 +317,19 @@
       "imagen": "imagenes/Clase_1_1/img_aajnyaa.jpg",
       "pronunciacion": "આ-જ્ઞા<br>આજ્ઞા પાળવી = obedecer",
       "audioH": "audios/clase_1_1/audio_h_aajnyaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_aajnyaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_aajnyaa.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈસુએ હંમેશાં પિતાની આજ્ઞા પાળી.",
+          "es": "Jesús siempre obedeció a su Padre.",
+          "audio": "audios/bloques/blq_ajna_2.mp3"
+        },
+        {
+          "gu": "બાળકો માતા-પિતાની આજ્ઞા પાળે છે.",
+          "es": "Los niños obedecen a sus padres.",
+          "audio": "audios/bloques/blq_ajna_1.mp3"
+        }
+      ]
     }
   ]
 }

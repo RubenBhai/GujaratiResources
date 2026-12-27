@@ -13,7 +13,24 @@
       "imagen": "imagenes/Clase_1_1/img_paanii.jpg",
       "pronunciacion": "પા-ણી<br>Lleva la nueva ણ",
       "audioH": "audios/clase_1_1/audio_h_paanii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_paanii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_paanii.mp3",
+      "oraciones": [
+        {
+          "gu": "આ પાણી પીશો નહિ.",
+          "es": "No tome esta agua.",
+          "audio": "audios/bloques/blq_neg_imper_3.mp3"
+        },
+        {
+          "gu": "મારે પાણી પીવું છે.",
+          "es": "Quiero tomar agua.",
+          "audio": "audios/bloques/blq_mare_vanu_4.mp3"
+        },
+        {
+          "gu": "આ પાણી સારું છે?",
+          "es": "¿Esta agua está buena?",
+          "audio": "audios/cualva/cv_aa_e_7.mp3"
+        }
+      ]
     },
     {
       "gujarati": "રાણી",
@@ -22,7 +39,19 @@
       "imagen": "imagenes/Clase_1_1/img_raanii.jpg",
       "pronunciacion": "રા-ણી",
       "audioH": "audios/clase_1_1/audio_h_raanii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_raanii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_raanii.mp3",
+      "oraciones": [
+        {
+          "gu": "એસ્તેર રાણી હતી.",
+          "es": "Ester era reina.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_01.mp3"
+        },
+        {
+          "gu": "રાણી શહેરમાં આવી.",
+          "es": "La reina vino a la ciudad.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પરિવાર",
@@ -31,7 +60,19 @@
       "imagen": "imagenes/Clase_1_1/img_parivaar.jpg",
       "pronunciacion": "પ-રિ-વાર",
       "audioH": "audios/clase_1_1/audio_h_parivaar.mp3",
-      "audioM": "audios/clase_1_1/audio_m_parivaar.mp3"
+      "audioM": "audios/clase_1_1/audio_m_parivaar.mp3",
+      "oraciones": [
+        {
+          "gu": "આ મારો પરિવાર છે.",
+          "es": "Esta es mi familia.",
+          "audio": "audios/clase_1_1/frase_1_2_R_14.mp3"
+        },
+        {
+          "gu": "મારો પરિવાર સુરતમાં રહે છે.",
+          "es": "Mi familia vive en Surat.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_11.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પતિ",
@@ -40,7 +81,19 @@
       "imagen": "imagenes/Clase_1_1/img_pati.jpg",
       "pronunciacion": "પ-તિ<br>Como en el diálogo: આ મારા પતિ છે",
       "audioH": "audios/clase_1_1/audio_h_pati.mp3",
-      "audioM": "audios/clase_1_1/audio_m_pati.mp3"
+      "audioM": "audios/clase_1_1/audio_m_pati.mp3",
+      "oraciones": [
+        {
+          "gu": "એમ? મારા પતિ પણ!",
+          "es": "¿Ah, sí? ¡Mi esposo también!",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_07.mp3"
+        },
+        {
+          "gu": "આ મારા પતિ છે.",
+          "es": "Este es mi esposo.",
+          "audio": "audios/clase_1_1/frase_1_2_R_15.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પુસ્તક",
@@ -49,7 +102,19 @@
       "imagen": "imagenes/Clase_1_1/img_pustak.jpg",
       "pronunciacion": "પુ-સ્તક<br>Lleva la conjuntiva સ્ત de la lección anterior",
       "audioH": "audios/clase_1_1/audio_h_pustak.mp3",
-      "audioM": "audios/clase_1_1/audio_m_pustak.mp3"
+      "audioM": "audios/clase_1_1/audio_m_pustak.mp3",
+      "oraciones": [
+        {
+          "gu": "આ તેનું પુસ્તક છે.",
+          "es": "Este es el libro de él.",
+          "audio": "audios/cualva/cv_tenu_potanu_6.mp3"
+        },
+        {
+          "gu": "હું તમને આ પુસ્તક આપું?",
+          "es": "¿Le puedo dejar este libro?",
+          "audio": "audios/frases/predicar/pred-07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પવન",
@@ -58,7 +123,19 @@
       "imagen": "imagenes/Clase_1_1/img_pavan.jpg",
       "pronunciacion": "પ-વન",
       "audioH": "audios/clase_1_1/audio_h_pavan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_pavan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_pavan.mp3",
+      "oraciones": [
+        {
+          "gu": "કેવો સરસ પવન છે!",
+          "es": "¡Qué viento tan agradable!",
+          "audio": "audios/clase_1_1/palabra_1_2_1_12.mp3"
+        },
+        {
+          "gu": "અહીં સરસ પવન આવે છે.",
+          "es": "Aquí corre un viento agradable.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વાત",
@@ -67,7 +144,29 @@
       "imagen": "imagenes/Clase_1_1/img_vaat.jpg",
       "pronunciacion": "વાત<br>શું વાત છે! = ¡qué coincidencia!",
       "audioH": "audios/clase_1_1/audio_h_vaat.mp3",
-      "audioM": "audios/clase_1_1/audio_m_vaat.mp3"
+      "audioM": "audios/clase_1_1/audio_m_vaat.mp3",
+      "oraciones": [
+        {
+          "gu": "અરે, શું વાત છે!",
+          "es": "¡Vaya, qué coincidencia!",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_08.mp3"
+        },
+        {
+          "gu": "આપણે પછી વાત કરીએ.",
+          "es": "Hablamos después.",
+          "audio": "audios/frases/conversar/conv-19.mp3"
+        },
+        {
+          "gu": "અમે વાત કરવાના છીએ.",
+          "es": "Vamos a hablar.",
+          "audio": "audios/transforma/tr6_ame_vaat_af_pres.mp3"
+        },
+        {
+          "gu": "આપણે વાત કરવાની છે.",
+          "es": "Tenemos que hablar.",
+          "audio": "audios/transforma/tr5_aapne_vaat_tengo_af.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વિશ્વ",
@@ -76,7 +175,19 @@
       "imagen": "imagenes/Clase_1_1/img_vishva.jpg",
       "pronunciacion": "વિ-શ્વ<br>Lleva la conjuntiva શ્વ",
       "audioH": "audios/clase_1_1/audio_h_vishva.mp3",
-      "audioM": "audios/clase_1_1/audio_m_vishva.mp3"
+      "audioM": "audios/clase_1_1/audio_m_vishva.mp3",
+      "oraciones": [
+        {
+          "gu": "વિશ્વમાં શાંતિ આવશે.",
+          "es": "Habrá paz en el mundo.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_03.mp3"
+        },
+        {
+          "gu": "આ વિશ્વ કેવું સરસ છે!",
+          "es": "¡Qué lindo es este mundo!",
+          "audio": "audios/clase_1_1/palabra_1_2_1_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વિશ્વાસ",
@@ -85,7 +196,19 @@
       "imagen": "imagenes/Clase_1_1/img_vishvaas.jpg",
       "pronunciacion": "વિ-શ્વાસ",
       "audioH": "audios/clase_1_1/audio_h_vishvaas.mp3",
-      "audioM": "audios/clase_1_1/audio_m_vishvaas.mp3"
+      "audioM": "audios/clase_1_1/audio_m_vishvaas.mp3",
+      "oraciones": [
+        {
+          "gu": "મારા પર વિશ્વાસ કરો.",
+          "es": "Confíe en mí.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_14.mp3"
+        },
+        {
+          "gu": "મને તમારા પર વિશ્વાસ છે.",
+          "es": "Confío en usted.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_04.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શ્વાસ",
@@ -94,7 +217,19 @@
       "imagen": "imagenes/Clase_1_1/img_shvaas.jpg",
       "pronunciacion": "શ્વાસ",
       "audioH": "audios/clase_1_1/audio_h_shvaas.mp3",
-      "audioM": "audios/clase_1_1/audio_m_shvaas.mp3"
+      "audioM": "audios/clase_1_1/audio_m_shvaas.mp3",
+      "oraciones": [
+        {
+          "gu": "શ્વાસ રોકશો નહિ.",
+          "es": "No aguante la respiración.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_05.mp3"
+        },
+        {
+          "gu": "તેનો શ્વાસ શાંત હતો.",
+          "es": "Su respiración era tranquila.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_15.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઊન",
@@ -103,7 +238,19 @@
       "imagen": "imagenes/Clase_1_1/img_uun.jpg",
       "pronunciacion": "ઊન<br>Empieza con la vocal larga ઊ",
       "audioH": "audios/clase_1_1/audio_h_uun.mp3",
-      "audioM": "audios/clase_1_1/audio_m_uun.mp3"
+      "audioM": "audios/clase_1_1/audio_m_uun.mp3",
+      "oraciones": [
+        {
+          "gu": "શું આ ઊનનું છે?",
+          "es": "¿Esto es de lana?",
+          "audio": "audios/clase_1_1/palabra_1_2_1_06.mp3"
+        },
+        {
+          "gu": "આ ઊન સારું છે.",
+          "es": "Esta lana es buena.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_16.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પૂરી",
@@ -112,7 +259,19 @@
       "imagen": "imagenes/Clase_1_1/img_puurii.jpg",
       "pronunciacion": "પૂ-રી<br>Lleva la matra ૂ",
       "audioH": "audios/clase_1_1/audio_h_puurii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_puurii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_puurii.mp3",
+      "oraciones": [
+        {
+          "gu": "પૂરી સરસ છે!",
+          "es": "¡El puri está muy rico!",
+          "audio": "audios/clase_1_1/palabra_1_2_1_17.mp3"
+        },
+        {
+          "gu": "મને એક પૂરી આપશો?",
+          "es": "¿Me da un puri?",
+          "audio": "audios/clase_1_1/palabra_1_2_1_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સૂપ",
@@ -121,7 +280,19 @@
       "imagen": "imagenes/Clase_1_1/img_suup.jpg",
       "pronunciacion": "સૂપ",
       "audioH": "audios/clase_1_1/audio_h_suup.mp3",
-      "audioM": "audios/clase_1_1/audio_m_suup.mp3"
+      "audioM": "audios/clase_1_1/audio_m_suup.mp3",
+      "oraciones": [
+        {
+          "gu": "તમે સૂપ પીશો?",
+          "es": "¿Va a tomar sopa?",
+          "audio": "audios/clase_1_1/palabra_1_2_1_08.mp3"
+        },
+        {
+          "gu": "મારે સૂપ પીવો છે.",
+          "es": "Quiero tomar sopa.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_18.mp3"
+        }
+      ]
     },
     {
       "gujarati": "વેપારી",
@@ -130,7 +301,19 @@
       "imagen": "imagenes/Clase_1_1/img_vepaarii.jpg",
       "pronunciacion": "વે-પા-રી",
       "audioH": "audios/clase_1_1/audio_h_vepaarii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_vepaarii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_vepaarii.mp3",
+      "oraciones": [
+        {
+          "gu": "મારા પતિ વેપારી છે.",
+          "es": "Mi esposo es comerciante.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_09.mp3"
+        },
+        {
+          "gu": "તે વેપારી સારો માણસ છે.",
+          "es": "Ese comerciante es buena persona.",
+          "audio": "audios/clase_1_1/palabra_1_2_1_19.mp3"
+        }
+      ]
     },
     {
       "gujarati": "નવું",
@@ -139,7 +322,19 @@
       "imagen": "imagenes/Clase_1_1/img_navu(m).jpg",
       "pronunciacion": "ન-વું<br>Termina en ું, como સારું",
       "audioH": "audios/clase_1_1/audio_h_navu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_navu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_navu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "નવું શહેર કેવું હશે?",
+          "es": "¿Cómo será la ciudad nueva?",
+          "audio": "audios/cualva/cv_hashe_thashe_4.mp3"
+        },
+        {
+          "gu": "અમે અહીં નવા છીએ.",
+          "es": "Somos nuevos aquí.",
+          "audio": "audios/cualva/cv_ame_aapne_8.mp3"
+        }
+      ]
     }
   ]
 }

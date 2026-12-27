@@ -13,7 +13,29 @@
       "imagen": "imagenes/Clase_1_1/img_farii.jpg",
       "pronunciacion": "ફ-રી<br>ફરી મળીશું = nos vemos",
       "audioH": "audios/clase_1_1/audio_h_farii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_farii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_farii.mp3",
+      "oraciones": [
+        {
+          "gu": "આભાર! સારું, ફરી મળીશું!",
+          "es": "¡Gracias! Bueno, ¡nos vemos!",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_15.mp3"
+        },
+        {
+          "gu": "હા, ફરી મળીશું. આવજો!",
+          "es": "Sí, nos vemos. ¡Hasta luego!",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_16.mp3"
+        },
+        {
+          "gu": "હું શનિવારે ફરી આવીશ.",
+          "es": "El sábado vengo otra vez.",
+          "audio": "audios/clase_1_1/frase_1_3_R_11.mp3"
+        },
+        {
+          "gu": "આવતા રવિવારે ફરી મળીશું.",
+          "es": "Nos vemos el próximo domingo.",
+          "audio": "audios/bloques/blq_fari_malishu_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મળવું",
@@ -22,7 +44,29 @@
       "imagen": "imagenes/Clase_1_1/img_mallvu(m).jpg",
       "pronunciacion": "મળ-વું<br>મળીશું = nos veremos · también recibir: મને મદદ મળે છે = recibo ayuda",
       "audioH": "audios/clase_1_1/audio_h_mallvu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_mallvu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_mallvu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "આભાર! સારું, ફરી મળીશું!",
+          "es": "¡Gracias! Bueno, ¡nos vemos!",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_15.mp3"
+        },
+        {
+          "gu": "હા, ફરી મળીશું. આવજો!",
+          "es": "Sí, nos vemos. ¡Hasta luego!",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_16.mp3"
+        },
+        {
+          "gu": "આવતા રવિવારે ફરી મળીશું.",
+          "es": "Nos vemos el próximo domingo.",
+          "audio": "audios/bloques/blq_fari_malishu_2.mp3"
+        },
+        {
+          "gu": "તો પછી કાલે મળીએ.",
+          "es": "Entonces nos vemos mañana.",
+          "audio": "audios/bloques/blq_to_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "બાળક",
@@ -31,7 +75,19 @@
       "imagen": "imagenes/Clase_1_1/img_baallak.jpg",
       "pronunciacion": "બા-ળક<br>બાળકો = niños",
       "audioH": "audios/clase_1_1/audio_h_baallak.mp3",
-      "audioM": "audios/clase_1_1/audio_m_baallak.mp3"
+      "audioM": "audios/clase_1_1/audio_m_baallak.mp3",
+      "oraciones": [
+        {
+          "gu": "બાળક કેમ રડે છે?",
+          "es": "¿Por qué llora el niño?",
+          "audio": "audios/cualva/cv_kem_shamate_4.mp3"
+        },
+        {
+          "gu": "બાળકને પાણી આપી દો.",
+          "es": "Dele agua al niño.",
+          "audio": "audios/cualva/cv_devu_levu_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ભાગ",
@@ -40,7 +96,19 @@
       "imagen": "imagenes/Clase_1_1/img_bhaag.jpg",
       "pronunciacion": "ભાગ<br>ભાગ લેવો = participar",
       "audioH": "audios/clase_1_1/audio_h_bhaag.mp3",
-      "audioM": "audios/clase_1_1/audio_m_bhaag.mp3"
+      "audioM": "audios/clase_1_1/audio_m_bhaag.mp3",
+      "oraciones": [
+        {
+          "gu": "આખો પરિવાર પ્રચારમાં ભાગ લે છે.",
+          "es": "Toda la familia participa en la predicación.",
+          "audio": "audios/bloques/blq_bhag_levo_2.mp3"
+        },
+        {
+          "gu": "હું સભામાં જવાબ આપીને ભાગ લઉં છું.",
+          "es": "Participo en la reunión comentando.",
+          "audio": "audios/bloques/blq_bhag_levo_1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ભાઈ",
@@ -49,7 +117,29 @@
       "imagen": "imagenes/Clase_1_1/img_bhaaii.jpg",
       "pronunciacion": "ભા-ઈ<br>también va después del nombre de un hombre, por respeto (રાહુલભાઈ), como બેન",
       "audioH": "audios/clase_1_1/audio_h_bhaaii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_bhaaii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_bhaaii.mp3",
+      "oraciones": [
+        {
+          "gu": "મારો ભાઈ ખુશ છે.",
+          "es": "Mi hermano está contento.",
+          "audio": "audios/cualva/cv_maro_mari_10.mp3"
+        },
+        {
+          "gu": "મારો ભાઈ બીમાર હતો.",
+          "es": "Mi hermano estaba enfermo.",
+          "audio": "audios/cualva/cv_hato_hati_e2.mp3"
+        },
+        {
+          "gu": "આ બે ભાઈ જુદા છે.",
+          "es": "Estos dos hermanos son diferentes.",
+          "audio": "audios/cualva/cv_judu_alag_6.mp3"
+        },
+        {
+          "gu": "મારે એક મોટો ભાઈ છે.",
+          "es": "Tengo un hermano mayor.",
+          "audio": "audios/cualva/cv_tener_3_5.mp3"
+        }
+      ]
     },
     {
       "gujarati": "અભ્યાસ",
@@ -58,7 +148,29 @@
       "imagen": "imagenes/Clase_1_1/img_abhyaas.jpg",
       "pronunciacion": "અ-ભ્યાસ<br>બાઇબલ અભ્યાસ = estudio bíblico",
       "audioH": "audios/clase_1_1/audio_h_abhyaas.mp3",
-      "audioM": "audios/clase_1_1/audio_m_abhyaas.mp3"
+      "audioM": "audios/clase_1_1/audio_m_abhyaas.mp3",
+      "oraciones": [
+        {
+          "gu": "અભ્યાસ ગુરુવારે છે",
+          "es": "El estudio es el jueves",
+          "audio": "audios/clase_1_1/audio_m_abhyaas_guruvaare_chhe.mp3"
+        },
+        {
+          "gu": "ગુરુવારે અભ્યાસ કેવો હતો?",
+          "es": "¿Cómo estuvo el estudio el jueves?",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_03.mp3"
+        },
+        {
+          "gu": "અભ્યાસ શાના વિશે હતો?",
+          "es": "¿De qué se trató?",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_05.mp3"
+        },
+        {
+          "gu": "બાઇબલ અભ્યાસ મફત છે.",
+          "es": "El estudio bíblico es gratis.",
+          "audio": "audios/clase_1_1/frase_1_3_R_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ભેટ",
@@ -67,7 +179,24 @@
       "imagen": "imagenes/Clase_1_1/img_bhet.jpg",
       "pronunciacion": "ભેટ",
       "audioH": "audios/clase_1_1/audio_h_bhet.mp3",
-      "audioM": "audios/clase_1_1/audio_m_bhet.mp3"
+      "audioM": "audios/clase_1_1/audio_m_bhet.mp3",
+      "oraciones": [
+        {
+          "gu": "આ ભેટ તમારા માટે છે.",
+          "es": "Este regalo es para usted.",
+          "audio": "audios/bloques/blq_mate_1.mp3"
+        },
+        {
+          "gu": "મેં આ ભેટ તરીકે આપ્યું.",
+          "es": "Lo di de regalo.",
+          "audio": "audios/cualva/cv_pramane_jevu_e6.mp3"
+        },
+        {
+          "gu": "વાહ, કેટલી સરસ ભેટ! તેમને બહુ ગમશે.",
+          "es": "¡Qué lindo regalo! Le va a gustar mucho.",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_14.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ભૂલ",
@@ -76,7 +205,29 @@
       "imagen": "imagenes/Clase_1_1/img_bhuul.jpg",
       "pronunciacion": "ભૂલ",
       "audioH": "audios/clase_1_1/audio_h_bhuul.mp3",
-      "audioM": "audios/clase_1_1/audio_m_bhuul.mp3"
+      "audioM": "audios/clase_1_1/audio_m_bhuul.mp3",
+      "oraciones": [
+        {
+          "gu": "એ મારી ભૂલ હતી.",
+          "es": "Fue mi error.",
+          "audio": "audios/cualva/cv_hato_hati_e4.mp3"
+        },
+        {
+          "gu": "મેં એક ભૂલ કરી.",
+          "es": "Cometí un error.",
+          "audio": "audios/cualva/cv_vanchyo_8.mp3"
+        },
+        {
+          "gu": "પણ ભૂલ તો તેમની છે!",
+          "es": "¡Pero la culpa es de ellos!",
+          "audio": "audios/dialogos/dm_h3_08.mp3"
+        },
+        {
+          "gu": "હું એ ભૂલ ફરી નહિ કરું.",
+          "es": "No voy a volver a cometer ese error.",
+          "audio": "audios/cualva/cv_no_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "આભાર",
@@ -85,7 +236,29 @@
       "imagen": "imagenes/Clase_1_1/img_aabhaar.jpg",
       "pronunciacion": "આ-ભાર",
       "audioH": "audios/clase_1_1/audio_h_aabhaar.mp3",
-      "audioM": "audios/clase_1_1/audio_m_aabhaar.mp3"
+      "audioM": "audios/clase_1_1/audio_m_aabhaar.mp3",
+      "oraciones": [
+        {
+          "gu": "આભાર! પહેલાં ચા પીશો?",
+          "es": "¡Gracias! ¿Primero se toma un té?",
+          "audio": "audios/clase_1_1/dialogo_1_4_1_15.mp3"
+        },
+        {
+          "gu": "આભાર! સારું, ફરી મળીશું!",
+          "es": "¡Gracias! Bueno, ¡nos vemos!",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_15.mp3"
+        },
+        {
+          "gu": "તમારા સમય માટે આભાર.",
+          "es": "Gracias por su tiempo.",
+          "audio": "audios/clase_1_1/frase_1_3_R_14.mp3"
+        },
+        {
+          "gu": "ચાલો, યહોવાનો આભાર માનીએ.",
+          "es": "Vamos a darle gracias a Jehová.",
+          "audio": "audios/bloques/blq_aabhar_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "માફ",
@@ -94,7 +267,24 @@
       "imagen": "imagenes/Clase_1_1/img_maaf.jpg",
       "pronunciacion": "માફ<br>માફ કરવું = perdonar · માફ કરશો = disculpe",
       "audioH": "audios/clase_1_1/audio_h_maaf.mp3",
-      "audioM": "audios/clase_1_1/audio_m_maaf.mp3"
+      "audioM": "audios/clase_1_1/audio_m_maaf.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈશ્વર આપણી ભૂલો માફ કરે છે.",
+          "es": "Dios perdona nuestros errores.",
+          "audio": "audios/clase_1_1/frase_1_3_R_15.mp3"
+        },
+        {
+          "gu": "મને માફ કરજો, હું મોડો આવ્યો.",
+          "es": "Perdóneme, llegué tarde.",
+          "audio": "audios/bloques/blq_maaf_1.mp3"
+        },
+        {
+          "gu": "યહોવાની જેમ આપણે પણ બીજાને માફ કરીએ.",
+          "es": "Como Jehová, perdonemos también a los demás.",
+          "audio": "audios/bloques/blq_maaf_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ફળ",
@@ -103,7 +293,29 @@
       "imagen": "imagenes/Clase_1_1/img_fall.jpg",
       "pronunciacion": "ફળ",
       "audioH": "audios/clase_1_1/audio_h_fall.mp3",
-      "audioM": "audios/clase_1_1/audio_m_fall.mp3"
+      "audioM": "audios/clase_1_1/audio_m_fall.mp3",
+      "oraciones": [
+        {
+          "gu": "હું ફળ લાવી.",
+          "es": "Traje fruta.",
+          "audio": "audios/clase_1_1/nota_1_4_R_07.mp3"
+        },
+        {
+          "gu": "આ ફળ તેમના માટે છે.",
+          "es": "Esta fruta es para ella.",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_13.mp3"
+        },
+        {
+          "gu": "આ ફળ કેરી જેવું લાગે છે.",
+          "es": "Esta fruta sabe parecido al mango.",
+          "audio": "audios/cualva/cv_pramane_jevu_8.mp3"
+        },
+        {
+          "gu": "નમસ્તે, વીણાબેન! હા, હું ફળ લઉં છું.",
+          "es": "¡Hola, Vina! Sí, estoy comprando fruta.",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સભા",
@@ -112,7 +324,29 @@
       "imagen": "imagenes/Clase_1_1/img_sabhaa.jpg",
       "pronunciacion": "સ-ભા",
       "audioH": "audios/clase_1_1/audio_h_sabhaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_sabhaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_sabhaa.mp3",
+      "oraciones": [
+        {
+          "gu": "સભા લાંબી હશે.",
+          "es": "La reunión va a ser larga.",
+          "audio": "audios/clase_1_1/nota_1_3_R_08.mp3"
+        },
+        {
+          "gu": "કાલે સભા લાંબી હતી.",
+          "es": "Ayer la reunión fue larga.",
+          "audio": "audios/clase_1_1/nota_1_3_R_10.mp3"
+        },
+        {
+          "gu": "સભા સાત વાગ્યે છે.",
+          "es": "La reunión es a las siete.",
+          "audio": "audios/cualva/cv_maa_par_e6.mp3"
+        },
+        {
+          "gu": "આજની સભા મને બહુ ગમી.",
+          "es": "La reunión de hoy me gustó mucho.",
+          "audio": "audios/pfd/pfd_t3_d2_01.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ફોન",
@@ -121,7 +355,29 @@
       "imagen": "imagenes/Clase_1_1/img_fon.jpg",
       "pronunciacion": "ફોન<br>ફોન કરવો = llamar",
       "audioH": "audios/clase_1_1/audio_h_fon.mp3",
-      "audioM": "audios/clase_1_1/audio_m_fon.mp3"
+      "audioM": "audios/clase_1_1/audio_m_fon.mp3",
+      "oraciones": [
+        {
+          "gu": "ફોન પલંગ પર છે.",
+          "es": "El teléfono está sobre la cama.",
+          "audio": "audios/cualva/cv_maa_par_e4.mp3"
+        },
+        {
+          "gu": "મેં તેને ફોન કર્યો.",
+          "es": "Lo llamé por teléfono.",
+          "audio": "audios/cualva/cv_vanchyo_11.mp3"
+        },
+        {
+          "gu": "હું પછી તમને ફોન કરીશ.",
+          "es": "Lo llamaré más tarde.",
+          "audio": "audios/frases/conversar/conv-07.mp3"
+        },
+        {
+          "gu": "તમે તેનો ફોન નંબર જાણો છો?",
+          "es": "¿Sabe el número de teléfono de él?",
+          "audio": "audios/cualva/cv_tenu_potanu_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સાંભળવું",
@@ -130,7 +386,29 @@
       "imagen": "imagenes/Clase_1_1/img_saa(m)bhallvu(m).jpg",
       "pronunciacion": "સાં-ભળ-વું",
       "audioH": "audios/clase_1_1/audio_h_saa(m)bhallvu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_saa(m)bhallvu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_saa(m)bhallvu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "આ કલમ ધ્યાનથી સાંભળો.",
+          "es": "Escuche este versículo con atención.",
+          "audio": "audios/clase_1_1/frase_1_3_R_10.mp3"
+        },
+        {
+          "gu": "હા, મેં સાંભળ્યું છે.",
+          "es": "Sí, lo he oído.",
+          "audio": "audios/dialogos/dm_m10_05.mp3"
+        },
+        {
+          "gu": "એ સાંભળીને મને આનંદ થયો.",
+          "es": "Me alegra oír eso.",
+          "audio": "audios/pfd/pfd_t2_d5_10.mp3"
+        },
+        {
+          "gu": "મેં એક સરસ ગીત સાંભળ્યું.",
+          "es": "Escuché una canción muy bonita.",
+          "audio": "audios/cualva/cv_hu_me_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "કાર્ય",
@@ -139,7 +417,19 @@
       "imagen": "imagenes/Clase_1_1/img_kaarya.jpg",
       "pronunciacion": "કા-ર્ય<br>પ્રચારકાર્ય = la predicación",
       "audioH": "audios/clase_1_1/audio_h_kaarya.mp3",
-      "audioM": "audios/clase_1_1/audio_m_kaarya.mp3"
+      "audioM": "audios/clase_1_1/audio_m_kaarya.mp3",
+      "oraciones": [
+        {
+          "gu": "આ ઈશ્વરનું કાર્ય છે.",
+          "es": "Esta es la obra de Dios.",
+          "audio": "audios/clase_1_1/palabra_1_3_3_01.mp3"
+        },
+        {
+          "gu": "આ કાર્ય પૂરું થયું.",
+          "es": "Esta obra se terminó.",
+          "audio": "audios/clase_1_1/palabra_1_3_3_02.mp3"
+        }
+      ]
     }
   ]
 }

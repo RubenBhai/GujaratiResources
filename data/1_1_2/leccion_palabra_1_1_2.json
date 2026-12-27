@@ -13,7 +13,19 @@
       "imagen": "imagenes/Clase_1_1/img_aaraam.jpg",
       "pronunciacion": "આ-રામ",
       "audioH": "audios/clase_1_1/audio_h_aaram.mp3",
-      "audioM": "audios/clase_1_1/audio_m_aaram.mp3"
+      "audioM": "audios/clase_1_1/audio_m_aaram.mp3",
+      "oraciones": [
+        {
+          "gu": "મામા, આરામ કરો!",
+          "es": "¡Tío, descanse!",
+          "audio": "audios/clase_1_1/palabra_1_1_2_01.mp3"
+        },
+        {
+          "gu": "હું આરામ કરું છું.",
+          "es": "Estoy descansando.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_08.mp3"
+        }
+      ]
     },
     {
       "gujarati": "અહેસાસ",
@@ -22,7 +34,19 @@
       "imagen": "imagenes/Clase_1_1/img_ahesaas.jpg",
       "pronunciacion": "અ-હે-સાસ",
       "audioH": "audios/clase_1_1/audio_h_ahesaas.mp3",
-      "audioM": "audios/clase_1_1/audio_m_ahesaas.mp3"
+      "audioM": "audios/clase_1_1/audio_m_ahesaas.mp3",
+      "oraciones": [
+        {
+          "gu": "એ સરસ અહેસાસ છે.",
+          "es": "Es una linda sensación.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_02.mp3"
+        },
+        {
+          "gu": "આ મારો અહેસાસ છે.",
+          "es": "Esto es lo que siento.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_09.mp3"
+        }
+      ]
     },
     {
       "gujarati": "અમારું",
@@ -31,7 +55,19 @@
       "imagen": "imagenes/Clase_1_1/img_amaaru(m)_chhe.jpg",
       "pronunciacion": "અ-મા-રું<br>Posesivo neutro",
       "audioH": "audios/clase_1_1/audio_h_amaaru(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_amaaru(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_amaaru(m).mp3",
+      "oraciones": [
+        {
+          "gu": "આ અમારું છે.",
+          "es": "Esto es nuestro.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_03.mp3"
+        },
+        {
+          "gu": "અમારું કામ સારું છે.",
+          "es": "Nuestro trabajo es bueno.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "છોકરો",
@@ -40,7 +76,19 @@
       "imagen": "imagenes/Clase_1_1/img_chokro.jpg",
       "pronunciacion": "છોક-રો",
       "audioH": "audios/clase_1_1/audio_h_chokro.mp3",
-      "audioM": "audios/clase_1_1/audio_m_chokro.mp3"
+      "audioM": "audios/clase_1_1/audio_m_chokro.mp3",
+      "oraciones": [
+        {
+          "gu": "છોકરો આરામ કરે છે.",
+          "es": "El niño descansa.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_11.mp3"
+        },
+        {
+          "gu": "આ મારો છોકરો છે",
+          "es": "Este es mi hijo",
+          "audio": "audios/clase_1_1/audio_m_aa_maaro_chokro_chhe.mp3"
+        }
+      ]
     },
     {
       "gujarati": "હુકમ",
@@ -49,7 +97,19 @@
       "imagen": "imagenes/Clase_1_1/img_hukam.jpg",
       "pronunciacion": "હુ-કમ",
       "audioH": "audios/clase_1_1/audio_h_hukam.mp3",
-      "audioM": "audios/clase_1_1/audio_m_hukam.mp3"
+      "audioM": "audios/clase_1_1/audio_m_hukam.mp3",
+      "oraciones": [
+        {
+          "gu": "આ હુકમ છે.",
+          "es": "Esto es una orden.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_04.mp3"
+        },
+        {
+          "gu": "આ મારો હુકમ છે.",
+          "es": "Esta es mi orden.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મારું",
@@ -58,7 +118,24 @@
       "imagen": "imagenes/Clase_1_1/img_maaru(m).jpg",
       "pronunciacion": "મા-રું<br>Posesivo neutro",
       "audioH": "audios/clase_1_1/audio_h_maaru(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_maaru(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_maaru(m).mp3",
+      "oraciones": [
+        {
+          "gu": "મારું કામ સારું છે.",
+          "es": "Mi trabajo es bueno.",
+          "audio": "audios/cualva/cv_maro_mari_e6.mp3"
+        },
+        {
+          "gu": "આ મારો છોકરો છે",
+          "es": "Este es mi hijo",
+          "audio": "audios/clase_1_1/audio_m_aa_maaro_chokro_chhe.mp3"
+        },
+        {
+          "gu": "આ મારા મામા છે.",
+          "es": "Este es mi tío.",
+          "audio": "audios/frases/conversar/conv-12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મહાન",
@@ -75,7 +152,24 @@
       "imagen": "imagenes/Clase_1_1/img_saaru(m)_chhe.jpg",
       "pronunciacion": "સા-રું + છે",
       "audioH": "audios/clase_1_1/audio_h_saaru(m)_chhe.mp3",
-      "audioM": "audios/clase_1_1/audio_m_saaru(m)_chhe.mp3"
+      "audioM": "audios/clase_1_1/audio_m_saaru(m)_chhe.mp3",
+      "oraciones": [
+        {
+          "gu": "એ સારું છે.",
+          "es": "Eso está bien.",
+          "audio": "audios/cualva/cv_aa_e_e4.mp3"
+        },
+        {
+          "gu": "આ કામ સારું છે.",
+          "es": "Este trabajo es bueno.",
+          "audio": "audios/cualva/cv_aa_e_3.mp3"
+        },
+        {
+          "gu": "સારું છે. કેમ છો, મનિષાબેન?",
+          "es": "Bien. ¿Cómo está, Manisha?",
+          "audio": "audios/clase_1_1/dialogo_1_1_1b_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સહારો",
@@ -84,7 +178,19 @@
       "imagen": "imagenes/Clase_1_1/img_sahaaro.jpg",
       "pronunciacion": "સ-હા-રો",
       "audioH": "audios/clase_1_1/audio_h_sahaaro.mp3",
-      "audioM": "audios/clase_1_1/audio_m_sahaaro.mp3"
+      "audioM": "audios/clase_1_1/audio_m_sahaaro.mp3",
+      "oraciones": [
+        {
+          "gu": "મામા મારો સહારો છે.",
+          "es": "Mi tío es mi apoyo.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_05.mp3"
+        },
+        {
+          "gu": "એ અમારો સહારો છે.",
+          "es": "Él es nuestro apoyo.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સરસ",
@@ -101,7 +207,19 @@
       "imagen": "imagenes/Clase_1_1/img_sarkaar.jpg",
       "pronunciacion": "સર-કાર",
       "audioH": "audios/clase_1_1/audio_h_sarkaar.mp3",
-      "audioM": "audios/clase_1_1/audio_m_sarkaar.mp3"
+      "audioM": "audios/clase_1_1/audio_m_sarkaar.mp3",
+      "oraciones": [
+        {
+          "gu": "મામા સરકારમાં કામ કરે છે.",
+          "es": "Mi tío trabaja en el gobierno.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_06.mp3"
+        },
+        {
+          "gu": "સરકાર આ કામ કરે છે.",
+          "es": "El gobierno hace este trabajo.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_14.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઉંમર",
@@ -110,7 +228,19 @@
       "imagen": "imagenes/Clase_1_1/img_u(m)mar.jpg",
       "pronunciacion": "ઉં-મર",
       "audioH": "audios/clase_1_1/audio_h_u(m)mar.mp3",
-      "audioM": "audios/clase_1_1/audio_m_u(m)mar.mp3"
+      "audioM": "audios/clase_1_1/audio_m_u(m)mar.mp3",
+      "oraciones": [
+        {
+          "gu": "આ ઉંમરે આરામ કરો.",
+          "es": "A esta edad, descanse.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_07.mp3"
+        },
+        {
+          "gu": "આ ઉંમરે હું કામ કરું છું.",
+          "es": "A esta edad, yo trabajo.",
+          "audio": "audios/clase_1_1/palabra_1_1_2_15.mp3"
+        }
+      ]
     },
     {
       "gujarati": "હું",

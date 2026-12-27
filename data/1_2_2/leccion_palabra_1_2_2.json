@@ -13,7 +13,29 @@
       "imagen": "imagenes/Clase_1_1/img_yahovaa.jpg",
       "pronunciacion": "ય-હો-વા<br>Empieza con la nueva ય",
       "audioH": "audios/clase_1_1/audio_h_yahovaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_yahovaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_yahovaa.mp3",
+      "oraciones": [
+        {
+          "gu": "તેમનું નામ યહોવા છે.",
+          "es": "Su nombre es Jehová.",
+          "audio": "audios/clase_1_1/frase_1_2_R_01.mp3"
+        },
+        {
+          "gu": "યહોવા આપણને સમજે છે.",
+          "es": "Jehová nos entiende.",
+          "audio": "audios/frases/comentar/com-07-b3.mp3"
+        },
+        {
+          "gu": "યહોવા કેવા મહાન છે!",
+          "es": "¡Qué grande es Jehová!",
+          "audio": "audios/bloques/blq_kevu_3.mp3"
+        },
+        {
+          "gu": "યહોવા પર વિશ્વાસ મૂકી શકાય.",
+          "es": "Se puede confiar en Jehová.",
+          "audio": "audios/bloques/blq_shakay_2.mp3"
+        }
+      ]
     },
     {
       "gujarati": "જીવન",
@@ -22,7 +44,19 @@
       "imagen": "imagenes/Clase_1_1/img_jiivan.jpg",
       "pronunciacion": "જી-વન<br>Lleva la nueva જ",
       "audioH": "audios/clase_1_1/audio_h_jiivan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_jiivan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_jiivan.mp3",
+      "oraciones": [
+        {
+          "gu": "આપણું જીવન યહોવાના હાથમાં છે.",
+          "es": "Nuestra vida está en las manos de Jehová.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_08.mp3"
+        },
+        {
+          "gu": "યહોવાનું કહેવું માનવાથી જીવન સારું થાય છે.",
+          "es": "Obedecer a Jehová hace mejor la vida.",
+          "audio": "audios/bloques/blq_vathi_3.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સમય",
@@ -31,7 +65,29 @@
       "imagen": "imagenes/Clase_1_1/img_samay.jpg",
       "pronunciacion": "સ-મય<br>Como en el diálogo: આજે તો સમય નથી",
       "audioH": "audios/clase_1_1/audio_h_samay.mp3",
-      "audioM": "audios/clase_1_1/audio_m_samay.mp3"
+      "audioM": "audios/clase_1_1/audio_m_samay.mp3",
+      "oraciones": [
+        {
+          "gu": "તેમની પાસે સમય છે",
+          "es": "Ella tiene tiempo",
+          "audio": "audios/clase_1_1/audio_m_temnii_paase_samay_chhe.mp3"
+        },
+        {
+          "gu": "મારી પાસે સમય નથી.",
+          "es": "No tengo tiempo.",
+          "audio": "audios/bloques/blq_pase_1.mp3"
+        },
+        {
+          "gu": "સમય હશે તો આવીશ.",
+          "es": "Si tengo tiempo, voy.",
+          "audio": "audios/bloques/blq_jo_evu_6.mp3"
+        },
+        {
+          "gu": "આજે? આજે તો સમય નથી.",
+          "es": "¿Hoy? Hoy no hay tiempo.",
+          "audio": "audios/clase_1_1/dialogo_1_2_2_04.mp3"
+        }
+      ]
     },
     {
       "gujarati": "જરૂર",
@@ -40,7 +96,24 @@
       "imagen": "imagenes/Clase_1_1/img_jaruur.jpg",
       "pronunciacion": "જ-રૂર<br>હા, જરૂર! = ¡sí, claro!",
       "audioH": "audios/clase_1_1/audio_h_jaruur.mp3",
-      "audioM": "audios/clase_1_1/audio_m_jaruur.mp3"
+      "audioM": "audios/clase_1_1/audio_m_jaruur.mp3",
+      "oraciones": [
+        {
+          "gu": "હા, જરૂર આવીશ!",
+          "es": "¡Sí, claro que voy!",
+          "audio": "audios/clase_1_1/dialogo_1_3_2_15.mp3"
+        },
+        {
+          "gu": "જરૂર! હું આવીશ.",
+          "es": "¡Claro! Iré.",
+          "audio": "audios/clase_1_1/dialogo_1_2_R_13.mp3"
+        },
+        {
+          "gu": "હા, જરૂર આવજો.",
+          "es": "Sí, claro, venga.",
+          "audio": "audios/dialogos/dm_h1_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પ્રકાશ",
@@ -49,7 +122,19 @@
       "imagen": "imagenes/Clase_1_1/img_prakaash.jpg",
       "pronunciacion": "પ્ર-કાશ<br>Lleva la conjuntiva પ્ર",
       "audioH": "audios/clase_1_1/audio_h_prakaash.mp3",
-      "audioM": "audios/clase_1_1/audio_m_prakaash.mp3"
+      "audioM": "audios/clase_1_1/audio_m_prakaash.mp3",
+      "oraciones": [
+        {
+          "gu": "અહીં પ્રકાશ નથી.",
+          "es": "Aquí no hay luz.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_09.mp3"
+        },
+        {
+          "gu": "યહોવા મારો પ્રકાશ છે.",
+          "es": "Jehová es mi luz.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_01.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પ્રકાશન",
@@ -58,7 +143,19 @@
       "imagen": "imagenes/Clase_1_1/img_prakaashan.jpg",
       "pronunciacion": "પ્ર-કા-શન<br>En la predicación: «આ પ્રકાશન…»",
       "audioH": "audios/clase_1_1/audio_h_prakaashan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_prakaashan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_prakaashan.mp3",
+      "oraciones": [
+        {
+          "gu": "આ પ્રકાશન નવું છે.",
+          "es": "Esta publicación es nueva.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_02.mp3"
+        },
+        {
+          "gu": "તમને આ પ્રકાશન આપું?",
+          "es": "¿Le doy esta publicación?",
+          "audio": "audios/clase_1_1/palabra_1_2_2_10.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પ્રેમ",
@@ -67,7 +164,19 @@
       "imagen": "imagenes/Clase_1_1/img_prem.jpg",
       "pronunciacion": "પ્રેમ<br>ઈશ્વર પ્રેમ છે = Dios es amor",
       "audioH": "audios/clase_1_1/audio_h_prem.mp3",
-      "audioM": "audios/clase_1_1/audio_m_prem.mp3"
+      "audioM": "audios/clase_1_1/audio_m_prem.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈશ્વર પ્રેમ છે.",
+          "es": "Dios es amor.",
+          "audio": "audios/clase_1_1/frase_1_2_R_03.mp3"
+        },
+        {
+          "gu": "જુઓ, યોહાન ૩:૧૬. ઈશ્વરને આપણા પર પ્રેમ છે.",
+          "es": "Mire, Juan 3:16. Dios nos ama.",
+          "audio": "audios/pfd/pfd_t2_d1_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મજા",
@@ -76,7 +185,29 @@
       "imagen": "imagenes/Clase_1_1/img_majaa.jpg",
       "pronunciacion": "મ-જા<br>મજા આવશે! = ¡qué divertido va a ser!",
       "audioH": "audios/clase_1_1/audio_h_majaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_majaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_majaa.mp3",
+      "oraciones": [
+        {
+          "gu": "મજા આવશે!",
+          "es": "¡Qué divertido va a ser!",
+          "audio": "audios/clase_1_1/dialogo_1_2_2_12.mp3"
+        },
+        {
+          "gu": "હા, હું મજામાં છું.",
+          "es": "Sí, estoy muy bien.",
+          "audio": "audios/clase_1_1/dialogo_1_2_2_02.mp3"
+        },
+        {
+          "gu": "મજામાં છું. કેમ છો?",
+          "es": "Estoy muy bien. ¿Cómo estás?",
+          "audio": "audios/clase_1_1/dialogo_1_1_2_02.mp3"
+        },
+        {
+          "gu": "મજામાં. આ મામા છે?",
+          "es": "Muy bien. ¿Este es tu tío materno?",
+          "audio": "audios/clase_1_1/dialogo_1_1_1b_03.mp3"
+        }
+      ]
     },
     {
       "gujarati": "પૈસા",
@@ -85,7 +216,19 @@
       "imagen": "imagenes/Clase_1_1/img_paisaa.jpg",
       "pronunciacion": "પૈ-સા<br>Lleva la matra ૈ",
       "audioH": "audios/clase_1_1/audio_h_paisaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_paisaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_paisaa.mp3",
+      "oraciones": [
+        {
+          "gu": "આ પૈસા કોના છે?",
+          "es": "¿De quién es este dinero?",
+          "audio": "audios/clase_1_1/palabra_1_2_2_11.mp3"
+        },
+        {
+          "gu": "મારી પાસે પૈસા નથી.",
+          "es": "No tengo dinero.",
+          "audio": "audios/cualva/cv_tener_3_4.mp3"
+        }
+      ]
     },
     {
       "gujarati": "રાજા",
@@ -94,7 +237,19 @@
       "imagen": "imagenes/Clase_1_1/img_raajaa.jpg",
       "pronunciacion": "રા-જા",
       "audioH": "audios/clase_1_1/audio_h_raajaa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_raajaa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_raajaa.mp3",
+      "oraciones": [
+        {
+          "gu": "ઈસુ રાજા છે.",
+          "es": "Jesús es rey.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_03.mp3"
+        },
+        {
+          "gu": "યહોવા આપણા રાજા છે.",
+          "es": "Jehová es nuestro Rey.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "હાથ",
@@ -103,7 +258,19 @@
       "imagen": "imagenes/Clase_1_1/img_haath.jpg",
       "pronunciacion": "હાથ<br>Termina en la nueva થ",
       "audioH": "audios/clase_1_1/audio_h_haath.mp3",
-      "audioM": "audios/clase_1_1/audio_m_haath.mp3"
+      "audioM": "audios/clase_1_1/audio_m_haath.mp3",
+      "oraciones": [
+        {
+          "gu": "તમારો હાથ આપો.",
+          "es": "Deme la mano.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_07.mp3"
+        },
+        {
+          "gu": "મારા હાથમાં શું છે?",
+          "es": "¿Qué tengo en la mano?",
+          "audio": "audios/clase_1_1/palabra_1_2_2_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "યોહાન",
@@ -112,7 +279,19 @@
       "imagen": "imagenes/Clase_1_1/img_yohaan.jpg",
       "pronunciacion": "યો-હાન<br>«યોહાન ૧૭:૩»",
       "audioH": "audios/clase_1_1/audio_h_yohaan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_yohaan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_yohaan.mp3",
+      "oraciones": [
+        {
+          "gu": "યોહાન ઈસુના પ્રેરિત હતા.",
+          "es": "Juan era apóstol de Jesús.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_14.mp3"
+        },
+        {
+          "gu": "જુઓ, યોહાન ૩:૧૬. ઈશ્વરને આપણા પર પ્રેમ છે.",
+          "es": "Mire, Juan 3:16. Dios nos ama.",
+          "audio": "audios/pfd/pfd_t2_d1_07.mp3"
+        }
+      ]
     },
     {
       "gujarati": "જમીન",
@@ -121,7 +300,19 @@
       "imagen": "imagenes/Clase_1_1/img_jamiin.jpg",
       "pronunciacion": "જ-મીન",
       "audioH": "audios/clase_1_1/audio_h_jamiin.mp3",
-      "audioM": "audios/clase_1_1/audio_m_jamiin.mp3"
+      "audioM": "audios/clase_1_1/audio_m_jamiin.mp3",
+      "oraciones": [
+        {
+          "gu": "આ જમીન કોની છે?",
+          "es": "¿De quién es esta tierra?",
+          "audio": "audios/clase_1_1/palabra_1_2_2_04.mp3"
+        },
+        {
+          "gu": "તે જમીન પર સૂતો હતો.",
+          "es": "Estaba durmiendo en el suelo.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_15.mp3"
+        }
+      ]
     },
     {
       "gujarati": "હૈયું",
@@ -130,7 +321,19 @@
       "imagen": "imagenes/Clase_1_1/img_haiyu(m).jpg",
       "pronunciacion": "હૈ-યું<br>Lleva la matra ૈ y la ય",
       "audioH": "audios/clase_1_1/audio_h_haiyu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_haiyu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_haiyu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "મારું હૈયું શાંત થયું.",
+          "es": "Se me tranquilizó el corazón.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_05.mp3"
+        },
+        {
+          "gu": "તેના હૈયામાં પ્રેમ છે.",
+          "es": "Hay amor en su corazón.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_16.mp3"
+        }
+      ]
     },
     {
       "gujarati": "ઐતિહાસિક",
@@ -139,7 +342,19 @@
       "imagen": "imagenes/Clase_1_1/img_aitihaasik.jpg",
       "pronunciacion": "ઐ-તિ-હા-સિક<br>Empieza con la vocal ઐ",
       "audioH": "audios/clase_1_1/audio_h_aitihaasik.mp3",
-      "audioM": "audios/clase_1_1/audio_m_aitihaasik.mp3"
+      "audioM": "audios/clase_1_1/audio_m_aitihaasik.mp3",
+      "oraciones": [
+        {
+          "gu": "આ ઐતિહાસિક શહેર છે.",
+          "es": "Esta es una ciudad histórica.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_06.mp3"
+        },
+        {
+          "gu": "એ ઐતિહાસિક વાત છે.",
+          "es": "Eso es algo histórico.",
+          "audio": "audios/clase_1_1/palabra_1_2_2_17.mp3"
+        }
+      ]
     }
   ]
 }

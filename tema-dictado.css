@@ -38,38 +38,15 @@ h2 { font-family:'Fraunces',serif; font-size:1.5rem; text-align:center; }
 .build-zone.vacia::before { content:'Toca las palabras en orden…'; color:rgba(200,185,154,0.5); font-size:0.95rem; }
 .build-zone.con-espanol { color:var(--saffron); font-family:'Fraunces',serif; font-size:1.15rem; text-align:center; }
 
-.bank {
-  width: 100%;
-  display: flex;
-  flex-wrap: nowrap;
-  gap: 12px;
-  justify-content: flex-start;
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding-bottom: 8px;
-  -webkit-overflow-scrolling: touch;
-  scroll-behavior: smooth;
-  background:
-    linear-gradient(to right, var(--bg) 30%, rgba(44,36,32,0)) left center,
-    linear-gradient(to left,  var(--bg) 30%, rgba(44,36,32,0)) right center,
-    linear-gradient(to right, rgba(0,0,0,0.30), rgba(0,0,0,0)) left center,
-    linear-gradient(to left,  rgba(0,0,0,0.30), rgba(0,0,0,0)) right center;
-  background-repeat: no-repeat;
-  background-size: 32px 100%, 32px 100%, 18px 100%, 18px 100%;
-  background-attachment: local, local, scroll, scroll;
-}
+.bank { width:100%; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:6px 0; }   /* 26-dic-2026: en varias filas; en una sola, las fichas de una oración larga quedaban fuera de la pantalla */
 
-.bank::-webkit-scrollbar { height: 24px; }
-.bank::-webkit-scrollbar-track { background: rgba(0,0,0,0.2); border-radius: 50px; }
-.bank::-webkit-scrollbar-thumb { background: var(--saffron); border-radius: 50px; }
-
-.ficha-dictado { font-family:'Noto Serif Gujarati',serif; font-size:1.8rem; color:var(--paper); background:var(--surface);
-  border:2px solid var(--border); border-radius:var(--r-md); padding:12px 20px; cursor:pointer; transition:all 0.2s;
+.ficha-dictado { font-family:'Noto Serif Gujarati',serif; font-size:1.6rem; color:var(--paper); background:var(--surface);
+  border:2px solid var(--border); border-radius:var(--r-md); padding:8px 16px; cursor:pointer; transition:all 0.2s;
   box-shadow:0 4px 12px rgba(0,0,0,0.15); }
 .ficha-dictado:hover { border-color:var(--saffron); background:var(--surface-light); transform:translateY(-2px); }
 .ficha-dictado.usada { opacity:0.3; pointer-events:none; }
-.ficha-puesta { font-family:'Noto Serif Gujarati',serif; font-size:1.8rem; color:var(--bg); background:var(--saffron);
-  border:2px solid var(--saffron); border-radius:var(--r-md); padding:10px 18px; cursor:pointer; box-shadow:0 3px 10px rgba(184,134,61,0.3); }
+.ficha-puesta { font-family:'Noto Serif Gujarati',serif; font-size:1.6rem; color:var(--bg); background:var(--saffron);
+  border:2px solid var(--saffron); border-radius:var(--r-md); padding:7px 14px; cursor:pointer; box-shadow:0 3px 10px rgba(184,134,61,0.3); }
 .ficha-puesta:hover { background:var(--sindoor); color:white; border-color:var(--sindoor); }
 
 .feedback { font-size:1.15rem; font-weight:700; min-height:28px; text-align:center; }

@@ -13,7 +13,29 @@
       "imagen": "imagenes/Clase_1_1/img_namaste.jpg",
       "pronunciacion": "ન-મ-સ્તે",
       "audioH": "audios/clase_1_1/audio_h_namaste.mp3",
-      "audioM": "audios/clase_1_1/audio_m_namaste.mp3"
+      "audioM": "audios/clase_1_1/audio_m_namaste.mp3",
+      "oraciones": [
+        {
+          "gu": "નમસ્તે! કેમ છો?",
+          "es": "¡Hola! ¿Cómo está?",
+          "audio": "audios/pfd/pfd_t1_d1_01.mp3"
+        },
+        {
+          "gu": "નમસ્તે. હું સારી છું.",
+          "es": "Hola. Estoy bien.",
+          "audio": "audios/clase_1_1/dialogo_1_1_3_02.mp3"
+        },
+        {
+          "gu": "નમસ્તે, રોશની! તું કેમ છે?",
+          "es": "¡Hola, Roshni! ¿Cómo estás?",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_10.mp3"
+        },
+        {
+          "gu": "નમસ્તે! મારું નામ રોશની છે.",
+          "es": "¡Hola! Me llamo Roshni.",
+          "audio": "audios/pfd/pfd_t2_d1_03.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શું",
@@ -22,7 +44,29 @@
       "imagen": "imagenes/Clase_1_1/img_shu(m).jpg",
       "pronunciacion": "શું<br>La palabra para preguntar «qué»",
       "audioH": "audios/clase_1_1/audio_h_shu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_shu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_shu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "તારી ઉંમર શું છે?",
+          "es": "¿Qué edad tienes?",
+          "audio": "audios/clase_1_1/audio_m_taarii_u(m)mar_shu(m)_chhe.mp3"
+        },
+        {
+          "gu": "મા, હું શું કરું?",
+          "es": "Mamá, ¿qué hago?",
+          "audio": "audios/clase_1_1/dialogo_1_1_3_11.mp3"
+        },
+        {
+          "gu": "તમારું નામ શું છે?",
+          "es": "¿Cuál es su nombre?",
+          "audio": "audios/frases/predicar/pred-03.mp3"
+        },
+        {
+          "gu": "તમે શું કરો છો?",
+          "es": "¿A qué se dedica?",
+          "audio": "audios/frases/conversar/conv-14.mp3"
+        }
+      ]
     },
     {
       "gujarati": "નામ",
@@ -31,7 +75,29 @@
       "imagen": "imagenes/Clase_1_1/img_naam.jpg",
       "pronunciacion": "નામ",
       "audioH": "audios/clase_1_1/audio_h_naam.mp3",
-      "audioM": "audios/clase_1_1/audio_m_naam.mp3"
+      "audioM": "audios/clase_1_1/audio_m_naam.mp3",
+      "oraciones": [
+        {
+          "gu": "સરસ નામ છે!",
+          "es": "¡Bonito nombre!",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_04.mp3"
+        },
+        {
+          "gu": "તેનું નામ રોહન છે",
+          "es": "Se llama Rohan",
+          "audio": "audios/clase_1_1/audio_m_tenu(m)_naam_rohan_chhe.mp3"
+        },
+        {
+          "gu": "આ મારું નામ છે.",
+          "es": "Este es mi nombre.",
+          "audio": "audios/clase_1_1/nota_1_2_R_03.mp3"
+        },
+        {
+          "gu": "તમારું નામ શું છે?",
+          "es": "¿Cuál es su nombre?",
+          "audio": "audios/frases/predicar/pred-03.mp3"
+        }
+      ]
     },
     {
       "gujarati": "રસ્તો",
@@ -40,7 +106,19 @@
       "imagen": "imagenes/Clase_1_1/img_rasto.jpg",
       "pronunciacion": "ર-સ્તો<br>Lleva la conjuntiva સ્ત",
       "audioH": "audios/clase_1_1/audio_h_rasto.mp3",
-      "audioM": "audios/clase_1_1/audio_m_rasto.mp3"
+      "audioM": "audios/clase_1_1/audio_m_rasto.mp3",
+      "oraciones": [
+        {
+          "gu": "રસ્તો શાંત હતો.",
+          "es": "El camino estaba tranquilo.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_09.mp3"
+        },
+        {
+          "gu": "આ રસ્તો સારો છે.",
+          "es": "Este camino es bueno.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_01.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શહેર",
@@ -49,7 +127,29 @@
       "imagen": "imagenes/Clase_1_1/img_shaher.jpg",
       "pronunciacion": "શ-હેર",
       "audioH": "audios/clase_1_1/audio_h_shaher.mp3",
-      "audioM": "audios/clase_1_1/audio_m_shaher.mp3"
+      "audioM": "audios/clase_1_1/audio_m_shaher.mp3",
+      "oraciones": [
+        {
+          "gu": "શહેર શાંત હતું.",
+          "es": "La ciudad estaba tranquila.",
+          "audio": "audios/cualva/cv_hatu_thayu_e2.mp3"
+        },
+        {
+          "gu": "એ શહેર સરસ છે.",
+          "es": "Esa ciudad es excelente.",
+          "audio": "audios/cualva/cv_aa_e_e3.mp3"
+        },
+        {
+          "gu": "મારું શહેર નાનું છે.",
+          "es": "Mi ciudad es pequeña.",
+          "audio": "audios/cualva/cv_maro_mari_5.mp3"
+        },
+        {
+          "gu": "તે શહેરમાં રહે છે.",
+          "es": "Vive en la ciudad.",
+          "audio": "audios/cualva/cv_maa_par_e1.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મશીન",
@@ -58,7 +158,19 @@
       "imagen": "imagenes/Clase_1_1/img_mashiin.jpg",
       "pronunciacion": "મ-શીન",
       "audioH": "audios/clase_1_1/audio_h_mashiin.mp3",
-      "audioM": "audios/clase_1_1/audio_m_mashiin.mp3"
+      "audioM": "audios/clase_1_1/audio_m_mashiin.mp3",
+      "oraciones": [
+        {
+          "gu": "મશીન કામ કરે છે.",
+          "es": "La máquina funciona.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_10.mp3"
+        },
+        {
+          "gu": "આ મશીન શું કરે છે?",
+          "es": "¿Qué hace esta máquina?",
+          "audio": "audios/clase_1_1/palabra_1_1_3_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "નાક",
@@ -67,7 +179,19 @@
       "imagen": "imagenes/Clase_1_1/img_naak.jpg",
       "pronunciacion": "નાક",
       "audioH": "audios/clase_1_1/audio_h_naak.mp3",
-      "audioM": "audios/clase_1_1/audio_m_naak.mp3"
+      "audioM": "audios/clase_1_1/audio_m_naak.mp3",
+      "oraciones": [
+        {
+          "gu": "મારું નાક નાનું છે.",
+          "es": "Mi nariz es pequeña.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_03.mp3"
+        },
+        {
+          "gu": "આ મારું નાક છે.",
+          "es": "Esta es mi nariz.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_11.mp3"
+        }
+      ]
     },
     {
       "gujarati": "કાન",
@@ -76,7 +200,19 @@
       "imagen": "imagenes/Clase_1_1/img_kaan.jpg",
       "pronunciacion": "કાન<br>No la confundas con કામ (trabajo)",
       "audioH": "audios/clase_1_1/audio_h_kaan.mp3",
-      "audioM": "audios/clase_1_1/audio_m_kaan.mp3"
+      "audioM": "audios/clase_1_1/audio_m_kaan.mp3",
+      "oraciones": [
+        {
+          "gu": "તેના કાન નાના છે.",
+          "es": "Sus orejas son pequeñas.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_04.mp3"
+        },
+        {
+          "gu": "આ મારો કાન છે.",
+          "es": "Esta es mi oreja.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "રાત",
@@ -85,7 +221,19 @@
       "imagen": "imagenes/Clase_1_1/img_raat.jpg",
       "pronunciacion": "રાત",
       "audioH": "audios/clase_1_1/audio_h_raat.mp3",
-      "audioM": "audios/clase_1_1/audio_m_raat.mp3"
+      "audioM": "audios/clase_1_1/audio_m_raat.mp3",
+      "oraciones": [
+        {
+          "gu": "અમારી રાત મસ્ત છે!",
+          "es": "¡Nuestra noche es genial!",
+          "audio": "audios/clase_1_1/dialogo_1_1_3_13.mp3"
+        },
+        {
+          "gu": "રાત છે. આરામ કરો!",
+          "es": "Es de noche. ¡A descansar!",
+          "audio": "audios/clase_1_1/dialogo_1_1_3_12.mp3"
+        }
+      ]
     },
     {
       "gujarati": "સોનું",
@@ -94,7 +242,19 @@
       "imagen": "imagenes/Clase_1_1/img_sonu(m).jpg",
       "pronunciacion": "સો-નું",
       "audioH": "audios/clase_1_1/audio_h_sonu(m).mp3",
-      "audioM": "audios/clase_1_1/audio_m_sonu(m).mp3"
+      "audioM": "audios/clase_1_1/audio_m_sonu(m).mp3",
+      "oraciones": [
+        {
+          "gu": "શું આ સોનું છે?",
+          "es": "¿Esto es oro?",
+          "audio": "audios/clase_1_1/palabra_1_1_3_05.mp3"
+        },
+        {
+          "gu": "આ સોનું તમારું છે?",
+          "es": "¿Este oro es suyo?",
+          "audio": "audios/clase_1_1/palabra_1_1_3_13.mp3"
+        }
+      ]
     },
     {
       "gujarati": "માતા",
@@ -103,7 +263,19 @@
       "imagen": "imagenes/Clase_1_1/img_maataa.jpg",
       "pronunciacion": "મા-તા",
       "audioH": "audios/clase_1_1/audio_h_maataa.mp3",
-      "audioM": "audios/clase_1_1/audio_m_maataa.mp3"
+      "audioM": "audios/clase_1_1/audio_m_maataa.mp3",
+      "oraciones": [
+        {
+          "gu": "આ મારી માતા છે.",
+          "es": "Esta es mi madre.",
+          "audio": "audios/cualva/cv_aa_e_9.mp3"
+        },
+        {
+          "gu": "મારી માતા નોકરી કરે છે.",
+          "es": "Mi madre trabaja.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_14.mp3"
+        }
+      ]
     },
     {
       "gujarati": "છોકરી",
@@ -112,7 +284,19 @@
       "imagen": "imagenes/Clase_1_1/img_chokrii.jpg",
       "pronunciacion": "છોક-રી<br>Femenino de છોકરો",
       "audioH": "audios/clase_1_1/audio_h_chokrii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_chokrii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_chokrii.mp3",
+      "oraciones": [
+        {
+          "gu": "છોકરી નાની છે.",
+          "es": "La niña es pequeña.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_15.mp3"
+        },
+        {
+          "gu": "આ મારી છોકરી છે.",
+          "es": "Esta es mi hija.",
+          "audio": "audios/clase_1_1/nota_1_2_R_02.mp3"
+        }
+      ]
     },
     {
       "gujarati": "નોકરી",
@@ -121,7 +305,19 @@
       "imagen": "imagenes/Clase_1_1/img_nokrii.jpg",
       "pronunciacion": "નોક-રી",
       "audioH": "audios/clase_1_1/audio_h_nokrii.mp3",
-      "audioM": "audios/clase_1_1/audio_m_nokrii.mp3"
+      "audioM": "audios/clase_1_1/audio_m_nokrii.mp3",
+      "oraciones": [
+        {
+          "gu": "ના, તે નોકરીમાં હતા.",
+          "es": "No, estaba en el trabajo.",
+          "audio": "audios/clase_1_1/dialogo_1_3_3_10.mp3"
+        },
+        {
+          "gu": "હું સુરતમાં સરકારી નોકરી કરું છું.",
+          "es": "Tengo un empleo en el gobierno, en Surat.",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_06.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શરીર",
@@ -130,7 +326,19 @@
       "imagen": "imagenes/Clase_1_1/img_shariir.jpg",
       "pronunciacion": "શ-રીર",
       "audioH": "audios/clase_1_1/audio_h_shariir.mp3",
-      "audioM": "audios/clase_1_1/audio_m_shariir.mp3"
+      "audioM": "audios/clase_1_1/audio_m_shariir.mp3",
+      "oraciones": [
+        {
+          "gu": "શરીર એક મશીન છે.",
+          "es": "El cuerpo es una máquina.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_06.mp3"
+        },
+        {
+          "gu": "તેનું શરીર નાનું છે.",
+          "es": "Su cuerpo es pequeño.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_16.mp3"
+        }
+      ]
     },
     {
       "gujarati": "શાંતિ",
@@ -139,7 +347,19 @@
       "imagen": "imagenes/Clase_1_1/img_shaa(m)ti.jpg",
       "pronunciacion": "શાં-તિ",
       "audioH": "audios/clase_1_1/audio_h_shaa(m)ti.mp3",
-      "audioM": "audios/clase_1_1/audio_m_shaa(m)ti.mp3"
+      "audioM": "audios/clase_1_1/audio_m_shaa(m)ti.mp3",
+      "oraciones": [
+        {
+          "gu": "અહીં શાંતિ છે.",
+          "es": "Aquí hay paz.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_07.mp3"
+        },
+        {
+          "gu": "રાતે શાંતિ હતી.",
+          "es": "En la noche había tranquilidad.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_17.mp3"
+        }
+      ]
     },
     {
       "gujarati": "મન",
@@ -148,7 +368,19 @@
       "imagen": "imagenes/Clase_1_1/img_man.jpg",
       "pronunciacion": "મન",
       "audioH": "audios/clase_1_1/audio_h_man.mp3",
-      "audioM": "audios/clase_1_1/audio_m_man.mp3"
+      "audioM": "audios/clase_1_1/audio_m_man.mp3",
+      "oraciones": [
+        {
+          "gu": "મારું મન શાંત છે.",
+          "es": "Tengo la mente tranquila.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_08.mp3"
+        },
+        {
+          "gu": "તેનું મન કામમાં નહોતું.",
+          "es": "Su mente no estaba en el trabajo.",
+          "audio": "audios/clase_1_1/palabra_1_1_3_18.mp3"
+        }
+      ]
     }
   ]
 }
