@@ -88,8 +88,8 @@
     },
     {
       "url": "contenido.js",
-      "lastModified": 1798317695097,
-      "size": 6150
+      "lastModified": 1798377345556,
+      "size": 6825
     },
     {
       "url": "contenido_modulo.html",
@@ -98,13 +98,13 @@
     },
     {
       "url": "contenido_modulo.js",
-      "lastModified": 1798317695098,
-      "size": 9266
+      "lastModified": 1798377345557,
+      "size": 9660
     },
     {
       "url": "continuar.js",
-      "lastModified": 1798317695099,
-      "size": 4881
+      "lastModified": 1798377345557,
+      "size": 4949
     },
     {
       "url": "cualva.html",
@@ -363,8 +363,8 @@
     },
     {
       "url": "guia_navegacion.js",
-      "lastModified": 1798317695166,
-      "size": 7467
+      "lastModified": 1798377345559,
+      "size": 7490
     },
     {
       "url": "guia_navegacion_common.css",
@@ -378,8 +378,8 @@
     },
     {
       "url": "hasta_leccion.js",
-      "lastModified": 1797886028951,
-      "size": 20244
+      "lastModified": 1798377345560,
+      "size": 20611
     },
     {
       "url": "index.html",
@@ -543,8 +543,8 @@
     },
     {
       "url": "novedades.js",
-      "lastModified": 1798346295215,
-      "size": 6347
+      "lastModified": 1798377345560,
+      "size": 6561
     },
     {
       "url": "pfd.html",
@@ -1088,8 +1088,8 @@
     },
     {
       "url": "ya_estudie.js",
-      "lastModified": 1798317695086,
-      "size": 16450
+      "lastModified": 1798377345563,
+      "size": 17902
     },
     {
       "url": "data/conceptos.json",
@@ -1163,8 +1163,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798346295213,
-      "size": 9439
+      "lastModified": 1798377345558,
+      "size": 9628
     },
     {
       "url": "data/petalos.js",
@@ -1198,7 +1198,7 @@
     },
     {
       "url": "data/frases/assets_frases_versionado.json",
-      "lastModified": 1798029707639,
+      "lastModified": 1798347422420,
       "size": 25749
     },
     {

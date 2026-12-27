@@ -26,7 +26,16 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     document.getElementById('nav-home').href  = 'contenido.html';
   });
 
+let DATOS = null;
+/* Al volver con «← Atrás», el teléfono muestra la pantalla guardada, con el progreso de antes: se arma otra vez (27-dic-2026) */
+window.addEventListener('pageshow', function(e){
+  if(!e.persisted || !DATOS) return;
+  document.querySelectorAll('.wrap-letras .sec-izq, .wrap-letras .sec-der').forEach(function(x){ x.remove(); });
+  construir(DATOS);
+});
+
 function construir(data){
+  DATOS = data;
   /* ── Cabecera fija ── */
   document.getElementById('page-title').textContent = (data.badge || '') + ' · Piensa en Gujarati';
   document.getElementById('nav-atras').href = data.atras || 'contenido.html';

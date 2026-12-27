@@ -293,6 +293,9 @@
 
   iniciar();
   estilos();
+  // Al volver con «← Atrás» el teléfono muestra la pantalla guardada: si mientras tanto cambió la lección, se vuelve a pintar (27-dic-2026)
+  var visto = null; window.addEventListener('pagehide', function () { visto = valor(); });
+  window.addEventListener('pageshow', function (e) { if (!e.persisted) return; iniciar(); if (valor() !== visto) avisar(); });
   window.addEventListener('storage', function (e) { if (e.key === CLAVE) avisar(); });   // otra pestaña lo cambió
   window.HastaLeccion = { cargar: cargar, valor: valor, fijar: fijar, puede: puede, etiqueta: etiqueta, marca: marca,
     barra: barra, alCambiar: alCambiar, orden: function () { return orden.slice(); }, indice: indice,

@@ -89,7 +89,7 @@
     var P = window.Progreso, cont = document.querySelector('.guia-container'); if(!P || !cont) return;
     P.pintar(cont, _lec);
     var c = P.cuenta(cont, _lec), el = document.getElementById('pg-linea');
-    if(!P.completa(_lec) && !c.hechas) return;
+    if(!P.completa(_lec) && !c.hechas){ if(el) el.remove(); return; }
     if(!el){ el = document.createElement('div'); el.id = 'pg-linea'; el.className = 'pg-linea'; cont.parentNode.insertBefore(el, cont); }
     el.textContent = (P.completa(_lec) ? '✔ Terminaste esta lección' : 'Vas avanzando') + (c.hechas ? ' · ' + c.hechas + ' de ' + c.total + ' actividades ✓' : '');
   }

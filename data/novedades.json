@@ -24,6 +24,11 @@
      "i": "🔓",
      "q": "Al terminar cada lección, ahora siempre ves qué más ya puedes abrir.",
      "h": "leccion_fin.html?leccion=1.2.1"
+    },
+    {
+     "i": "🧭",
+     "q": "«Lo que ya estudié»: si marcaste de más, elige la lección correcta y ya puedes corregir hacia atrás.",
+     "h": "guia.html#ya-estudie"
     }
    ],
    "lecciones": []

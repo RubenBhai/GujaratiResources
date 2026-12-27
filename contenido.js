@@ -52,20 +52,25 @@ function calcularProgreso(){
     var id = el.getAttribute('data-leccion');
     var de = (el.getAttribute('data-lecciones') || id).split(' ');
     var ya = de.filter(function(x){ return localStorage.getItem('leccion_' + x) === 'completada'; }).length;
-    if(ya === de.length || localStorage.getItem('leccion_' + id) === 'completada'){
-      var status = el.querySelector('.lec-status');
-      if(status){ status.className = 'lec-status check'; status.innerHTML = '✔'; }
+    var status = el.querySelector('.lec-status');
+    if(status && !status.dataset.antes){ status.dataset.antes = status.className; status.dataset.txt = status.innerHTML; }   // para volver atrás si corrige lo que marcó
+    if(status){
+      var lista = ya === de.length || localStorage.getItem('leccion_' + id) === 'completada';
+      status.className = lista ? 'lec-status check' : status.dataset.antes; status.innerHTML = lista ? '✔' : status.dataset.txt;
     }
     // «2 de 4 lecciones ✔» (26-dic-2026): antes el módulo solo cambiaba al terminarlo entero
     var info = el.querySelector('.lec-info'), linea = el.querySelector('.lec-avance');
     if(ya && info){
       if(!linea){ linea = document.createElement('div'); linea.className = 'lec-avance'; info.appendChild(linea); }
       linea.textContent = '✔ ' + ya + ' de ' + de.length + ' lecciones';
-    }
+    } else if(linea) linea.remove();
   });
 }
 
 calcularProgreso();
+/* Al volver con «← Atrás», el teléfono muestra la pantalla que tenía guardada, con el progreso de antes: se vuelve a pintar
+   (27-dic-2026; Rubén: «allí se actualizaba el nivel de progreso, pero cuando salía al menú principal no se veía») */
+window.addEventListener('pageshow', function(e){ if(!e.persisted) return; calcularProgreso(); if(window.pintarContinuar) pintarContinuar(); });
 
 /* ── Botón de música ── */
 (function(){

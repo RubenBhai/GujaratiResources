@@ -48,6 +48,6 @@
          'Si te sientes perdido, haz el test de 3 minutos y te decimos por dónde seguir. <a href="test_nivel.html">Hacer el test →</a></div>';
   }
   caja.innerHTML = h; caja.hidden = !h;
-  if (p && p.pagina === 'leccion_fin') window.addEventListener('load', function () { seguir(p.leccion); });
+  if (p && p.pagina === 'leccion_fin') { if (document.readyState === 'complete') seguir(p.leccion); else window.addEventListener('load', function () { seguir(p.leccion); }); }
   }
 })();

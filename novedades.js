@@ -37,6 +37,7 @@
     var n = e.lecciones.filter(function (x) { return toca(x.l); }).length;
     aviso(e, 'novedades.html', 'Mejoramos las lecciones', n > 1 ? 'Hay algo nuevo en ' + n + ' lecciones que ya estudiaste.' : 'Mira qué cambió. Tu progreso sigue igual.');
   }).catch(function () {});
+  if (av) window.addEventListener('pageshow', function (x) { if (x.persisted && datos && +(leer('novedades_vista') || 0) >= datos.entregas[0].v) av.innerHTML = ''; });   // volvió con «Atrás» después de verlo
   function aviso(e, h, t, s) {
     av.innerHTML = '<div class="nv-aviso"><a href="' + E(h) + '"><span class="nv-i">✨</span><span class="nv-t"><b>' + E(t) + '</b><span>' + E(s) + '</span></span><span>→</span></a><button type="button" aria-label="Cerrar">✕</button></div>';
     av.querySelector('button').onclick = function () { poner('novedades_vista', String(e.v)); av.innerHTML = ''; };
