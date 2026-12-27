@@ -87,7 +87,8 @@ function montarIntro(){
     document.querySelector('#s-intro h1').textContent =
       REPASO_CFG.titulo || 'Repaso final de lectura';
     document.getElementById('intro-desc').textContent =
-      'Verás las ' + contarReales() + ' ' + unidad + ' ' + R_VUELTAS + ' veces cada una.';
+      'Verás las ' + contarReales() + ' ' + unidad + (GRUPOS.length > 1 ? ', en ' + GRUPOS.length + ' grupos cortos,' : '') + ' ' + R_VUELTAS + ' veces cada una.' +
+      (gIdx ? ' Vas por el grupo ' + (gIdx + 1) + '.' : '');
     document.querySelector('#screen-repaso .badge').textContent =
       REPASO_CFG.badge || 'Repaso final';
     document.querySelector('#screen-repaso .lead').textContent =
@@ -256,6 +257,49 @@ function contarReales(){
   return n;
 }
 
+/* ── GRUPOS (27-dic-2026). Rubén, 12:48: en la 1.4.3 «se colocaron casi todo el abecedario… en una sola pantalla. Fue muy difícil estar desplazando la pantalla
+   arriba y abajo. Allí podemos crear subgrupos de esa misma prueba en varias páginas». Cada grupo cabe entero en el teléfono: 12 letras (3 filas) u 8 palabras (4 filas) como mucho,
+   repartidas parejo y en el orden del JSON (primero lo nuevo de la lección). Al terminar un grupo se descansa: repetirlo o seguir. Se recuerda por cuál iba. */
+var GRUPOS = [], gIdx = 0, gHechos = {};
+var G_CLAVE = 'repaso_grupo:' + (_repasoParam || _palabrasParam) + (_palabrasParam ? ':palabras' : '');
+
+function formarGrupos(){
+  var reales = [], max = R_COLUMNAS * (R_COLUMNAS <= 2 ? 4 : 3), n, g, i, k = 0;
+  for(i = 0; i < LetrasYFrases.length; i++) if(!esVacia(LetrasYFrases[i])) reales.push(i);
+  n = Math.ceil(reales.length / max) || 1; GRUPOS = [];
+  for(g = 0; g < n; g++){ var t = Math.ceil((reales.length - k) / (n - g)); GRUPOS.push(reales.slice(k, k + t)); k += t; }
+  gIdx = 0; try { gIdx = +(localStorage.getItem(G_CLAVE) || 0); } catch(e) {}
+  if(!(gIdx > 0 && gIdx < n)) gIdx = 0;
+  for(i = 0; i < gIdx; i++) gHechos[i] = 1;
+}
+
+function recordarGrupo(g){ try { if(g > 0 && g < GRUPOS.length) localStorage.setItem(G_CLAVE, g); else localStorage.removeItem(G_CLAVE); } catch(e) {} }
+
+function pintarGrupos(){
+  var c = document.getElementById('rg-grupos'), b = document.querySelector('#screen-repaso .badge'), varios = GRUPOS.length > 1;
+  c.hidden = !varios; b.hidden = varios; if(!varios) return;
+  c.innerHTML = '<span>Grupo</span>';
+  GRUPOS.forEach(function(x, g){
+    var o = document.createElement('button'); o.type = 'button';
+    o.className = (g === gIdx ? 'va' : '') + (gHechos[g] ? ' ya' : '');
+    o.textContent = gHechos[g] && g !== gIdx ? '✓' : g + 1;
+    o.setAttribute('aria-label', 'Grupo ' + (g + 1) + ' de ' + GRUPOS.length + (gHechos[g] ? ', hecho' : '')); if(g === gIdx) o.setAttribute('aria-current', 'step');
+    o.onclick = function(){ irAGrupo(g); };
+    c.appendChild(o);
+  });
+}
+
+function irAGrupo(g){ gIdx = g; reiniciarRepaso(); }
+
+/* Si el teléfono es bajito, las casillas se achican un poco: el grupo y sus botones se ven sin mover la pantalla */
+function ajustarAlto(){
+  var cont = document.getElementById('repaso-grid'); cont.style.removeProperty('--celda-alto'); cont.classList.remove('bajito');
+  var celda = cont.querySelector('.repaso-celda'); if(!celda) return;
+  var filas = Math.ceil(GRUPOS[gIdx].length / R_COLUMNAS), sobra = document.documentElement.scrollHeight - window.innerHeight;
+  if(sobra <= 0) return;
+  cont.style.setProperty('--celda-alto', Math.max(R_COLUMNAS <= 2 ? 52 : 58, Math.floor(celda.offsetHeight - sobra / filas)) + 'px'); cont.classList.add('bajito');
+}
+
 /* El orden del JSON es el orden de la cuadrícula. */
 function montarGridRepaso(){
   var cont = document.getElementById('repaso-grid');
@@ -264,25 +308,21 @@ function montarGridRepaso(){
   cont.style.gridTemplateColumns = 'repeat(' + R_COLUMNAS + ',1fr)';
   cont.className = 'repaso-grid' + (R_ESTILO ? ' grid-' + R_ESTILO : '');
 
-  for(var i = 0; i < LetrasYFrases.length; i++){
-    var c = document.createElement('div');
+  pintarGrupos();
+  for(var k = 0; k < GRUPOS[gIdx].length; k++){
+    var i = GRUPOS[gIdx][k], c = document.createElement('div');
     c.id = 'rc-' + i;
-    if(esVacia(LetrasYFrases[i])){
-      c.className = 'repaso-celda vacia';
-    } else {
-      c.className = 'repaso-celda';
-      c.innerHTML = '<span class="rc-letra">' + LetrasYFrases[i].letter + '</span>' +
-                    '<span class="rc-timer" id="rt-' + i + '"><i></i></span>' +
-                    '<span class="rc-answer" id="ra-' + i + '"></span>';
-    }
+    c.className = 'repaso-celda';
+    c.innerHTML = '<span class="rc-letra">' + LetrasYFrases[i].letter + '</span>' +
+                  '<span class="rc-timer" id="rt-' + i + '"><i></i></span>' +
+                  '<span class="rc-answer" id="ra-' + i + '"></span>';
     cont.appendChild(c);
   }
 }
 
-/* 3 vueltas barajadas; evita repetir el mismo cuadrante en la unión entre vueltas. */
+/* Las vueltas del grupo, barajadas; evita repetir el mismo cuadrante en la unión entre vueltas. */
 function construirColaRepaso(){
-  var base = [];
-  for(var i = 0; i < LetrasYFrases.length; i++) if(!esVacia(LetrasYFrases[i])) base.push(i);
+  var base = GRUPOS[gIdx].slice();
   var cola = [], prev = -1;
   for(var v = 0; v < R_VUELTAS; v++){
     var idx = shuffle(base);
@@ -294,11 +334,8 @@ function construirColaRepaso(){
 }
 
 function iniciarRepaso(){
-  montarGridRepaso();
-  rQueue = construirColaRepaso();
-  rIdx = 0; rDetenido = false;
   goTo('screen-repaso');
-  rSiguiente();
+  reiniciarRepaso();
 }
 
 function rSiguiente(){
@@ -324,8 +361,7 @@ function rSiguiente(){
   }); });
 
   if(celda.scrollIntoView) celda.scrollIntoView({ block:'nearest', behavior:'smooth' });
-  document.getElementById('top-fill').style.width =
-    Math.round(((rIdx + 1) / rQueue.length) * 100) + '%';
+  avanceRepaso((rIdx + 1) / rQueue.length);
 
   rTimer1 = setTimeout(function(){
     if(rDetenido || miToken !== rToken) return;
@@ -363,6 +399,9 @@ function rSiguiente(){
   }, R_ESPERA_MS);
 }
 
+/* La barra de arriba cuenta todos los grupos */
+function avanceRepaso(p){ document.getElementById('top-fill').style.width = Math.round((gIdx + p) / GRUPOS.length * 100) + '%'; }
+
 function salirRepaso(){
   if(_nextUrl) window.location.href = _nextUrl;
   else         history.back();
@@ -380,10 +419,16 @@ function detenerRepaso(){
 }
 
 function finalizarRepaso(){
-  document.getElementById('top-fill').style.width = '100%';
-  var btn = document.getElementById('btn-detener-repaso');
-  btn.textContent = '✓ Continuar';
-  btn.onclick = salirRepaso;
+  avanceRepaso(1); gHechos[gIdx] = 1;
+  var btn = document.getElementById('btn-detener-repaso'), otra = document.querySelector('#screen-repaso .btn-reiniciar');
+  var falta = -1; for(var g = 0; g < GRUPOS.length; g++) if(!gHechos[g]){ falta = g; break; }
+  if(GRUPOS.length > 1) otra.textContent = '🔄 Repetir grupo';
+  document.querySelector('#screen-repaso h2').textContent = falta < 0 ? '¡Terminaste el repaso!' : '¡Grupo ' + (gIdx + 1) + ' listo!';
+  document.querySelector('#screen-repaso .lead').textContent = falta < 0 ? 'Leíste las ' + contarReales() + ' ' + (REPASO_CFG.unidad || 'letras') + '.' : 'Descansa un momento. Sigue cuando quieras.';
+  recordarGrupo(falta); pintarGrupos();
+  btn.classList.add('btn-sigue');
+  if(falta < 0){ btn.textContent = '✓ Continuar'; btn.onclick = salirRepaso; }
+  else         { btn.textContent = 'Grupo ' + (falta + 1) + ' →'; btn.onclick = function(){ irAGrupo(falta); }; }
 }
 
 /* ── RESULTADO ── */
@@ -437,6 +482,7 @@ if(!JSON_URL){
       R_ESTILO = data.estilo || '';
       REPASO_CFG = { titulo: data.titulo, badge: data.badge, unidad: data.unidad, intro: data.intro };
 
+      if(MODO_REPASO) formarGrupos();
       montarIntro();
     })
     .catch(function(e){
@@ -461,28 +507,21 @@ function fuenteAudio(item, esHombre){
      B) alternar por vuelta: return Math.floor(rIdx / contarReales()) % 2 === 1; */
 function esVozHombre(){ return Math.random() < 0.5; }
 
-function limpiarCeldas(){
-  var celdas = document.querySelectorAll('#repaso-grid .repaso-celda');
-  for(var k = 0; k < celdas.length; k++){
-    celdas[k].classList.remove('activa', 'sonando');
-    var t = celdas[k].querySelector('.rc-timer');
-    var a = celdas[k].querySelector('.rc-answer');
-    if(t) t.classList.remove('visible');
-    if(a){ a.classList.remove('visible'); a.textContent = ''; }
-  }
-}
-
 function reiniciarRepaso(){
   rToken++;                                   /* invalida la ronda en curso */
   clearTimeout(rTimer1); clearTimeout(rTimer2);
   clearTimeout(rTimer3); clearTimeout(rTimer4);
   player.onended = null; player.onerror = null;
   player.pause(); player.currentTime = 0;
-  limpiarCeldas();
-  document.getElementById('top-fill').style.width = '0%';
+  montarGridRepaso(); avanceRepaso(0);
+  document.querySelector('#screen-repaso h2').textContent = 'Lee en voz alta';
+  document.querySelector('#screen-repaso .lead').textContent = 'Pronuncia lo que se ilumina. Luego escucharás la respuesta.';
+  document.querySelector('#screen-repaso .btn-reiniciar').textContent = '🔄 Reiniciar';
   var btn = document.getElementById('btn-detener-repaso');
+  btn.classList.remove('btn-sigue');
   btn.textContent = '■ Terminar';
   btn.onclick = detenerRepaso;
+  ajustarAlto();
   rQueue = construirColaRepaso();
   rIdx = 0; rDetenido = false;
   rSiguiente();

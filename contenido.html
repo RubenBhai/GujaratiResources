@@ -76,7 +76,7 @@
     .rc:hover, .rc:focus-visible { border-color:var(--saffron,#B8863D); outline:none; }
     .rc-ico { font-size:1.7rem; line-height:1; }
     .rc-dot { position:absolute; top:7px; right:9px; width:10px; height:10px; border-radius:50%; background:#A3C945; box-shadow:0 0 0 3px rgba(163,201,69,.18); }
-    @media (min-width:700px) { .carril { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); -webkit-mask-image:none; mask-image:none; } }
+    @media (min-width:700px), (hover:hover) and (pointer:fine) { .carril { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); -webkit-mask-image:none; mask-image:none; } }   /* con ratón, en cuadrícula aunque la ventana sea angosta: no hay dedo para deslizar (Rubén, 27-dic) */
   </style>
   <div id="continuar" hidden></div>
   <div id="novedades"></div>

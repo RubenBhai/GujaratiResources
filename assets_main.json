@@ -78,13 +78,13 @@
     },
     {
       "url": "como_suena.js",
-      "lastModified": 1798393277494,
-      "size": 9639
+      "lastModified": 1798398479109,
+      "size": 9642
     },
     {
       "url": "compone.html",
-      "lastModified": 1798393277507,
-      "size": 1968
+      "lastModified": 1798398479110,
+      "size": 2002
     },
     {
       "url": "compone.js",
@@ -93,8 +93,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798393277508,
-      "size": 37810
+      "lastModified": 1798398479111,
+      "size": 37953
     },
     {
       "url": "contenido.js",
@@ -153,8 +153,8 @@
     },
     {
       "url": "dictado.html",
-      "lastModified": 1798393277515,
-      "size": 2382
+      "lastModified": 1798398479121,
+      "size": 2416
     },
     {
       "url": "dictado.js",
@@ -215,6 +215,11 @@
       "url": "evaluacion_trazos.js",
       "lastModified": 1798317695160,
       "size": 18162
+    },
+    {
+      "url": "fichas.js",
+      "lastModified": 1798398479108,
+      "size": 3029
     },
     {
       "url": "frases.html",
@@ -578,8 +583,8 @@
     },
     {
       "url": "piensa.html",
-      "lastModified": 1798393277536,
-      "size": 2796
+      "lastModified": 1798398479125,
+      "size": 2830
     },
     {
       "url": "piensa.js",
@@ -638,8 +643,8 @@
     },
     {
       "url": "reto.html",
-      "lastModified": 1798393277541,
-      "size": 10356
+      "lastModified": 1798398479125,
+      "size": 10390
     },
     {
       "url": "reto.js",
@@ -648,13 +653,13 @@
     },
     {
       "url": "reto_flash.html",
-      "lastModified": 1798393277542,
-      "size": 4204
+      "lastModified": 1798398479126,
+      "size": 4293
     },
     {
       "url": "reto_flash.js",
-      "lastModified": 1798393277542,
-      "size": 20046
+      "lastModified": 1798398479127,
+      "size": 23573
     },
     {
       "url": "romanizar.js",
@@ -668,8 +673,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798393277504,
-      "size": 22037
+      "lastModified": 1798398479127,
+      "size": 22219
     },
     {
       "url": "tarjetas.html",
@@ -978,8 +983,8 @@
     },
     {
       "url": "tema-reto-flash.css",
-      "lastModified": 1794604187641,
-      "size": 14507
+      "lastModified": 1798398479129,
+      "size": 15239
     },
     {
       "url": "tema-reto-flash_desktop.css",
@@ -1183,8 +1188,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798393277510,
-      "size": 10562
+      "lastModified": 1798398479120,
+      "size": 10959
     },
     {
       "url": "data/petalos.js",

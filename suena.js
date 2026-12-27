@@ -37,7 +37,7 @@
   var JUNTAS = [['#kfrase', '.kgu', '#kfrase'], ['#parrafo-contenedor', '.segmento.activo', '#escena-lectura']];
   /* explicaciones donde el gujarati está escrito sin marca, en medio del español: se agrega detrás de cada trozo */
   var CORRIDO = '.cv-txt, .cv-nota, .dm-sec-nota, .cu-caja p, .ft > span:not(.gu):not(.peq), .bq-caja, .es-p, .es-ojo, .info-box p, .nota-texto, .abre-sub';
-  var SUELTA = { leccion_palabra: ['#pronunciacion', '.frame-vocab-audio-top'], video: ['.burbuja.visible:not(.saliente) .gu-texto', '#subtitulos'], video_interactivo: ['.burbuja.visible:not(.saliente) .gu-texto', '#subtitulos'], practica: ['.dialogue-line.active .gujarati-text', '.gujarati-frame'] };   // [texto, después de quién]
+  var SUELTA = { leccion_palabra: ['#img-palabra[alt]', '.frame-vocab-audio-top'], video: ['.burbuja.visible:not(.saliente) .gu-texto', '#subtitulos'], video_interactivo: ['.burbuja.visible:not(.saliente) .gu-texto', '#subtitulos'], practica: ['.dialogue-line.active .gujarati-text', '.gujarati-frame'] };   // [texto, después de quién]; en «Aprende palabras» la palabra es el texto alternativo de su imagen: la nota 💡 trae más gujarati
 
   /* Las lecciones de letras se quedan como están (Rubén, 27-dic): allí la જ se escribe «ja» y la હ «ha». Para no confundirlas, estas tres llevan una aclaración. */
   var ACLARA = { 'હ': ['j', 'jamón', 'હું'], 'જ': ['ll', 'lluvia', 'જીવન'], 'ઝ': ['ll', 'lluvia', 'ઝાડ'] };
@@ -118,8 +118,8 @@
     });
     var u = SUELTA[PAG], x = u && D.querySelector(u[0]);
     if (x) {
-      var d = x.closest(u[1]) || D.querySelector(u[1]), t2 = texto(x).replace(/[^\u0a80-\u0aff\s?!.,]/g, '').trim(); D.querySelectorAll('.suena-suelta').forEach(function (o) { if (o.previousSibling !== d || o.getAttribute('data-de') !== t2) o.remove(); });
-      if (d && !(d.nextSibling && d.nextSibling.classList && d.nextSibling.classList.contains('suena-suelta')) && esPalabra(t2)) { var s2 = crear('b', t2); s2.classList.add('suena-suelta'); d.after(s2); }
+      var d = x.closest(u[1]) || D.querySelector(u[1]), t2 = (x.tagName === 'IMG' ? x.alt : texto(x)).replace(/[^\u0a80-\u0aff\s?!.,]/g, '').trim(); D.querySelectorAll('.suena-suelta').forEach(function (o) { if (o.previousSibling !== d || o.getAttribute('data-de') !== t2) o.remove(); });
+      if (d && !(d.nextSibling && d.nextSibling.classList && d.nextSibling.classList.contains('suena-suelta')) && (esPalabra(t2) || x.tagName === 'IMG' && gujarati(t2))) { var s2 = crear('b', t2); s2.classList.add('suena-suelta'); d.after(s2); }
       n++;
     }
     if (PAG === 'leccion_letra' && aclarar()) n++;

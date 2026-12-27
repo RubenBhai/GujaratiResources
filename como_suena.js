@@ -12,7 +12,7 @@
       '👀 <b>Ojo con <span lang="gu">હ</span> y <span lang="gu">જ</span>:</b> en las lecciones de letras están escritas «ha» y «ja», como en inglés. Aquí van como en español: <span lang="gu">હ</span> es <b>j</b> y <span lang="gu">જ</span> es <b>ll</b>. El sonido es el mismo.'],
     ['La વ cambia', 'Depende de la letra de antes. En algunas palabras oirás las dos maneras, y las dos están bien.', [
       ['v', 'વ', 'Entre vocales, y detrás de r, l y t.', 'દરવાજો', 'puerta', A + 'darvaajo.mp3'],
-      ['u', 'વ', 'Detrás de p o sh, como en «agua».', 'વિશ્વ', 'mundo', A + 'vishva.mp3'],
+      ['u', 'વ', 'Detrás de p o sh, como en «agua».', 'વિશ્વ', 'universo', A + 'vishva.mp3'],
       ['v · u', 'વ', 'Detrás de m, n, k, g o s se oyen las dos.', 'જમવા', 'para comer', A + 'jamvaa.mp3']]],
     ['Con un punto debajo', 'La punta de la lengua se dobla hacia atrás y toca el paladar.', [
       ['ṭ', 'ટ', 'Una t con la lengua en el paladar.', 'મોટું', 'grande', A + 'motu(m).mp3'],

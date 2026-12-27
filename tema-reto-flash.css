@@ -282,3 +282,15 @@ h2 { font-family:'Fraunces',serif; font-size:1.4rem; text-align:center; }
 .repaso-grid.grid-palabras .rc-letra  { font-size:clamp(1.4rem,6.5vw,2rem); line-height:1.2; text-align:center; }
 .repaso-grid.grid-palabras .rc-answer { font-size:1.50rem; bottom:5px; }
 .repaso-grid.grid-palabras .rc-timer  { left:30%; right:30%; }
+
+/* Grupos del repaso final (27-dic-2026): cada grupo cabe en la pantalla */
+#screen-repaso { gap:12px; }
+#screen-repaso .lead { line-height:1.4; font-size:1rem; }
+.rg-grupos { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px; color:var(--ink-soft); font-weight:600; }
+.rg-grupos[hidden], .badge[hidden] { display:none; }
+.rg-grupos button { width:40px; height:40px; border-radius:50%; border:2px solid var(--border); background:var(--surface); color:var(--ink-soft); font:inherit; font-weight:700; cursor:pointer; }
+.rg-grupos button.ya { color:var(--correct-text); border-color:var(--verde); }
+.rg-grupos button.va { background:var(--saffron); border-color:var(--saffron); color:var(--bg); }
+.repaso-grid.bajito .repaso-celda, .repaso-grid.grid-palabras.bajito .repaso-celda { aspect-ratio:auto; height:var(--celda-alto); }
+.repaso-grid.grid-palabras.bajito .repaso-celda { padding-bottom:12px; }
+.btn-detener.btn-sigue, .btn-detener.btn-sigue:hover { background:var(--verde); }
