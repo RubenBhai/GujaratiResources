@@ -1,18 +1,51 @@
 {
  "entregas": [
   {
+   "v": 143,
+   "f": "2026-12-27",
+   "titulo": "¿Cómo suena?",
+   "aviso": {
+    "t": "¿Cómo suena?",
+    "s": "Ahora lo dice al lado de cada frase. Míralo en un minuto.",
+    "h": "recorrido.html#suena"
+   },
+   "general": [
+    {
+     "i": "👄",
+     "q": "Todo el gujarati dice cómo suena, escrito como lo leerías en español. Si no lo quieres ver, lo escondes con 👄.",
+     "h": "tarjetas.html#semana"
+    },
+    {
+     "i": "🐢",
+     "q": "Audio lento: toca la tortuga y los audios suenan más despacio.",
+     "h": "tarjetas.html#M12"
+    },
+    {
+     "i": "⏩",
+     "q": "Habla rápida: qué letras se come la gente cuando habla.",
+     "h": "como_suena.html#rapido"
+    },
+    {
+     "i": "⚡",
+     "q": "«Cómo suena»: una clase súper rápida de pronunciación, con 12 repasos flash de las letras.",
+     "h": "como_suena.html"
+    }
+   ],
+   "lecciones": []
+  },
+  {
    "v": 141,
    "f": "2026-12-26",
    "titulo": "Todo lo nuevo",
    "aviso": {
     "t": "Todo lo nuevo",
-    "s": "Míralo y óyelo en 8 minutos.",
+    "s": "Míralo y óyelo en 9 minutos.",
     "h": "recorrido.html"
    },
    "general": [
     {
      "i": "✨",
-     "q": "Todo lo nuevo, en diapositivas con voz: 29 temas en 8 minutos. Puedes ir directo al que quieras.",
+     "q": "Todo lo nuevo, en diapositivas con voz: 33 temas en 9 minutos. Puedes ir directo al que quieras.",
      "h": "recorrido.html"
     },
     {

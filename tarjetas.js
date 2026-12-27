@@ -23,7 +23,9 @@
 
   function textoDe(f) { return voz === 'h' && f.gu_h ? f.gu_h : f.gu; }
   function espDe(f) { return voz === 'h' && f.es_h ? f.es_h : f.es; }
-  function romDe(f, hombre) { var r = esSemana() && SEMANA.rom[f.audio]; return !r ? '' : (hombre && r[rom + '_h']) || r[rom] || ''; }
+  // 27-dic-2026 (Rubén): todas las tarjetas dicen cómo suenan. Al estilo español, siempre las escribe romanizar.js (el motor con sus 50 oraciones); el estilo inglés de las de la semana sale de tarjetas_semana.json.
+  function romDe(f, hombre) { var r = esSemana() && rom === 'en' && SEMANA.rom[f.audio]; if (r) return (hombre && r.en_h) || r.en || ''; return window.Romanizar ? Romanizar(hombre && f.gu_h ? f.gu_h : f.gu) : ''; }
+  function rapido(t) { var q = rom === 'es' && window.Romanizar && Romanizar.rapidas ? Romanizar.rapidas(t).map(function (x) { return x[1]; }).join(', ') : ''; return q ? ' · <small>rápido:</small> <i>' + esc(q) + '</i>' : ''; }   // las palabras que cambian en el habla rápida
   function urlDe(f) { return 'audios/tarjetas/' + f.audio + '_' + voz + '.mp3'; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -92,7 +94,7 @@
     ul.innerHTML = m[cara].map(function (f, i) {
       return '<li><button class="frase" data-i="' + i + '"><span class="frase-play">▶</span><span>' +
         '<span class="frase-gu">' + esc(textoDe(f)) + (f.lee && completada(f.lee) ? ' <span class="lee" title="Ya la puedes leer">📖</span>' : '') + '</span>' +
-        (romDe(f, voz === 'h') ? '<span class="frase-rom" lang="gu-Latn">' + esc(romDe(f, voz === 'h')) + '</span>' : '') + '<span class="frase-es">' + esc(espDe(f)) + '</span></span></button>' +
+        (romDe(f, voz === 'h') ? '<span class="frase-rom" lang="gu-Latn">(<small>suena como:</small> ' + esc(romDe(f, voz === 'h')) + rapido(textoDe(f)) + ')</span>' : '') + '<span class="frase-es">' + esc(espDe(f)) + '</span></span></button>' +
         (window.EnFrases ? EnFrases.linea(textoDe(f)) : '') + '</li>';
     }).join('');
     [].forEach.call(ul.querySelectorAll('.frase'), function (b) {

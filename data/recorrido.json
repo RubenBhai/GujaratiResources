@@ -1,6 +1,7 @@
 {
- "v": 141,
- "f": "2026-12-26",
+ "v": 143,
+ "visto": "lento",
+ "f": "2026-12-27",
  "titulo": "Todo lo nuevo",
  "slides": [
   {
@@ -278,6 +279,209 @@
    "para": "Para traducir"
   },
   {
+   "id": "suena",
+   "t": "¿Cómo suena?",
+   "audio": "audios/recorrido/suena.mp3",
+   "dur": 12.73,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Todavía no lees gujarati? ¡No importa! Ahora todo el curso te dice cómo suena.",
+     "ini": 0.25,
+     "fin": 5.97,
+     "img": "su0"
+    },
+    {
+     "q": "G",
+     "t": "અઠવાડિયું કેવું રહ્યું?",
+     "ini": 6.27,
+     "fin": 7.49,
+     "img": "su1",
+     "foco": [
+      5.4,
+      32.8,
+      89.2,
+      21.1
+     ]
+    },
+    {
+     "q": "T",
+     "t": "«¿Qué tal la semana?». Al lado lo ves escrito como lo leerías en español.",
+     "ini": 7.79,
+     "fin": 12.23,
+     "img": "su1",
+     "foco": [
+      5.4,
+      32.8,
+      89.2,
+      21.1
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Ver una tarjeta",
+    "h": "tarjetas.html#M12"
+   },
+   "para": "Para pronunciar"
+  },
+  {
+   "id": "marcas",
+   "t": "Dos puntos que te ayudan",
+   "audio": "audios/recorrido/marcas.mp3",
+   "dur": 22.64,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Escucha otra.",
+     "ini": 0.25,
+     "fin": 1.2,
+     "img": "su2",
+     "foco": [
+      5.4,
+      32.9,
+      89.2,
+      30.9
+     ]
+    },
+    {
+     "q": "G",
+     "t": "આજકાલ બહુ વરસાદ પડે છે, હે ને?",
+     "ini": 1.5,
+     "fin": 3.72,
+     "img": "su2",
+     "foco": [
+      5.4,
+      32.9,
+      89.2,
+      30.9
+     ]
+    },
+    {
+     "q": "L",
+     "t": "«Llueve mucho estos días, ¿verdad?». Con un punto debajo, la lengua toca el paladar. Con un punto encima, sale un soplo de aire.",
+     "ini": 4.02,
+     "fin": 12.39,
+     "img": "su2",
+     "foco": [
+      5.4,
+      32.9,
+      89.2,
+      30.9
+     ]
+    },
+    {
+     "q": "G",
+     "t": "કાલે આપણે જોયું કે ઈશ્વરનું નામ શું છે.",
+     "ini": 12.69,
+     "fin": 15.34,
+     "img": "su3",
+     "foco": [
+      5.4,
+      32.8,
+      89.2,
+      30.9
+     ]
+    },
+    {
+     "q": "T",
+     "t": "«Ayer vimos cuál es el nombre de Dios». Y la ene pequeñita te avisa: esa erre sale por la nariz.",
+     "ini": 15.64,
+     "fin": 22.14,
+     "img": "su3",
+     "foco": [
+      5.4,
+      32.8,
+      89.2,
+      30.9
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Ver más ejemplos",
+    "h": "tarjetas.html#M14"
+   },
+   "para": "Para pronunciar"
+  },
+  {
+   "id": "rapido",
+   "t": "Como habla la gente",
+   "audio": "audios/recorrido/rapido.mp3",
+   "dur": 11.9,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Cuando la gente habla rápido, se come algunas letras. Aquí también te decimos cuáles.",
+     "ini": 0.25,
+     "fin": 5.73,
+     "img": "su4"
+    },
+    {
+     "q": "T",
+     "t": "A veces hasta junta dos palabras en una. ¡Con razón parecía que hablaban tan rápido!",
+     "ini": 6.11,
+     "fin": 11.4,
+     "img": "su5",
+     "foco": [
+      2.6,
+      52.6,
+      94.9,
+      13.2
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Ver el habla rápida",
+    "h": "como_suena.html#rapido"
+   },
+   "para": "Para pronunciar"
+  },
+  {
+   "id": "lento",
+   "t": "Más despacio, por favor",
+   "audio": "audios/recorrido/lento.mp3",
+   "dur": 13.07,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿Necesitas oírlo más despacio? Toca la tortuga.",
+     "ini": 0.25,
+     "fin": 3.88,
+     "img": "su6",
+     "foco": [
+      8.4,
+      6.6,
+      33.8,
+      7.4
+     ]
+    },
+    {
+     "q": "G",
+     "t": "અઠવાડિયું કેવું રહ્યું?",
+     "ini": 4.18,
+     "fin": 5.78,
+     "img": "su6",
+     "foco": [
+      8.4,
+      6.6,
+      33.8,
+      7.4
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Y en «Cómo suena» tienes una clase de pronunciación súper rápida, con repasos flash de todas las letras.",
+     "ini": 6.08,
+     "fin": 12.57,
+     "img": "su7"
+    }
+   ],
+   "abrir": {
+    "t": "Abrir «Cómo suena»",
+    "h": "como_suena.html"
+   },
+   "para": "Para pronunciar"
+  },
+  {
    "id": "frases",
    "t": "Más frases para usar",
    "audio": "audios/recorrido/frases.mp3",
@@ -332,8 +536,8 @@
      "img": "tar2",
      "foco": [
       20.5,
-      83.4,
-      39.7,
+      91.6,
+      63.5,
       6.6
      ]
     },
@@ -345,7 +549,7 @@
      "img": "tar3",
      "foco": [
       50.3,
-      53.8,
+      62,
       42.6,
       10
      ]

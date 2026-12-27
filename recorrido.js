@@ -33,6 +33,7 @@
     var s = D.slides[i], l = s.lineas[k]; if (!l || k === linea) return; linea = k;
     var q = $('.rc-quien'), t = $('.rc-txt'), f = $('.rc-foco'); q.className = 'rc-quien ' + l.q; q.textContent = l.q === 'G' ? '♪' : l.q === 'L' ? 'L' : 'T'; q.title = l.q === 'L' ? 'Lucía' : l.q === 'T' ? 'Tomás' : '';
     t.className = 'rc-txt' + (l.q === 'G' ? ' gu' : ''); t.textContent = l.t; if (l.q === 'G') t.lang = 'gu'; else t.removeAttribute('lang');
+    if (l.q === 'G' && window.Romanizar) { var r = document.createElement('span'); r.className = 'rc-suena'; r.lang = 'gu-Latn'; r.textContent = '(suena como: ' + Romanizar(l.t) + ')'; t.appendChild(r); }   // 27-dic: todo el gujarati dice cómo suena
     if (s.credito && l.q === 'G') { var c = document.createElement('span'); c.className = 'rc-cred'; c.lang = 'es'; c.textContent = s.credito; t.appendChild(c); }
     f.classList.remove('on'); pantalla(l.img);
     if (l.foco) setTimeout(function () { if (linea !== k || D.slides[i] !== s) return; var x = Math.max(1, l.foco[0]), y = Math.max(1, l.foco[1]); f.style.left = x + '%'; f.style.top = y + '%'; f.style.width = Math.min(l.foco[2], 99 - x) + '%'; f.style.height = Math.min(l.foco[3], 99 - y) + '%'; f.classList.add('on'); }, 260);
@@ -60,7 +61,7 @@
     APP.querySelectorAll('.rc-temas li').forEach(function (l) { l.classList.toggle('va', l.dataset.k === String(i)); });
     $('[data-c=ant]').style.opacity = i ? 1 : .35; $('[data-c=sig]').style.opacity = i < D.slides.length - 1 ? 1 : .35;
     audio.src = url(s.audio); decir(0); precargar(i); if (sonar) tocar(); else { sonando = false; boton(); } setTimeout(function () { precargar(i + 1); }, 900);
-    if (i === D.slides.length - 1) try { localStorage.setItem('recorrido_visto', String(D.v)); if (+(localStorage.getItem('novedades_vista') || 0) < D.v) localStorage.setItem('novedades_vista', String(D.v)); } catch (e) {}
+    if (i === D.slides.length - 1 || s.id === D.visto) try { if (s.id !== D.visto) localStorage.setItem('recorrido_visto', String(D.v)); if (+(localStorage.getItem('novedades_vista') || 0) < D.v) localStorage.setItem('novedades_vista', String(D.v)); } catch (e) {}
     if (APP.dispatchEvent) APP.dispatchEvent(new CustomEvent('diapositiva', { detail: { i: i, id: s.id } }));
   }
   function fin() { sonando = false; if (i < D.slides.length - 1) { boton(); espera = setTimeout(function () { ir(i + 1, true); }, 350); } else { base = 0; boton(); } }
@@ -83,6 +84,7 @@
   function listo(d) {
     D = d; armar(); var h = location.hash.slice(1), k = D.slides.findIndex(function (s) { return s.id === h; }); if (h === 'traductor') k = D.slides.findIndex(function (s) { return s.id === 'trad1'; });
     ir(k > 0 && !window.RECORRIDO ? k : 0, false);
+    if (i) { $('.rc-empezar h2').textContent = '✨ ' + D.slides[i].t; $('.rc-empezar p').textContent = 'Con voz. Empieza aquí, y después sigue lo demás.'; }   // entró directo a un tema (el aviso del menú)
   }
   if (window.RECORRIDO) listo(window.RECORRIDO);
   else fetch('data/recorrido.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(listo).catch(function () { APP.innerHTML = '<p class="rc-carga">No se pudo cargar. Revisa tu conexión y vuelve a intentarlo.</p>'; });

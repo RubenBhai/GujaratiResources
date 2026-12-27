@@ -375,6 +375,7 @@ function detenerRepaso(){
   clearTimeout(rTimer3); clearTimeout(rTimer4);
   player.onended = null; player.onerror = null;
   player.pause();
+  if(/[?&]flash=/.test(_nextUrl)){ window.location.href = _nextUrl.replace(/\?flash=[\d.]+/, ''); return; }   // «⚡ Lectura flash» (como_suena.html): si lo detiene a la mitad, no cuenta como hecho
   salirRepaso();
 }
 
