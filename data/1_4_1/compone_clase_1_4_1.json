@@ -118,7 +118,8 @@
         "જ",
         "આવી"
       ],
-      "espanol": "acabo de llegar (mujer)"
+      "espanol": "acabo de llegar (mujer)",
+      "audio": "audios/clase_1_1/oracion_1_4_1_01.mp3"
     },
     {
       "id": "2",
@@ -127,7 +128,8 @@
         "મોડી",
         "આવી"
       ],
-      "espanol": "el bus llegó tarde"
+      "espanol": "el bus llegó tarde",
+      "audio": "audios/clase_1_1/nota_1_4_1_03.mp3"
     },
     {
       "id": "3",
@@ -136,7 +138,8 @@
         "શું",
         "થયું"
       ],
-      "espanol": "¿qué le pasó?"
+      "espanol": "¿qué le pasó?",
+      "audio": "audios/clase_1_1/oracion_1_4_1_03.mp3"
     },
     {
       "id": "4",
@@ -145,7 +148,8 @@
         "બજારમાં",
         "ગઈ"
       ],
-      "espanol": "fui al mercado (mujer)"
+      "espanol": "fui al mercado (mujer)",
+      "audio": "audios/clase_1_1/nota_1_4_1_05.mp3"
     },
     {
       "id": "5",
@@ -154,7 +158,8 @@
         "ક્યારે",
         "આવ્યા"
       ],
-      "espanol": "¿cuándo llegó?"
+      "espanol": "¿cuándo llegó?",
+      "audio": "audios/clase_1_1/nota_1_4_1_04.mp3"
     },
     {
       "id": "6",
@@ -163,7 +168,8 @@
         "પાઠ",
         "ગમ્યો"
       ],
-      "espanol": "me gustó la lección"
+      "espanol": "me gustó la lección",
+      "audio": "audios/clase_1_1/nota_1_4_1_08.mp3"
     },
     {
       "id": "7",
@@ -173,7 +179,8 @@
         "અઘરો",
         "લાગ્યો"
       ],
-      "espanol": "la lección me pareció difícil"
+      "espanol": "la lección me pareció difícil",
+      "audio": "audios/clase_1_1/oracion_1_4_1_07.mp3"
     },
     {
       "id": "8",
@@ -182,7 +189,8 @@
         "કોણ",
         "છે"
       ],
-      "espanol": "¿quién está en casa?"
+      "espanol": "¿quién está en casa?",
+      "audio": "audios/clase_1_1/nota_1_4_1_14.mp3"
     },
     {
       "id": "9",
@@ -192,7 +200,8 @@
         "થાકી",
         "ગઈ"
       ],
-      "espanol": "me cansé mucho (mujer)"
+      "espanol": "me cansé mucho (mujer)",
+      "audio": "audios/clase_1_1/oracion_1_4_1_09.mp3"
     },
     {
       "id": "10",
@@ -201,7 +210,8 @@
         "છે",
         "આભાર"
       ],
-      "espanol": "está bien, gracias"
+      "espanol": "está bien, gracias",
+      "audio": "audios/clase_1_1/oracion_1_4_1_10.mp3"
     }
   ]
 }

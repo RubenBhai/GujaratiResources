@@ -17,9 +17,9 @@
 (function () {
   var CLAVE = 'progreso_lecciones', SEG = 60;
   var CON_FIN = ['juego', 'aprende', 'compone', 'reto', 'reto_flash', 'piensa', 'lectura', 'dictado', 'backwards', 'video_interactivo', 'real', 'video'];
-  var DE_PASO = ['leccion_intro', 'guia_navegacion', 'leccion_pensarEnGUJ', 'leccion_fin', 'leccion_palabra_intro', 'leccion_palabra_fin'];
+  var DE_PASO = ['vuelven', 'leccion_intro', 'guia_navegacion', 'leccion_pensarEnGUJ', 'leccion_fin', 'leccion_palabra_intro', 'leccion_palabra_fin'];
   var NOMBRE = { leccion_intro: 'Inicio', video: 'Video', leccion_letra: 'Consonantes', leccion_vocal: 'Vocales', leccion_plana: 'Escritura',
-    leccion_palabra_intro: 'Palabras', leccion_palabra: 'Palabras', leccion_palabra_fin: 'Palabras', leccion_notas: 'La idea de hoy',
+    leccion_palabra_intro: 'Palabras', leccion_palabra: 'Palabras', leccion_palabra_fin: 'Palabras', leccion_notas: 'La idea de hoy', vuelven: 'Vuelven',
     leccion_pensarEnGUJ: 'Pensar en gujarati', leccion_fin: 'Final de la lección', juego: 'Juego', practica: 'Práctica', aprende: 'Aprende las palabras',
     compone: 'Crea oraciones', reto: 'Reto', reto_flash: 'Reto relámpago', piensa: 'Piensa', generador: 'Genera oraciones', lectura: 'Lectura guiada',
     video_interactivo: 'Diálogo', video_jw: 'Video', repaso: 'Repaso', guia_navegacion: 'Mapa de la lección', dictado: 'Dictado',

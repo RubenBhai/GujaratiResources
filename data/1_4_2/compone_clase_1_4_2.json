@@ -133,7 +133,8 @@
         "પાઠ",
         "વાંચ્યો"
       ],
-      "espanol": "leí la lección"
+      "espanol": "leí la lección",
+      "audio": "audios/clase_1_1/nota_1_4_R_03.mp3"
     },
     {
       "id": "2",
@@ -142,7 +143,8 @@
         "શું",
         "વાંચ્યું"
       ],
-      "espanol": "¿qué leyó?"
+      "espanol": "¿qué leyó?",
+      "audio": "audios/clase_1_1/nota_1_4_2_03.mp3"
     },
     {
       "id": "3",
@@ -151,7 +153,8 @@
         "શું",
         "કહ્યું"
       ],
-      "espanol": "¿qué dijo Jesús?"
+      "espanol": "¿qué dijo Jesús?",
+      "audio": "audios/clase_1_1/oracion_1_4_2_03.mp3"
     },
     {
       "id": "4",
@@ -160,7 +163,8 @@
         "કલમ",
         "બતાવી"
       ],
-      "espanol": "Manisha mostró el versículo"
+      "espanol": "Manisha mostró el versículo",
+      "audio": "audios/clase_1_1/nota_1_4_2_02.mp3"
     },
     {
       "id": "5",
@@ -169,7 +173,8 @@
         "દરવાજો",
         "ખોલ્યો"
       ],
-      "espanol": "Bharat abrió la puerta"
+      "espanol": "Bharat abrió la puerta",
+      "audio": "audios/clase_1_1/nota_1_4_2_04.mp3"
     },
     {
       "id": "6",
@@ -178,7 +183,8 @@
         "ચા",
         "પીધી"
       ],
-      "espanol": "nos tomamos el té"
+      "espanol": "nos tomamos el té",
+      "audio": "audios/clase_1_1/nota_1_4_2_06.mp3"
     },
     {
       "id": "7",
@@ -188,7 +194,8 @@
         "સવાલ",
         "પૂછ્યો"
       ],
-      "espanol": "Seema hizo una pregunta"
+      "espanol": "Seema hizo una pregunta",
+      "audio": "audios/clase_1_1/oracion_1_4_2_07.mp3"
     },
     {
       "id": "8",
@@ -198,7 +205,8 @@
         "વિશે",
         "વાંચ્યું"
       ],
-      "espanol": "leímos sobre la oración"
+      "espanol": "leímos sobre la oración",
+      "audio": "audios/clase_1_1/oracion_1_4_2_08.mp3"
     },
     {
       "id": "9",
@@ -208,7 +216,8 @@
         "ફોન",
         "કર્યો"
       ],
-      "espanol": "lo (o la) llamé por teléfono"
+      "espanol": "lo (o la) llamé por teléfono",
+      "audio": "audios/cualva/cv_vanchyo_11.mp3"
     },
     {
       "id": "10",
@@ -218,7 +227,8 @@
         "શું",
         "થાય"
       ],
-      "espanol": "¿qué significa esto?"
+      "espanol": "¿qué significa esto?",
+      "audio": "audios/clase_1_1/nota_1_4_2_14.mp3"
     }
   ]
 }

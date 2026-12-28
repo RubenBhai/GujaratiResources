@@ -101,21 +101,21 @@
         {
           "tipo": "ejemplo",
           "gu": "ત્યાં",
-          "literal": "ત + ય: la ત pierde su palito",
+          "detalle": "ત + ય: la ત pierde su palito",
           "significado": "allí",
           "audio": "audios/clase_1_1/audio_m_tyaa(m).mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ક્યાં",
-          "literal": "ક + ય: la ક se acerca",
+          "detalle": "ક + ય: la ક se acerca",
           "significado": "¿dónde?",
           "audio": "audios/clase_1_1/audio_m_kyaa(m).mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "કહ્યું",
-          "literal": "હ + ય: la હ cambia de forma",
+          "detalle": "હ + ય: la હ cambia de forma",
           "significado": "dijo",
           "audio": "audios/clase_1_1/nota_1_2_3_09.mp3"
         }

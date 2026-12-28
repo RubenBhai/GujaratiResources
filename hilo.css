@@ -1,0 +1,38 @@
+/* hilo.css (Claude, 27-dic-2026) — «Vuelven» (vuelven.html) y «Ya puedo…» (ya_puedo.html). Los colores salen de tema-compone.css */
+[hidden]{display:none!important}
+.vu-h1{font-family:'Fraunces',serif;font-size:1.75rem;line-height:1.15;text-align:center;text-wrap:balance}
+.vu-nota{color:var(--ink-soft);text-align:center;line-height:1.45}
+.vu-lista{width:100%;display:flex;flex-direction:column;gap:8px}
+.vu-fila{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:11px 14px;min-height:56px}
+.vu-fila .tx{flex:1;min-width:0}.vu-fila b{font-weight:600;line-height:1.25;display:block}
+.vu-de{flex:0 0 46px;font-weight:700;color:var(--saffron);font-size:.95rem}.vu-est{color:var(--ink-soft);font-size:.95rem}
+.vu-fila.si .vu-de{color:#8FCB9B;font-size:1.2rem}.vu-fila.no .vu-de{color:#E9B45C;font-size:1.3rem}
+.hl-f{--hl-s:#C8B99A;--hl-1:#D9A441}
+.vu-emoji{font-size:3rem;line-height:1}
+.vu-cab{display:flex;flex-direction:column;gap:5px;align-items:center;text-align:center}
+.vu-chip{border-radius:999px;padding:5px 14px;font-size:.92rem;font-weight:700;background:rgba(111,168,201,.16);border:1px solid rgba(111,168,201,.5);color:#BFE0F2}
+.vu-por{color:var(--ink-soft);font-size:.95rem;line-height:1.3}
+.vu-preg{font-size:1.45rem}
+.vu-oye{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:16px;display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+.vu-quien{display:flex;gap:10px;align-items:center;color:var(--ink-soft);font-size:.95rem}.vu-quien img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--border)}
+.vu-play{width:76px;height:76px;border-radius:50%;border:0;background:var(--sindoor);color:#fff;font-size:1.7rem;cursor:pointer;box-shadow:0 6px 16px rgba(168,54,42,.35)}
+.vu-play.sonando{outline:4px solid var(--saffron);outline-offset:3px}
+.vu-dijo .gu{font-size:1.4rem;line-height:1.5}.vu-es{color:#E9B45C;font-weight:600;font-size:1.1rem}
+.vu-ops{width:100%;display:flex;flex-direction:column;gap:10px}
+.vu-op{width:100%;min-height:56px;border-radius:16px;border:2px solid var(--border);background:var(--surface-light);color:var(--paper);font:600 1.08rem/1.3 'Source Sans 3',sans-serif;padding:10px 16px;cursor:pointer}
+.vu-op.mal{border-color:#CF4444;opacity:.55;text-decoration:line-through}.vu-op.bien{border-color:#7FBF8E}
+.fi-barra:empty{display:none}
+@media(max-width:700px){.wrap{padding-top:14px;gap:14px}}
+@media(max-height:720px){.vu-play{width:62px;height:62px}.vu-oye{padding:12px;gap:8px}.wrap{gap:10px}}
+/* ── «Ya puedo…» ── */
+.yp-ley{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;color:var(--ink-soft);font-size:.92rem}.yp-pt{display:inline-block;width:14px;height:14px;border-radius:50%;flex:0 0 14px;background:transparent;border:2px solid var(--ink-soft)}
+.yp-pt.firme{background:#8FCB9B;border-color:#8FCB9B}.yp-pt.practica{background:#D9A441;border-color:#D9A441}.yp-pt.vuelve{background:#CF5B4A;border-color:#CF5B4A}.yp-ley .yp-pt{width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.yp-i{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;scroll-margin-top:80px}.yp-i.luego{border-style:dashed;background:transparent}
+.yp-i>summary{display:flex;gap:12px;align-items:center;padding:11px 14px;min-height:60px;cursor:pointer;list-style:none}.yp-i>summary::-webkit-details-marker{display:none}
+.yp-i .tx{flex:1;min-width:0}.yp-i>summary b{font-weight:600;line-height:1.25}.yp-i.luego>summary b,.yp-i.luego>summary .hl-f{opacity:.72}.yp-l{color:var(--ink-soft);font-weight:700;font-size:.92rem}
+.yp-ab{padding:2px 12px 14px;display:flex;flex-direction:column;gap:10px}.yp-est{color:var(--ink-soft);font-size:.92rem}
+.yp-ab .btn-main,.yp-ab .btn-sec{text-decoration:none;display:block}
+.yp-li{display:flex;gap:10px;align-items:center;background:var(--surface-light);border-radius:14px;padding:8px 10px}.yp-li .gu{font-size:1.18rem;line-height:1.45}.yp-li .tx>small{display:block;color:var(--ink-soft);font-size:.92rem;line-height:1.35}
+.yp-li img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 44px}.yp-li button{width:44px;height:44px;flex:0 0 44px;border-radius:50%;border:2px solid var(--ink-soft);background:transparent;color:var(--paper);cursor:pointer}.yp-li button.sonando{border-color:var(--saffron);color:var(--saffron)}
+.yp-h2{font-family:'Fraunces',serif;font-size:1.35rem;text-align:center;margin-top:14px}
+.yp-re{display:flex;flex-direction:column;gap:6px}.yp-re a{display:flex;gap:10px;align-items:center;min-height:44px;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--border);padding:4px 2px}.yp-re a:last-child{border:0}

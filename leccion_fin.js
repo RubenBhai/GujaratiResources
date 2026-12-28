@@ -92,6 +92,7 @@ function mostrarAbre(){
 function mostrarHilo(x, data){
   if(!x) return;
   document.body.classList.add('hl-claro');
+  document.getElementById('btn-ya-puedo').hidden = false;
   document.getElementById('titulo').textContent = 'Ya puedes ' + x.pd;
   var d = document.getElementById('dices');
   if(x.dice){

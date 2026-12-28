@@ -93,13 +93,13 @@
     },
     {
       "url": "compone.js",
-      "lastModified": 1798405003150,
-      "size": 6699
+      "lastModified": 1798430748390,
+      "size": 6879
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798405003151,
-      "size": 37999
+      "lastModified": 1798430748391,
+      "size": 38128
     },
     {
       "url": "contenido.js",
@@ -118,8 +118,8 @@
     },
     {
       "url": "continuar.js",
-      "lastModified": 1798425634533,
-      "size": 4958
+      "lastModified": 1798430748391,
+      "size": 4978
     },
     {
       "url": "cualva.html",
@@ -407,9 +407,14 @@
       "size": 20611
     },
     {
+      "url": "hilo.css",
+      "lastModified": 1798430748386,
+      "size": 4794
+    },
+    {
       "url": "hilo.js",
-      "lastModified": 1798425634532,
-      "size": 3170
+      "lastModified": 1798430748412,
+      "size": 7778
     },
     {
       "url": "index.html",
@@ -423,23 +428,23 @@
     },
     {
       "url": "juego.html",
-      "lastModified": 1798425634535,
-      "size": 3855
+      "lastModified": 1798430748413,
+      "size": 3887
     },
     {
       "url": "juego.js",
-      "lastModified": 1798405003168,
-      "size": 14261
+      "lastModified": 1798430748413,
+      "size": 14513
     },
     {
       "url": "leccion_fin.html",
-      "lastModified": 1798425634535,
-      "size": 3396
+      "lastModified": 1798430748414,
+      "size": 3503
     },
     {
       "url": "leccion_fin.js",
-      "lastModified": 1798425634537,
-      "size": 10957
+      "lastModified": 1798430748415,
+      "size": 11015
     },
     {
       "url": "leccion_intro.html",
@@ -583,8 +588,8 @@
     },
     {
       "url": "parte.js",
-      "lastModified": 1798425634539,
-      "size": 2977
+      "lastModified": 1798430748416,
+      "size": 2998
     },
     {
       "url": "pfd.html",
@@ -703,8 +708,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798425634540,
-      "size": 26241
+      "lastModified": 1798430748416,
+      "size": 26270
     },
     {
       "url": "tarjetas.html",
@@ -878,8 +883,8 @@
     },
     {
       "url": "tema-leccion_fin.css",
-      "lastModified": 1798425634541,
-      "size": 13573
+      "lastModified": 1798430748418,
+      "size": 13609
     },
     {
       "url": "tema-leccion_fin_desktop.css",
@@ -1113,8 +1118,8 @@
     },
     {
       "url": "ultima_posicion.js",
-      "lastModified": 1798425634543,
-      "size": 14101
+      "lastModified": 1798430748419,
+      "size": 14132
     },
     {
       "url": "video.html",
@@ -1147,9 +1152,29 @@
       "size": 5108
     },
     {
+      "url": "vuelven.html",
+      "lastModified": 1798430748387,
+      "size": 1419
+    },
+    {
+      "url": "vuelven.js",
+      "lastModified": 1798430748387,
+      "size": 8632
+    },
+    {
       "url": "ya_estudie.js",
       "lastModified": 1798377345563,
       "size": 17902
+    },
+    {
+      "url": "ya_puedo.html",
+      "lastModified": 1798430748388,
+      "size": 1225
+    },
+    {
+      "url": "ya_puedo.js",
+      "lastModified": 1798430748389,
+      "size": 5848
     },
     {
       "url": "data/conceptos.json",
@@ -1222,14 +1247,19 @@
       "size": 11252
     },
     {
+      "url": "data/hilo_banco.json",
+      "lastModified": 1798430748385,
+      "size": 80045
+    },
+    {
       "url": "data/leccion_fin_1_1_2.json",
       "lastModified": 1794604186267,
       "size": 2392
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798428820808,
-      "size": 11959
+      "lastModified": 1798430748411,
+      "size": 12485
     },
     {
       "url": "data/petalos.js",

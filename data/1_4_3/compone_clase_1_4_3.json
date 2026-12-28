@@ -143,7 +143,8 @@
         "તમે",
         "આવશો"
       ],
-      "espanol": "Seema dijo que usted vendría"
+      "espanol": "Seema dijo que usted vendría",
+      "audio": "audios/clase_1_1/oracion_1_4_3_01.mp3"
     },
     {
       "id": "2",
@@ -156,7 +157,8 @@
         "સાચું",
         "છે"
       ],
-      "espanol": "creo que es cierto"
+      "espanol": "creo que es cierto",
+      "audio": "audios/clase_1_1/nota_1_3_1_08.mp3"
     },
     {
       "id": "3",
@@ -165,7 +167,8 @@
         "ખબર",
         "નહોતી"
       ],
-      "espanol": "no sabía"
+      "espanol": "no sabía",
+      "audio": "audios/clase_1_1/nota_1_4_3_13.mp3"
     },
     {
       "id": "4",
@@ -174,7 +177,8 @@
         "લખ્યું",
         "છે"
       ],
-      "espanol": "en la Biblia está escrito"
+      "espanol": "en la Biblia está escrito",
+      "audio": "audios/clase_1_1/oracion_1_4_3_04.mp3"
     },
     {
       "id": "5",
@@ -184,7 +188,8 @@
         "કે",
         "કૉફી"
       ],
-      "espanol": "¿toma té o café?"
+      "espanol": "¿toma té o café?",
+      "audio": "audios/clase_1_1/dialogo_1_4_3_12.mp3"
     },
     {
       "id": "6",
@@ -195,7 +200,8 @@
         "તમે",
         "આવ્યા"
       ],
-      "espanol": "oí que usted vino"
+      "espanol": "oí que usted vino",
+      "audio": "audios/clase_1_1/oracion_1_4_3_06.mp3"
     },
     {
       "id": "7",
@@ -207,7 +213,8 @@
         "પ્રાર્થના",
         "કરશે"
       ],
-      "espanol": "Bharat dijo que oraría"
+      "espanol": "Bharat dijo que oraría",
+      "audio": "audios/clase_1_1/nota_1_4_3_04.mp3"
     },
     {
       "id": "8",
@@ -217,7 +224,8 @@
         "ઘરે",
         "છે"
       ],
-      "espanol": "mis papás están en casa"
+      "espanol": "mis papás están en casa",
+      "audio": "audios/clase_1_1/oracion_1_4_3_08.mp3"
     },
     {
       "id": "9",
@@ -226,7 +234,8 @@
         "એક",
         "સવાલ"
       ],
-      "espanol": "solo una pregunta"
+      "espanol": "solo una pregunta",
+      "audio": "audios/clase_1_1/oracion_1_4_3_09.mp3"
     },
     {
       "id": "10",
@@ -237,7 +246,8 @@
         "ગમે",
         "છે"
       ],
-      "espanol": "me gustan estas palabras"
+      "espanol": "me gustan estas palabras",
+      "audio": "audios/clase_1_1/oracion_1_4_3_10.mp3"
     }
   ]
 }

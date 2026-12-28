@@ -25,7 +25,7 @@
     ['.info-box p > span:not([class])', 'b'],
     ['td.gu-cell:not(.celda-gu), .bloque-gu, .fb-gu, .flex-op-gu, .celda-gu:not(td), .bq-gu, .num .pal.gu, .df-gu', 'c'],
     // el gujarati metido en una explicación en español
-    ['.hl-f .gu, .proxima-idea .gu, .bq-caja b, .cu-caja b, .es-tema .d > .gu, .cv-nota .gu, #nota .gu, .cv-de .gu, p > .gu, li > .gu, .nota .gu, .nota-texto .gu, .nat .gu, .es-ojo .gu, .es-p .gu, .es-exp .gu, td .gu, td.gu, .gu-inline, .frase-gu-inline, span.frase-gu, .pal > .gu, .lec-titulo .gu, .pregunta b.gu, .sub .gu, .col-preg-gu, summary .gu', 'i']
+    ['.hl-f .gu, .yp-re .gu, .proxima-idea .gu, .bq-caja b, .cu-caja b, .es-tema .d > .gu, .cv-nota .gu, #nota .gu, .cv-de .gu, p > .gu, li > .gu, .nota .gu, .nota-texto .gu, .nat .gu, .es-ojo .gu, .es-p .gu, .es-exp .gu, td .gu, td.gu, .gu-inline, .frase-gu-inline, span.frase-gu, .pal > .gu, .lec-titulo .gu, .pregunta b.gu, .sub .gu, .col-preg-gu, summary .gu', 'i']
   ];
   if (PAG === 'traductor') REGLAS = [
     ['.antes, textarea, input, .cur [lang=gu]', 'x'],
@@ -172,7 +172,7 @@
     var tocar = HTMLMediaElement.prototype.play;
     HTMLMediaElement.prototype.play = function () { try { ajustar(this); if (this.tagName === 'AUDIO' && !NO_VOZ.test(this.src)) mostrar('lento'); } catch (e) {} return tocar.apply(this, arguments); };
   }
-  var CON_AUDIO = /^(tarjetas|tip|bloques|cualva|dialogos|transforma|pfd|pfd_repaso|aprende|compone|generador|piensa|repaso|leccion_notas|video|video_interactivo|dictado|backwards|reto|juego|leccion_letra|leccion_plana|reto_flash|frases_(presenta|dictado|flex|compone|backwards|reto)|especial_.*)$/;
+  var CON_AUDIO = /^(tarjetas|tip|bloques|cualva|dialogos|transforma|pfd|pfd_repaso|aprende|compone|generador|piensa|repaso|leccion_notas|vuelven|ya_puedo|video|video_interactivo|dictado|backwards|reto|juego|leccion_letra|leccion_plana|reto_flash|frases_(presenta|dictado|flex|compone|backwards|reto)|especial_.*)$/;
 
   window.SuenaComo = function (t) { return crear('b', t); };   // para medir cuánto ocupa (escena_alto.js)
   /* ── los botones ── */

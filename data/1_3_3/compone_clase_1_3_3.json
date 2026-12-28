@@ -150,7 +150,8 @@
         "સરસ",
         "હતો"
       ],
-      "espanol": "el estudio estuvo muy, muy bien"
+      "espanol": "el estudio estuvo muy, muy bien",
+      "audio": "audios/clase_1_1/oracion_1_3_3_01.mp3"
     },
     {
       "id": "2",
@@ -159,7 +160,8 @@
         "સરસ",
         "હતી"
       ],
-      "espanol": "la reunión estuvo muy bien"
+      "espanol": "la reunión estuvo muy bien",
+      "audio": "audios/clase_1_1/oracion_1_3_3_02.mp3"
     },
     {
       "id": "3",
@@ -168,7 +170,8 @@
         "સહેલું",
         "હતું"
       ],
-      "espanol": "todo fue fácil"
+      "espanol": "todo fue fácil",
+      "audio": "audios/clase_1_1/nota_1_3_3_04.mp3"
     },
     {
       "id": "4",
@@ -178,7 +181,8 @@
         "નોકરીમાં",
         "હતા"
       ],
-      "espanol": "mi esposo estaba en el trabajo"
+      "espanol": "mi esposo estaba en el trabajo",
+      "audio": "audios/clase_1_1/nota_1_3_3_08.mp3"
     },
     {
       "id": "5",
@@ -187,7 +191,8 @@
         "તકલીફ",
         "નહોતી"
       ],
-      "espanol": "no hubo ningún problema"
+      "espanol": "no hubo ningún problema",
+      "audio": "audios/clase_1_1/nota_1_3_3_05.mp3"
     },
     {
       "id": "6",
@@ -197,7 +202,8 @@
         "કેવો",
         "હતો"
       ],
-      "espanol": "¿cómo estuvo el estudio el jueves?"
+      "espanol": "¿cómo estuvo el estudio el jueves?",
+      "audio": "audios/clase_1_1/dialogo_1_3_3_03.mp3"
     },
     {
       "id": "7",
@@ -208,7 +214,8 @@
         "માટે",
         "છે"
       ],
-      "espanol": "esta fruta es para Manisha"
+      "espanol": "esta fruta es para Manisha",
+      "audio": "audios/clase_1_1/oracion_1_3_3_07.mp3"
     },
     {
       "id": "8",
@@ -218,7 +225,8 @@
         "ક્યારે",
         "આવશો"
       ],
-      "espanol": "¿cuándo va a volver?"
+      "espanol": "¿cuándo va a volver?",
+      "audio": "audios/clase_1_1/oracion_1_3_3_08.mp3"
     },
     {
       "id": "9",
@@ -229,7 +237,8 @@
         "ફોન",
         "કરીશ"
       ],
-      "espanol": "mañana la llamo por teléfono"
+      "espanol": "mañana la llamo por teléfono",
+      "audio": "audios/clase_1_1/oracion_1_3_3_09.mp3"
     },
     {
       "id": "10",
@@ -238,7 +247,8 @@
         "ફરી",
         "મળીશું"
       ],
-      "espanol": "gracias, nos vemos"
+      "espanol": "gracias, nos vemos",
+      "audio": "audios/clase_1_1/oracion_1_3_3_10.mp3"
     }
   ]
 }

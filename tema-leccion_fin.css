@@ -447,3 +447,4 @@ details.aprendido-box:not([open]) { padding: 10px 14px; } details.aprendido-box[
 .hl-gu, .proxima-idea .gu { font-family: 'Noto Serif Gujarati', serif; }
 .proxima-idea { margin-bottom: 10px; font-size: 1.15rem; line-height: 1.35; color: var(--marron-oscuro); }
 .proxima-idea .gu { display: block; color: var(--naranja-acento); font-size: 1.1rem; line-height: 1.6; }
+.btn-sec[hidden] { display: none; }

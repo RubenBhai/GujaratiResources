@@ -65,7 +65,8 @@
         "મા",
         "છે"
       ],
-      "espanol": "esa es la mamá"
+      "espanol": "esa es la mamá",
+      "audio": "audios/clase_1_1/audio_e_maa_chhe.mp3"
     },
     {
       "id": "2",
@@ -74,7 +75,8 @@
         "મા",
         "છે"
       ],
-      "espanol": "esta es la mamá"
+      "espanol": "esta es la mamá",
+      "audio": "audios/clase_1_1/audio_aa_maa_chhe.mp3"
     },
     {
       "id": "3",
@@ -83,7 +85,8 @@
         "કામ",
         "છે"
       ],
-      "espanol": "ese es el trabajo"
+      "espanol": "ese es el trabajo",
+      "audio": "audios/clase_1_1/audio_e_kaam_chhe.mp3"
     },
     {
       "id": "4",
@@ -92,7 +95,8 @@
         "કામ",
         "છે"
       ],
-      "espanol": "este es el trabajo"
+      "espanol": "este es el trabajo",
+      "audio": "audios/clase_1_1/audio_aa_kaam_chhe.mp3"
     },
     {
       "id": "5",
@@ -101,7 +105,8 @@
         "મોકો",
         "છે"
       ],
-      "espanol": "esa es una oportunidad"
+      "espanol": "esa es una oportunidad",
+      "audio": "audios/clase_1_1/audio_e_moko_chhe.mp3"
     },
     {
       "id": "6",
@@ -110,7 +115,8 @@
         "મોકો",
         "છે"
       ],
-      "espanol": "esta es una oportunidad"
+      "espanol": "esta es una oportunidad",
+      "audio": "audios/clase_1_1/audio_aa_moko_chhe.mp3"
     },
     {
       "id": "7",
@@ -119,7 +125,8 @@
         "મામા",
         "છે"
       ],
-      "espanol": "ese es el tío materno"
+      "espanol": "ese es el tío materno",
+      "audio": "audios/clase_1_1/audio_e_maamaa_chhe.mp3"
     },
     {
       "id": "8",
@@ -128,7 +135,8 @@
         "મામા",
         "છે"
       ],
-      "espanol": "este es el tío materno"
+      "espanol": "este es el tío materno",
+      "audio": "audios/clase_1_1/audio_aa_maamaa_chhe.mp3"
     },
     {
       "id": "9",
@@ -137,7 +145,8 @@
         "કાકા",
         "છે"
       ],
-      "espanol": "ese es el tío paterno"
+      "espanol": "ese es el tío paterno",
+      "audio": "audios/clase_1_1/audio_e_kaakaa_chhe.mp3"
     },
     {
       "id": "10",
@@ -146,7 +155,8 @@
         "કાકા",
         "છે"
       ],
-      "espanol": "este es el tío paterno"
+      "espanol": "este es el tío paterno",
+      "audio": "audios/clase_1_1/audio_aa_kaakaa_chhe.mp3"
     },
     {
       "id": "11",
@@ -154,7 +164,8 @@
         "ઓછો",
         "છે"
       ],
-      "espanol": "es poco"
+      "espanol": "es poco",
+      "audio": "audios/clase_1_1/nota_1_1_1_01.mp3"
     },
     {
       "id": "12",
@@ -162,7 +173,8 @@
         "કામ",
         "છે"
       ],
-      "espanol": "hay trabajo"
+      "espanol": "hay trabajo",
+      "audio": "audios/clase_1_1/nota_1_1_1_02.mp3"
     },
     {
       "id": "13",
@@ -170,7 +182,8 @@
         "મોકો",
         "છે"
       ],
-      "espanol": "hay oportunidad"
+      "espanol": "hay oportunidad",
+      "audio": "audios/clase_1_1/oracion_1_1_1_13.mp3"
     },
     {
       "id": "14",
@@ -179,14 +192,16 @@
         "ઓછો",
         "છે"
       ],
-      "espanol": "hay poca oportunidad"
+      "espanol": "hay poca oportunidad",
+      "audio": "audios/clase_1_1/audio_moko_ochho_chhe.mp3"
     },
     {
       "id": "15",
       "palabras": [
         "આમ"
       ],
-      "espanol": "de este modo"
+      "espanol": "de este modo",
+      "audio": "audios/clase_1_1/oracion_1_1_1_15.mp3"
     }
   ]
 }

@@ -110,7 +110,8 @@
         "છોકરો",
         "છે"
       ],
-      "espanol": "este es mi hijo"
+      "espanol": "este es mi hijo",
+      "audio": "audios/clase_1_1/audio_m_aa_maaro_chokro_chhe.mp3"
     },
     {
       "id": "2",
@@ -120,7 +121,8 @@
         "છોકરી",
         "છે"
       ],
-      "espanol": "esta es mi hija"
+      "espanol": "esta es mi hija",
+      "audio": "audios/clase_1_1/nota_1_2_R_02.mp3"
     },
     {
       "id": "3",
@@ -130,7 +132,8 @@
         "છોકરો",
         "છે"
       ],
-      "espanol": "este es su hijo (de usted)"
+      "espanol": "este es su hijo (de usted)",
+      "audio": "audios/clase_1_1/dialogo_1_1_3_03.mp3"
     },
     {
       "id": "4",
@@ -140,7 +143,8 @@
         "છોકરી",
         "છે"
       ],
-      "espanol": "esta es su hija (de usted)"
+      "espanol": "esta es su hija (de usted)",
+      "audio": "audios/clase_1_1/oracion_1_1_3_04.mp3"
     },
     {
       "id": "5",
@@ -150,7 +154,8 @@
         "સાત",
         "છે"
       ],
-      "espanol": "tengo siete años"
+      "espanol": "tengo siete años",
+      "audio": "audios/clase_1_1/dialogo_1_1_3_08.mp3"
     },
     {
       "id": "6",
@@ -160,7 +165,8 @@
         "છ",
         "છે"
       ],
-      "espanol": "tiene seis años (su edad es seis)"
+      "espanol": "tiene seis años (su edad es seis)",
+      "audio": "audios/clase_1_1/dialogo_1_1_3_10.mp3"
     },
     {
       "id": "7",
@@ -170,7 +176,8 @@
         "રોહન",
         "છે"
       ],
-      "espanol": "se llama Rohan"
+      "espanol": "se llama Rohan",
+      "audio": "audios/clase_1_1/audio_m_tenu(m)_naam_rohan_chhe.mp3"
     },
     {
       "id": "8",
@@ -180,7 +187,8 @@
         "રોશની",
         "છે"
       ],
-      "espanol": "me llamo Roshni"
+      "espanol": "me llamo Roshni",
+      "audio": "audios/clase_1_1/oracion_1_1_3_08.mp3"
     },
     {
       "id": "9",
@@ -190,7 +198,8 @@
         "સારી",
         "છે"
       ],
-      "espanol": "mi madre es buena"
+      "espanol": "mi madre es buena",
+      "audio": "audios/clase_1_1/oracion_1_1_3_09.mp3"
     },
     {
       "id": "10",
@@ -200,7 +209,8 @@
         "નાની",
         "છે"
       ],
-      "espanol": "su hija es pequeña"
+      "espanol": "su hija es pequeña",
+      "audio": "audios/clase_1_1/oracion_1_1_3_10.mp3"
     },
     {
       "id": "11",
@@ -210,7 +220,8 @@
         "શહેર",
         "છે"
       ],
-      "espanol": "esta es nuestra ciudad"
+      "espanol": "esta es nuestra ciudad",
+      "audio": "audios/clase_1_1/oracion_1_1_3_11.mp3"
     },
     {
       "id": "12",
@@ -220,7 +231,8 @@
         "નાનો",
         "છે"
       ],
-      "espanol": "tu hijo es pequeño"
+      "espanol": "tu hijo es pequeño",
+      "audio": "audios/clase_1_1/oracion_1_1_3_12.mp3"
     }
   ]
 }

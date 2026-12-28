@@ -11,6 +11,21 @@
    },
    "general": [
     {
+     "i": "🔁",
+     "q": "«Vuelven»: antes de la idea de hoy, practicas un momento hasta tres ideas de lecciones anteriores. Así no se te olvidan.",
+     "h": "vuelven.html?leccion=1.3.2"
+    },
+    {
+     "i": "⭐",
+     "q": "«Ya puedo…»: todo lo que ya sabes decir, qué está firme y qué te conviene repasar.",
+     "h": "ya_puedo.html"
+    },
+    {
+     "i": "🧩",
+     "q": "En «Crea oraciones», al armar la oración la oyes completa.",
+     "h": "compone.html?leccion=1.3.2"
+    },
+    {
      "i": "🔊",
      "q": "Todos los ejemplos de las notas se oyen: toca ▶ o la misma frase.",
      "h": "leccion_notas.html?leccion=1.3.2#n1"

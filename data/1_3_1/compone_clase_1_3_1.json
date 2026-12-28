@@ -127,7 +127,8 @@
         "ગમે",
         "છે"
       ],
-      "espanol": "me gusta esta canción"
+      "espanol": "me gusta esta canción",
+      "audio": "audios/clase_1_1/nota_1_3_R_11.mp3"
     },
     {
       "id": "2",
@@ -136,7 +137,8 @@
         "ખબર",
         "નથી"
       ],
-      "espanol": "no sé"
+      "espanol": "no sé",
+      "audio": "audios/clase_1_1/nota_1_3_1_10.mp3"
     },
     {
       "id": "3",
@@ -146,7 +148,8 @@
         "લાગે",
         "છે"
       ],
-      "espanol": "¿qué le parece?"
+      "espanol": "¿qué le parece?",
+      "audio": "audios/clase_1_1/nota_1_3_1_07.mp3"
     },
     {
       "id": "4",
@@ -159,7 +162,8 @@
         "સાચું",
         "છે"
       ],
-      "espanol": "creo que es verdad"
+      "espanol": "creo que es verdad",
+      "audio": "audios/clase_1_1/nota_1_3_1_08.mp3"
     },
     {
       "id": "5",
@@ -170,7 +174,8 @@
         "ગમે",
         "છે"
       ],
-      "espanol": "¿le gusta este jardín?"
+      "espanol": "¿le gusta este jardín?",
+      "audio": "audios/clase_1_1/nota_1_3_1_02.mp3"
     },
     {
       "id": "6",
@@ -181,7 +186,8 @@
         "ગમતી",
         "નથી"
       ],
-      "espanol": "no me gusta este lugar"
+      "espanol": "no me gusta este lugar",
+      "audio": "audios/clase_1_1/nota_1_3_1_05.mp3"
     },
     {
       "id": "7",
@@ -192,7 +198,8 @@
         "ગમે",
         "છે"
       ],
-      "espanol": "a Seema le gusta la gente de allá"
+      "espanol": "a Seema le gusta la gente de allá",
+      "audio": "audios/clase_1_1/nota_1_3_1_03.mp3"
     },
     {
       "id": "8",
@@ -203,7 +210,8 @@
         "કલમ",
         "વાંચો"
       ],
-      "espanol": "por favor, lea este versículo"
+      "espanol": "por favor, lea este versículo",
+      "audio": "audios/clase_1_1/oracion_1_3_1_08.mp3"
     },
     {
       "id": "9",
@@ -213,7 +221,8 @@
         "ખુશ",
         "છું"
       ],
-      "espanol": "estoy muy contento"
+      "espanol": "estoy muy contento",
+      "audio": "audios/clase_1_1/oracion_1_3_1_09.mp3"
     },
     {
       "id": "10",
@@ -221,7 +230,8 @@
         "મને",
         "ગમશે"
       ],
-      "espanol": "¡me gustaría!"
+      "espanol": "¡me gustaría!",
+      "audio": "audios/clase_1_1/nota_1_3_1_14.mp3"
     }
   ]
 }

@@ -85,6 +85,7 @@ function nuevaRonda(){
   window.scrollTo(0, 0);
   Fichas.armar({ zona: zona, banco: banco, aviso: aviso, acciones: acc, correctas: actual.palabras, fichas: construirSopa(actual),
     ficha: 'word-chip gu', puesta: 'chip-built gu', tocar: reproducir,
+    oir: actual.audio ? (function(a){ return function(){ player.src = a; player.play().catch(function(){}); }; })(actual.audio) : null,   // 27-dic-2026: al armarla, se oye entera
     bien: function(primera){ if(primera){ score++; document.getElementById('score').textContent = score; } sfx.src = SND_OK; sfx.play().catch(function(){}); },
     mal: function(){ sfx.src = SND_ERR; sfx.play().catch(function(){}); },
     seguir: nuevaRonda, saltar: nuevaRonda });

@@ -16,7 +16,8 @@ const _leccionCorta  = _partesLeccion[2];
 document.getElementById('nav-mapa').href       = 'guia_navegacion.html?leccion='  + _leccionRaw;
 document.getElementById('nav-home').href       = 'contenido.html';
 document.getElementById('nav-practica').href   = 'practica.html?modulo='           + _moduloCorto + '&leccion=' + _leccionCorta;
-document.getElementById('btn-finalizar').href  = 'leccion_notas.html?leccion='     + _leccionRaw;
+/* 27-dic-2026 (entrega 3 del hilo): antes de la idea de hoy vuelven hasta tres ideas anteriores. Si ya hizo «Vuelven» de esta lección, va directo a las notas */
+document.getElementById('btn-finalizar').href  = (window.Hilo && Hilo.vuelvenEn(_leccionRaw) && !Hilo.hizo(_leccionRaw) ? 'vuelven' : 'leccion_notas') + '.html?leccion=' + _leccionRaw;
 
 let letters       = [];
 let extras        = [];

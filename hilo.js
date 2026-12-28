@@ -1,5 +1,9 @@
 /* hilo.js (Claude, 27-dic-2026) — el hilo «Ya puedo…»: la tira que une la lección de antes, la de hoy y la que sigue.
    La usan leccion_notas («★ La idea de hoy») y leccion_fin («Ya puedes…»). Datos: data/hilo.json (recursos/hilo/armar_app.py).
+   Y la memoria de cada idea, que usan vuelven.js y ya_puedo.js (datos: data/hilo_banco.json). localStorage 'hilo':
+     { v:1, i:{ presente:{ b, m, f, t, c, vo:[], vd:[] } }, hechas:{ "1.3.2":1 } }
+     b = veces bien seguidas · m = fallos · f = 1 si la última vez falló · t = cuándo (segundos) · c = lecciones terminadas entonces · vo, vd = frases que ya le tocaron
+     Se pinta: firme (b ≥ 2) · en práctica · vuelve pronto (falló la última vez, o pasaron 2 lecciones o 10 días sin tocarla).
    Si el archivo no carga, las dos pantallas quedan como antes. Diseño aprobado por Rubén el 27-dic-2026: _claude/ruta_curso/hilo/HILO.md. */
 (function () {
   'use strict';
@@ -10,8 +14,46 @@
     var f = h('div', 'hl-fila ' + cls), t = h('div', 'hl-t'), s = h('div', 'hl-f'), k = h('span', 'hl-k', rotulo); f.append(k, t);
     if (x.l) k.append(h('small', '', 'en la ' + x.l)); t.append(h('div', 'hl-p', x.p), s); s.append(gu(x.f, 'hl-gu')); return f;
   }
+  var CLAVE = 'hilo', IDEAS = ['che', 'chhu', 'pronombres', 'presente', 'nathi', 'preguntas', 'terminaciones', 'game', 'futuro', 'hatu', 'hashe', 'pasado-sin', 'pasado-con', 'ke'];
+  function memoria() { var m = null; try { m = JSON.parse(localStorage.getItem(CLAVE) || 'null'); } catch (e) {} m = m && m.v === 1 ? m : { v: 1 }; m.i = m.i || {}; m.hechas = m.hechas || {}; return m; }
+  function recordar(m) { try { localStorage.setItem(CLAVE, JSON.stringify(m)); } catch (e) {} }
+  function terminadas() { var n = 0; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (/^leccion_\d+_\d+_[0-9R]$/.test(k) && localStorage.getItem(k) === 'completada') n++; } } catch (e) {} return n; }
+  function orden(l) { var p = l.split('.'); return +p[0] * 100 + +p[1] * 10 + (p[2] === 'R' ? 9 : +p[2]); }   // 1.2.R va después de la 1.2.3
   window.Hilo = {
-    h: h, gu: gu,
+    h: h, gu: gu, orden: orden, memoria: memoria,
+    vuelvenEn: function (l) { return /^1\.\d\.[123]$/.test(l) && l !== '1.1.1'; },   // lecciones con «Vuelven»
+    hizo: function (l) { return !!memoria().hechas[l]; },
+    termino: function (l) { var m = memoria(); m.hechas[l] = 1; recordar(m); },
+    banco: function () { return fetch('data/hilo_banco.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); },
+    anota: function (id, bien, vo, vd) {
+      var m = memoria(), x = m.i[id] = m.i[id] || { b: 0, m: 0 }; if (bien) x.b++; else { x.b = 0; x.m++; } x.f = bien ? 0 : 1; x.t = Math.round(Date.now() / 1000); x.c = terminadas();
+      x.vo = (x.vo || []).concat(vo == null ? [] : vo).slice(-12); x.vd = (x.vd || []).concat(vd == null ? [] : vd).slice(-12); recordar(m);
+    },
+    /* 'firme' · 'practica' · 'vuelve' */
+    como: function (id) { var x = memoria().i[id]; if (!x) return 'practica'; return x.f || Date.now() / 1000 - x.t > 864000 || terminadas() - x.c >= 2 ? 'vuelve' : x.b >= 2 ? 'firme' : 'practica'; },
+    /* una frase de la lista (oye o di) de esa idea: la del plan si no le ha tocado; si no, la primera que no ha visto; si ya vio todas, la que hace más tiempo */
+    escoge: function (lista, hasta, vistas, plan) {
+      vistas = vistas || []; var s = lista.map(function (x, i) { return i; }).filter(function (i) { return orden(lista[i].l) < orden(hasta); }); if (!s.length) return -1;
+      if (plan != null && s.indexOf(plan) >= 0 && vistas.indexOf(plan) < 0) return plan;
+      var nuevas = s.filter(function (i) { return vistas.indexOf(i) < 0; }); if (nuevas.length) return nuevas[0];
+      return s.sort(function (a, b) { return vistas.lastIndexOf(a) - vistas.lastIndexOf(b); })[0];
+    },
+    /* qué vuelve en la lección: lo que hoy se usa, lo que él tiene flojo y lo que hace más que no practica. Hasta tres ideas, cada una con una frase para oír y una para armar */
+    vuelve: function (l, D) {
+      var plan = D.plan[l] || [], M = memoria().i, ids = [], P = {}; plan.forEach(function (e) { P[e.id] = e; });
+      function mas(x) { if (ids.length < 3 && ids.indexOf(x) < 0 && D.banco[x]) ids.push(x); }
+      plan.forEach(function (e) { if (e.por) mas(e.id); });
+      IDEAS.filter(function (x) { return M[x] && Hilo.como(x) === 'vuelve' && Hilo.de(x, D) && orden(Hilo.de(x, D).l) < orden(l); }).sort(function (a, b) { return (M[b].f || 0) - (M[a].f || 0) || M[a].t - M[b].t; }).forEach(mas);
+      plan.forEach(function (e) { mas(e.id); });
+      return ids.map(function (x) { return Hilo.par(x, l, D, P[x]); }).filter(Boolean);
+    },
+    par: function (id, hasta, D, e) {
+      var m = memoria().i[id] || {}, B = D.banco[id]; if (!B) return null; var o = Hilo.escoge(B.oye, hasta, m.vo, e && e.o), d = Hilo.escoge(B.di, hasta, m.vd, e && e.d); if (o < 0 || d < 0) return null;
+      var por = e && e.por || (m.f ? 'La última vez te costó.' : e && e.hace > 1 ? 'Hace ' + e.hace + ' lecciones que no la practicas.' : 'Para que no se te olvide.');
+      return { id: id, o: o, d: d, oye: B.oye[o], di: B.di[d], idea: Hilo.de(id, D), por: por };
+    },
+    de: function (id, D) { return D.ideas.filter(function (x) { return x.id === id; })[0]; },
+
     cargar: function (leccion) {   // la lección, o null: nunca falla
       return fetch('data/hilo.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) { return d && d.lecciones && d.lecciones[leccion] || null; }).catch(function () { return null; });

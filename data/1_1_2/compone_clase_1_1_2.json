@@ -90,7 +90,8 @@
         "છોકરો",
         "છે"
       ],
-      "espanol": "este es mi niño"
+      "espanol": "este es mi niño",
+      "audio": "audios/clase_1_1/audio_m_aa_maaro_chokro_chhe.mp3"
     },
     {
       "id": "2",
@@ -100,7 +101,8 @@
         "છોકરો",
         "છે"
       ],
-      "espanol": "ese es mi niño"
+      "espanol": "ese es mi niño",
+      "audio": "audios/clase_1_1/oracion_1_1_2_02.mp3"
     },
     {
       "id": "3",
@@ -110,7 +112,8 @@
         "સહારો",
         "છે"
       ],
-      "espanol": "este es nuestro apoyo"
+      "espanol": "este es nuestro apoyo",
+      "audio": "audios/clase_1_1/oracion_1_1_2_03.mp3"
     },
     {
       "id": "4",
@@ -119,7 +122,8 @@
         "કામ",
         "છે"
       ],
-      "espanol": "es mi trabajo"
+      "espanol": "es mi trabajo",
+      "audio": "audios/clase_1_1/oracion_1_1_2_04.mp3"
     },
     {
       "id": "5",
@@ -129,7 +133,8 @@
         "મહાન",
         "છે"
       ],
-      "espanol": "nuestro trabajo es grandioso"
+      "espanol": "nuestro trabajo es grandioso",
+      "audio": "audios/clase_1_1/oracion_1_1_2_05.mp3"
     },
     {
       "id": "6",
@@ -138,7 +143,8 @@
         "મોકો",
         "છે"
       ],
-      "espanol": "es mi oportunidad"
+      "espanol": "es mi oportunidad",
+      "audio": "audios/clase_1_1/oracion_1_1_2_06.mp3"
     },
     {
       "id": "7",
@@ -147,7 +153,8 @@
         "છોકરા",
         "છે"
       ],
-      "espanol": "son nuestros niños"
+      "espanol": "son nuestros niños",
+      "audio": "audios/clase_1_1/oracion_1_1_2_07.mp3"
     },
     {
       "id": "8",
@@ -155,7 +162,8 @@
         "સારું",
         "છે"
       ],
-      "espanol": "está bien"
+      "espanol": "está bien",
+      "audio": "audios/clase_1_1/dialogo_1_1_2_05.mp3"
     },
     {
       "id": "9",
@@ -163,7 +171,8 @@
         "હું",
         "છું"
       ],
-      "espanol": "yo soy / yo estoy"
+      "espanol": "yo soy / yo estoy",
+      "audio": "audios/clase_1_1/audio_m_hu(m)_chhu(m).mp3"
     },
     {
       "id": "10",
@@ -173,7 +182,8 @@
         "સહારો",
         "છે"
       ],
-      "espanol": "ese es nuestro apoyo"
+      "espanol": "ese es nuestro apoyo",
+      "audio": "audios/clase_1_1/palabra_1_1_2_13.mp3"
     }
   ]
 }

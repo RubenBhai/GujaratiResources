@@ -130,7 +130,8 @@
         "રહો",
         "છો"
       ],
-      "espanol": "¿dónde vive usted?"
+      "espanol": "¿dónde vive usted?",
+      "audio": "audios/clase_1_1/dialogo_1_2_R_08.mp3"
     },
     {
       "id": "2",
@@ -140,7 +141,8 @@
         "રહીએ",
         "છીએ"
       ],
-      "espanol": "vivimos en Surat"
+      "espanol": "vivimos en Surat",
+      "audio": "audios/clase_1_1/dialogo_1_2_3_06.mp3"
     },
     {
       "id": "3",
@@ -149,7 +151,8 @@
         "કોણ",
         "છે"
       ],
-      "espanol": "¿quién es este?"
+      "espanol": "¿quién es este?",
+      "audio": "audios/clase_1_1/nota_1_2_3_01.mp3"
     },
     {
       "id": "4",
@@ -160,7 +163,8 @@
         "સમય",
         "છે"
       ],
-      "espanol": "¿cuándo tiene tiempo?"
+      "espanol": "¿cuándo tiene tiempo?",
+      "audio": "audios/clase_1_1/nota_1_2_3_06.mp3"
     },
     {
       "id": "5",
@@ -169,7 +173,8 @@
         "કેવો",
         "રહ્યો"
       ],
-      "espanol": "¿qué tal el día?"
+      "espanol": "¿qué tal el día?",
+      "audio": "audios/clase_1_1/oracion_1_2_3_05.mp3"
     },
     {
       "id": "6",
@@ -178,7 +183,8 @@
         "કેમ",
         "છો"
       ],
-      "espanol": "¿cómo está usted?"
+      "espanol": "¿cómo está usted?",
+      "audio": "audios/clase_1_1/nota_1_1_3_01.mp3"
     },
     {
       "id": "7",
@@ -187,7 +193,8 @@
         "ક્યાં",
         "છે"
       ],
-      "espanol": "¿dónde está Rohan?"
+      "espanol": "¿dónde está Rohan?",
+      "audio": "audios/clase_1_1/oracion_1_2_3_07.mp3"
     },
     {
       "id": "8",
@@ -197,7 +204,8 @@
         "મદદ",
         "કરું"
       ],
-      "espanol": "¿en qué te ayudo?"
+      "espanol": "¿en qué te ayudo?",
+      "audio": "audios/clase_1_1/oracion_1_2_3_08.mp3"
     },
     {
       "id": "9",
@@ -207,7 +215,8 @@
         "પુસ્તક",
         "છે"
       ],
-      "espanol": "la Biblia es un libro hermoso"
+      "espanol": "la Biblia es un libro hermoso",
+      "audio": "audios/clase_1_1/oracion_1_2_3_09.mp3"
     },
     {
       "id": "10",
@@ -217,7 +226,8 @@
         "કલમ",
         "છે"
       ],
-      "espanol": "este es un versículo de la Biblia"
+      "espanol": "este es un versículo de la Biblia",
+      "audio": "audios/clase_1_1/oracion_1_2_3_10.mp3"
     }
   ]
 }

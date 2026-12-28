@@ -114,7 +114,8 @@
         "પતિ",
         "છે"
       ],
-      "espanol": "este es mi esposo"
+      "espanol": "este es mi esposo",
+      "audio": "audios/clase_1_1/frase_1_2_R_15.mp3"
     },
     {
       "id": "2",
@@ -124,7 +125,8 @@
         "પરેશ",
         "છે"
       ],
-      "espanol": "me llamo Paresh"
+      "espanol": "me llamo Paresh",
+      "audio": "audios/clase_1_1/oracion_1_2_1_02.mp3"
     },
     {
       "id": "3",
@@ -134,7 +136,8 @@
         "કરું",
         "છું"
       ],
-      "espanol": "tengo un empleo"
+      "espanol": "tengo un empleo",
+      "audio": "audios/clase_1_1/nota_1_2_1_03.mp3"
     },
     {
       "id": "4",
@@ -145,7 +148,8 @@
         "કરો",
         "છો"
       ],
-      "espanol": "¿en qué trabaja usted?"
+      "espanol": "¿en qué trabaja usted?",
+      "audio": "audios/clase_1_1/dialogo_1_2_1_05.mp3"
     },
     {
       "id": "5",
@@ -154,7 +158,8 @@
         "પતિ",
         "પણ"
       ],
-      "espanol": "mi esposo también"
+      "espanol": "mi esposo también",
+      "audio": "audios/clase_1_1/nota_1_2_1_06.mp3"
     },
     {
       "id": "6",
@@ -163,7 +168,8 @@
         "વાત",
         "કરીશું"
       ],
-      "espanol": "hablamos después"
+      "espanol": "hablamos después",
+      "audio": "audios/clase_1_1/frase_1_2_R_12.mp3"
     },
     {
       "id": "7",
@@ -172,7 +178,8 @@
         "પાણી",
         "છે"
       ],
-      "espanol": "esto es agua"
+      "espanol": "esto es agua",
+      "audio": "audios/clase_1_1/oracion_1_2_1_07.mp3"
     },
     {
       "id": "8",
@@ -181,7 +188,8 @@
         "સુરતમાં",
         "છે"
       ],
-      "espanol": "el comerciante está en Surat"
+      "espanol": "el comerciante está en Surat",
+      "audio": "audios/clase_1_1/oracion_1_2_1_08.mp3"
     },
     {
       "id": "9",
@@ -192,7 +200,8 @@
         "સારી",
         "છે"
       ],
-      "espanol": "cualquier trabajo es bueno"
+      "espanol": "cualquier trabajo es bueno",
+      "audio": "audios/clase_1_1/oracion_1_2_1_09.mp3"
     }
   ]
 }
