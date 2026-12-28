@@ -1,8 +1,173 @@
 {
- "v": 154,
- "visto": "firme",
+ "v": 155,
  "f": "2026-12-28",
  "titulo": "Todo lo nuevo",
+ "caps": [
+  {
+   "id": "habla",
+   "t": "Habla sin mirar",
+   "s": "Dilo tú primero, y después óyelo",
+   "nuevo": 1,
+   "img": "cap_habla",
+   "ancho": 1,
+   "l": [
+    "sinmirar",
+    "firme",
+    "yapuedo"
+   ],
+   "dur": 67
+  },
+  {
+   "id": "traduce",
+   "t": "Traduce",
+   "s": "Nuestro traductor",
+   "es": "Hola",
+   "gu": "નમસ્તે",
+   "color": "azul",
+   "l": [
+    "trad1",
+    "trad2",
+    "trad3",
+    "trad4"
+   ],
+   "dur": 57
+  },
+  {
+   "id": "pronuncia",
+   "t": "Pronuncia bien",
+   "s": "Cómo suena todo",
+   "dice": "કેમ છો?",
+   "color": "vino",
+   "l": [
+    "suena",
+    "marcas",
+    "rapido",
+    "lento"
+   ],
+   "dur": 60
+  },
+  {
+   "id": "predica",
+   "t": "Predica",
+   "s": "Frases ya listas",
+   "img": "cap_predica",
+   "l": [
+    "frases",
+    "tarjetas",
+    "maestros"
+   ],
+   "dur": 39
+  },
+  {
+   "id": "comenta",
+   "t": "Comenta en la reunión",
+   "s": "Con el estudio semanal",
+   "nuevo": 1,
+   "img": "cap_comenta",
+   "l": [
+    "tip",
+    "trad3"
+   ],
+   "dur": 32
+  },
+  {
+   "id": "entiende",
+   "t": "Entiende a la gente",
+   "s": "Voces de Gujarat",
+   "img": "cap_entiende",
+   "l": [
+    "real",
+    "dialogos"
+   ],
+   "dur": 38
+  },
+  {
+   "id": "arma",
+   "t": "Arma frases",
+   "s": "Bloques y expresiones",
+   "nuevo": 1,
+   "fichas": [
+    "હું",
+    "ગુરુવારે",
+    "આવીશ"
+   ],
+   "color": "verde",
+   "l": [
+    "crea",
+    "bloques",
+    "expres",
+    "cualva"
+   ],
+   "dur": 63
+  },
+  {
+   "id": "lecciones",
+   "t": "Tus lecciones, mejores",
+   "s": "Una idea en cada una",
+   "nuevo": 1,
+   "img": "cap_lecciones",
+   "l": [
+    "idea",
+    "vuelven",
+    "notas",
+    "leccion"
+   ],
+   "dur": 72
+  },
+  {
+   "id": "escribe",
+   "t": "Lee y escribe",
+   "s": "El curso de lectura",
+   "img": "cap_escribe",
+   "l": [
+    "etapa",
+    "dictado",
+    "plana"
+   ],
+   "dur": 33
+  },
+  {
+   "id": "gramatica",
+   "t": "Gramática",
+   "s": "Cómo funciona",
+   "es": "hacer → haré",
+   "gu": "કરવું → કરીશ",
+   "color": "morado",
+   "l": [
+    "estudio",
+    "curiosos"
+   ],
+   "dur": 32
+  },
+  {
+   "id": "avanza",
+   "t": "A tu ritmo",
+   "s": "Tu progreso",
+   "camino": 1,
+   "color": "noche",
+   "l": [
+    "empiezo",
+    "progreso",
+    "marcar",
+    "hasta",
+    "suger"
+   ],
+   "dur": 70
+  },
+  {
+   "id": "loqueviene",
+   "t": "Lo que viene",
+   "s": "Vecinos nuevos en el barrio… ¿quiénes serán?",
+   "img": "cap_viene",
+   "ancho": 1,
+   "l": [
+    "viene",
+    "etapas",
+    "meta"
+   ],
+   "dur": 76
+  }
+ ],
  "slides": [
   {
    "id": "portada",

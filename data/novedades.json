@@ -1,23 +1,19 @@
 {
  "entregas": [
   {
-   "v": 154,
+   "v": 155,
    "f": "2026-12-28",
    "titulo": "Dilo sin mirar",
    "aviso": {
-    "t": "Lo más nuevo: dilo sin mirar",
-    "s": "Míralo y óyelo en 2 minutos.",
-    "h": "recorrido.html#idea",
-    "antes_de": 141,
-    "t0": "Todo lo nuevo",
-    "s0": "Míralo y óyelo en 11 minutos.",
-    "h0": "recorrido.html"
+    "t": "Mira lo nuevo",
+    "s": "Escoge lo que te interese: un minuto cada tema.",
+    "h": "recorrido.html"
    },
    "general": [
     {
      "i": "✨",
-     "q": "El recorrido con voz, al día: siete temas nuevos en 2 minutos, para que hables sin mirar.",
-     "h": "recorrido.html#idea"
+     "q": "El recorrido con voz ahora abre en un índice: tocas lo que te interesa y lo ves en un minuto.",
+     "h": "recorrido.html"
     },
     {
      "i": "🧱",
@@ -162,7 +158,7 @@
    "general": [
     {
      "i": "✨",
-     "q": "Todo lo nuevo, en diapositivas con voz: 41 temas en 11 minutos. Puedes ir directo al que quieras.",
+     "q": "Todo lo nuevo, en diapositivas con voz. Puedes ir directo al tema que quieras.",
      "h": "recorrido.html"
     },
     {

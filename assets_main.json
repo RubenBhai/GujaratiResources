@@ -598,8 +598,8 @@
     },
     {
       "url": "novedades.js",
-      "lastModified": 1798441433069,
-      "size": 6685
+      "lastModified": 1798443001136,
+      "size": 6517
     },
     {
       "url": "parte.js",
@@ -663,18 +663,18 @@
     },
     {
       "url": "recorrido.css",
-      "lastModified": 1798441433069,
-      "size": 10096
+      "lastModified": 1798443001137,
+      "size": 13568
     },
     {
       "url": "recorrido.html",
-      "lastModified": 1798441433070,
-      "size": 1304
+      "lastModified": 1798443001138,
+      "size": 1349
     },
     {
       "url": "recorrido.js",
-      "lastModified": 1798393277539,
-      "size": 11173
+      "lastModified": 1798443001139,
+      "size": 15449
     },
     {
       "url": "repaso.html",
@@ -1273,8 +1273,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798441433036,
-      "size": 14818
+      "lastModified": 1798443001134,
+      "size": 14669
     },
     {
       "url": "data/petalos.js",
@@ -1288,8 +1288,8 @@
     },
     {
       "url": "data/recorrido.json",
-      "lastModified": 1798441433037,
-      "size": 35026
+      "lastModified": 1798443001135,
+      "size": 37581
     },
     {
       "url": "data/sello.js",
