@@ -72,3 +72,7 @@ a.semana:hover, a.semana:focus-visible { border-color:var(--saffron); outline:no
 .sem-es { color:var(--ink); font-size:.9rem; }
 .fuente { text-align:center; color:var(--ink); font-size:.8rem; opacity:.8; margin-top:18px; }
 @media (min-width:1024px) { .wrap { max-width:780px; } h1 { font-size:1.9rem; } }
+/* 28-dic-2026: oraciones clave y respuestas del recuadro con ▶ */
+.oye { display:grid; grid-template-columns:44px minmax(0,1fr); gap:4px 10px; align-items:center; margin:10px 0; }
+.oye p { margin:0; }
+.ft > span { min-width:0; overflow-wrap:anywhere; }

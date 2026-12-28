@@ -11,6 +11,11 @@
    },
    "general": [
     {
+     "i": "💡",
+     "q": "El tip de La Atalaya de esta semana: ahora las oraciones para comentar se oyen, con voz de mujer o de hombre.",
+     "h": "tip.html"
+    },
+    {
      "i": "🎤",
      "q": "«Listo para hablar»: al cerrar el nivel 1, una visita de principio a fin con seis frases que ya sabes, sin mirarlas.",
      "h": "firme.html?listo=1"
