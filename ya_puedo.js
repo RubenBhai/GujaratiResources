@@ -45,7 +45,8 @@
     [['firme', 'Firme'], ['practica', 'En práctica'], ['vuelve', 'Vuelve pronto']].forEach(function (e) { var i = h('span'); i.append(h('span', 'yp-pt ' + e[0]), e[1]); ley.append(i); });
     Z.append(h('span', 'badge', 'Ya puedo…'), h('h1', 'vu-h1', 'Lo que ya sabes decir'), h('p', 'vu-nota', ya ? 'Ya tienes ' + ya + ' de ' + X.ideas.length + ' ideas del nivel 1. Toca una para oírla y repasarla.' : 'Cada lección te da una idea nueva. Aquí se van juntando.'), ley);
     X.ideas.forEach(function (x) { l.append(una(x)); }); X.viene.forEach(function (x) { v.append(viene(x)); });
-    Z.append(l, h('h2', 'yp-h2', 'Lo que viene: el nivel 2'), h('p', 'vu-nota', 'De ' + X.viene.length + ' ideas, ' + s + ' ya salieron en el nivel 1. 🌱'), v);
+    Z.append(l); if (X.listo && llego('1.4.3')) Z.append(enlace('btn-main', '🎤 Listo para hablar: una visita, sin mirar', 'firme.html?listo=1&de=ya'));   // entrega 5
+    Z.append(h('h2', 'yp-h2', 'Lo que viene: el nivel 2'), h('p', 'vu-nota', 'De ' + X.viene.length + ' ideas, ' + s + ' ya salieron en el nivel 1. 🌱'), v);
     var a = location.hash.slice(1), e = a && D.getElementById(a); if (e && e.tagName === 'DETAILS') { e.open = true; setTimeout(function () { e.scrollIntoView({ block: 'start' }); }, 60); }
   }
   Promise.all([Hilo.banco(), HL ? HL.cargar().catch(function () {}) : null]).then(function (r) { X = r[0]; pinta(); })

@@ -25,8 +25,10 @@
     hizo: function (l) { return !!memoria().hechas[l]; },
     termino: function (l) { var m = memoria(); m.hechas[l] = 1; recordar(m); },
     banco: function () { return fetch('data/hilo_banco.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); },
-    anota: function (id, bien, vo, vd) {
-      var m = memoria(), x = m.i[id] = m.i[id] || { b: 0, m: 0 }; if (bien) x.b++; else { x.b = 0; x.m++; } x.f = bien ? 0 : 1; x.t = Math.round(Date.now() / 1000); x.c = terminadas();
+    firmeEn: function (l) { return /^1\.[234]\.R$/.test(l); },   // repasos con «¿Firme?» (firme.js)
+    /* repaso: lo dijo sin mirar en «¿Firme?», al cerrar el módulo: si le salió, ya queda firme */
+    anota: function (id, bien, vo, vd, repaso) {
+      var m = memoria(), x = m.i[id] = m.i[id] || { b: 0, m: 0 }; if (bien) x.b = repaso ? Math.max(2, x.b + 1) : x.b + 1; else { x.b = 0; x.m++; } x.f = bien ? 0 : 1; x.t = Math.round(Date.now() / 1000); x.c = terminadas();
       x.vo = (x.vo || []).concat(vo == null ? [] : vo).slice(-12); x.vd = (x.vd || []).concat(vd == null ? [] : vd).slice(-12); recordar(m);
     },
     /* 'firme' · 'practica' · 'vuelve' */

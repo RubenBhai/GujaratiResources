@@ -11,6 +11,31 @@
    },
    "general": [
     {
+     "i": "🎤",
+     "q": "«Listo para hablar»: al cerrar el nivel 1, una visita de principio a fin con seis frases que ya sabes, sin mirarlas.",
+     "h": "firme.html?listo=1"
+    },
+    {
+     "i": "💬",
+     "q": "«¿Firme?»: en los repasos, dices una frase por cada idea del módulo y ves cuáles ya están firmes.",
+     "h": "firme.html?leccion=1.2.R"
+    },
+    {
+     "i": "🔑",
+     "q": "Dos llaves nuevas en el repaso 1.4.R: el verbo de un vistazo y las colitas que ya conoces.",
+     "h": "leccion_notas.html?leccion=1.4.R#n5"
+    },
+    {
+     "i": "📱",
+     "q": "Las notas de todas las lecciones ahora son más cortas en el teléfono: dicen lo mismo y te mueves menos.",
+     "h": "leccion_notas.html?leccion=1.3.2#n1"
+    },
+    {
+     "i": "⭐",
+     "q": "En la 1.2.1, el verbo «hacer» con las cuatro personas, en una tabla que se oye.",
+     "h": "leccion_notas.html?leccion=1.2.1#n1"
+    },
+    {
      "i": "🗣️",
      "q": "«Dilo sin mirar»: te decimos qué quieres lograr, dices la frase sin verla y después la oyes. Está en las notas, en «Crea oraciones» y en «Vuelven».",
      "h": "leccion_notas.html?leccion=1.3.2#n4"

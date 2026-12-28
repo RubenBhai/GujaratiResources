@@ -90,6 +90,7 @@ function mostrarAbre(){
 /* ── El hilo «Ya puedo…» (Claude, 27-dic-2026, aprobado por Rubén): el título dice qué ya puede decir, y la caja de la próxima lección, qué aprenderá.
    Datos: data/hilo.json (hilo.js). Sin ellos, la pantalla queda como antes. */
 function mostrarHilo(x, data){
+  if(_leccionRaw === '1.4.R' && window.Hilo) document.getElementById('btn-listo').hidden = document.getElementById('btn-ya-puedo').hidden = false;   // entrega 5: al cerrar el nivel 1, una visita dicha sin mirar (firme.js)
   if(!x) return;
   document.body.classList.add('hl-claro');
   document.getElementById('btn-ya-puedo').hidden = false;

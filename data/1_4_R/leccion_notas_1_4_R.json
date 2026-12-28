@@ -158,6 +158,130 @@
      "audio": "audios/clase_1_1/nota_1_4_R_16.mp3"
     }
    ]
+  },
+  {
+   "destacado": true,
+   "rotulo": "🔑 Una llave",
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "<strong>El verbo, de un vistazo.</strong> El nombre de un verbo termina en <span class=\"gu\">-વું</span>. Quítaselo y queda <strong>la raíz</strong>. A la raíz se le pega lo demás."
+    },
+    {
+     "tipo": "tabla",
+     "filas": [
+      {
+       "k": "el nombre: <b>hacer</b>",
+       "gu": "કરવું",
+       "audio": "audios/clase_1_1/nota_1_4_R_17.mp3"
+      },
+      {
+       "k": "<b>la raíz</b>",
+       "gu": "કર-"
+      },
+      {
+       "k": "hoy: <b>hago</b>",
+       "gu": "હું કરું છું",
+       "audio": "audios/clase_1_1/nota_1_4_R_18.mp3"
+      },
+      {
+       "k": "mañana: <b>haré</b>",
+       "gu": "હું કરીશ",
+       "audio": "audios/clase_1_1/nota_1_4_R_19.mp3"
+      },
+      {
+       "k": "ayer: <b>hice</b>",
+       "gu": "મેં કર્યું",
+       "audio": "audios/clase_1_1/nota_1_4_R_20.mp3"
+      },
+      {
+       "k": "pedir: <b>¿lo haría?</b>",
+       "gu": "કરશો?",
+       "audio": "audios/clase_1_1/nota_1_4_R_21.mp3"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "html": "En el nivel 2, la mitad de las lecciones salen de aquí: pedir, poder, querer, tener que…<a class=\"nt-tema\" href=\"estudio.html#t/presente\">📚 La raíz y el presente</a>"
+    }
+   ]
+  },
+  {
+   "destacado": true,
+   "rotulo": "🔑 Otra llave",
+   "bloques": [
+    {
+     "tipo": "texto",
+     "html": "<strong>Las colitas que ya conoces.</strong> En español van delante: «<strong>en</strong> Surat». En gujarati van <strong>detrás</strong>."
+    },
+    {
+     "tipo": "tabla",
+     "titulo": "Pegadas a la palabra",
+     "filas": [
+      {
+       "k": "<b>en</b> Surat",
+       "gu": "સુરતમાં",
+       "audio": "audios/clase_1_1/audio_m_suratmaa(m).mp3"
+      },
+      {
+       "k": "<b>a</b> Seema",
+       "gu": "સીમાને",
+       "audio": "audios/clase_1_1/audio_m_siimaane.mp3"
+      },
+      {
+       "k": "la edad <b>de</b> Rohan",
+       "gu": "રોહનની ઉંમર",
+       "audio": "audios/clase_1_1/nota_1_1_3_07.mp3"
+      },
+      {
+       "k": "<b>de</b> la Biblia",
+       "gu": "બાઇબલમાંથી",
+       "audio": "audios/clase_1_1/nota_1_4_R_22.mp3"
+      },
+      {
+       "k": "Bharat <b>lo hizo</b>",
+       "gu": "ભરતે",
+       "audio": "audios/clase_1_1/audio_m_bharte.mp3"
+      },
+      {
+       "k": "<b>el</b> jueves",
+       "gu": "ગુરુવારે",
+       "audio": "audios/clase_1_1/audio_m_guruvaare.mp3"
+      }
+     ]
+    },
+    {
+     "tipo": "tabla",
+     "titulo": "Sueltas, pero también detrás",
+     "filas": [
+      {
+       "k": "<b>con</b> nosotros",
+       "gu": "અમારી સાથે",
+       "audio": "audios/clase_1_1/nota_1_4_R_23.mp3"
+      },
+      {
+       "k": "<b>para</b> usted",
+       "gu": "તમારા માટે",
+       "audio": "audios/clase_1_1/nota_1_4_R_24.mp3"
+      },
+      {
+       "k": "<b>sobre</b> la Biblia",
+       "gu": "બાઇબલ વિશે",
+       "audio": "audios/clase_1_1/nota_1_4_R_25.mp3"
+      },
+      {
+       "k": "<b>tengo</b> (conmigo)",
+       "gu": "મારી પાસે",
+       "audio": "audios/clase_1_1/nota_1_4_R_26.mp3"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "html": "<a class=\"nt-tema\" href=\"estudio.html#t/maa-thi\">📚 En y desde</a><a class=\"nt-tema\" href=\"estudio.html#t/otras-posp\">📚 Con, para, sobre, hasta</a>"
+    }
+   ]
   }
  ],
  "fin_pantalla": {

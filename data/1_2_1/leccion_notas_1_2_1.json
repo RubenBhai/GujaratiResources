@@ -11,40 +11,40 @@
     {
       "destacado": true,
       "practica_flash": [
-        "1"
-      ],
-      "bloques": [
-        {
-          "tipo": "texto",
-          "html": "Con personas a las que se respeta (el esposo, el padre, los mayores), el posesivo va en plural: <span class=\"gu\">મારા</span>, no <span class=\"gu\">મારો</span>.",
-          "gu": "મારા"
-        },
-        {
-          "tipo": "ejemplo",
-          "gu": "આ મારા પતિ છે",
-          "literal": "este mi esposo es",
-          "significado": "este es mi esposo",
-          "audio": "audios/clase_1_1/frase_1_2_R_15.mp3"
-        },
-        {
-          "tipo": "ejemplo",
-          "gu": "આ મારો છોકરો છે",
-          "literal": "este mi niño es",
-          "significado": "este es mi hijo (sin forma de respeto)",
-          "audio": "audios/clase_1_1/audio_m_aa_maaro_chokro_chhe.mp3"
-        }
-      ]
-    },
-    {
-      "destacado": false,
-      "practica_flash": [
         "3",
         "4"
       ],
       "bloques": [
         {
           "tipo": "texto",
-          "html": "El verbo <strong>«hacer»</strong> (<span class=\"gu\">કર-</span>) cambia según quién lo hace, y lo acompaña «ser/estar» (<span class=\"gu\">છું</span>, <span class=\"gu\">છો</span>, <span class=\"gu\">છે</span>)."
+          "html": "El verbo <strong>«hacer»</strong> cambia según quién lo hace. Lo que no cambia es <strong>la raíz</strong>: <span class=\"gu\">કર-</span>. Detrás va «ser/estar»."
+        },
+        {
+          "tipo": "tabla",
+          "muestra": true,
+          "titulo": "Toca cada uno y óyelo:",
+          "filas": [
+            {
+              "k": "yo",
+              "gu": "હું કરું છું",
+              "audio": "audios/clase_1_1/nota_1_2_1_14.mp3"
+            },
+            {
+              "k": "usted, ustedes",
+              "gu": "તમે કરો છો",
+              "audio": "audios/clase_1_1/nota_1_2_1_15.mp3"
+            },
+            {
+              "k": "él, ella",
+              "gu": "તે કરે છે",
+              "audio": "audios/clase_1_1/nota_1_2_1_16.mp3"
+            },
+            {
+              "k": "nosotros",
+              "gu": "અમે કરીએ છીએ",
+              "audio": "audios/clase_1_1/nota_1_2_1_17.mp3"
+            }
+          ]
         },
         {
           "tipo": "ejemplo",
@@ -66,6 +66,40 @@
           "literal": "Paresh empleo hace está",
           "significado": "Paresh tiene un empleo",
           "audio": "audios/clase_1_1/nota_1_2_1_05.mp3"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "અમે સુરતમાં કામ કરીએ છીએ",
+          "literal": "nosotros Surat-en trabajo hacemos estamos",
+          "significado": "trabajamos en Surat",
+          "audio": "audios/clase_1_1/nota_1_2_1_18.mp3"
+        }
+      ]
+    },
+    {
+      "destacado": true,
+      "practica_flash": [
+        "1"
+      ],
+      "bloques": [
+        {
+          "tipo": "texto",
+          "html": "Con personas a las que se respeta (el esposo, el padre, los mayores), el posesivo va en plural: <span class=\"gu\">મારા</span>, no <span class=\"gu\">મારો</span>.",
+          "gu": "મારા"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આ મારા પતિ છે",
+          "literal": "este mi esposo es",
+          "significado": "este es mi esposo",
+          "audio": "audios/clase_1_1/frase_1_2_R_15.mp3"
+        },
+        {
+          "tipo": "ejemplo",
+          "gu": "આ મારો છોકરો છે",
+          "literal": "este mi niño es",
+          "significado": "este es mi hijo (sin forma de respeto)",
+          "audio": "audios/clase_1_1/audio_m_aa_maaro_chokro_chhe.mp3"
         }
       ]
     },

@@ -232,6 +232,16 @@
       "size": 13003
     },
     {
+      "url": "firme.html",
+      "lastModified": 1798434221653,
+      "size": 1390
+    },
+    {
+      "url": "firme.js",
+      "lastModified": 1798434221654,
+      "size": 6181
+    },
+    {
       "url": "frases.html",
       "lastModified": 1798405003157,
       "size": 1457
@@ -418,8 +428,8 @@
     },
     {
       "url": "hilo.js",
-      "lastModified": 1798430748412,
-      "size": 7778
+      "lastModified": 1798434221663,
+      "size": 8034
     },
     {
       "url": "index.html",
@@ -443,13 +453,13 @@
     },
     {
       "url": "leccion_fin.html",
-      "lastModified": 1798430748414,
-      "size": 3503
+      "lastModified": 1798434221664,
+      "size": 3622
     },
     {
       "url": "leccion_fin.js",
-      "lastModified": 1798430748415,
-      "size": 11015
+      "lastModified": 1798434221665,
+      "size": 11238
     },
     {
       "url": "leccion_intro.html",
@@ -488,8 +498,8 @@
     },
     {
       "url": "leccion_notas.js",
-      "lastModified": 1798432166474,
-      "size": 21488
+      "lastModified": 1798434221666,
+      "size": 23618
     },
     {
       "url": "leccion_palabra.html",
@@ -713,8 +723,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798432166477,
-      "size": 26304
+      "lastModified": 1798434221666,
+      "size": 26455
     },
     {
       "url": "tarjetas.html",
@@ -993,8 +1003,8 @@
     },
     {
       "url": "tema-notas.css",
-      "lastModified": 1798432166481,
-      "size": 9565
+      "lastModified": 1798434221668,
+      "size": 11893
     },
     {
       "url": "tema-notas_desktop.css",
@@ -1123,8 +1133,8 @@
     },
     {
       "url": "ultima_posicion.js",
-      "lastModified": 1798432166482,
-      "size": 14192
+      "lastModified": 1798434221669,
+      "size": 14220
     },
     {
       "url": "video.html",
@@ -1178,8 +1188,8 @@
     },
     {
       "url": "ya_puedo.js",
-      "lastModified": 1798430748389,
-      "size": 5848
+      "lastModified": 1798434221670,
+      "size": 6015
     },
     {
       "url": "data/conceptos.json",
@@ -1248,13 +1258,13 @@
     },
     {
       "url": "data/hilo.json",
-      "lastModified": 1798432166469,
+      "lastModified": 1798434221661,
       "size": 17301
     },
     {
       "url": "data/hilo_banco.json",
-      "lastModified": 1798432166470,
-      "size": 86372
+      "lastModified": 1798434221662,
+      "size": 88106
     },
     {
       "url": "data/leccion_fin_1_1_2.json",
@@ -1263,8 +1273,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798432166471,
-      "size": 12952
+      "lastModified": 1798434221663,
+      "size": 13910
     },
     {
       "url": "data/petalos.js",

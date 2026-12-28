@@ -162,7 +162,7 @@ function filaCorresp(items, marcar){
 function sonarLinea(btn, audio){
   if(!window._ejAudio) window._ejAudio = new Audio();
   var a = window._ejAudio, fin = function(){ btn.classList.remove('sonando'); };
-  document.querySelectorAll('.bqn-play.sonando').forEach(function(x){ x.classList.remove('sonando'); });
+  document.querySelectorAll('.sonando').forEach(function(x){ x.classList.remove('sonando'); });
   a.pause(); a.src = audio; btn.classList.add('sonando'); a.onended = fin; a.play().catch(fin);
 }
 
@@ -186,6 +186,12 @@ function pantallaIdea(s, x, intro){
     var de = h('div', 'ya-de'); de.append(av, h('span', '', y.l)); de.title = y.q + ', en la ' + y.l;
     t.append(g, h('div', 'bqn-es', y.es)); c.append(de, t, b); s.append(c);
   });
+}
+
+/* la ficha k de la tabla y su ejemplo (los demás se esconden) */
+function muestra(tb, k){
+  tb.querySelectorAll('.nt-f').forEach(function(f, i){ f.classList.toggle('puesta', i === k); });
+  var c = tb.nextElementSibling; if(c) [].forEach.call(c.children, function(e, i){ e.hidden = i !== k; });
 }
 
 function crearBloqueNota(b){
@@ -227,6 +233,17 @@ function crearBloqueNota(b){
     // 27-dic-2026 (entrega 2 del hilo): suenan todos los ejemplos; se puede tocar el ▶ o la frase
     if(b.audio) div.querySelector('.ejemplo-gu').onclick = function(){ sonarLinea(this.querySelector('.ej-play'), b.audio); };
     nodos.push(div);
+  } else if(b.tipo === 'tabla'){   // 27-dic-2026 (entrega 5 del hilo): fichas { k: quién o qué, gu, audio }, dos por fila; con «muestra», los ejemplos que siguen salen de a uno: el de la ficha tocada
+    var tb = document.createElement('div'); tb.className = 'nt-tabla';
+    if(b.titulo){ var ti = document.createElement('div'); ti.className = 'nt-tit'; ti.textContent = b.titulo; tb.appendChild(ti); }
+    b.filas.forEach(function(f, k){
+      var r = document.createElement(f.audio ? 'button' : 'div'); r.className = 'nt-f';
+      r.innerHTML = '<div class="nt-k">' + f.k + '</div><div class="gu nt-gu">' + f.gu + '</div>';
+      if(f.audio){ r.type = 'button'; r.dataset.a = f.audio; r.classList.add('bqn-suena'); r.onclick = function(){ sonarLinea(r, f.audio); if(b.muestra) muestra(tb, k); }; }
+      tb.appendChild(r);
+    });
+    if(b.muestra) tb.classList.add('nt-elige');
+    nodos.push(tb);
   }
   return nodos;
 }
@@ -282,20 +299,24 @@ Promise.all([
 
       var badge       = document.createElement('span');
       badge.className = 'badge';
-      badge.textContent = (HILO && CLASE_NOTA[HILO.t[i]] ? CLASE_NOTA[HILO.t[i]] + ' · ' : '') + n + ' de ' + totalNotas;
+      badge.textContent = (nota.rotulo ? nota.rotulo + ' · ' : HILO && CLASE_NOTA[HILO.t[i]] ? CLASE_NOTA[HILO.t[i]] + ' · ' : '') + n + ' de ' + totalNotas;
       s.appendChild(badge);
 
       var card = document.createElement('div');
       card.className = 'nota-card' + (nota.destacado ? ' destacado' : '');
 
+      var lugar = card, faltan = 0;   // con una tabla de «muestra», sus ejemplos van juntos en una caja, uno a la vista
       nota.bloques.forEach(function(b, bi){
         var bloqueNodos = crearBloqueNota(b);
+        if(faltan && b.tipo === 'ejemplo') faltan--; else lugar = card;
         bloqueNodos.forEach(function(nodo){
           // Separación entre bloques de tipo texto cuando no es el primero
           if(b.tipo === 'texto' && bi > 0) nodo.classList.add('nota-bloque-extra');
-          card.appendChild(nodo);
+          lugar.appendChild(nodo);
         });
+        if(b.tipo === 'tabla' && b.muestra){ lugar = document.createElement('div'); lugar.className = 'nt-muestra'; card.appendChild(lugar); faltan = b.filas.length; }
       });
+      card.querySelectorAll('.nt-elige').forEach(function(tb){ muestra(tb, 0); });
       s.appendChild(card);
 
       var btnRow          = document.createElement('div');
@@ -359,8 +380,13 @@ Promise.all([
       sFin.appendChild(btnExtra);
     }
 
+    if(window.Hilo && Hilo.firmeEn && Hilo.firmeEn(_leccionRaw)){   // los repasos: antes del diálogo, las ideas del módulo sin mirar (firme.js)
+      var btnFirme = document.createElement('a');
+      btnFirme.className = 'btn-main'; btnFirme.id = 'btn-firme'; btnFirme.href = 'firme.html?leccion=' + _leccionRaw; btnFirme.textContent = '💬 ¿Firme? Lo del módulo, sin mirar →';
+      sFin.appendChild(btnFirme);
+    }
     var btnFin        = document.createElement('a');
-    btnFin.className  = 'btn-main';
+    btnFin.className  = btnFirme ? 'btn-sec' : 'btn-main';
     btnFin.href       = data.fin;
     btnFin.textContent = data.fin_texto || 'Practicar →';
     sFin.appendChild(btnFin);

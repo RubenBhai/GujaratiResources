@@ -18,12 +18,20 @@
    "href": "leccion_notas.html?leccion=1.4.R"
   },
   {
+   "texto": "💬 ¿Firme? Lo del módulo, sin mirar",
+   "href": "firme.html?leccion=1.4.R"
+  },
+  {
    "texto": "🎬 Diálogo con escenas «Tú, aprendiendo gujarati»",
    "href": "video.html?leccion=1.4.R"
   },
   {
    "texto": "🎭 Diálogo línea por línea (Tu turno)",
    "href": "repaso.html?leccion=1.4.R#dialogo"
+  },
+  {
+   "texto": "🎤 Listo para hablar: una visita, sin mirar",
+   "href": "firme.html?listo=1"
   },
   {
    "texto": "🎛️ Clase maestra 14: Lo leí",
