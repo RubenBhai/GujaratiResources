@@ -1,5 +1,5 @@
 /* continuar.js (Claude, 27-nov-2026): el botón «▶ Continuar donde quedaste» y, si el alumno vuelve después de 14 días
-   o más, la invitación al test de nivel. Pinta dentro de <div id="continuar"></div> (menú principal y guía). */
+   o más, la invitación a «Mi guía» (28-dic-2026; antes, al test de nivel). Pinta dentro de <div id="continuar"></div>, en el menú principal. */
 (function () {
   var caja = document.getElementById('continuar'); if (!caja) return;
   if (!document.getElementById('cont-css')) { var st = document.createElement('style'); st.id = 'cont-css'; st.textContent =
@@ -43,9 +43,10 @@
   }
   var tn = null; try { tn = JSON.parse(localStorage.getItem('test_nivel') || 'null'); } catch (e) {}
   var testReciente = tn && p && tn.t > p.t;                    // ya hizo el test después de su última lección
-  if (!caja.dataset.guia && !testReciente && dias !== null && dias >= 14) {   // en la guía ya está la tarjeta del test
-    h += '<div class="cont-aviso"><b>' + (dias !== null ? '¡Qué bueno verte de nuevo! Pasaron ' + dias + ' días.' : '¿Vuelves después de un tiempo?') + '</b> ' +
-         'Si te sientes perdido, haz el test de 3 minutos y te decimos por dónde seguir. <a href="test_nivel.html">Hacer el test →</a></div>';
+  var conGuia = false; try { conGuia = !!localStorage.getItem('guia'); } catch (e) {}
+  if (!conGuia && !testReciente && dias !== null && dias >= 14) {   // con guía, ella misma le prepara la vuelta
+    h += '<div class="cont-aviso"><b>¡Qué bueno verte de nuevo! Pasaron ' + dias + ' días.</b> ' +
+         'Si te sientes perdido, tu guía te dice por dónde seguir. <a href="guia.html">Armar mi guía →</a></div>';
   }
   caja.innerHTML = h; caja.hidden = !h;
   if (p && p.pagina === 'leccion_fin') { if (document.readyState === 'complete') seguir(p.leccion); else window.addEventListener('load', function () { seguir(p.leccion); }); }

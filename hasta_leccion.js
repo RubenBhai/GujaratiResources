@@ -19,10 +19,13 @@
    lecciones · 🎓 se explica en… · 🎓 viene en… · ➕ mejor después de… · 💬 ya lo dijiste en…), si se atenúa (solo por letras),
    si queda con «Solo lo de mis lecciones» y su lugar en el orden; ordenar(lista, fnEstado) · solo(recurso) · cuenta(recurso, n, total,
    ocultos) (la línea «⭐ N de tus lecciones · M en total» con el botón) · alFiltrar(recurso, fn) (qué repintar al tocarlo).
-   21-dic-2026 (entrega 3): enlacesCualva(tipo, id) da los enlaces «⚖️ ¿Cuál va?» de un tema (mismo concepto) o de un bloque. */
+   21-dic-2026 (entrega 3): enlacesCualva(tipo, id) da los enlaces «⚖️ ¿Cuál va?» de un tema (mismo concepto) o de un bloque.
+   28-dic-2026 («Mi guía»; MOTORES_ETAPAS 7.4): la LECTURA puede ir aparte de lo que el alumno sabe decir. localStorage 'lee_hasta' = '0' o una
+   lección de letras; solo existe si no coincide con su nivel (el que lee todo y va por la 1.1.3; el que habla y no lee). Sin esa clave, todo es como antes.
+   La pone «Mi guía»; sube sola al terminar una lección con más letras. API: lectura() · fijarLectura(cod | null) · refrescar(). */
 (function () {
   'use strict';
-  var CLAVE = 'hasta_leccion', AUTO = 'hasta_leccion_auto';
+  var CLAVE = 'hasta_leccion', AUTO = 'hasta_leccion_auto', LEE = 'lee_hasta';
   // Orden de respaldo (la etapa 1 con sus repasos); el orden completo llega con data/conceptos.json y las letras con etapas.json.
   var orden = ['1.1.1', '1.1.2', '1.1.3', '1.2.1', '1.2.2', '1.2.3', '1.2.R', '1.3.1', '1.3.2', '1.3.3', '1.3.R', '1.4.1', '1.4.2', '1.4.3', '1.4.R'];
   var letras = {}, ordenLetras = [], oyentes = [], barras = [], cargando = null, memoria = {};
@@ -88,8 +91,18 @@
   }
 
   function valor() { var v = leer(CLAVE); return (v !== null && valido(v)) ? v : null; }
+  /* Hasta dónde lee las letras: lo que diga «Mi guía» o, si no hay nada aparte, su nivel */
+  function lectura() { var v = leer(LEE); return v !== null && (v === '0' || indice(v) >= 0) ? v : valor(); }
+  function fijarLectura(cod) {
+    if (cod === '0' || (cod && indice(cod) >= 0)) poner(LEE, cod); else if (!cod) poner(LEE, null); else return;
+    avisar();
+  }
+  function subirLectura() {   // terminó una lección con más letras de las que decía leer
+    var v = leer(LEE), mc = maxCompletada(), n = mc && ordenLetras.length ? nivelLetras(mc) : null;
+    if (v !== null && n && mayor(n, v)) poner(LEE, n);
+  }
   function puede(lee) {
-    var v = valor();
+    var v = lectura();
     if (!lee || v === null) return true;
     if (v !== '0' && indice(v) < 0) return true;           // todavía no se sabe dónde va lo elegido: no se atenúa nada
     var i = indice(lee);
@@ -112,7 +125,7 @@
   }
   function marca(lee, desde) {   // desde: otro texto para «se lee desde» (en «Para estudiar en serio»: «mejor desde»)
     if (!lee) return '';
-    var v = valor();
+    var v = lectura();
     if (v !== null && indice(lee) <= indice(v)) return '<span class="hl-desde hl-ya">📖 ya lo puedes leer</span>';
     return '<span class="hl-desde">📖 ' + (desde || 'se lee desde') + ' la ' + E(etiqueta(lee)) + '</span>';
   }
@@ -246,7 +259,8 @@
     el.innerHTML = '<div class="hl-barra"><label class="hl-lbl" for="' + id + '">Llegué hasta la lección</label>' +
       '<select class="hl-sel" id="' + id + '">' + ops + '</select>' +
       (v === null ? '<div class="hl-pista">Elige hasta qué lección llegaste para ver qué ya puedes leer y qué ya viste.</div>' : '') +
-      (v !== null && CON && pub[v] === 0 ? '<div class="hl-aviso">Todavía no está publicada. Elígela solo si ya sabes esto.</div>' : '') + '</div>';
+      (v !== null && CON && pub[v] === 0 ? '<div class="hl-aviso">Todavía no está publicada. Elígela solo si ya sabes esto.</div>' : '') +
+      (v !== null && leer(LEE) !== null ? '<div class="hl-pista">📖 Las letras van aparte: ' + (lectura() === '0' ? 'todavía no las lees' : 'lees hasta las de la ' + E(lectura())) + '. <a href="guia.html#plan" style="color:inherit">Cambiar</a></div>' : '') + '</div>';
     el.querySelector('select').onchange = function () { if (this.value) fijar(this.value); };
   }
   function barra(cont) {
@@ -283,7 +297,7 @@
         CON = c; completo = true; etapas = c.etapas || [];
         orden = c.lecciones.map(function (l) { return l.cod; });
         c.lecciones.forEach(function (l) { pub[l.cod] = l.pub; etapaDe[l.cod] = l.e; if (l.t) textos[l.cod] = l.t; });
-        iniciar();
+        iniciar(); subirLectura();
       }
       barras.forEach(pintarBarra);
       if (valor() !== antes) oyentes.forEach(function (fn) { try { fn(valor()); } catch (e) {} });
@@ -295,9 +309,9 @@
   estilos();
   // Al volver con «← Atrás» el teléfono muestra la pantalla guardada: si mientras tanto cambió la lección, se vuelve a pintar (27-dic-2026)
   var visto = null; window.addEventListener('pagehide', function () { visto = valor(); });
-  window.addEventListener('pageshow', function (e) { if (!e.persisted) return; iniciar(); if (valor() !== visto) avisar(); });
-  window.addEventListener('storage', function (e) { if (e.key === CLAVE) avisar(); });   // otra pestaña lo cambió
-  window.HastaLeccion = { cargar: cargar, valor: valor, fijar: fijar, puede: puede, etiqueta: etiqueta, marca: marca,
+  window.addEventListener('pageshow', function (e) { if (!e.persisted) return; iniciar(); subirLectura(); if (valor() !== visto) avisar(); });
+  window.addEventListener('storage', function (e) { if (e.key === CLAVE || e.key === LEE) avisar(); });   // otra pestaña lo cambió
+  window.HastaLeccion = { cargar: cargar, valor: valor, fijar: fijar, lectura: lectura, fijarLectura: fijarLectura, refrescar: function () { iniciar(); subirLectura(); }, puede: puede, etiqueta: etiqueta, marca: marca,
     barra: barra, alCambiar: alCambiar, orden: function () { return orden.slice(); }, indice: indice,
     conceptos: function () { return CON; }, publicada: publicada, nivelLetras: nivelLetras, cartel: cartel, cabecera: cabecera,
     estado: estado, ordenar: ordenar, solo: solo, cuenta: cuenta, alFiltrar: alFiltrar, enlacesCualva: enlacesCualva };

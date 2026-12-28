@@ -29,7 +29,7 @@
   /* ── filtros: tramo y situación ── */
   function listos() { return D.tramos.filter(function (t) { return t.listo; }); }
   function tramoDeNivel() {   // sin tramo guardado: el del nivel elegido, si ya está listo
-    var v = HL.nivelLetras ? HL.nivelLetras(HL.valor()) : HL.valor(), t = v && listos().filter(function (t) { return HL.indice(t.desde) <= HL.indice(v) && HL.indice(v) <= HL.indice(t.hasta); })[0];
+    var v = HL.nivelLetras ? HL.nivelLetras(HL.lectura ? HL.lectura() : HL.valor()) : HL.valor(), t = v && listos().filter(function (t) { return HL.indice(t.desde) <= HL.indice(v) && HL.indice(v) <= HL.indice(t.hasta); })[0];
     return t ? t.id : 'todos';
   }
   function tramoSel() { var f = leer('pfdm_tramo', null) || tramoDeNivel(); return (f === 'todos' || listos().some(function (t) { return t.id === f; })) ? f : 'todos'; }
@@ -281,7 +281,10 @@
     var r = location.hash.replace('#', '');
     window.scrollTo(0, 0);
     var off = document.getElementById('offline'); if (off) off.style.display = r ? 'none' : '';
-    if (r === 'palabras') palabras(); else if (r === 'frases') frases(); else if (r === 'dialogos') dialogos(); else if (r.indexOf('dialogos/') === 0) dialogo(decodeURIComponent(r.slice(9))); else if (r === 'numeros') numeros(); else if (r === 'clases') { location.replace('clases.html'); return; } else menu();
+    if (r === 'palabras' || r.indexOf('palabras/') === 0) {   // #palabras/2 = las del tramo 2 (así las abre «Mi guía», 28-dic-2026): queda elegido en el filtro, como si lo tocara
+      var tr = decodeURIComponent(r.slice(9)); if (tr && listos().some(function (x) { return x.id === tr; })) guardar('pfdm_tramo', tr);
+      palabras();
+    } else if (r === 'frases') frases(); else if (r === 'dialogos') dialogos(); else if (r.indexOf('dialogos/') === 0) dialogo(decodeURIComponent(r.slice(9))); else if (r === 'numeros') numeros(); else if (r === 'clases') { location.replace('clases.html'); return; } else menu();
   }
   Promise.all([fetch('data/pfd/tramos.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('404'); return r.json(); }), HL.cargar(),

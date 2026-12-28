@@ -7,7 +7,8 @@
   'use strict';
   var D = document, q = new URLSearchParams(location.search), ID = q.get('idea') || '', L = q.get('leccion') || '1.1.2', h = Hilo.h, gu = Hilo.gu, PRE = 'audios/clase_1_1/';
   var Z = D.getElementById('zona'), PL = D.getElementById('player'), SFX = D.getElementById('sfx'), COLA = [], paso = 0, res = [], apaga = null;
-  var SALIDA = ID ? 'ya_puedo.html#' + ID : 'leccion_notas.html?leccion=' + L, CLAVE = 'vuelven:' + L;
+  var DE_GUIA = false; try { var _en = JSON.parse(localStorage.getItem('guia_en') || 'null'); DE_GUIA = !!(ID && _en && !_en.fuera && _en.url === 'vuelven.html?idea=' + ID); } catch (e) {}   // 28-dic-2026: lo abrió «Mi guía» («Repasa un minuto»): al terminar, vuelve a ella
+  var SALIDA = ID ? (DE_GUIA ? 'guia.html' : 'ya_puedo.html#' + ID) : 'leccion_notas.html?leccion=' + L, CLAVE = 'vuelven:' + L;
   D.getElementById('nav-saltar').href = SALIDA; if (ID) D.getElementById('nav-saltar').hidden = true;
   D.getElementById('nav-salir').onclick = function () { if (ID) location.href = SALIDA; else history.back(); return false; };
   D.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + (ID ? '1.1.1' : L); if (ID) D.getElementById('nav-mapa').hidden = true;
@@ -77,7 +78,7 @@
   }
 
   function prepara(X) {
-    if (ID) { var m = '1.4.R', p = Hilo.par(ID, m, X); COLA = p ? [p] : []; if (!COLA.length) return location.replace('ya_puedo.html'); return ir(0); }
+    if (ID) { var m = '1.4.R', p = Hilo.par(ID, m, X); COLA = p ? [p] : []; if (!COLA.length) return location.replace(DE_GUIA ? 'guia.html' : 'ya_puedo.html'); return ir(0); }
     COLA = Hilo.vuelve(L, X); if (!COLA.length) return location.replace(SALIDA);
     var s = Seguir.leer(CLAVE);
     if (s && s.i > 0 && s.ids && s.i < s.ids.length * 2 && s.ids.every(function (y) { return X.banco[y[0]] && X.banco[y[0]].oye[y[1]] && X.banco[y[0]].di[y[2]]; }))

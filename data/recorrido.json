@@ -1,13 +1,26 @@
 {
- "v": 155,
+ "v": 157,
  "f": "2026-12-28",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
+   "id": "guia",
+   "t": "Mi guía",
+   "s": "Dices qué quieres lograr, y te arma tu plan",
+   "nuevo": 1,
+   "img": "cap_guia",
+   "ancho": 1,
+   "l": [
+    "guia1",
+    "guia2",
+    "guia3"
+   ],
+   "dur": 44
+  },
+  {
    "id": "habla",
    "t": "Habla sin mirar",
    "s": "Dilo tú primero, y después óyelo",
-   "nuevo": 1,
    "img": "cap_habla",
    "ancho": 1,
    "l": [
@@ -62,7 +75,6 @@
    "id": "comenta",
    "t": "Comenta en la reunión",
    "s": "Con el estudio semanal",
-   "nuevo": 1,
    "img": "cap_comenta",
    "l": [
     "tip",
@@ -85,7 +97,6 @@
    "id": "arma",
    "t": "Arma frases",
    "s": "Bloques y expresiones",
-   "nuevo": 1,
    "fichas": [
     "હું",
     "ગુરુવારે",
@@ -104,7 +115,6 @@
    "id": "lecciones",
    "t": "Tus lecciones, mejores",
    "s": "Una idea en cada una",
-   "nuevo": 1,
    "img": "cap_lecciones",
    "l": [
     "idea",
@@ -146,13 +156,12 @@
    "camino": 1,
    "color": "noche",
    "l": [
-    "empiezo",
     "progreso",
     "marcar",
     "hasta",
     "suger"
    ],
-   "dur": 70
+   "dur": 51
   },
   {
    "id": "loqueviene",
@@ -165,7 +174,7 @@
     "etapas",
     "meta"
    ],
-   "dur": 76
+   "dur": 73
   }
  ],
  "slides": [
@@ -253,6 +262,125 @@
      "img": "mapa3"
     }
    ]
+  },
+  {
+   "id": "guia1",
+   "t": "Tu propia guía",
+   "audio": "audios/recorrido/guia1.mp3",
+   "dur": 15.53,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¡Esta es la que más esperábamos! Ahora tienes tu propia guía de estudio.",
+     "ini": 0.25,
+     "fin": 5.03,
+     "img": "gui9",
+     "foco": [
+      3.1,
+      15.2,
+      93.8,
+      23.5
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Le dices para qué quieres el gujarati: predicar, conversar, comentar en la reunión…",
+     "ini": 5.41,
+     "fin": 11.08,
+     "img": "gui2"
+    },
+    {
+     "q": "L",
+     "t": "…y cuánto tiempo tienes. ¡Con diez minutos ya alcanza!",
+     "ini": 11.46,
+     "fin": 15.03,
+     "img": "gui3",
+     "foco": [
+      2.6,
+      59.5,
+      94.9,
+      10.7
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Armar mi guía",
+    "h": "guia.html"
+   },
+   "para": "Tu plan"
+  },
+  {
+   "id": "guia2",
+   "t": "Encuentra tu lugar",
+   "audio": "audios/recorrido/guia2.mp3",
+   "dur": 11.1,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿Ya sabes algo? Te hace unas preguntas cortas y encuentra tu lugar. No hay nota.",
+     "ini": 0.25,
+     "fin": 5.5,
+     "img": "gui4"
+    },
+    {
+     "q": "L",
+     "t": "¿Y si ya llevas lecciones? No pierdes nada: sigues justo donde vas.",
+     "ini": 5.88,
+     "fin": 10.6,
+     "img": "gui5",
+     "foco": [
+      2.6,
+      24.1,
+      94.9,
+      11.4
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Armar mi guía",
+    "h": "guia.html"
+   },
+   "para": "Tu plan"
+  },
+  {
+   "id": "guia3",
+   "t": "Tu sesión de hoy",
+   "audio": "audios/recorrido/guia3.mp3",
+   "dur": 17.27,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Cada vez que entras, tu sesión ya está lista: un poco de tu lección, y un poco de lo que tú quieres lograr.",
+     "ini": 0.25,
+     "fin": 6.83,
+     "img": "gui6"
+    },
+    {
+     "q": "L",
+     "t": "Toca «Empezar», y listo. Y si algo ya lo sabes, te lo saltas.",
+     "ini": 7.21,
+     "fin": 11.51,
+     "img": "gui7",
+     "foco": [
+      6.4,
+      77.5,
+      87.2,
+      11.4
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Y cuando salgan lecciones nuevas, las suma a tu plan, ¡sin borrar lo que llevas!",
+     "ini": 11.89,
+     "fin": 16.77,
+     "img": "gui8"
+    }
+   ],
+   "abrir": {
+    "t": "Armar mi guía",
+    "h": "guia.html"
+   },
+   "para": "Tu plan"
   },
   {
    "id": "trad1",
@@ -1564,46 +1692,6 @@
    "para": "A tu ritmo"
   },
   {
-   "id": "empiezo",
-   "t": "¿No sabes por dónde empezar?",
-   "audio": "audios/recorrido/empiezo.mp3",
-   "dur": 18.4,
-   "lineas": [
-    {
-     "q": "T",
-     "t": "¿No sabes por dónde empezar? Haz el test de nivel: son unos tres minutos.",
-     "ini": 0.25,
-     "fin": 4.83,
-     "img": "prog4"
-    },
-    {
-     "q": "L",
-     "t": "Va de lo más fácil a lo más difícil, y se detiene en la primera lección que todavía no tienes firme. Por ahí sigues.",
-     "ini": 5.21,
-     "fin": 13.19,
-     "img": "emp1"
-    },
-    {
-     "q": "T",
-     "t": "Y la guía te dice cuál es tu siguiente paso, y qué te conviene practicar.",
-     "ini": 13.57,
-     "fin": 17.9,
-     "img": "emp2",
-     "foco": [
-      2.6,
-      31.3,
-      94.9,
-      66.4
-     ]
-    }
-   ],
-   "abrir": {
-    "t": "Hacer el test de nivel",
-    "h": "test_nivel.html"
-   },
-   "para": "A tu ritmo"
-  },
-  {
    "id": "viene",
    "t": "La historia apenas comienza",
    "audio": "audios/recorrido/viene.mp3",
@@ -1651,7 +1739,7 @@
    "id": "etapas",
    "t": "Cuatro etapas más",
    "audio": "audios/recorrido/etapas.mp3",
-   "dur": 25.43,
+   "dur": 22.82,
    "lineas": [
     {
      "q": "L",
@@ -1669,9 +1757,9 @@
     },
     {
      "q": "L",
-     "t": "Y una guía personal: le dirás qué quieres lograr, y te llevará paso a paso. ¡Lo mejor está por llegar!",
+     "t": "Y tu guía irá sumando todo eso a tu plan. ¡Lo mejor está por llegar!",
      "ini": 17.48,
-     "fin": 24.93,
+     "fin": 22.32,
      "img": "ven3"
     }
    ],

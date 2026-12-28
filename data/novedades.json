@@ -1,15 +1,20 @@
 {
  "entregas": [
   {
-   "v": 156,
+   "v": 157,
    "f": "2026-12-28",
-   "titulo": "Dilo sin mirar",
+   "titulo": "Mi guía",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🧭",
+     "q": "«Mi guía»: dices para qué quieres el gujarati y cuánto tiempo tienes, y te arma tu plan. Cada vez que entras, tu sesión de hoy ya está lista. Si ya llevas lecciones, sigues donde vas.",
+     "h": "guia.html"
+    },
     {
      "i": "🔔",
      "q": "El aviso «Mira lo nuevo» ya no se va hasta que veas todos los temas, y te dice cuántos te faltan. También lo encuentras al final del menú.",

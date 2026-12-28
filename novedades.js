@@ -40,8 +40,8 @@
         if (+(leer('novedades_cerrado') || 0) >= e.v) return;
         return fetch('data/recorrido.json').then(function (r) { return r.json(); }).then(function (R) {
           var m = {}; try { m = JSON.parse(leer('recorrido_caps') || '{}') || {}; } catch (x) {}
-          var n = R.caps.filter(function (c) { var s = m[c.id]; if (!s) return true; if (s === 1) s = 155; return !!c.nuevo && s < R.v; }).length;
-          if (n) aviso(e, e.aviso.h, e.aviso.t, n < R.caps.length ? 'Te faltan ' + n + ' de ' + R.caps.length + ' temas por ver.' : e.aviso.s, 'novedades_cerrado');
+          var q = R.caps.filter(function (c) { var s = m[c.id]; if (!s) return true; if (s === 1) s = 155; return !!c.nuevo && s < R.v; }), n = q.length;
+          if (n) aviso(e, e.aviso.h, e.aviso.t, n === 1 ? '«' + q[0].t + '»: ' + q[0].s.charAt(0).toLowerCase() + q[0].s.slice(1) + '.' : n < R.caps.length ? 'Te faltan ' + n + ' de ' + R.caps.length + ' temas por ver.' : e.aviso.s, 'novedades_cerrado');   // si solo falta uno, dice cuál
         });
       }
       if (+(leer('novedades_vista') || 0) >= e.v) return;

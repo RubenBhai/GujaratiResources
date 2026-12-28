@@ -1,4 +1,4 @@
-/* ya_estudie.js (Claude, 26-dic-2026; pedido de Rubén): «Lo que ya estudié», en «¿Por dónde empiezo?» (guia.html).
+/* ya_estudie.js (Claude, 26-dic-2026; pedido de Rubén): «Lo que ya estudié», en «Mi guía» (guia.html#ya-estudie).
    El alumno marca qué lecciones terminó, hasta dónde llegó en la que tiene a medias y qué recursos ya estudió, y su
    marcador queda al día sin repetir nada. Sirve también para quien cambió de teléfono o reinstaló la app.
    No guarda nada propio: escribe lo mismo que escribe la app cuando él hace las cosas (ultima_posicion.js, leccion_fin.js,
@@ -77,12 +77,16 @@
   function botones(L) {
     if (BOTONES[L]) return Promise.resolve(BOTONES[L]);
     var c = L.replace(/\./g, '_');
-    return traer('data/' + c + '/guia_navegacion_' + c + '.json').then(function (d) { return (BOTONES[L] = (d && d.botones) || {}); });
+    return traer('data/' + c + '/guia_navegacion_' + c + '.json').then(function (d) {
+      var b = BOTONES[L] = (d && d.botones) || {};
+      if (d && d.enlaces && !d.enlaces.some(function (e) { return /^video\.html\?leccion=/.test(e.href || ''); })) b.sinVideo = 1;   // 28-dic-2026: la 1.2.R y la 1.3.R no tienen diálogo con escenas («Voy por: Diálogo con escenas» llevaba a una pantalla rota)
+      return b;
+    });
   }
   function selLugar(L) {
     var b = BOTONES[L] || {}, lug = P.lugar(L), actual = lug && P.empezada(L) ? P.partes(lug.url).clave : '';
     if (/^juego:/.test(actual)) actual = 'juego:a';
-    var ps = P.pasos(L).filter(function (s) { return !s.boton || b[s.boton] !== false; });
+    var ps = P.pasos(L).filter(function (s) { return (!s.boton || b[s.boton] !== false) && !(s.id === 'video' && b.sinVideo); });
     if (actual && !ps.some(function (s) { return s.id === actual; })) actual = lug.pagina === 'leccion_pensarEnGUJ' ? 'aprende' : '';
     return '<label class="ye-preg" for="ye-lugar">Y en la ' + L + ', ¿hasta dónde llegaste?</label><select class="ye-sel" id="ye-lugar" data-l="' + L + '">' +
       '<option value="">Todavía no la empiezo</option>' + ps.map(function (s) { return '<option value="' + s.id + '"' + (s.id === actual ? ' selected' : '') + '>Voy por: ' + E(s.n) + '</option>'; }).join('') +

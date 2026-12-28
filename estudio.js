@@ -44,7 +44,8 @@
         '<span class="ue' + (lis.length && hec.length === lis.length ? ' ok' : '') + '">' + est + '</span></summary><p>' + H(u.desc) + '</p>';
       u.temas.forEach(function (t, ti) {
         if (solo && !(t.listo && st[t.id].star)) return;
-        var e = !t.listo ? '<span class="e">En preparación</span>' : HECHO[t.id] ? '<span class="e ok">✓ ' + HECHO[t.id].ok + '/' + HECHO[t.id].de + '</span>' : '<span class="e">Empezar →</span>';
+        var e = !t.listo ? '<span class="e">En preparación</span>' : HECHO[t.id] ? '<span class="e ok">✓' + (HECHO[t.id].de ? ' ' + HECHO[t.id].ok + '/' + HECHO[t.id].de : '') + '</span>'   /* 28-dic-2026: marcado a mano en «Lo que ya estudié» (o en «Mi guía») no trae puntaje: salía «undefined/undefined» */
+           : '<span class="e">Empezar →</span>';
         var cuerpo = '<span class="n">' + (ui + 1) + '.' + (ti + 1) + '</span><div><div class="t">' + E(t.titulo) + '</div><div class="d">' + H(t.desc) + '</div>' +
           (t.listo && st[t.id] ? st[t.id].html : '') + '</div>' + e;
         h += t.listo ? '<a class="es-tema" href="#t/' + t.id + '">' + cuerpo + '</a>' : '<div class="es-tema pronto">' + cuerpo + '</div>';
