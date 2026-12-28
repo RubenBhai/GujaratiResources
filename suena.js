@@ -18,10 +18,10 @@
      i  al lado, dentro de una explicación (apua)
      x  aquí nunca (gana sobre las demás) */
   var REGLAS = [
-    ['.opt-btn .gu, .es-op .gu, .es-x .gu, .cv-o, .pz, .es-pz, .rl-op .gu, .bq-piezas, .badge .gu, .hl-cab, .hl-et, .nav-bar .gu, nav .gu, .frase > span > .frase-gu, .niveles-caja, .ficha .gu, .cuadrante-detalle .gu, .lang-btn, .letra, .gu-cell.letra', 'x'],
+    ['.hb-tapada .gu, .opt-btn .gu, .es-op .gu, .es-x .gu, .cv-o, .pz, .es-pz, .rl-op .gu, .bq-piezas, .badge .gu, .hl-cab, .hl-et, .nav-bar .gu, nav .gu, .frase > span > .frase-gu, .niveles-caja, .ficha .gu, .cuadrante-detalle .gu, .lang-btn, .letra, .gu-cell.letra', 'x'],
     // enunciados y ejemplos
     ['.tx > .gu, .cara .gu, h1.gu, .dm-tit-gu, .dm-gu, .frase-gu:not(span), .rev-gu, #cierre-gu, #n6-cierre-gu, #frag-texto, #learn-gu, #accion-gu, #oracion-gu, .rl-gu, .cv-t .gu, .cv-tx > .gu, .cv-regla .gu, .cv-regla + * .gu, .cv-ej .gu, .cv-oir > .gu', 'b'],
-    ['.dices-frase .gu, .rp-pal, .rp-frase .gu, .bqn-gu, .nota-gu, .corresp-linea.gu, .ejemplo-gu, .kahevat-gu-simple, .traduccion.gu, #guia-gu, .chip-gu, .cu-gu, .cu-ej > .gu, .es-ej li > .gu, .es-resp > .gu, .tit.gu, h1#t-titulo-gu, .ft > .gu, p.cita > .gu, p.q > .gu, .nivela p > .gu, .conv p > .gu', 'b'],
+    ['.hb-modelo > .gu, .dices-frase .gu, .rp-pal, .rp-frase .gu, .bqn-gu, .nota-gu, .corresp-linea.gu, .ejemplo-gu, .kahevat-gu-simple, .traduccion.gu, #guia-gu, .chip-gu, .cu-gu, .cu-ej > .gu, .es-ej li > .gu, .es-resp > .gu, .tit.gu, h1#t-titulo-gu, .ft > .gu, p.cita > .gu, p.q > .gu, .nivela p > .gu, .conv p > .gu', 'b'],
     ['.info-box p > span:not([class])', 'b'],
     ['td.gu-cell:not(.celda-gu), .bloque-gu, .fb-gu, .flex-op-gu, .celda-gu:not(td), .bq-gu, .num .pal.gu, .df-gu', 'c'],
     // el gujarati metido en una explicación en español

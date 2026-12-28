@@ -5,10 +5,10 @@
   'use strict';
   var D = document, q = new URLSearchParams(location.search), pag = (location.pathname.split('/').pop() || '').replace(/\.html$/, ''), L = q.get('leccion') || '', j = q.get('json') || '';
   var rf = q.get('repaso') || q.get('palabras') || (j.match(/Leccion_(\d+_\d+_\d+)_/) || [])[1]; if (!L && rf) L = rf.replace(/_/g, '.');
-  if (!/^1\.\d\.\d$/.test(L)) return;
-  var P = ['Introducción', 'Letras', 'Vocales', 'Palabras', 'Juego', 'La idea de hoy', 'Pasos finales'], nombre =
+  if (!/^1\.\d\.\d$/.test(L) || q.get('volver')) return;
+  var P = ['Introducción', 'Letras', 'Vocales', 'Palabras', 'Juego', 'La idea de hoy', 'Practicar'], nombre =
     pag === 'leccion_intro' || pag === 'video' && q.get('modo') === 'intro' ? 'Introducción' : pag === 'leccion_letra' || pag === 'leccion_plana' ? 'Letras' : pag === 'leccion_vocal' ? 'Vocales' :
-    /^leccion_palabra/.test(pag) ? 'Palabras' : pag === 'juego' ? 'Juego' : pag === 'leccion_notas' || pag === 'vuelven' ? 'La idea de hoy' : pag === 'leccion_pensarEnGUJ' ? 'Pasos finales' :
+    /^leccion_palabra/.test(pag) ? 'Palabras' : pag === 'juego' ? 'Juego' : pag === 'leccion_notas' || pag === 'vuelven' ? 'La idea de hoy' : pag === 'leccion_pensarEnGUJ' ? 'Practicar' :
     pag === 'reto_flash' ? (q.get('palabras') ? '' : q.get('repaso') || /_(vo\d|contraste|repaso)$/.test(j) ? 'Vocales' : /_palabras$/.test(j) ? 'Palabras' : 'Letras') : '';
   if (L === '1.4.1') { P.splice(2, 1); if (nombre === 'Vocales') nombre = 'Letras'; }   // la 1.4.1 no trae vocales
   var i = P.indexOf(nombre), nav = D.querySelector('.nav-bar'), mapa = D.getElementById('nav-mapa'); if (i < 0 || !nav || !mapa) return;

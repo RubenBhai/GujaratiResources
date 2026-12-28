@@ -88,13 +88,13 @@
     },
     {
       "url": "compone.html",
-      "lastModified": 1798405003150,
-      "size": 1942
+      "lastModified": 1798432166467,
+      "size": 2126
     },
     {
       "url": "compone.js",
-      "lastModified": 1798430748390,
-      "size": 6879
+      "lastModified": 1798432166467,
+      "size": 9777
     },
     {
       "url": "contenido.html",
@@ -118,8 +118,8 @@
     },
     {
       "url": "continuar.js",
-      "lastModified": 1798430748391,
-      "size": 4978
+      "lastModified": 1798432166468,
+      "size": 4969
     },
     {
       "url": "cualva.html",
@@ -228,8 +228,8 @@
     },
     {
       "url": "fichas.js",
-      "lastModified": 1798405003156,
-      "size": 12890
+      "lastModified": 1798432166471,
+      "size": 13003
     },
     {
       "url": "frases.html",
@@ -383,8 +383,8 @@
     },
     {
       "url": "guia_navegacion.html",
-      "lastModified": 1798405003166,
-      "size": 3232
+      "lastModified": 1798432166472,
+      "size": 3247
     },
     {
       "url": "guia_navegacion.js",
@@ -400,6 +400,11 @@
       "url": "guia_navegacion_desktop.css",
       "lastModified": 1794604186277,
       "size": 7897
+    },
+    {
+      "url": "habla.js",
+      "lastModified": 1798432166466,
+      "size": 9797
     },
     {
       "url": "hasta_leccion.js",
@@ -478,13 +483,13 @@
     },
     {
       "url": "leccion_notas.html",
-      "lastModified": 1798425634537,
-      "size": 1548
+      "lastModified": 1798432166473,
+      "size": 1611
     },
     {
       "url": "leccion_notas.js",
-      "lastModified": 1798428820809,
-      "size": 19948
+      "lastModified": 1798432166474,
+      "size": 21488
     },
     {
       "url": "leccion_palabra.html",
@@ -518,13 +523,13 @@
     },
     {
       "url": "leccion_pensarEnGUJ.html",
-      "lastModified": 1798405003184,
-      "size": 2421
+      "lastModified": 1798432166474,
+      "size": 2657
     },
     {
       "url": "leccion_pensarEnGUJ.js",
-      "lastModified": 1798405003185,
-      "size": 3626
+      "lastModified": 1798432166475,
+      "size": 3893
     },
     {
       "url": "leccion_plana.html",
@@ -588,8 +593,8 @@
     },
     {
       "url": "parte.js",
-      "lastModified": 1798430748416,
-      "size": 2998
+      "lastModified": 1798432166476,
+      "size": 3009
     },
     {
       "url": "pfd.html",
@@ -708,8 +713,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798430748416,
-      "size": 26270
+      "lastModified": 1798432166477,
+      "size": 26304
     },
     {
       "url": "tarjetas.html",
@@ -773,8 +778,8 @@
     },
     {
       "url": "tema-compone.css",
-      "lastModified": 1794604187609,
-      "size": 10117
+      "lastModified": 1798432166478,
+      "size": 10951
     },
     {
       "url": "tema-compone_desktop.css",
@@ -948,13 +953,13 @@
     },
     {
       "url": "tema-leccion_pensarEnGUJ.css",
-      "lastModified": 1797905622048,
-      "size": 5899
+      "lastModified": 1798432166479,
+      "size": 6405
     },
     {
       "url": "tema-leccion_pensarEnGUJ_desktop.css",
-      "lastModified": 1794605400303,
-      "size": 2914
+      "lastModified": 1798432166480,
+      "size": 2689
     },
     {
       "url": "tema-leccion_plana.css",
@@ -988,8 +993,8 @@
     },
     {
       "url": "tema-notas.css",
-      "lastModified": 1798428820811,
-      "size": 9227
+      "lastModified": 1798432166481,
+      "size": 9565
     },
     {
       "url": "tema-notas_desktop.css",
@@ -1118,8 +1123,8 @@
     },
     {
       "url": "ultima_posicion.js",
-      "lastModified": 1798430748419,
-      "size": 14132
+      "lastModified": 1798432166482,
+      "size": 14192
     },
     {
       "url": "video.html",
@@ -1153,13 +1158,13 @@
     },
     {
       "url": "vuelven.html",
-      "lastModified": 1798430748387,
-      "size": 1419
+      "lastModified": 1798432166483,
+      "size": 1452
     },
     {
       "url": "vuelven.js",
-      "lastModified": 1798430748387,
-      "size": 8632
+      "lastModified": 1798432166484,
+      "size": 9651
     },
     {
       "url": "ya_estudie.js",
@@ -1243,13 +1248,13 @@
     },
     {
       "url": "data/hilo.json",
-      "lastModified": 1798425634532,
-      "size": 11252
+      "lastModified": 1798432166469,
+      "size": 17301
     },
     {
       "url": "data/hilo_banco.json",
-      "lastModified": 1798430748385,
-      "size": 80045
+      "lastModified": 1798432166470,
+      "size": 86372
     },
     {
       "url": "data/leccion_fin_1_1_2.json",
@@ -1258,8 +1263,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798430748411,
-      "size": 12485
+      "lastModified": 1798432166471,
+      "size": 12952
     },
     {
       "url": "data/petalos.js",

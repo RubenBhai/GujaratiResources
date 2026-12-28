@@ -5,8 +5,8 @@
      · «Ver la respuesta» y «Saltar», para no quedarse trabado;
      · el aviso sale junto a la oración, y los botones quedan pegados abajo, siempre a la vista;
      · al acertar no cambia sola: se queda la oración con su traducción y sigue cuando él toque «Siguiente».
-   Fichas.armar({ zona, banco, aviso, acciones, correctas, fichas, ficha, puesta, usada, vacia, tocar, traduccion, oir, bien, mal, resuelta, seguir, saltar })
-     bien(primera) · mal() suenan; resuelta(primera, vista, intento) al resolver; seguir() y saltar() pasan a la que sigue. */
+   Fichas.armar({ zona, banco, aviso, acciones, correctas, fichas, ficha, puesta, usada, vacia, tocar, traduccion, oir, bien, mal, resuelta, seguir, saltar, luego })
+     bien(primera) · mal() suenan; resuelta(primera, vista, intento) al resolver; seguir() y saltar() pasan a la que sigue; luego: [texto, función], un botón más al resolver. */
 (function () {
   'use strict';
   var BANCOS = '#word-bank, .bank-dictado, #bank', MINIMO = 19, D = document, raiz = D.documentElement, base = 0, pendiente = 0;
@@ -100,7 +100,7 @@
     function b(t, f, c) { var x = D.createElement('button'); x.type = 'button'; x.textContent = t; if (c) x.className = c; x.onclick = f; o.acciones.appendChild(x); return x; }
     function botones() {
       o.acciones.innerHTML = ''; o.acciones.className = 'fi-barra';
-      if (cerrada) { if (o.oir) b('🔊 Oír otra vez', o.oir); b('Siguiente →', function () { yo.fin = true; o.acciones.__de = null; o.seguir(); }, 'fi-main fi-siguiente'); return; }
+      if (cerrada) { if (o.oir) b('🔊 Oír otra vez', o.oir); if (o.luego) b(o.luego[0], o.luego[1], 'fi-luego'); b('Siguiente →', function () { yo.fin = true; o.acciones.__de = null; o.seguir(); }, 'fi-main fi-siguiente'); return; }
       if (fallos) { b('💡 Ver la respuesta', function () { resolver(true); }, 'fi-ver'); if (o.saltar) b('Saltar →', saltar, 'fi-saltar'); b('Comprobar', comprobar, 'fi-main fi-comprobar').id = 'btn-comprobar'; return; }
       if (puestas.length) b('🔄 Limpiar', limpiar, 'fi-limpiar'); else if (o.saltar) b('Saltar →', saltar, 'fi-saltar');
       b('Comprobar', comprobar, 'fi-main fi-comprobar').id = 'btn-comprobar';

@@ -2,7 +2,7 @@
    27-nov-2026: recordaba la última pantalla de lección, para «▶ Continuar».
    26-dic-2026 (Claude, versión 139): los alumnos decían que al actualizar una lección «se pierde el progreso». No se borraba
    nada: la app no lo MOSTRABA. Desde hoy guarda por lección dónde iba y qué actividades terminó, y todas las pantallas
-   lo leen de aquí (menú, lista del módulo, cargador, mapa y «Pensar en gujarati»).
+   lo leen de aquí (menú, lista del módulo, cargador, mapa y «Practicar»).
 
    localStorage:
      ultima_posicion     { leccion, url, pagina, t }                       la última pantalla de todas (igual que antes)
@@ -20,7 +20,7 @@
   var DE_PASO = ['vuelven', 'leccion_intro', 'guia_navegacion', 'leccion_pensarEnGUJ', 'leccion_fin', 'leccion_palabra_intro', 'leccion_palabra_fin'];
   var NOMBRE = { leccion_intro: 'Inicio', video: 'Video', leccion_letra: 'Consonantes', leccion_vocal: 'Vocales', leccion_plana: 'Escritura',
     leccion_palabra_intro: 'Palabras', leccion_palabra: 'Palabras', leccion_palabra_fin: 'Palabras', leccion_notas: 'La idea de hoy', vuelven: 'Vuelven',
-    leccion_pensarEnGUJ: 'Pensar en gujarati', leccion_fin: 'Final de la lección', juego: 'Juego', practica: 'Práctica', aprende: 'Aprende las palabras',
+    leccion_pensarEnGUJ: 'Practicar', leccion_fin: 'Final de la lección', juego: 'Juego', practica: 'Práctica', aprende: 'Aprende las palabras',
     compone: 'Crea oraciones', reto: 'Reto', reto_flash: 'Reto relámpago', piensa: 'Piensa', generador: 'Genera oraciones', lectura: 'Lectura guiada',
     video_interactivo: 'Diálogo', video_jw: 'Video', repaso: 'Repaso', guia_navegacion: 'Mapa de la lección', dictado: 'Dictado',
     backwards: 'Repetir por partes', cantar_jw: 'Canción', real: 'Voces reales' };
@@ -152,7 +152,7 @@
   /* ── A partir de aquí: anotar esta pantalla (solo si es de una lección) ── */
   function anotar() {
     var yo = partes(location.href);
-    if (!yo || !yo.leccion || /^leccion_loader/.test(yo.pagina)) return null;   // el cargador no es un lugar para volver
+    if (!yo || !yo.leccion || /^leccion_loader/.test(yo.pagina) || /[?&]volver=1/.test(location.search)) return null;   // el cargador no es un lugar para volver; repasar una nota un momento, tampoco
     var t = Date.now();
     var antes = yo.pagina === 'guia_navegacion' && P.empezada(yo.leccion) ? P.lugar(yo.leccion) : null;   // abrir el mapa no cambia dónde iba
     guardar('ultima_posicion', { leccion: yo.leccion, url: antes ? antes.url : yo.rel, pagina: antes ? antes.pagina : yo.pagina, t: t });

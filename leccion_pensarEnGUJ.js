@@ -30,6 +30,8 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       'video.html?leccion=' + _leccionRaw + '&next=video_interactivo.html&modo=desafio');
 
     document.getElementById('btn-fin-leccion').href = 'leccion_fin.html?leccion=' + _leccionRaw;
+    if(data.mostrar_compone === false) document.getElementById('pr-hoy').style.display = 'none';
+    if(window.Hilo) Hilo.cargar(_leccionRaw).then(function(x){ if(x) document.getElementById('pr-idea').textContent = x.pd; });   // el hilo: el nombre de la idea de hoy
     marcas(); window.addEventListener('pageshow', marcas);
   })
   .then(function(){   // 21-dic-2026 (Claude, entrega 6): «🎧 Voces reales», si la lección tiene; no cambia lo que cuenta para completarla

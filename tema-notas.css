@@ -121,3 +121,7 @@ h1 { font-family:'Fraunces',serif; font-size:1.7rem; text-align:center; line-hei
 .ej-donde.hoy { color:#F0D9A8; background:rgba(184,134,61,.2); border-color:var(--saffron); }
 .ej-play { width:44px; height:44px; margin-left:8px; vertical-align:middle; }   /* el ▶ de cada ejemplo (entrega 2 del hilo) */
 .ejemplo-gu:has(.ej-play) { cursor:pointer; }
+
+/* ── 27-dic-2026 (Claude): «🗣️ Decir una sin mirar» ── */
+.btn-dilo { border:2px solid rgba(217,164,65,.6); color:var(--paper); font-size:1.05rem; }
+.solo-repaso .screen.active .btn-row { position:sticky; bottom:12px; z-index:5; border-radius:var(--r-full); box-shadow:0 0 0 12px var(--bg), 0 -14px 18px 6px var(--bg); }

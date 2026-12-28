@@ -17,6 +17,8 @@ const HL = window.HastaLeccion || null;
 // cada tarjeta lleva su nombre (la idea, un detalle, predicación, frases hechas, así lo vas a oír). Datos: data/hilo.json; sin él, todo queda como antes.
 const CLASE_NOTA = { idea: '★ La idea de hoy', otra: '＋ Un detalle', pred: '🚪 Para la predicación', hechas: '🧩 Frases hechas', oir: '👂 Así lo vas a oír' };
 let HILO = null;
+// Entrega 4 (27-dic-2026): «🗣️ Decir una sin mirar» en la tarjeta «Para la predicación» (HILO.dilo, habla.js), y ?volver=1#n3: una sola tarjeta, para repasarla desde «Crea oraciones» y volver.
+const VOLVER = _params.get('volver') === '1';
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
 
@@ -31,7 +33,7 @@ function ir(n){
   document.getElementById('top-fill').style.width = Math.round((n / (TOTAL - 1)) * 100) + '%';
   // En la pantalla de bloques la dirección lleva #bloques: al volver de un bloque («← Atrás») se abre aquí mismo.
   var hash = (n === S_BLOQUES) ? '#bloques' : (n === S_AMPLIAR) ? '#ampliar' : (n >= 1 && n <= N_NOTAS) ? '#n' + n : '';   // #n3: al volver de «¡Vamos a practicar!» se abre la misma nota
-  if(n > 1 && n <= N_NOTAS) Seguir.guardar('notas:' + _leccionRaw, { i: n }); else if(n > N_NOTAS || n === 1) Seguir.borrar('notas:' + _leccionRaw);
+  if(VOLVER) {} else if(n > 1 && n <= N_NOTAS) Seguir.guardar('notas:' + _leccionRaw, { i: n }); else if(n > N_NOTAS || n === 1) Seguir.borrar('notas:' + _leccionRaw);
   if(location.hash !== hash){
     try { history.replaceState(null, '', location.pathname + location.search + hash); } catch(e) {}
   }
@@ -309,6 +311,16 @@ Promise.all([
       btnRow.appendChild(btnAtras);
       btnRow.appendChild(btnSig);
 
+      if(VOLVER){   // vino a repasar esta tarjeta desde «Crea oraciones»
+        btnSig.textContent = '← Volver a la oración'; btnSig.onclick = function(){ history.length > 1 ? history.back() : location.replace('compone.html?leccion=' + _leccionRaw); };
+        btnRow.removeChild(btnAtras); badge.textContent = '📖 Repaso · lección ' + _leccionRaw; s.appendChild(btnRow); contenedor.appendChild(s); return;
+      }
+      if(HILO && HILO.dilo && HILO.dilo.n === n && window.Habla){
+        var btnDilo = document.createElement('button'), q = HILO.dilo;
+        btnDilo.type = 'button'; btnDilo.className = 'btn-sec btn-dilo'; btnDilo.textContent = '🗣️ Decir una sin mirar';
+        btnDilo.onclick = function(){ if(window._ejAudio) window._ejAudio.pause(); Habla.capa({ rotulo: '🚪 Para la predicación', pide: q.q, ritmo: 10, lineas: [{ gu: q.gu, es: q.es, audio: q.a }] }); };
+        s.appendChild(btnDilo);
+      }
       if(nota.practica_flash && nota.practica_flash.length){
         var btnFlash       = document.createElement('a');
         btnFlash.className = 'btn-sec';
@@ -350,7 +362,7 @@ Promise.all([
     var btnFin        = document.createElement('a');
     btnFin.className  = 'btn-main';
     btnFin.href       = data.fin;
-    btnFin.textContent = data.fin_texto || 'A Pensar en GUJARATI →';
+    btnFin.textContent = data.fin_texto || 'Practicar →';
     sFin.appendChild(btnFin);
     contenedor.appendChild(sFin);
 
@@ -358,6 +370,7 @@ Promise.all([
     if(location.hash === '#oido') document.querySelectorAll('.screen').forEach(function(s){ if(s.textContent.indexOf('Así lo vas a oír') >= 0 && /^s\d+$/.test(s.id)) ir(+s.id.slice(1)); });   // desde Novedades (26-dic-2026)
     var p = Seguir.leer('notas:' + _leccionRaw), aNota = location.hash.match(/^#n(\d+)$/);
     if(p && !(p.i > 1 && p.i <= totalNotas)) p = null;
+    if(VOLVER){ document.body.classList.add('solo-repaso'); document.getElementById('nav-terminar').style.display = document.querySelector('.top-progress').style.display = 'none'; document.getElementById('nav-salir').onclick = function(){ history.back(); return false; }; ir(aNota ? Math.min(Math.max(+aNota[1], 1), totalNotas) : 1); return; }
     if(aNota) ir(Math.min(Math.max(p ? p.i : +aNota[1], 1), totalNotas));   // la última que miró
     else if(!location.hash && p) Seguir.preguntar('Ibas por la nota ' + p.i + ' de ' + totalNotas + '. ¿Sigues por ahí?', function(){ ir(p.i); }, function(){ Seguir.borrar('notas:' + _leccionRaw); });
     if(location.hash === '#ampliar' && S_AMPLIAR > 0) ir(S_AMPLIAR);   // vuelve de un tema, una clase o un bloque

@@ -1,12 +1,12 @@
 /* vuelven.js (Claude, 27-dic-2026; entrega 3 del hilo «Ya puedo…», aprobado por Rubén) — antes de la idea de hoy vuelven hasta tres ideas anteriores.
-   De cada una: 👂 una línea de un diálogo que ya oyó (elige qué dijo) y 🧩 una oración que ya armó.
+   De cada una: 👂 una línea de un diálogo que ya oyó (elige qué dijo) y 🧩 una oración que ya armó; desde el módulo 1.2, si la idea ya le salió bien una vez, 🗣️ la dice sin mirar (entrega 4; habla.js).
      vuelven.html?leccion=1.3.2      entre el juego y las notas; al terminar, a leccion_notas
      vuelven.html?idea=presente      «Repasar 1 minuto», desde ya_puedo.html; al terminar, vuelve ahí
    Qué vuelve y con qué frases: Hilo.vuelve() en hilo.js. Datos: data/hilo_banco.json. Si algo no carga, pasa directo a las notas: nunca traba la lección. */
 (function () {
   'use strict';
   var D = document, q = new URLSearchParams(location.search), ID = q.get('idea') || '', L = q.get('leccion') || '1.1.2', h = Hilo.h, gu = Hilo.gu, PRE = 'audios/clase_1_1/';
-  var Z = D.getElementById('zona'), PL = D.getElementById('player'), SFX = D.getElementById('sfx'), COLA = [], paso = 0, res = [];
+  var Z = D.getElementById('zona'), PL = D.getElementById('player'), SFX = D.getElementById('sfx'), COLA = [], paso = 0, res = [], apaga = null;
   var SALIDA = ID ? 'ya_puedo.html#' + ID : 'leccion_notas.html?leccion=' + L, CLAVE = 'vuelven:' + L;
   D.getElementById('nav-saltar').href = SALIDA; if (ID) D.getElementById('nav-saltar').hidden = true;
   D.getElementById('nav-salir').onclick = function () { if (ID) location.href = SALIDA; else history.back(); return false; };
@@ -19,7 +19,7 @@
   }
   function toque(bien) { SFX.src = PRE + (bien ? 'Clase_1_1_Correcto.mp3' : 'Clase_1_1_Incorrecto.mp3'); SFX.play().catch(function () {}); }
   function baraja(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function limpia() { suena(); Z.innerHTML = ''; window.scrollTo(0, 0); }
+  function limpia() { suena(); if (apaga) { apaga(); apaga = null; } Z.innerHTML = ''; window.scrollTo(0, 0); }
   function barra(l) { var b = h('div', 'fi-barra'); Z.append(b); Fichas.barra(b, l); return b; }
   function cabecera(x, k) { var c = h('div', 'vu-cab'); c.append(h('span', 'vu-chip', '↩ ' + (ID ? 'Repaso' : 'De antes') + ' · ' + x.idea.p), h('span', 'vu-por', (paso + 1) + ' de ' + COLA.length * 2 + (ID ? '' : ' · ' + x.por))); return c; }
 
@@ -27,10 +27,11 @@
     limpia(); var n = COLA.length, l = h('div', 'vu-lista');
     Z.append(h('span', 'badge', '🔁 Vuelven'), h('h1', 'vu-h1', 'Antes de lo nuevo, lo que ya sabes'));
     COLA.forEach(function (x) { var f = h('div', 'vu-fila'), t = h('div', 'tx'), s = h('div', 'hl-f'); s.append(gu(x.idea.f, 'hl-gu')); t.append(h('b', '', x.idea.p), s); f.append(h('span', 'vu-de', x.idea.l), t); l.append(f); });
-    Z.append(l, h('p', 'vu-nota', 'De cada una, una frase para oír y otra para armar. Son frases que ya hiciste.'));
+    Z.append(l, h('p', 'vu-nota', 'De cada una, una frase para oír y otra ' + (!COLA.some(sinMirar) ? 'para armar' : COLA.every(sinMirar) ? 'para decir sin mirar' : 'para armar o decir sin mirar') + '. Son frases que ya hiciste.'));
     barra([['Empezar →', function () { ir(0); }, true]]);
   }
-  function ir(i) { paso = i; if (i >= COLA.length * 2) return fin(); if (!ID) Seguir.guardar(CLAVE, { i: i, ids: COLA.map(function (x) { return [x.id, x.o, x.d]; }), res: res }); (i % 2 ? arma : oye)(COLA[i >> 1], i >> 1); }
+  function ir(i) { paso = i; if (i >= COLA.length * 2) return fin(); if (!ID) Seguir.guardar(CLAVE, { i: i, ids: COLA.map(function (x) { return [x.id, x.o, x.d]; }), res: res }); (i % 2 ? sinMirar(COLA[i >> 1]) ? dice : arma : oye)(COLA[i >> 1], i >> 1); }
+  function sinMirar(x) { return !!(x.di.q && x.di.a && window.Habla && (ID || Hilo.orden(L) >= 121) && ((Hilo.memoria().i[x.id] || {}).b || 0) >= 1); }
 
   /* 👂 ¿Qué dijo? El texto en gujarati no sale hasta contestar */
   function oye(x, k) {
@@ -55,9 +56,16 @@
     t.append(h('div', 'target-label', '🧩 Forma esta oración en gujarati'), h('div', 'target-es', d.es)); Z.append(cabecera(x), t, zona, aviso, banco, acc);
     Fichas.armar({ zona: zona, banco: banco, aviso: aviso, acciones: acc, correctas: d.w, fichas: baraja(d.w.concat(d.m)), ficha: 'word-chip gu', puesta: 'chip-built gu',
       tocar: function (w) { if (d.p[w]) suena(d.p[w]); }, bien: function () { toque(true); }, mal: function () { toque(false); }, oir: d.a ? function () { suena(d.a); } : null,
-      resuelta: function (primera) { res[k] = res[k] || {}; res[k].d = !!primera; }, seguir: cierra, saltar: function () { res[k] = res[k] || {}; res[k].d = false; cierra(); } });
-    function cierra() { var ok = !!(res[k].o && res[k].d); res[k].ok = ok; Hilo.anota(x.id, ok, x.o, x.d); ir(paso + 1); }
+      resuelta: function (primera) { res[k] = res[k] || {}; res[k].d = !!primera; }, seguir: function () { cierra(x, k); }, saltar: function () { res[k] = res[k] || {}; res[k].d = false; cierra(x, k); } });
   }
+
+  /* 🗣️ Dilo sin mirar: la frase tapada. «Me salió» cuenta como bien, salvo que haya visto la frase antes de decirla */
+  function dice(x, k) {
+    limpia(); var d = x.di; Z.append(cabecera(x));
+    Habla.dilo(Z, { pide: d.q, ritmo: 10, lineas: [{ gu: d.w.join(' ') + (/\?$/.test(d.es) ? '?' : '.'), es: d.es, audio: ruta(d.a) }], alCerrar: function (f) { apaga = f; } })
+      .then(function (r) { apaga = null; res[k] = res[k] || {}; res[k].d = r.salio && r.pistas < 3; if (r.salio) toque(true); cierra(x, k); });
+  }
+  function cierra(x, k) { var ok = !!(res[k].o && res[k].d); res[k].ok = ok; Hilo.anota(x.id, ok, x.o, x.d); ir(paso + 1); }
 
   function fin() {
     limpia(); if (!ID) { Hilo.termino(L); Seguir.borrar(CLAVE); } var bien = COLA.filter(function (x, k) { return res[k] && res[k].ok; }), mal = COLA.filter(function (x) { return bien.indexOf(x) < 0; });

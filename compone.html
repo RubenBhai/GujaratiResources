@@ -6,13 +6,13 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>Compón oraciones · Piensa en Gujarati</title>
+<title>Crea oraciones · Piensa en Gujarati</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Serif+Gujarati:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tema-compone.css">
 <link rel="stylesheet" href="tema-compone_desktop.css" media="(min-width: 1440px) and (min-height: 720px)">
 <link rel="stylesheet" href="guia_navegacion_common.css">
 </head>
-<body>
+<body class="co-compone">
 
 <nav class="nav-bar">
   <a class="nav-btn" href="#" onclick="history.back(); return false;">← Salir</a>
@@ -22,16 +22,18 @@
 </nav>
 
 <div class="wrap">
-  <span class="badge">Compón oraciones</span>
+  <span class="badge">Crea oraciones</span>
   <div class="score-pill"><span id="cuenta"></span>Aciertos: <span id="score">0</span></div>
 
   <div class="target-card">
+    <div class="co-rot" id="rotulo" hidden></div>
     <div class="target-label">Forma esta oración en gujarati</div>
     <div class="target-es" id="target-es">—</div>
   </div>
 
   <div class="build-zone empty" id="build-zone"></div>
   <div class="fi-aviso" id="feedback" role="status"></div>
+  <a class="co-repaso" id="repaso" href="#" hidden></a>
   <div class="word-bank" id="word-bank"></div>
   <div class="fi-barra" id="acciones"></div>
 </div>
@@ -43,6 +45,8 @@
 <script src="suena.js"></script>
 <script src="fichas.js"></script>
 <script src="seguir.js"></script>
+<script src="hilo.js"></script>
+<script src="habla.js"></script>
 <script src="compone.js"></script>
 
 <script src="ultima_posicion.js"></script>
