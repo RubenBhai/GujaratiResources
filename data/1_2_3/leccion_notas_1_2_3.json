@@ -26,19 +26,22 @@
           "tipo": "ejemplo",
           "gu": "આ કોણ છે?",
           "literal": "esto quién es",
-          "significado": "¿quién es este?"
+          "significado": "¿quién es este?",
+          "audio": "audios/clase_1_1/nota_1_2_3_01.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે ક્યાં રહો છો?",
           "literal": "usted dónde vive",
-          "significado": "¿dónde vive usted?"
+          "significado": "¿dónde vive usted?",
+          "audio": "audios/clase_1_1/dialogo_1_2_R_08.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે કેમ છો?",
           "literal": "usted cómo está",
-          "significado": "¿cómo está usted? (¡ya la sabías desde la 1.1.1!)"
+          "significado": "¿cómo está usted? (¡ya la sabías desde la 1.1.1!)",
+          "audio": "audios/clase_1_1/nota_1_1_3_01.mp3"
         }
       ]
     },
@@ -57,13 +60,15 @@
           "tipo": "ejemplo",
           "gu": "અમે સુરતમાં રહીએ છીએ",
           "literal": "nosotros Surat-en vivimos",
-          "significado": "vivimos en Surat → તમે ક્યાં રહો છો?"
+          "significado": "vivimos en Surat → તમે ક્યાં રહો છો?",
+          "audio": "audios/clase_1_1/dialogo_1_2_3_06.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આ મારા પતિ છે",
           "literal": "este mi esposo es",
-          "significado": "es mi esposo → આ કોણ છે?"
+          "significado": "es mi esposo → આ કોણ છે?",
+          "audio": "audios/clase_1_1/frase_1_2_R_15.mp3"
         }
       ]
     },
@@ -81,7 +86,8 @@
           "tipo": "ejemplo",
           "gu": "તમારી પાસે ક્યારે સમય છે?",
           "literal": "usted-cerca cuándo tiempo hay",
-          "significado": "¿cuándo tiene tiempo?"
+          "significado": "¿cuándo tiene tiempo?",
+          "audio": "audios/clase_1_1/nota_1_2_3_06.mp3"
         }
       ]
     },
@@ -96,19 +102,22 @@
           "tipo": "ejemplo",
           "gu": "ત્યાં",
           "literal": "ત + ય: la ત pierde su palito",
-          "significado": "allí"
+          "significado": "allí",
+          "audio": "audios/clase_1_1/audio_m_tyaa(m).mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ક્યાં",
           "literal": "ક + ય: la ક se acerca",
-          "significado": "¿dónde?"
+          "significado": "¿dónde?",
+          "audio": "audios/clase_1_1/audio_m_kyaa(m).mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "કહ્યું",
           "literal": "હ + ય: la હ cambia de forma",
-          "significado": "dijo"
+          "significado": "dijo",
+          "audio": "audios/clase_1_1/nota_1_2_3_09.mp3"
         }
       ]
     },
@@ -123,37 +132,43 @@
           "tipo": "ejemplo",
           "gu": "અંદર આવો!",
           "literal": "adentro vengan",
-          "significado": "¡adelante!, ¡pasen!"
+          "significado": "¡adelante!, ¡pasen!",
+          "audio": "audios/clase_1_1/nota_1_2_3_10.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "પરેશજી",
           "literal": "Paresh + જી",
-          "significado": "જી después del nombre muestra respeto"
+          "significado": "જી después del nombre muestra respeto",
+          "audio": "audios/clase_1_1/nota_1_2_3_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે બેસો ને",
           "literal": "usted siéntese pues",
-          "significado": "usted siéntese (ને lo hace amable)"
+          "significado": "usted siéntese (ને lo hace amable)",
+          "audio": "audios/clase_1_1/nota_1_2_3_12.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "કંઈ નહીં",
           "literal": "algo no",
-          "significado": "nada, no hace falta"
+          "significado": "nada, no hace falta",
+          "audio": "audios/clase_1_1/nota_1_2_3_13.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "સૌથી સારું",
           "literal": "el-que-más bueno",
-          "significado": "lo mejor (lleva la matra ૌ)"
+          "significado": "lo mejor (lleva la matra ૌ)",
+          "audio": "audios/clase_1_1/nota_1_2_3_14.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "બધા જમવા આવો!",
           "literal": "todos comer vengan",
-          "significado": "¡todos a comer! · બધા = todos. Palabra nueva: tiene una letra que aún no conoces, ધ. Por ahora, reconócela de oído"
+          "significado": "¡todos a comer! · બધા = todos. Palabra nueva: tiene una letra que aún no conoces, ધ. Por ahora, reconócela de oído",
+          "audio": "audios/clase_1_1/dialogo_1_2_3_13.mp3"
         }
       ]
     },

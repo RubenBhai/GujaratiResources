@@ -216,18 +216,14 @@ function crearBloqueNota(b){
     // X.X.R (Claude, 20-nov-2026): «audio» y «detalle» opcionales
     div.innerHTML =
       '<div class="gu ejemplo-gu">' + b.gu +
-        (b.audio ? ' <button type="button" class="ej-play" aria-label="Escuchar" style="margin-left:8px;width:36px;height:36px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:.9rem;vertical-align:middle">▶</button>' : '') + '</div>' +
+        (b.audio ? ' <button type="button" class="bqn-play ej-play" aria-label="Escuchar">▶</button>' : '') + '</div>' +
       (b.literal ? '<div class="ejemplo-lit">literalmente: "' + b.literal + '"</div>' : '') +
       (b.detalle ? '<div class="ejemplo-lit">' + b.detalle + '</div>' : '') +
       '<div class="ejemplo-sig">se entiende: "' + b.significado + '"</div>';
     var donde = HILO && HILO.x && HILO.x[b.gu];   // frase hecha: en qué lección se explica por dentro
     if(donde) div.append(Hilo.h('div', 'ej-donde' + (donde === 'hoy' ? ' hoy' : ''), donde === 'hoy' ? '★ Es de hoy' : '🌱 Se explica en la ' + donde));
-    if(b.audio){
-      div.querySelector('.ej-play').onclick = function(){
-        if(!window._ejAudio) window._ejAudio = new Audio();
-        window._ejAudio.pause(); window._ejAudio.src = b.audio; window._ejAudio.play().catch(function(){});
-      };
-    }
+    // 27-dic-2026 (entrega 2 del hilo): suenan todos los ejemplos; se puede tocar el ▶ o la frase
+    if(b.audio) div.querySelector('.ejemplo-gu').onclick = function(){ sonarLinea(this.querySelector('.ej-play'), b.audio); };
     nodos.push(div);
   }
   return nodos;

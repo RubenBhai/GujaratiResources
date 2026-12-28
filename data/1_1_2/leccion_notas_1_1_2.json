@@ -40,7 +40,8 @@
           "tipo": "ejemplo",
           "gu": "હું  રુબેન છું",
           "literal": "yo Rubén soy",
-          "significado": "Yo soy Rubén"
+          "significado": "Yo soy Rubén",
+          "audio": "audios/clase_1_1/nota_1_1_2_01.mp3"
         }
       ]
     },
@@ -60,13 +61,15 @@
           "tipo": "ejemplo",
           "gu": "મારો છોકરો",
           "literal": "mi niño",
-          "significado": "mi niño"
+          "significado": "mi niño",
+          "audio": "audios/clase_1_1/audio_m_maaro_chokro.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મારો મોકો",
           "literal": "mi oportunidad",
-          "significado": "mi oportunidad"
+          "significado": "mi oportunidad",
+          "audio": "audios/clase_1_1/nota_1_1_2_03.mp3"
         },
         {
           "tipo": "texto",
@@ -76,7 +79,8 @@
           "tipo": "ejemplo",
           "gu": "અમારો સહારો",
           "literal": "nuestro apoyo",
-          "significado": "nuestro apoyo"
+          "significado": "nuestro apoyo",
+          "audio": "audios/clase_1_1/nota_1_1_2_04.mp3"
         }
       ]
     },
@@ -95,7 +99,8 @@
           "tipo": "ejemplo",
           "gu": "અમારા છોકરા",
           "literal": "nuestros niños",
-          "significado": "nuestros niños"
+          "significado": "nuestros niños",
+          "audio": "audios/clase_1_1/nota_1_1_2_05.mp3"
         },
         {
           "tipo": "texto",
@@ -105,7 +110,8 @@
           "tipo": "ejemplo",
           "gu": "મારું કામ",
           "literal": "mi trabajo",
-          "significado": "mi trabajo"
+          "significado": "mi trabajo",
+          "audio": "audios/clase_1_1/nota_1_1_2_06.mp3"
         },
         {
           "tipo": "correspondencia",

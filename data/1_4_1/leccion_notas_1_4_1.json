@@ -25,25 +25,29 @@
           "tipo": "ejemplo",
           "gu": "હું આવ્યો.",
           "literal": "yo vine",
-          "significado": "vine, llegué (lo dice un hombre)"
+          "significado": "vine, llegué (lo dice un hombre)",
+          "audio": "audios/clase_1_1/nota_1_4_1_01.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હું આવી.",
           "literal": "yo vine",
-          "significado": "vine, llegué (lo dice una mujer)"
+          "significado": "vine, llegué (lo dice una mujer)",
+          "audio": "audios/clase_1_1/nota_1_4_1_02.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "બસ મોડી આવી.",
           "literal": "bus tarde vino",
-          "significado": "el bus llegó tarde · બસ es femenina"
+          "significado": "el bus llegó tarde · બસ es femenina",
+          "audio": "audios/clase_1_1/nota_1_4_1_03.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે ક્યારે આવ્યા?",
           "literal": "usted cuándo vino",
-          "significado": "¿cuándo llegó?"
+          "significado": "¿cuándo llegó?",
+          "audio": "audios/clase_1_1/nota_1_4_1_04.mp3"
         }
       ]
     },
@@ -63,19 +67,22 @@
           "tipo": "ejemplo",
           "gu": "હું બજારમાં ગઈ.",
           "literal": "yo mercado-en fui",
-          "significado": "fui al mercado (mujer)"
+          "significado": "fui al mercado (mujer)",
+          "audio": "audios/clase_1_1/nota_1_4_1_05.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "શું થયું?",
           "literal": "qué pasó",
-          "significado": "¿qué pasó?"
+          "significado": "¿qué pasó?",
+          "audio": "audios/clase_1_1/dialogo_1_2_2_05.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તે ત્યાં બેઠો.",
           "literal": "él allá se sentó",
-          "significado": "él se sentó allá"
+          "significado": "él se sentó allá",
+          "audio": "audios/clase_1_1/nota_1_4_1_07.mp3"
         }
       ]
     },
@@ -95,19 +102,22 @@
           "tipo": "ejemplo",
           "gu": "મને પાઠ ગમ્યો.",
           "literal": "a-mí lección gustó",
-          "significado": "me gustó la lección · પાઠ es masculino"
+          "significado": "me gustó la lección · પાઠ es masculino",
+          "audio": "audios/clase_1_1/nota_1_4_1_08.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને વાત ગમી.",
           "literal": "a-mí plática gustó",
-          "significado": "me gustó la plática · વાત es femenina"
+          "significado": "me gustó la plática · વાત es femenina",
+          "audio": "audios/clase_1_1/nota_1_4_1_09.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને સમય મળ્યો.",
           "literal": "a-mí tiempo se-dio",
-          "significado": "tuve tiempo"
+          "significado": "tuve tiempo",
+          "audio": "audios/clase_1_1/nota_1_4_1_10.mp3"
         }
       ]
     },
@@ -126,19 +136,22 @@
           "tipo": "ejemplo",
           "gu": "હું થાકી ગઈ.",
           "literal": "yo cansando fui",
-          "significado": "me cansé (mujer)"
+          "significado": "me cansé (mujer)",
+          "audio": "audios/clase_1_1/nota_1_4_1_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હું ભૂલી ગયો.",
           "literal": "yo olvidando fui",
-          "significado": "se me olvidó (hombre)"
+          "significado": "se me olvidó (hombre)",
+          "audio": "audios/clase_1_1/nota_1_4_1_12.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તે સમજી ગયા.",
           "literal": "él entendiendo fue",
-          "significado": "ya entendió (con respeto)"
+          "significado": "ya entendió (con respeto)",
+          "audio": "audios/clase_1_1/nota_1_4_1_13.mp3"
         }
       ]
     },
@@ -156,25 +169,29 @@
           "tipo": "ejemplo",
           "gu": "ઘરે કોણ છે?",
           "literal": "casa-en quién está",
-          "significado": "¿quién está en casa?"
+          "significado": "¿quién está en casa?",
+          "audio": "audios/clase_1_1/nota_1_4_1_14.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ઘરમાં કોણ કોણ છે?",
           "literal": "casa-dentro quién quién está",
-          "significado": "¿quiénes viven en la casa? (para preguntar por la familia)"
+          "significado": "¿quiénes viven en la casa? (para preguntar por la familia)",
+          "audio": "audios/clase_1_1/nota_1_4_1_15.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમારા પતિ ઘરે છે?",
           "literal": "su esposo casa-en está",
-          "significado": "¿su esposo está en casa?"
+          "significado": "¿su esposo está en casa?",
+          "audio": "audios/clase_1_1/nota_1_4_1_16.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હું ગયા અઠવાડિયે આવ્યો હતો.",
           "literal": "yo pasada semana vine estaba",
-          "significado": "vine la semana pasada (para la revisita; una mujer: આવી હતી) · ગયા = pasada · con હતો se oye más natural para algo de hace días"
+          "significado": "vine la semana pasada (para la revisita; una mujer: આવી હતી) · ગયા = pasada · con હતો se oye más natural para algo de hace días",
+          "audio": "audios/clase_1_1/nota_1_4_1_17.mp3"
         }
       ]
     },
@@ -192,25 +209,29 @@
           "tipo": "ejemplo",
           "gu": "એક મિનિટ, આવું છું!",
           "literal": "un minuto, vengo",
-          "significado": "¡un momento, ya voy!"
+          "significado": "¡un momento, ya voy!",
+          "audio": "audios/clase_1_1/dialogo_1_4_1_02.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "કંઈ વાંધો નહિ.",
           "literal": "nada problema no",
-          "significado": "no hay problema"
+          "significado": "no hay problema",
+          "audio": "audios/clase_1_1/nota_1_4_1_19.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે ઝડપથી શીખો છો!",
           "literal": "usted rápido aprende",
-          "significado": "¡usted aprende rápido!"
+          "significado": "¡usted aprende rápido!",
+          "audio": "audios/clase_1_1/nota_1_4_1_20.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ઠીક છે!",
           "literal": "bien está",
-          "significado": "¡está bien!"
+          "significado": "¡está bien!",
+          "audio": "audios/clase_1_1/nota_1_4_1_21.mp3"
         }
       ]
     },

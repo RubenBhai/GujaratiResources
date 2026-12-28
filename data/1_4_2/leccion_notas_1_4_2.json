@@ -26,25 +26,29 @@
           "tipo": "ejemplo",
           "gu": "મેં પાઠ વાંચ્યો.",
           "literal": "yo-por lección leí",
-          "significado": "leí la lección · પાઠ es masculino"
+          "significado": "leí la lección · પાઠ es masculino",
+          "audio": "audios/clase_1_1/nota_1_4_R_03.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મનિષાએ કલમ બતાવી.",
           "literal": "Manisha-por versículo mostró",
-          "significado": "Manisha mostró el versículo · કલમ es femenina"
+          "significado": "Manisha mostró el versículo · કલમ es femenina",
+          "audio": "audios/clase_1_1/nota_1_4_2_02.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે શું વાંચ્યું?",
           "literal": "usted qué leyó",
-          "significado": "¿qué leyó? · sin cosa conocida, va en neutro"
+          "significado": "¿qué leyó? · sin cosa conocida, va en neutro",
+          "audio": "audios/clase_1_1/nota_1_4_2_03.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ભરતે દરવાજો ખોલ્યો.",
           "literal": "Bharat-por puerta abrió",
-          "significado": "Bharat abrió la puerta · દરવાજો es masculino"
+          "significado": "Bharat abrió la puerta · દરવાજો es masculino",
+          "audio": "audios/clase_1_1/nota_1_4_2_04.mp3"
         }
       ]
     },
@@ -64,19 +68,22 @@
           "tipo": "ejemplo",
           "gu": "મેં કહ્યું.",
           "literal": "yo-por dije",
-          "significado": "dije (lo dice un hombre o una mujer)"
+          "significado": "dije (lo dice un hombre o una mujer)",
+          "audio": "audios/clase_1_1/nota_1_4_2_05.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આપણે ચા પીધી.",
           "literal": "nosotros té bebimos",
-          "significado": "nos tomamos el té · ચા es femenina"
+          "significado": "nos tomamos el té · ચા es femenina",
+          "audio": "audios/clase_1_1/nota_1_4_2_06.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તેણે શું કર્યું?",
           "literal": "él-por qué hizo",
-          "significado": "¿qué hizo?"
+          "significado": "¿qué hizo?",
+          "audio": "audios/clase_1_1/nota_1_4_2_07.mp3"
         }
       ]
     },
@@ -95,19 +102,22 @@
           "tipo": "ejemplo",
           "gu": "ભરત આવ્યો.",
           "literal": "Bharat vino",
-          "significado": "Bharat llegó · sin cosa"
+          "significado": "Bharat llegó · sin cosa",
+          "audio": "audios/clase_1_1/nota_1_4_2_08.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ભરતે કહ્યું.",
           "literal": "Bharat-por dijo",
-          "significado": "Bharat dijo · con cosa"
+          "significado": "Bharat dijo · con cosa",
+          "audio": "audios/clase_1_1/nota_1_4_2_09.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હું સમજી ગઈ.",
           "literal": "yo entendiendo fui",
-          "significado": "ya entendí (mujer) · sin -એ"
+          "significado": "ya entendí (mujer) · sin -એ",
+          "audio": "audios/clase_1_1/nota_1_4_2_10.mp3"
         }
       ]
     },
@@ -127,25 +137,29 @@
           "tipo": "ejemplo",
           "gu": "તમે પત્રિકા વાંચી?",
           "literal": "usted tratado leyó",
-          "significado": "¿leyó el tratado? · પત્રિકા es femenina"
+          "significado": "¿leyó el tratado? · પત્રિકા es femenina",
+          "audio": "audios/clase_1_1/nota_1_4_2_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મેં ગયા અઠવાડિયે તમને એક પત્રિકા આપી હતી.",
           "literal": "yo-por pasada semana a-usted un tratado di estaba",
-          "significado": "la semana pasada le di un tratado (para la revisita) · પત્રિકા es femenina: આપી · con હતી, como el આવ્યો હતો de la 1.4.1, se oye más natural para algo de hace días"
+          "significado": "la semana pasada le di un tratado (para la revisita) · પત્રિકા es femenina: આપી · con હતી, como el આવ્યો હતો de la 1.4.1, se oye más natural para algo de hace días",
+          "audio": "audios/clase_1_1/nota_1_4_2_12.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "જુઓ, ઈસુએ શું કહ્યું.",
           "literal": "mire, Jesús-por qué dijo",
-          "significado": "mire lo que dijo Jesús"
+          "significado": "mire lo que dijo Jesús",
+          "audio": "audios/clase_1_1/nota_1_4_2_13.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આનો અર્થ શું થાય?",
           "literal": "de-esto significado qué sucede",
-          "significado": "¿qué significa esto?"
+          "significado": "¿qué significa esto?",
+          "audio": "audios/clase_1_1/nota_1_4_2_14.mp3"
         }
       ]
     },
@@ -161,25 +175,29 @@
           "tipo": "ejemplo",
           "gu": "આ મારા પતિ છે.",
           "literal": "este mi esposo es",
-          "significado": "este es mi esposo"
+          "significado": "este es mi esposo",
+          "audio": "audios/clase_1_1/frase_1_2_R_15.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમને મળીને ઘણો આનંદ થયો.",
           "literal": "a-usted conociendo mucha alegría pasó",
-          "significado": "mucho gusto en conocerlo"
+          "significado": "mucho gusto en conocerlo",
+          "audio": "audios/clase_1_1/nota_1_4_2_16.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને પણ.",
           "literal": "a-mí también",
-          "significado": "igualmente"
+          "significado": "igualmente",
+          "audio": "audios/clase_1_1/nota_1_4_2_17.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હા, જરૂર!",
           "literal": "sí, seguro",
-          "significado": "¡sí, claro!"
+          "significado": "¡sí, claro!",
+          "audio": "audios/clase_1_1/dialogo_1_2_2_08.mp3"
         }
       ]
     },

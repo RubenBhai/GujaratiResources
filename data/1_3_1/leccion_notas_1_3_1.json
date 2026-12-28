@@ -25,19 +25,22 @@
           "tipo": "ejemplo",
           "gu": "મને આ ગીત ગમે છે.",
           "literal": "a mí esta canción gusta",
-          "significado": "me gusta esta canción"
+          "significado": "me gusta esta canción",
+          "audio": "audios/clase_1_1/nota_1_3_R_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમને આ બાગ ગમે છે?",
           "literal": "a usted este jardín gusta",
-          "significado": "¿le gusta este jardín?"
+          "significado": "¿le gusta este jardín?",
+          "audio": "audios/clase_1_1/nota_1_3_1_02.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "સીમાને ત્યાંના લોકો ગમે છે.",
           "literal": "a Seema de-allá gente gusta",
-          "significado": "a Seema le gusta la gente de allá"
+          "significado": "a Seema le gusta la gente de allá",
+          "audio": "audios/clase_1_1/nota_1_3_1_03.mp3"
         }
       ]
     },
@@ -56,19 +59,22 @@
           "tipo": "ejemplo",
           "gu": "મને આ બાગ ગમતો નથી.",
           "literal": "a mí este jardín no gusta (él)",
-          "significado": "no me gusta este jardín"
+          "significado": "no me gusta este jardín",
+          "audio": "audios/clase_1_1/nota_1_3_1_04.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને આ જગ્યા ગમતી નથી.",
           "literal": "a mí este lugar no gusta (ella)",
-          "significado": "no me gusta este lugar"
+          "significado": "no me gusta este lugar",
+          "audio": "audios/clase_1_1/nota_1_3_1_05.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને આ ગીત ગમતું નથી.",
           "literal": "a mí esta canción no gusta (eso)",
-          "significado": "no me gusta esta canción"
+          "significado": "no me gusta esta canción",
+          "audio": "audios/clase_1_1/nota_1_3_1_06.mp3"
         }
       ]
     },
@@ -87,13 +93,15 @@
           "tipo": "ejemplo",
           "gu": "તમને શું લાગે છે?",
           "literal": "a usted qué parece",
-          "significado": "¿qué le parece?"
+          "significado": "¿qué le parece?",
+          "audio": "audios/clase_1_1/nota_1_3_1_07.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને લાગે છે કે તે સાચું છે.",
           "literal": "a mí parece que eso verdadero es",
-          "significado": "creo que es verdad"
+          "significado": "creo que es verdad",
+          "audio": "audios/clase_1_1/nota_1_3_1_08.mp3"
         }
       ]
     },
@@ -112,19 +120,22 @@
           "tipo": "ejemplo",
           "gu": "મને ખબર છે.",
           "literal": "a mí noticia hay",
-          "significado": "lo sé"
+          "significado": "lo sé",
+          "audio": "audios/clase_1_1/nota_1_3_1_09.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને ખબર નથી.",
           "literal": "a mí noticia no hay",
-          "significado": "no sé"
+          "significado": "no sé",
+          "audio": "audios/clase_1_1/nota_1_3_1_10.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમને ખબર છે?",
           "literal": "a usted noticia hay",
-          "significado": "¿usted sabe?"
+          "significado": "¿usted sabe?",
+          "audio": "audios/cualva/cv_khabar_avade_e2.mp3"
         }
       ]
     },
@@ -143,31 +154,36 @@
           "tipo": "ejemplo",
           "gu": "કૃપા કરીને",
           "literal": "favor haciendo",
-          "significado": "por favor"
+          "significado": "por favor",
+          "audio": "audios/clase_1_1/nota_1_3_1_12.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "સાચું કહું તો",
           "literal": "verdad si digo",
-          "significado": "para serle sincera"
+          "significado": "para serle sincera",
+          "audio": "audios/clase_1_1/nota_1_3_1_13.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને ગમશે!",
           "literal": "a mí gustará",
-          "significado": "¡me gustaría!"
+          "significado": "¡me gustaría!",
+          "audio": "audios/clase_1_1/nota_1_3_1_14.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "પૂછીને તમને કહીશ",
           "literal": "tras preguntar, a usted diré",
-          "significado": "le pregunto y le aviso · -ીને = «después de…»"
+          "significado": "le pregunto y le aviso · -ીને = «después de…»",
+          "audio": "audios/clase_1_1/nota_1_3_1_15.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ત્યાંના લોકો",
           "literal": "de-allá gente",
-          "significado": "la gente de allá · -ના = «de»"
+          "significado": "la gente de allá · -ના = «de»",
+          "audio": "audios/clase_1_1/nota_1_3_1_16.mp3"
         }
       ]
     },

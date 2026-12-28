@@ -29,13 +29,15 @@
           "tipo": "ejemplo",
           "gu": "તમે કેમ છો?",
           "literal": "usted cómo está",
-          "significado": "¿cómo está usted?"
+          "significado": "¿cómo está usted?",
+          "audio": "audios/clase_1_1/nota_1_1_3_01.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તારી ઉંમર શું છે?",
           "literal": "tu edad qué es",
-          "significado": "¿qué edad tienes?"
+          "significado": "¿qué edad tienes?",
+          "audio": "audios/clase_1_1/audio_m_taarii_u(m)mar_shu(m)_chhe.mp3"
         }
       ]
     },
@@ -54,19 +56,22 @@
           "tipo": "ejemplo",
           "gu": "મારો છોકરો",
           "literal": "mi niño",
-          "significado": "mi hijo"
+          "significado": "mi hijo",
+          "audio": "audios/clase_1_1/audio_m_maaro_chokro.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મારી છોકરી",
           "literal": "mi niña",
-          "significado": "mi hija"
+          "significado": "mi hija",
+          "audio": "audios/clase_1_1/audio_m_maarii_chokrii.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મારું નામ",
           "literal": "mi nombre",
-          "significado": "mi nombre"
+          "significado": "mi nombre",
+          "audio": "audios/clase_1_1/nota_1_1_3_05.mp3"
         }
       ]
     },
@@ -85,7 +90,8 @@
           "tipo": "ejemplo",
           "gu": "તેની ઉંમર છ છે",
           "literal": "su edad seis es",
-          "significado": "tiene seis años"
+          "significado": "tiene seis años",
+          "audio": "audios/clase_1_1/dialogo_1_1_3_10.mp3"
         }
       ]
     },
@@ -109,13 +115,15 @@
           "tipo": "ejemplo",
           "gu": "રોહનની ઉંમર",
           "literal": "Rohan-de edad",
-          "significado": "la edad de Rohan"
+          "significado": "la edad de Rohan",
+          "audio": "audios/clase_1_1/nota_1_1_3_07.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "શહેરનો રસ્તો",
           "literal": "ciudad-de camino",
-          "significado": "el camino de la ciudad"
+          "significado": "el camino de la ciudad",
+          "audio": "audios/clase_1_1/nota_1_1_3_08.mp3"
         }
       ]
     },
@@ -134,13 +142,15 @@
           "tipo": "ejemplo",
           "gu": "નાનો છોકરો",
           "literal": "pequeño niño",
-          "significado": "el niño pequeño"
+          "significado": "el niño pequeño",
+          "audio": "audios/clase_1_1/nota_1_1_3_09.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "નાની છોકરી",
           "literal": "pequeña niña",
-          "significado": "la niña pequeña"
+          "significado": "la niña pequeña",
+          "audio": "audios/clase_1_1/nota_1_1_3_10.mp3"
         }
       ]
     },

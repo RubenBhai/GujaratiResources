@@ -23,13 +23,15 @@
           "tipo": "ejemplo",
           "gu": "આ મારા પતિ છે",
           "literal": "este mi esposo es",
-          "significado": "este es mi esposo"
+          "significado": "este es mi esposo",
+          "audio": "audios/clase_1_1/frase_1_2_R_15.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આ મારો છોકરો છે",
           "literal": "este mi niño es",
-          "significado": "este es mi hijo (sin forma de respeto)"
+          "significado": "este es mi hijo (sin forma de respeto)",
+          "audio": "audios/clase_1_1/audio_m_aa_maaro_chokro_chhe.mp3"
         }
       ]
     },
@@ -48,19 +50,22 @@
           "tipo": "ejemplo",
           "gu": "હું નોકરી કરું છું",
           "literal": "yo empleo hago estoy",
-          "significado": "yo tengo un empleo (trabajo)"
+          "significado": "yo tengo un empleo (trabajo)",
+          "audio": "audios/clase_1_1/nota_1_2_1_03.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે શું કામ કરો છો?",
           "literal": "usted qué trabajo hace está",
-          "significado": "¿en qué trabaja usted?"
+          "significado": "¿en qué trabaja usted?",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_05.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "પરેશ નોકરી કરે છે",
           "literal": "Paresh empleo hace está",
-          "significado": "Paresh tiene un empleo"
+          "significado": "Paresh tiene un empleo",
+          "audio": "audios/clase_1_1/nota_1_2_1_05.mp3"
         }
       ]
     },
@@ -81,13 +86,15 @@
           "tipo": "ejemplo",
           "gu": "મારા પતિ પણ",
           "literal": "mi esposo también",
-          "significado": "mi esposo también"
+          "significado": "mi esposo también",
+          "audio": "audios/clase_1_1/nota_1_2_1_06.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હમણાં નહીં, પણ પછી",
           "literal": "ahora no, pero después",
-          "significado": "ahora no, pero después"
+          "significado": "ahora no, pero después",
+          "audio": "audios/clase_1_1/nota_1_2_1_07.mp3"
         },
         {
           "tipo": "texto",
@@ -97,19 +104,22 @@
           "tipo": "ejemplo",
           "gu": "કોઈ પણ નોકરી",
           "literal": "cualquier empleo",
-          "significado": "cualquier trabajo"
+          "significado": "cualquier trabajo",
+          "audio": "audios/clase_1_1/nota_1_2_1_08.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હું કોઈ પણ કામ કરું છું",
           "literal": "yo cualquier trabajo hago estoy",
-          "significado": "hago cualquier trabajo"
+          "significado": "hago cualquier trabajo",
+          "audio": "audios/clase_1_1/nota_1_2_1_09.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને કોઈ પણ કામ આપો",
           "literal": "a mí cualquier trabajo dé",
-          "significado": "deme cualquier trabajo"
+          "significado": "deme cualquier trabajo",
+          "audio": "audios/clase_1_1/nota_1_2_1_10.mp3"
         }
       ]
     },
@@ -124,25 +134,29 @@
           "tipo": "ejemplo",
           "gu": "આવો!",
           "literal": "vengan",
-          "significado": "¡pase! / ¡pasen!"
+          "significado": "¡pase! / ¡pasen!",
+          "audio": "audios/clase_1_1/nota_1_2_1_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આવો ને!",
           "literal": "vengan pues",
-          "significado": "¡pasen, pues! (ને lo hace más cálido, como «anda»)"
+          "significado": "¡pasen, pues! (ને lo hace más cálido, como «anda»)",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "શું વાત છે!",
           "literal": "qué asunto es",
-          "significado": "¡no me digas! / ¡qué coincidencia!"
+          "significado": "¡no me digas! / ¡qué coincidencia!",
+          "audio": "audios/clase_1_1/nota_1_2_1_13.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હા, સારું",
           "literal": "sí, bien",
-          "significado": "sí, está bien"
+          "significado": "sí, está bien",
+          "audio": "audios/clase_1_1/dialogo_1_2_1_13.mp3"
         }
       ]
     },

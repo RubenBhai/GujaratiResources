@@ -25,19 +25,22 @@
           "tipo": "ejemplo",
           "gu": "સીમાએ મને કહ્યું કે તમે આવશો.",
           "literal": "Seema-por a-mí dijo que usted vendrá",
-          "significado": "Seema me dijo que usted vendría"
+          "significado": "Seema me dijo que usted vendría",
+          "audio": "audios/clase_1_1/nota_1_4_3_01.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને લાગે છે કે હું પણ પ્રાર્થના કરીશ.",
           "literal": "a-mí parece que yo también oración haré",
-          "significado": "creo que yo también voy a orar"
+          "significado": "creo que yo también voy a orar",
+          "audio": "audios/clase_1_1/dialogo_1_4_3_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "મને ખબર નહોતી કે યહોવા મારી પ્રાર્થના સાંભળે છે.",
           "literal": "a-mí noticia no-estaba que Jehová mi oración escucha",
-          "significado": "no sabía que Jehová escucha mi oración"
+          "significado": "no sabía que Jehová escucha mi oración",
+          "audio": "audios/clase_1_1/nota_1_4_3_03.mp3"
         }
       ]
     },
@@ -56,13 +59,15 @@
           "tipo": "ejemplo",
           "gu": "ભરતે કહ્યું કે તે પ્રાર્થના કરશે.",
           "literal": "Bharat-por dijo que él oración hará",
-          "significado": "Bharat dijo que oraría"
+          "significado": "Bharat dijo que oraría",
+          "audio": "audios/clase_1_1/nota_1_4_3_04.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "પરેશભાઈએ કહ્યું કે તે શનિવારે ફરી આવશે.",
           "literal": "Paresh-por dijo que él sábado otra-vez vendrá",
-          "significado": "Paresh dijo que volvería el sábado"
+          "significado": "Paresh dijo que volvería el sábado",
+          "audio": "audios/clase_1_1/nota_1_4_3_05.mp3"
         }
       ]
     },
@@ -80,25 +85,29 @@
           "tipo": "ejemplo",
           "gu": "ચા પીશો કે કૉફી?",
           "literal": "té beberá o café",
-          "significado": "¿toma té o café?"
+          "significado": "¿toma té o café?",
+          "audio": "audios/clase_1_1/dialogo_1_4_3_12.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આજે કે કાલે?",
           "literal": "hoy o mañana",
-          "significado": "¿hoy o mañana?"
+          "significado": "¿hoy o mañana?",
+          "audio": "audios/clase_1_1/nota_1_4_3_07.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે?",
           "literal": "(pregunta) Dios de-verdad oración escucha",
-          "significado": "¿de verdad Dios escucha las oraciones?"
+          "significado": "¿de verdad Dios escucha las oraciones?",
+          "audio": "audios/clase_1_1/dialogo_1_4_3_05.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "ભરતે પૂછ્યું કે શું ઈશ્વર ખરેખર પ્રાર્થના સાંભળે છે.",
           "literal": "Bharat-por preguntó que (pregunta) Dios de-verdad oración escucha",
-          "significado": "Bharat preguntó si de verdad Dios escucha las oraciones · la pregunta también queda como se dijo"
+          "significado": "Bharat preguntó si de verdad Dios escucha las oraciones · la pregunta también queda como se dijo",
+          "audio": "audios/clase_1_1/nota_1_4_3_09.mp3"
         }
       ]
     },
@@ -116,19 +125,22 @@
           "tipo": "ejemplo",
           "gu": "બાઇબલમાં લખ્યું છે કે…",
           "literal": "Biblia-en escrito está que",
-          "significado": "en la Biblia está escrito que…"
+          "significado": "en la Biblia está escrito que…",
+          "audio": "audios/clase_1_1/nota_1_4_3_10.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમને શું લાગે છે?",
           "literal": "a-usted qué parece",
-          "significado": "¿qué le parece? (1.3.1)"
+          "significado": "¿qué le parece? (1.3.1)",
+          "audio": "audios/clase_1_1/nota_1_3_1_07.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "શું તમને ખબર છે કે ઈશ્વરનું નામ યહોવા છે?",
           "literal": "(pregunta) a-usted noticia está que de-Dios nombre Jehová es",
-          "significado": "¿sabe usted que el nombre de Dios es Jehová?"
+          "significado": "¿sabe usted que el nombre de Dios es Jehová?",
+          "audio": "audios/clase_1_1/nota_1_4_3_12.mp3"
         }
       ]
     },
@@ -146,19 +158,22 @@
           "tipo": "ejemplo",
           "gu": "મને ખબર નહોતી.",
           "literal": "a-mí noticia no-estaba",
-          "significado": "no sabía"
+          "significado": "no sabía",
+          "audio": "audios/clase_1_1/nota_1_4_3_13.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હા, ચોક્કસ!",
           "literal": "sí, seguro",
-          "significado": "¡sí, claro!"
+          "significado": "¡sí, claro!",
+          "audio": "audios/clase_1_1/nota_1_4_3_14.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હા, જરૂર આવીશ!",
           "literal": "sí, seguro vendré",
-          "significado": "¡sí, claro que vengo!"
+          "significado": "¡sí, claro que vengo!",
+          "audio": "audios/clase_1_1/dialogo_1_3_2_15.mp3"
         }
       ]
     },

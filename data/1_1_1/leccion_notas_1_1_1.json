@@ -66,7 +66,8 @@
           "tipo": "ejemplo",
           "gu": "ઓછો છે",
           "literal": "poco es",
-          "significado": "es poco"
+          "significado": "es poco",
+          "audio": "audios/clase_1_1/nota_1_1_1_01.mp3"
         },
         {
           "tipo": "texto",
@@ -76,7 +77,8 @@
           "tipo": "ejemplo",
           "gu": "કામ છે",
           "literal": "trabajo hay",
-          "significado": "hay trabajo"
+          "significado": "hay trabajo",
+          "audio": "audios/clase_1_1/nota_1_1_1_02.mp3"
         },
         {
           "tipo": "correspondencia",
@@ -129,13 +131,15 @@
           "tipo": "ejemplo",
           "gu": "આ કાકા છે",
           "literal": "este tío paterno es",
-          "significado": "este es el tío paterno"
+          "significado": "este es el tío paterno",
+          "audio": "audios/clase_1_1/audio_aa_kaakaa_chhe.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "એ મોકો છે",
           "literal": "esa oportunidad es",
-          "significado": "esa es una oportunidad"
+          "significado": "esa es una oportunidad",
+          "audio": "audios/clase_1_1/audio_e_moko_chhe.mp3"
         }
       ]
     },

@@ -26,25 +26,29 @@
           "tipo": "ejemplo",
           "gu": "હું આવીશ.",
           "literal": "yo vendré",
-          "significado": "voy a venir"
+          "significado": "voy a venir",
+          "audio": "audios/clase_1_1/nota_1_3_2_01.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આપણે આવીશું.",
           "literal": "nosotros vendremos",
-          "significado": "vamos a venir"
+          "significado": "vamos a venir",
+          "audio": "audios/clase_1_1/nota_1_3_2_02.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે આવશો.",
           "literal": "usted vendrá",
-          "significado": "usted va a venir"
+          "significado": "usted va a venir",
+          "audio": "audios/clase_1_1/audio_m_tame_aavsho.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તેઓ આવશે.",
           "literal": "ellos vendrán",
-          "significado": "van a venir"
+          "significado": "van a venir",
+          "audio": "audios/clase_1_1/nota_1_3_2_04.mp3"
         }
       ]
     },
@@ -63,25 +67,29 @@
           "tipo": "ejemplo",
           "gu": "હું નહિ આવું.",
           "literal": "yo no vengo",
-          "significado": "no voy a venir"
+          "significado": "no voy a venir",
+          "audio": "audios/clase_1_1/nota_1_3_2_05.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તે નહિ આવે.",
           "literal": "él no viene",
-          "significado": "no va a venir"
+          "significado": "no va a venir",
+          "audio": "audios/clase_1_1/nota_1_3_2_06.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "વધારે સમય નહિ લાગે.",
           "literal": "más tiempo no toma",
-          "significado": "no va a tomar mucho tiempo"
+          "significado": "no va a tomar mucho tiempo",
+          "audio": "audios/clase_1_1/nota_1_3_2_07.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તે આવશે નહિ.",
           "literal": "él vendrá no",
-          "significado": "no va a venir (así se escribe en la Biblia)"
+          "significado": "no va a venir (así se escribe en la Biblia)",
+          "audio": "audios/clase_1_1/nota_1_3_2_08.mp3"
         }
       ]
     },
@@ -100,25 +108,29 @@
           "tipo": "ejemplo",
           "gu": "હું જોઈશ.",
           "literal": "yo veré",
-          "significado": "voy a ver"
+          "significado": "voy a ver",
+          "audio": "audios/clase_1_1/nota_1_3_2_09.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આપણે જોઈશું.",
           "literal": "nosotros veremos",
-          "significado": "vamos a ver"
+          "significado": "vamos a ver",
+          "audio": "audios/clase_1_1/nota_1_3_2_10.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે જોશો.",
           "literal": "usted verá",
-          "significado": "usted va a ver"
+          "significado": "usted va a ver",
+          "audio": "audios/clase_1_1/nota_1_3_2_11.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "હું જઈશ.",
           "literal": "yo iré",
-          "significado": "voy a ir"
+          "significado": "voy a ir",
+          "audio": "audios/clase_1_1/nota_1_3_2_12.mp3"
         }
       ]
     },
@@ -136,19 +148,22 @@
           "tipo": "ejemplo",
           "gu": "થોડું ધીરે બોલશો?",
           "literal": "un poco despacio hablará",
-          "significado": "¿podría hablar un poco más despacio?"
+          "significado": "¿podría hablar un poco más despacio?",
+          "audio": "audios/clase_1_1/nota_1_3_2_13.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમારો નંબર આપશો?",
           "literal": "su número dará",
-          "significado": "¿me da su número?"
+          "significado": "¿me da su número?",
+          "audio": "audios/pfd/pfd_t1_d1_12.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "તમે આ કલમ વાંચશો?",
           "literal": "usted este versículo leerá",
-          "significado": "¿podría leer este versículo?"
+          "significado": "¿podría leer este versículo?",
+          "audio": "audios/clase_1_1/nota_1_3_2_15.mp3"
         }
       ]
     },
@@ -167,31 +182,36 @@
           "tipo": "ejemplo",
           "gu": "તમને ચાલશે?",
           "literal": "a usted andará",
-          "significado": "¿le parece bien?"
+          "significado": "¿le parece bien?",
+          "audio": "audios/clase_1_1/nota_1_3_2_16.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "વાંધો નહિ",
           "literal": "objeción no",
-          "significado": "no hay problema"
+          "significado": "no hay problema",
+          "audio": "audios/clase_1_1/nota_1_3_2_17.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "જરૂર પડે તો",
           "literal": "necesidad cae si",
-          "significado": "si hace falta"
+          "significado": "si hace falta",
+          "audio": "audios/clase_1_1/nota_1_3_2_18.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આ લો",
           "literal": "esto tome",
-          "significado": "aquí tiene"
+          "significado": "aquí tiene",
+          "audio": "audios/clase_1_1/nota_1_3_2_19.mp3"
         },
         {
           "tipo": "ejemplo",
           "gu": "આવશો ને?",
           "literal": "vendrá, ¿no?",
-          "significado": "¿verdad que viene? · ને? al final pide un «sí»"
+          "significado": "¿verdad que viene? · ને? al final pide un «sí»",
+          "audio": "audios/clase_1_1/nota_1_3_2_20.mp3"
         }
       ]
     },

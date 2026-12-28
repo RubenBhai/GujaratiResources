@@ -119,3 +119,5 @@ h1 { font-family:'Fraunces',serif; font-size:1.7rem; text-align:center; line-hei
 .ya-de span { display:block; margin-top:3px; }
 .ej-donde { width:fit-content; margin:8px auto 0; font-size:.86rem; font-weight:700; color:#E2D2F5; background:rgba(185,154,217,.16); border:1px solid rgba(185,154,217,.45); border-radius:999px; padding:3px 12px; }
 .ej-donde.hoy { color:#F0D9A8; background:rgba(184,134,61,.2); border-color:var(--saffron); }
+.ej-play { width:44px; height:44px; margin-left:8px; vertical-align:middle; }   /* el ▶ de cada ejemplo (entrega 2 del hilo) */
+.ejemplo-gu:has(.ej-play) { cursor:pointer; }
