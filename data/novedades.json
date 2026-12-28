@@ -1,15 +1,24 @@
 {
  "entregas": [
   {
-   "v": 143,
-   "f": "2026-12-27",
-   "titulo": "¿Cómo suena?",
+   "v": 154,
+   "f": "2026-12-28",
+   "titulo": "Dilo sin mirar",
    "aviso": {
-    "t": "¿Cómo suena?",
-    "s": "Ahora lo dice al lado de cada frase. Míralo en un minuto.",
-    "h": "recorrido.html#suena"
+    "t": "Lo más nuevo: dilo sin mirar",
+    "s": "Míralo y óyelo en 2 minutos.",
+    "h": "recorrido.html#idea",
+    "antes_de": 141,
+    "t0": "Todo lo nuevo",
+    "s0": "Míralo y óyelo en 11 minutos.",
+    "h0": "recorrido.html"
    },
    "general": [
+    {
+     "i": "✨",
+     "q": "El recorrido con voz, al día: siete temas nuevos en 2 minutos, para que hables sin mirar.",
+     "h": "recorrido.html#idea"
+    },
     {
      "i": "🧱",
      "q": "29 bloques nuevos, con frases como «volverle a uno el alma al cuerpo», y 20 ejemplos más.",
@@ -79,7 +88,20 @@
      "i": "⭐",
      "q": "Cada lección tiene su idea: al llegar a las notas ves qué vas a poder decir hoy y dónde ya lo dijiste. Y al terminar, lo que ya puedes decir.",
      "h": "leccion_notas.html?leccion=1.3.2"
-    },
+    }
+   ],
+   "lecciones": []
+  },
+  {
+   "v": 143,
+   "f": "2026-12-27",
+   "titulo": "¿Cómo suena?",
+   "aviso": {
+    "t": "¿Cómo suena?",
+    "s": "Ahora lo dice al lado de cada frase. Míralo en un minuto.",
+    "h": "recorrido.html#suena"
+   },
+   "general": [
     {
      "i": "👄",
      "q": "Todo el gujarati dice cómo suena, escrito como lo leerías en español. Si no lo quieres ver, lo escondes con 👄.",
@@ -140,7 +162,7 @@
    "general": [
     {
      "i": "✨",
-     "q": "Todo lo nuevo, en diapositivas con voz: 33 temas en 9 minutos. Puedes ir directo al que quieras.",
+     "q": "Todo lo nuevo, en diapositivas con voz: 41 temas en 11 minutos. Puedes ir directo al que quieras.",
      "h": "recorrido.html"
     },
     {

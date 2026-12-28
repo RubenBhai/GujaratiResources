@@ -32,7 +32,7 @@
   var av = document.getElementById('novedades');
   if (av) cargar().then(function (d) {
     var e = d.entregas[0]; if (!e || +(leer('novedades_vista') || 0) >= e.v) return;
-    if (e.aviso) return aviso(e, e.aviso.h, e.aviso.t, e.aviso.s);   // 26-dic-2026: el recorrido «Todo lo nuevo» se le ofrece a todos, también a quien perdió su progreso
+    if (e.aviso) { var w = e.aviso, n0 = w.antes_de && +(leer('novedades_vista') || 0) < w.antes_de; return aviso(e, n0 ? w.h0 : w.h, n0 ? w.t0 : w.t, n0 ? w.s0 : w.s); }   // el recorrido se le ofrece a todos, también a quien perdió su progreso; a quien ya se le ofreció, solo lo nuevo (28-dic)
     if (!leer('ultima_posicion') && !(P && e.lecciones.some(function (x) { return P.completa(x.l); }))) return;   // quien empieza hoy no necesita saber qué cambió
     var n = e.lecciones.filter(function (x) { return toca(x.l); }).length;
     aviso(e, 'novedades.html', 'Mejoramos las lecciones', n > 1 ? 'Hay algo nuevo en ' + n + ' lecciones que ya estudiaste.' : 'Mira qué cambió. Tu progreso sigue igual.');

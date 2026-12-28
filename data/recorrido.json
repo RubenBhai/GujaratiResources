@@ -1,7 +1,7 @@
 {
- "v": 143,
- "visto": "lento",
- "f": "2026-12-27",
+ "v": 154,
+ "visto": "firme",
+ "f": "2026-12-28",
  "titulo": "Todo lo nuevo",
  "slides": [
   {
@@ -423,7 +423,7 @@
      "img": "su5",
      "foco": [
       2.6,
-      52.6,
+      52.4,
       94.9,
       13.2
      ]
@@ -448,10 +448,10 @@
      "fin": 3.88,
      "img": "su6",
      "foco": [
-      8.4,
-      6.6,
-      33.8,
-      7.4
+      11,
+      6.5,
+      33.2,
+      8.6
      ]
     },
     {
@@ -461,10 +461,10 @@
      "fin": 5.78,
      "img": "su6",
      "foco": [
-      8.4,
-      6.6,
-      33.8,
-      7.4
+      11,
+      6.5,
+      33.2,
+      8.6
      ]
     },
     {
@@ -480,6 +480,275 @@
     "h": "como_suena.html"
    },
    "para": "Para pronunciar"
+  },
+  {
+   "id": "idea",
+   "t": "Cada lección, una idea",
+   "audio": "audios/recorrido/idea.mp3",
+   "dur": 18.46,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Ahora cada lección te da una idea: algo nuevo que vas a poder decir. Por ejemplo, lo que vas a hacer mañana.",
+     "ini": 0.25,
+     "fin": 7.53,
+     "img": "nid1"
+    },
+    {
+     "q": "T",
+     "t": "Al empezar las notas ves la idea de hoy, y dónde ya la dijiste sin darte cuenta.",
+     "ini": 7.91,
+     "fin": 12.98,
+     "img": "nid2"
+    },
+    {
+     "q": "L",
+     "t": "Y al terminar, ves lo que ya puedes decir. ¡Cada lección suma!",
+     "ini": 13.36,
+     "fin": 17.96,
+     "img": "nid3"
+    }
+   ],
+   "abrir": {
+    "t": "Ver la idea de una lección",
+    "h": "leccion_notas.html?leccion=1.3.2"
+   },
+   "para": "Para hablar"
+  },
+  {
+   "id": "notas",
+   "t": "Notas más cortas",
+   "audio": "audios/recorrido/notas.mp3",
+   "dur": 15.13,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Las notas ahora son más cortas en el teléfono, y todos los ejemplos se oyen.",
+     "ini": 0.25,
+     "fin": 5.23,
+     "img": "not1"
+    },
+    {
+     "q": "L",
+     "t": "Y en el último repaso tienes dos llaves nuevas. Una es el verbo de un vistazo: hoy, mañana, ayer… todo junto.",
+     "ini": 5.61,
+     "fin": 14.63,
+     "img": "not2"
+    }
+   ],
+   "abrir": {
+    "t": "Ver una nota",
+    "h": "leccion_notas.html?leccion=1.2.1#n1"
+   },
+   "para": "Para hablar"
+  },
+  {
+   "id": "sinmirar",
+   "t": "Dilo sin mirar",
+   "audio": "audios/recorrido/sinmirar.mp3",
+   "dur": 26.84,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Leer una frase es una cosa. ¿Y decirla sin verla? Para eso está «Dilo sin mirar».",
+     "ini": 0.25,
+     "fin": 6.34,
+     "img": "dil1"
+    },
+    {
+     "q": "L",
+     "t": "Te decimos qué quieres lograr. Por ejemplo: la persona habla muy rápido, y no la entiendes. Pídele que hable más despacio.",
+     "ini": 6.72,
+     "fin": 15.38,
+     "img": "dil1"
+    },
+    {
+     "q": "T",
+     "t": "Primero lo dices tú, en voz alta. Y después, lo oyes:",
+     "ini": 15.76,
+     "fin": 20.03,
+     "img": "dil2",
+     "foco": [
+      3.6,
+      49.7,
+      92.8,
+      25.7
+     ]
+    },
+    {
+     "q": "G",
+     "t": "થોડું ધીરે બોલશો?",
+     "ini": 20.33,
+     "fin": 21.39,
+     "img": "dil3"
+    },
+    {
+     "q": "L",
+     "t": "«¿Podría hablar un poco más despacio?». ¡Esa la vas a usar mucho!",
+     "ini": 21.69,
+     "fin": 26.34,
+     "img": "dil3"
+    }
+   ],
+   "abrir": {
+    "t": "Probarlo",
+    "h": "leccion_notas.html?leccion=1.3.2#n4"
+   },
+   "para": "Para hablar"
+  },
+  {
+   "id": "vuelven",
+   "t": "Lo de antes, vuelve",
+   "audio": "audios/recorrido/vuelven.mp3",
+   "dur": 18.4,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Se te olvida lo que aprendiste en otras lecciones? Es normal. Por eso, antes de lo nuevo, ahora vuelven hasta tres ideas de antes.",
+     "ini": 0.25,
+     "fin": 8.89,
+     "img": "vue1"
+    },
+    {
+     "q": "T",
+     "t": "Oyes una frase y eliges qué dijo. Después armas otra, o la dices sin mirar. Es solo un momento, y así no se te olvida.",
+     "ini": 9.27,
+     "fin": 17.9,
+     "img": "vue2"
+    }
+   ],
+   "abrir": {
+    "t": "Practicar un momento",
+    "h": "vuelven.html?leccion=1.3.2"
+   },
+   "para": "Para hablar"
+  },
+  {
+   "id": "crea",
+   "t": "Arma oraciones sin miedo",
+   "audio": "audios/recorrido/crea.mp3",
+   "dur": 15.95,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "En «Crea oraciones», un error ya no te borra nada: la palabra que no va se pinta de rojo, y la cambias.",
+     "ini": 0.25,
+     "fin": 7.13,
+     "img": "cre1",
+     "foco": [
+      59.3,
+      47.9,
+      20.2,
+      9.6
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Y cuando la armas, la oyes completa.",
+     "ini": 7.51,
+     "fin": 10.24,
+     "img": "cre2"
+    },
+    {
+     "q": "T",
+     "t": "¿No te sale? Repasas la nota en un minuto, y vuelves a la misma oración.",
+     "ini": 10.62,
+     "fin": 15.45,
+     "img": "cre3",
+     "foco": [
+      3.6,
+      79.4,
+      92.8,
+      10
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Crear oraciones",
+    "h": "compone.html?leccion=1.3.2"
+   },
+   "para": "Para hablar"
+  },
+  {
+   "id": "yapuedo",
+   "t": "Lo que ya sabes decir",
+   "audio": "audios/recorrido/yapuedo.mp3",
+   "dur": 15.18,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Todo se va juntando en «Ya puedo…». Ahí ves cada cosa que ya sabes decir en gujarati.",
+     "ini": 0.25,
+     "fin": 6.53,
+     "img": "yap1"
+    },
+    {
+     "q": "T",
+     "t": "En verde, lo que ya está firme. En rojo, lo que te conviene repasar. Lo tocas, y en un minuto lo repasas.",
+     "ini": 6.91,
+     "fin": 14.68,
+     "img": "yap2",
+     "foco": [
+      6.9,
+      70.3,
+      86.2,
+      12.1
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Ver lo que ya puedo",
+    "h": "ya_puedo.html"
+   },
+   "para": "Para hablar"
+  },
+  {
+   "id": "firme",
+   "t": "¡Listo para hablar!",
+   "audio": "audios/recorrido/firme.mp3",
+   "dur": 25.17,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "En los repasos hay una parte que se llama «¿Firme?»: dices una frase por cada idea del módulo, sin mirar.",
+     "ini": 0.25,
+     "fin": 7.28,
+     "img": "fir1"
+    },
+    {
+     "q": "L",
+     "t": "Y al terminar la primera etapa llega el gran momento: una visita de principio a fin, con seis frases que ya sabes.",
+     "ini": 7.66,
+     "fin": 15.68,
+     "img": "fir2"
+    },
+    {
+     "q": "T",
+     "t": "Te abre la puerta un niño, y tú le preguntas:",
+     "ini": 16.06,
+     "fin": 18.76,
+     "img": "fir3"
+    },
+    {
+     "q": "G",
+     "t": "ઘરે કોણ છે?",
+     "ini": 19.06,
+     "fin": 19.94,
+     "img": "fir4"
+    },
+    {
+     "q": "L",
+     "t": "«¿Quién está en casa?». ¡Y de ahí en adelante, la conversación la llevas tú!",
+     "ini": 20.24,
+     "fin": 24.67,
+     "img": "fir4"
+    }
+   ],
+   "abrir": {
+    "t": "Hacer la visita",
+    "h": "firme.html?listo=1"
+   },
+   "para": "Para hablar"
   },
   {
    "id": "frases",
@@ -592,7 +861,7 @@
    "id": "tip",
    "t": "El tip de La Atalaya",
    "audio": "audios/recorrido/tip.mp3",
-   "dur": 13.16,
+   "dur": 18.88,
    "lineas": [
     {
      "q": "T",
@@ -607,6 +876,19 @@
      "ini": 7.32,
      "fin": 12.66,
      "img": "tip2"
+    },
+    {
+     "q": "T",
+     "t": "Y desde esta semana, las oraciones para comentar se oyen, con voz de mujer o de hombre.",
+     "ini": 13.04,
+     "fin": 18.38,
+     "img": "tip3",
+     "foco": [
+      6.9,
+      32.9,
+      86.2,
+      36.9
+     ]
     }
    ],
    "abrir": {
@@ -736,17 +1018,17 @@
    "id": "bloques",
    "t": "Bloques y clases maestras",
    "audio": "audios/recorrido/bloques.mp3",
-   "dur": 17.05,
+   "dur": 16.94,
    "lineas": [
     {
      "q": "T",
-     "t": "Los bloques de construcción pasaron de seis a ciento setenta y ocho, todos con audio.",
+     "t": "Los bloques de construcción pasaron de seis a doscientos siete, todos con audio.",
      "ini": 0.25,
-     "fin": 5.59,
+     "fin": 5.47,
      "img": "bl1",
      "foco": [
       2.6,
-      65.4,
+      73.7,
       60.7,
       6.1
      ]
@@ -754,12 +1036,12 @@
     {
      "q": "L",
      "t": "Y las clases maestras, de dos a catorce: tocas una ficha, y lo que cambia se pinta de verde.",
-     "ini": 5.97,
-     "fin": 12.28,
+     "ini": 5.85,
+     "fin": 12.16,
      "img": "cl1",
      "foco": [
       32.7,
-      52.2,
+      65.2,
       33.6,
       10.6
      ]
@@ -767,14 +1049,48 @@
     {
      "q": "T",
      "t": "Y «Palabra, frase y diálogo» ya cubre toda la primera etapa.",
-     "ini": 12.66,
-     "fin": 16.55,
+     "ini": 12.54,
+     "fin": 16.44,
      "img": "pfd1"
     }
    ],
    "abrir": {
     "t": "Ver las clases maestras",
     "h": "clases.html"
+   },
+   "para": "Para armar tus frases"
+  },
+  {
+   "id": "expres",
+   "t": "Expresiones con imagen",
+   "audio": "audios/recorrido/expres.mp3",
+   "dur": 18.36,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "También son nuevas las expresiones con imagen. Se te perdió la llave, la buscas por toda la casa… ¡y aparece!",
+     "ini": 0.25,
+     "fin": 7.65,
+     "img": "exp1"
+    },
+    {
+     "q": "G",
+     "t": "ચાવી મળી એટલે જીવમાં જીવ આવ્યો!",
+     "ini": 7.95,
+     "fin": 10.24,
+     "img": "exp2"
+    },
+    {
+     "q": "L",
+     "t": "«¡Apareció la llave, y me volvió el alma al cuerpo!». Y hay más: «de mente abierta», «para colmo»…",
+     "ini": 10.54,
+     "fin": 17.86,
+     "img": "exp2"
+    }
+   ],
+   "abrir": {
+    "t": "Ver esta expresión",
+    "h": "bloques.html#jivma-jiv"
    },
    "para": "Para armar tus frases"
   },
@@ -872,10 +1188,10 @@
      "fin": 6.03,
      "img": "dict1",
      "foco": [
-      79,
-      81.3,
-      14.4,
-      10
+      63.2,
+      82.9,
+      27,
+      9.3
      ]
     },
     {
@@ -906,7 +1222,7 @@
      "img": "plana1",
      "foco": [
       64.7,
-      91.8,
+      89.1,
       30.4,
       9.5
      ]
@@ -919,7 +1235,7 @@
      "img": "plana2",
      "foco": [
       7.4,
-      68.8,
+      66.1,
       85.1,
       20.2
      ]
@@ -945,7 +1261,7 @@
      "img": "hasta1",
      "foco": [
       6.4,
-      51.7,
+      59.9,
       87.2,
       9.3
      ]
@@ -958,7 +1274,7 @@
      "img": "hasta2",
      "foco": [
       40.3,
-      80.6,
+      88.8,
       31.3,
       5.5
      ]
@@ -971,7 +1287,7 @@
      "img": "hasta3",
      "foco": [
       2.6,
-      69,
+      77.2,
       53.5,
       9.3
      ]
@@ -1024,7 +1340,7 @@
      "img": "prog1",
      "foco": [
       3.1,
-      33.8,
+      22.8,
       93.8,
       26.5
      ]
@@ -1037,7 +1353,7 @@
      "img": "prog2",
      "foco": [
       3.1,
-      49.7,
+      38.7,
       93.8,
       14.2
      ]
@@ -1269,7 +1585,7 @@
      "img": "fin1",
      "foco": [
       3.1,
-      49.7,
+      38.7,
       93.8,
       14.2
      ]
