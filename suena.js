@@ -21,11 +21,11 @@
     ['.opt-btn .gu, .es-op .gu, .es-x .gu, .cv-o, .pz, .es-pz, .rl-op .gu, .bq-piezas, .badge .gu, .hl-cab, .hl-et, .nav-bar .gu, nav .gu, .frase > span > .frase-gu, .niveles-caja, .ficha .gu, .cuadrante-detalle .gu, .lang-btn, .letra, .gu-cell.letra', 'x'],
     // enunciados y ejemplos
     ['.tx > .gu, .cara .gu, h1.gu, .dm-tit-gu, .dm-gu, .frase-gu:not(span), .rev-gu, #cierre-gu, #n6-cierre-gu, #frag-texto, #learn-gu, #accion-gu, #oracion-gu, .rl-gu, .cv-t .gu, .cv-tx > .gu, .cv-regla .gu, .cv-regla + * .gu, .cv-ej .gu, .cv-oir > .gu', 'b'],
-    ['.rp-pal, .rp-frase .gu, .bqn-gu, .nota-gu, .corresp-linea.gu, .ejemplo-gu, .kahevat-gu-simple, .traduccion.gu, #guia-gu, .chip-gu, .cu-gu, .cu-ej > .gu, .es-ej li > .gu, .es-resp > .gu, .tit.gu, h1#t-titulo-gu, .ft > .gu, p.cita > .gu, p.q > .gu, .nivela p > .gu, .conv p > .gu', 'b'],
+    ['.dices-frase .gu, .rp-pal, .rp-frase .gu, .bqn-gu, .nota-gu, .corresp-linea.gu, .ejemplo-gu, .kahevat-gu-simple, .traduccion.gu, #guia-gu, .chip-gu, .cu-gu, .cu-ej > .gu, .es-ej li > .gu, .es-resp > .gu, .tit.gu, h1#t-titulo-gu, .ft > .gu, p.cita > .gu, p.q > .gu, .nivela p > .gu, .conv p > .gu', 'b'],
     ['.info-box p > span:not([class])', 'b'],
     ['td.gu-cell:not(.celda-gu), .bloque-gu, .fb-gu, .flex-op-gu, .celda-gu:not(td), .bq-gu, .num .pal.gu, .df-gu', 'c'],
     // el gujarati metido en una explicación en español
-    ['.bq-caja b, .cu-caja b, .es-tema .d > .gu, .cv-nota .gu, #nota .gu, .cv-de .gu, p > .gu, li > .gu, .nota .gu, .nota-texto .gu, .nat .gu, .es-ojo .gu, .es-p .gu, .es-exp .gu, td .gu, td.gu, .gu-inline, .frase-gu-inline, span.frase-gu, .pal > .gu, .lec-titulo .gu, .pregunta b.gu, .sub .gu, .col-preg-gu, summary .gu', 'i']
+    ['.hl-f .gu, .proxima-idea .gu, .bq-caja b, .cu-caja b, .es-tema .d > .gu, .cv-nota .gu, #nota .gu, .cv-de .gu, p > .gu, li > .gu, .nota .gu, .nota-texto .gu, .nat .gu, .es-ojo .gu, .es-p .gu, .es-exp .gu, td .gu, td.gu, .gu-inline, .frase-gu-inline, span.frase-gu, .pal > .gu, .lec-titulo .gu, .pregunta b.gu, .sub .gu, .col-preg-gu, summary .gu', 'i']
   ];
   if (PAG === 'traductor') REGLAS = [
     ['.antes, textarea, input, .cur [lang=gu]', 'x'],

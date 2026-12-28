@@ -103,3 +103,19 @@ h1 { font-family:'Fraunces',serif; font-size:1.7rem; text-align:center; line-hei
 .amp-n { color:var(--saffron); font-weight:700; flex:0 0 auto; }
 .amp-mas { color:var(--ink-soft); font-size:.85rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; margin-top:6px; }
 .amp-lejos { opacity:.5; border-left-color:var(--border); }
+
+/* ── LA IDEA DE HOY (Claude, 27-dic-2026; el hilo «Ya puedo…»): lo que ya dijo en diálogos anteriores y el destino de cada frase hecha. La tira la pinta hilo.js ── */
+.scr-idea { gap:12px; }
+.scr-idea h1 { text-wrap:balance; }
+/* en el teléfono, «Empecemos» queda siempre a la vista, aunque haya líneas para oír */
+@media (max-width:1023px) { .scr-idea .btn-main { position:sticky; bottom:12px; z-index:5; box-shadow:0 0 0 12px var(--bg), 0 -14px 18px 6px var(--bg); } }
+.ya-tit { font-family:'Fraunces',serif; font-size:1.12rem; font-weight:600; text-align:center; margin-top:4px; }
+.ya-linea { width:100%; display:flex; gap:10px; align-items:center; background:rgba(111,168,201,.10); border:1px solid rgba(111,168,201,.32); border-radius:14px; padding:8px 10px; }
+.ya-linea .tx { flex:1; min-width:0; }
+.ya-linea .gu { font-size:1.18rem; line-height:1.45; }
+.ya-linea .bqn-play { width:44px; height:44px; }
+.ya-av { width:44px; height:44px; display:block; border-radius:50%; object-fit:cover; border:2px solid var(--border); }
+.ya-de { flex:0 0 44px; text-align:center; color:var(--ink-soft); font-size:.8rem; line-height:1.2; }
+.ya-de span { display:block; margin-top:3px; }
+.ej-donde { width:fit-content; margin:8px auto 0; font-size:.86rem; font-weight:700; color:#E2D2F5; background:rgba(185,154,217,.16); border:1px solid rgba(185,154,217,.45); border-radius:999px; padding:3px 12px; }
+.ej-donde.hoy { color:#F0D9A8; background:rgba(184,134,61,.2); border-color:var(--saffron); }

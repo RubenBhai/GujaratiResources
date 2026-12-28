@@ -87,9 +87,31 @@ function mostrarAbre(){
     .catch(function(){});
 }
 
-fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
-  .then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); })
-  .then(function(data){
+/* ── El hilo «Ya puedo…» (Claude, 27-dic-2026, aprobado por Rubén): el título dice qué ya puede decir, y la caja de la próxima lección, qué aprenderá.
+   Datos: data/hilo.json (hilo.js). Sin ellos, la pantalla queda como antes. */
+function mostrarHilo(x, data){
+  if(!x) return;
+  document.body.classList.add('hl-claro');
+  document.getElementById('titulo').textContent = 'Ya puedes ' + x.pd;
+  var d = document.getElementById('dices');
+  if(x.dice){
+    var c = Hilo.h('div', 'dices-frase');
+    c.append(Hilo.h('div', 'dices-k', 'Y ya dices:'), Hilo.gu(x.dice, 'frase-gu'), Hilo.h('div', 'dices-es', x.es)); d.append(c);
+  }
+  if(!/Ya puedo/.test(data.resumen.texto_html || '')) d.append(Hilo.tira(x, true));   // el cierre de módulo ya trae su lista «Ya puedo…»
+  d.hidden = !d.children.length;
+  if(x.luego){
+    var i = document.getElementById('proxima-idea');
+    i.append(Hilo.h('b', '', Hilo.mayus(x.luego.p)), Hilo.gu(x.luego.f)); i.hidden = false;
+  }
+}
+
+Promise.all([
+  fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' }).then(function(r){ if(!r.ok) throw new Error('404'); return r.json(); }),
+  window.Hilo ? Hilo.cargar(_leccionRaw) : null
+])
+  .then(function(todo){
+    var data = todo[0], hilo = todo[1];
 
     mostrarAbre();
 
@@ -115,10 +137,11 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     var r = data.resumen;
     if(r.texto_html) document.getElementById('subtitle').innerHTML = r.texto_html; else   // X.X.R (20-nov-2026)
     document.getElementById('subtitle').innerHTML =
-      'Aprendiste <strong>' + r.consonantes + ' consonantes</strong>, ' +
+      (hilo ? '¡Muy bien! ' : '') + 'Aprendiste <strong>' + r.consonantes + ' consonantes</strong>, ' +
       '<strong>' + r.vocales + (r.vocales === 1 ? ' vocal' : ' vocales') + '</strong> y ' +
-      '<strong>' + r.palabras + ' palabras</strong> de verdad. ' +
-      '¡Ya puedes preguntar <span class="gu-inline">' + r.frase_ejemplo + '</span>!';
+      '<strong>' + r.palabras + ' palabras</strong> de verdad.' +
+      (hilo ? '' : ' ¡Ya puedes preguntar <span class="gu-inline">' + r.frase_ejemplo + '</span>!');
+    mostrarHilo(hilo, data);
 
     // Letras aprendidas
     var letrasCont = document.getElementById('letras-aprendidas');
@@ -148,11 +171,13 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     document.getElementById('btn-siguiente-leccion').href = prox.href || ('leccion_intro.html?leccion=' + prox.codigo);
     if (prox.texto) document.getElementById('btn-siguiente-leccion').textContent = prox.texto;   // p. ej. «Ir al menú →»
     // Próxima lección aún sin letras (p.ej. 1.1.4 en preparación): no mostrar "Aprenderás 0 letras nuevas"
+    if((!prox.letras || !prox.letras.length) && hilo && hilo.prox){ prox.letras = hilo.prox.l; prox.cantidad_letras = hilo.prox.n; }
     if(!prox.letras || !prox.letras.length){
+      if(hilo && hilo.luego){ document.getElementById('proxima-letras').hidden = true; return; }   // un repaso: sin letras nuevas, pero con su idea
       document.getElementById('proxima-texto').closest('.proxima-box').style.display = 'none';   // por su contenido: desde la v118 la primera .proxima-box es «🔓 ya puedes abrir» y se escondía esa (26-dic-2026)
       return;
     }
-    document.getElementById('proxima-texto').textContent = 'Aprenderás ' + prox.cantidad_letras + ' letras nuevas:';
+    document.getElementById('proxima-texto').textContent = (hilo && hilo.luego ? 'Y ' : 'Aprenderás ') + prox.cantidad_letras + ' letras nuevas:';
     var proxLetrasCont = document.getElementById('proxima-letras');
     prox.letras.forEach(function(l){
       var span       = document.createElement('span');

@@ -19,7 +19,7 @@
   var CON_FIN = ['juego', 'aprende', 'compone', 'reto', 'reto_flash', 'piensa', 'lectura', 'dictado', 'backwards', 'video_interactivo', 'real', 'video'];
   var DE_PASO = ['leccion_intro', 'guia_navegacion', 'leccion_pensarEnGUJ', 'leccion_fin', 'leccion_palabra_intro', 'leccion_palabra_fin'];
   var NOMBRE = { leccion_intro: 'Inicio', video: 'Video', leccion_letra: 'Consonantes', leccion_vocal: 'Vocales', leccion_plana: 'Escritura',
-    leccion_palabra_intro: 'Palabras', leccion_palabra: 'Palabras', leccion_palabra_fin: 'Palabras', leccion_notas: 'Notas',
+    leccion_palabra_intro: 'Palabras', leccion_palabra: 'Palabras', leccion_palabra_fin: 'Palabras', leccion_notas: 'La idea de hoy',
     leccion_pensarEnGUJ: 'Pensar en gujarati', leccion_fin: 'Final de la lección', juego: 'Juego', practica: 'Práctica', aprende: 'Aprende las palabras',
     compone: 'Crea oraciones', reto: 'Reto', reto_flash: 'Reto relámpago', piensa: 'Piensa', generador: 'Genera oraciones', lectura: 'Lectura guiada',
     video_interactivo: 'Diálogo', video_jw: 'Video', repaso: 'Repaso', guia_navegacion: 'Mapa de la lección', dictado: 'Dictado',
@@ -82,7 +82,7 @@
       { id: 'leccion_vocal', n: 'Vocales', url: 'leccion_vocal.html?leccion=', boton: 'link-vocales' },
       { id: 'leccion_palabra', n: 'Palabras', url: 'leccion_palabra_intro.html?leccion=', boton: 'link-palabras' },
       { id: 'juego:a', mas: ['juego:b', 'juego:c'], n: 'Juegos', url: 'juego.html?leccion=', boton: 'link-juego-a' },
-      { id: 'leccion_notas', n: 'Notas del idioma', url: 'leccion_notas.html?leccion=' },
+      { id: 'leccion_notas', n: 'La idea de hoy', url: 'leccion_notas.html?leccion=' },
       { id: 'aprende', n: 'Aprende las palabras', url: 'aprende.html?leccion=', boton: 'link-aprende' },
       { id: 'compone', n: 'Crea oraciones', url: 'compone.html?leccion=', boton: 'link-compone' },
       { id: 'lectura', n: 'Lectura guiada', url: 'lectura.html?leccion=', boton: 'link-lectura' },

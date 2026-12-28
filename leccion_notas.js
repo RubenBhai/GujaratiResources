@@ -13,6 +13,10 @@ const BLOQUES_URL = 'data/bloques/en_lecciones.json';
 // El nivel es el de la lección o el del selector «Llegué hasta la lección…», el que sea más alto.
 // Si no hay nada que ya pueda leer, la pantalla no sale. Diseño: DISENO_CONCEPTOS.md, parte 5.
 const HL = window.HastaLeccion || null;
+// 27-dic-2026 (Claude, el hilo «Ya puedo…», aprobado por Rubén): la primera pantalla dice la idea de hoy y la une con lo anterior;
+// cada tarjeta lleva su nombre (la idea, un detalle, predicación, frases hechas, así lo vas a oír). Datos: data/hilo.json; sin él, todo queda como antes.
+const CLASE_NOTA = { idea: '★ La idea de hoy', otra: '＋ Un detalle', pred: '🚪 Para la predicación', hechas: '🧩 Frases hechas', oir: '👂 Así lo vas a oír' };
+let HILO = null;
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
 
@@ -152,6 +156,36 @@ function filaCorresp(items, marcar){
   }).join('');
 }
 
+/* ▶ de una línea: el mismo audio para todas (al tocar otra, se calla la anterior) */
+function sonarLinea(btn, audio){
+  if(!window._ejAudio) window._ejAudio = new Audio();
+  var a = window._ejAudio, fin = function(){ btn.classList.remove('sonando'); };
+  document.querySelectorAll('.bqn-play.sonando').forEach(function(x){ x.classList.remove('sonando'); });
+  a.pause(); a.src = audio; btn.classList.add('sonando'); a.onended = fin; a.play().catch(fin);
+}
+
+/* «La idea de hoy»: el nombre, la tira antes · hoy · después y hasta 3 líneas de diálogos anteriores donde ya salió */
+function pantallaIdea(s, x, intro){
+  var h = Hilo.h;
+  s.classList.add('scr-idea');
+  s.append(h('span', 'badge', '★ La idea de hoy'), h('h1', '', Hilo.mayus(x.pd)));
+  if(/R$/.test(_leccionRaw)){ var p = h('p', 'lead'); p.innerHTML = intro.texto; s.append(p); }   // los repasos dicen dónde va la nota
+  s.append(Hilo.tira(x));
+  if(!x.ya) return;
+  s.append(h('div', 'ya-tit', x.ya.length > 1 ? 'Ya lo dijiste en los diálogos' : 'Ya lo dijiste en un diálogo'));
+  x.ya.forEach(function(y){
+    var c = h('div', 'ya-linea'), av = h('img', 'ya-av'), t = h('div', 'tx'), g = Hilo.gu(''), b = h('button', 'bqn-play', '▶'), k = 0;
+    av.src = y.img; av.alt = y.q; b.type = 'button'; b.setAttribute('aria-label', 'Escuchar'); b.onclick = function(){ sonarLinea(b, y.a); };
+    y.m.map(function(m){ return [y.gu.indexOf(m), m.length]; }).filter(function(m){ return m[0] >= 0; }).sort(function(a, z){ return a[0] - z[0]; }).forEach(function(m){
+      if(m[0] < k) return;
+      g.append(y.gu.slice(k, m[0]), h('span', 'bqn-m', y.gu.substr(m[0], m[1]))); k = m[0] + m[1];
+    });
+    g.append(y.gu.slice(k));
+    var de = h('div', 'ya-de'); de.append(av, h('span', '', y.l)); de.title = y.q + ', en la ' + y.l;
+    t.append(g, h('div', 'bqn-es', y.es)); c.append(de, t, b); s.append(c);
+  });
+}
+
 function crearBloqueNota(b){
   var nodos = [];
   if(b.tipo === 'texto'){
@@ -186,6 +220,8 @@ function crearBloqueNota(b){
       (b.literal ? '<div class="ejemplo-lit">literalmente: "' + b.literal + '"</div>' : '') +
       (b.detalle ? '<div class="ejemplo-lit">' + b.detalle + '</div>' : '') +
       '<div class="ejemplo-sig">se entiende: "' + b.significado + '"</div>';
+    var donde = HILO && HILO.x && HILO.x[b.gu];   // frase hecha: en qué lección se explica por dentro
+    if(donde) div.append(Hilo.h('div', 'ej-donde' + (donde === 'hoy' ? ' hoy' : ''), donde === 'hoy' ? '★ Es de hoy' : '🌱 Se explica en la ' + donde));
     if(b.audio){
       div.querySelector('.ej-play').onclick = function(){
         if(!window._ejAudio) window._ejAudio = new Audio();
@@ -203,10 +239,11 @@ Promise.all([
   fetch(BLOQUES_URL + '?t=' + Date.now(), { cache: 'no-store' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .catch(function(){ return null; }),
-  HL ? HL.cargar().catch(function(){ return null; }) : null
+  HL ? HL.cargar().catch(function(){ return null; }) : null,
+  window.Hilo ? Hilo.cargar(_leccionRaw) : null
 ])
   .then(function(todo){
-    var data = todo[0];
+    var data = todo[0]; HILO = todo[3] || null;
     var deLeccion = ((todo[1] && todo[1].lecciones) || []).filter(function(x){ return x.leccion === _leccionRaw; })[0];
     var bloquesLeccion = (deLeccion && deLeccion.bloques) || [];
     document.getElementById('nav-salir').href    = data.salir;
@@ -227,7 +264,7 @@ Promise.all([
     var s0 = document.createElement('div');
     s0.className = 'screen active';
     s0.id        = 's0';
-    s0.innerHTML =
+    if(HILO) pantallaIdea(s0, HILO, data.intro); else s0.innerHTML =
       '<span class="badge">Notas del Gujarati</span>' +
       '<h1>' + data.intro.titulo + '</h1>' +
       '<p class="lead">' + data.intro.texto + '</p>';
@@ -247,7 +284,7 @@ Promise.all([
 
       var badge       = document.createElement('span');
       badge.className = 'badge';
-      badge.textContent = n + ' de ' + totalNotas;
+      badge.textContent = (HILO && CLASE_NOTA[HILO.t[i]] ? CLASE_NOTA[HILO.t[i]] + ' · ' : '') + n + ' de ' + totalNotas;
       s.appendChild(badge);
 
       var card = document.createElement('div');

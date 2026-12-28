@@ -12,7 +12,7 @@
     '.cont-aviso a{color:#B8863D;font-weight:700;white-space:nowrap}';
     document.head.appendChild(st); }
   var NOMBRE = { leccion_intro: 'Inicio', video: 'Video', leccion_letra: 'Letras', leccion_vocal: 'Vocales', leccion_plana: 'Escritura',
-    leccion_palabra_intro: 'Palabras', leccion_palabra: 'Palabras', leccion_palabra_fin: 'Palabras', leccion_notas: 'Notas',
+    leccion_palabra_intro: 'Palabras', leccion_palabra: 'Palabras', leccion_palabra_fin: 'Palabras', leccion_notas: 'La idea de hoy',
     leccion_pensarEnGUJ: 'Pensar en gujarati', leccion_fin: 'Final de la lección', juego: 'Juego', practica: 'Práctica', aprende: 'Aprende',
     compone: 'Compone', reto: 'Reto', reto_flash: 'Reto relámpago', piensa: 'Piensa', generador: 'Generador', lectura: 'Lectura',
     video_interactivo: 'Diálogo', video_jw: 'Video', repaso: 'Repaso', guia_navegacion: 'Mapa de la lección', dictado: 'Dictado',

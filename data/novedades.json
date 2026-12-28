@@ -11,6 +11,11 @@
    },
    "general": [
     {
+     "i": "⭐",
+     "q": "Cada lección tiene su idea: al llegar a las notas ves qué vas a poder decir hoy y dónde ya lo dijiste. Y al terminar, lo que ya puedes decir.",
+     "h": "leccion_notas.html?leccion=1.3.2"
+    },
+    {
      "i": "👄",
      "q": "Todo el gujarati dice cómo suena, escrito como lo leerías en español. Si no lo quieres ver, lo escondes con 👄.",
      "h": "tarjetas.html#semana"

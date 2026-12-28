@@ -432,3 +432,18 @@ details.aprendido-box > summary::-webkit-details-marker { display: none; } detai
 details.aprendido-box:not([open]) { padding: 10px 14px; } details.aprendido-box[open] > summary { margin-bottom: 14px; }
 .btn-repetir { color: var(--marron-texto); opacity: .8; text-decoration: underline; text-underline-offset: 3px; padding: 12px; min-height: 44px; } .kahevat-label { font-size: 1rem; text-transform: none; letter-spacing: 0; }
 .wrap > div:first-child { font-size: 3.6rem; }
+
+/* ── EL HILO «Ya puedo…» (Claude, 27-dic-2026): lo que ya dice, la tira (la pinta hilo.js) y la idea de la próxima lección ── */
+.hl-claro .wrap > div:first-child { font-size: 3.4rem; }
+.hl-claro h1 { text-wrap: balance; }
+.hl-claro .subtitle { line-height: 1.5; }
+.dices { width: 100%; display: flex; flex-direction: column; gap: 12px; }
+.dices[hidden], .proxima-idea[hidden], .proxima-letras[hidden] { display: none; }
+.dices-frase { text-align: center; line-height: 1.4; }
+.dices-k, .dices-es { color: #7B6B5B; font-size: 1.05rem; }
+.dices-frase .gu { display: block; font-family: 'Noto Serif Gujarati', serif; font-size: 1.7rem; font-weight: 700; color: var(--marron-oscuro); line-height: 1.5; }
+/* en el teléfono, «Siguiente lección» queda siempre a la vista, aunque el cierre sea largo */
+@media (max-width: 1023px) { .btn-fin, .btn-fin:hover { position: sticky; bottom: 12px; z-index: 5; transform: none; box-shadow: 0 0 0 12px var(--crema), 0 -12px 16px 8px var(--crema); } }
+.hl-gu, .proxima-idea .gu { font-family: 'Noto Serif Gujarati', serif; }
+.proxima-idea { margin-bottom: 10px; font-size: 1.15rem; line-height: 1.35; color: var(--marron-oscuro); }
+.proxima-idea .gu { display: block; color: var(--naranja-acento); font-size: 1.1rem; line-height: 1.6; }
