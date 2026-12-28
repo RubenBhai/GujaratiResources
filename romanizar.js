@@ -60,7 +60,10 @@
   var TRAS_NASAL = /^(વ(ું|ી|ો|ા.*)|ત(ું|ા|ી|ો|ાં)|માં.*|ને|ન(ો|ી|ું|ા|ાં)|થી|જો|ડ(ું|ી|ો|ા).*)$/;
   var CASO = /^(ન(ો|ી|ું|ા|ાં|ે)|થી|માં.*)$/;                                               // lo que se pega a un nombre: વર્ષથી varshti, પાર્કમાં parkma
   function ultima(c) { return c[c.length - 1]; }
-  function muda(c) { return sola(c) || !SONORA[CONS[ultima(c)]]; }                          // ¿se calla su «a» al final de palabra?
+  /* Dos oclusivas distintas (ક્ત, બ્દ) necesitan su «a» para soltarse: ફક્ત fakta (Rubén, 27-dic, 17:06), શબ્દ shabda, ભક્ત ḃakta; se oye en las grabaciones.
+     No tras s, sh o r (દોસ્ત dost, lo aprobó él; વર્ષ varsh) ni en préstamos con ટ o ડ (કોન્ટેક્ટ kontekṭ). */
+  function sueltan(c) { return !doble(c) && /[કખગઘચછજઝટઠડઢતથદધપબભ]્?[કખગઘચછજઝતથદધપબભ]$/.test(c.join('')); }
+  function muda(c) { return sola(c) || !SONORA[CONS[ultima(c)]] && !sueltan(c); }           // ¿se calla su «a» al final de palabra?
   function callar(S, w) {
     var n = S.length, i, s, ant, sig;
     S.forEach(function (x) { x.v0 = x.v; });                                                // la vocal escrita, antes de callar nada
