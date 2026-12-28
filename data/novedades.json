@@ -1,7 +1,7 @@
 {
  "entregas": [
   {
-   "v": 155,
+   "v": 156,
    "f": "2026-12-28",
    "titulo": "Dilo sin mirar",
    "aviso": {
@@ -10,6 +10,11 @@
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🔔",
+     "q": "El aviso «Mira lo nuevo» ya no se va hasta que veas todos los temas, y te dice cuántos te faltan. También lo encuentras al final del menú.",
+     "h": "recorrido.html"
+    },
     {
      "i": "✨",
      "q": "El recorrido con voz ahora abre en un índice: tocas lo que te interesa y lo ves en un minuto.",

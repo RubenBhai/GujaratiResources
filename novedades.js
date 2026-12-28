@@ -30,17 +30,31 @@
 
   /* ── Aviso en el menú ── */
   var av = document.getElementById('novedades');
-  if (av) cargar().then(function (d) {
-    var e = d.entregas[0]; if (!e || +(leer('novedades_vista') || 0) >= e.v) return;
-    if (e.aviso) return aviso(e, e.aviso.h, e.aviso.t, e.aviso.s);   // se le ofrece a todos, también a quien perdió su progreso
-    if (!leer('ultima_posicion') && !(P && e.lecciones.some(function (x) { return P.completa(x.l); }))) return;   // quien empieza hoy no necesita saber qué cambió
-    var n = e.lecciones.filter(function (x) { return toca(x.l); }).length;
-    aviso(e, 'novedades.html', 'Mejoramos las lecciones', n > 1 ? 'Hay algo nuevo en ' + n + ' lecciones que ya estudiaste.' : 'Mira qué cambió. Tu progreso sigue igual.');
-  }).catch(function () {});
-  if (av) window.addEventListener('pageshow', function (x) { if (x.persisted && datos && +(leer('novedades_vista') || 0) >= datos.entregas[0].v) av.innerHTML = ''; });   // volvió con «Atrás» después de verlo
-  function aviso(e, h, t, s) {
+  /* 28-dic-2026 (Rubén: «abrí las novedades, no lo vi todo y al regresar ya no me apareció… debe desaparecer si realmente ya lo vi todo»):
+     el aviso del recorrido ya no se va al abrirlo. Sigue mientras falte alguna portada (nunca vista, o cambiada después: la misma regla que
+     recorrido.js) y dice cuántas faltan. La ✕ lo cierra hasta la próxima versión (novedades_cerrado). */
+  function avisar() {
+    cargar().then(function (d) {
+      var e = d.entregas[0]; av.innerHTML = ''; if (!e) return;
+      if (e.aviso && /^recorrido\.html/.test(e.aviso.h)) {
+        if (+(leer('novedades_cerrado') || 0) >= e.v) return;
+        return fetch('data/recorrido.json').then(function (r) { return r.json(); }).then(function (R) {
+          var m = {}; try { m = JSON.parse(leer('recorrido_caps') || '{}') || {}; } catch (x) {}
+          var n = R.caps.filter(function (c) { var s = m[c.id]; if (!s) return true; if (s === 1) s = 155; return !!c.nuevo && s < R.v; }).length;
+          if (n) aviso(e, e.aviso.h, e.aviso.t, n < R.caps.length ? 'Te faltan ' + n + ' de ' + R.caps.length + ' temas por ver.' : e.aviso.s, 'novedades_cerrado');
+        });
+      }
+      if (+(leer('novedades_vista') || 0) >= e.v) return;
+      if (e.aviso) return aviso(e, e.aviso.h, e.aviso.t, e.aviso.s);   // se le ofrece a todos, también a quien perdió su progreso
+      if (!leer('ultima_posicion') && !(P && e.lecciones.some(function (x) { return P.completa(x.l); }))) return;   // quien empieza hoy no necesita saber qué cambió
+      var n = e.lecciones.filter(function (x) { return toca(x.l); }).length;
+      aviso(e, 'novedades.html', 'Mejoramos las lecciones', n > 1 ? 'Hay algo nuevo en ' + n + ' lecciones que ya estudiaste.' : 'Mira qué cambió. Tu progreso sigue igual.');
+    }).catch(function () {});
+  }
+  if (av) { avisar(); window.addEventListener('pageshow', function (x) { if (x.persisted) avisar(); }); }   // al volver con «Atrás», se pone al día
+  function aviso(e, h, t, s, k) {
     av.innerHTML = '<div class="nv-aviso"><a href="' + E(h) + '"><span class="nv-i">✨</span><span class="nv-t"><b>' + E(t) + '</b><span>' + E(s) + '</span></span><span>→</span></a><button type="button" aria-label="Cerrar">✕</button></div>';
-    av.querySelector('button').onclick = function () { poner('novedades_vista', String(e.v)); av.innerHTML = ''; };
+    av.querySelector('button').onclick = function () { poner(k || 'novedades_vista', String(e.v)); av.innerHTML = ''; };
   }
 
   /* ── Página ── */
