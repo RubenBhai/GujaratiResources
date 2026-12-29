@@ -98,8 +98,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798486397355,
-      "size": 38583
+      "lastModified": 1798514189746,
+      "size": 38709
     },
     {
       "url": "contenido.js",
@@ -240,6 +240,16 @@
       "url": "firme.js",
       "lastModified": 1798434221654,
       "size": 6181
+    },
+    {
+      "url": "flash.html",
+      "lastModified": 1798514189744,
+      "size": 1292
+    },
+    {
+      "url": "flash.js",
+      "lastModified": 1798514189745,
+      "size": 26668
     },
     {
       "url": "frases.html",
@@ -753,8 +763,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798486397365,
-      "size": 26793
+      "lastModified": 1798514189750,
+      "size": 26872
     },
     {
       "url": "tarjetas.html",
@@ -890,6 +900,11 @@
       "url": "tema-estudio.css",
       "lastModified": 1796469965094,
       "size": 7468
+    },
+    {
+      "url": "tema-flash.css",
+      "lastModified": 1798514189746,
+      "size": 7018
     },
     {
       "url": "tema-frases.css",
@@ -1303,8 +1318,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798486397356,
-      "size": 15145
+      "lastModified": 1798514189749,
+      "size": 15390
     },
     {
       "url": "data/petalos.js",
@@ -1363,13 +1378,18 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798486397340,
+      "lastModified": 1798514189747,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798486397340,
+      "lastModified": 1798514189748,
       "size": 150789
+    },
+    {
+      "url": "data/flash/piezas.json",
+      "lastModified": 1798514189743,
+      "size": 315964
     },
     {
       "url": "data/lectura/etapas.json",

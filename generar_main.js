@@ -43,6 +43,7 @@ const CARPETAS_EXTRA = [
   ['data',        ['.json', '.js']],
   ['data/frases', ['.json']],
   ['data/guia', ['.json']],      // «Mi guía»: catálogo y banco (28-dic-2026)
+  ['data/flash', ['.json']],     // «Lección flash»: las piezas que se pueden escoger (28-dic-2026)
   ['data/lectura', ['.json']]    // etapas de lectura del selector «Llegué hasta la lección…» (7-dic-2026)
 ];
 const ARCHIVOS_EXTRA = [];
