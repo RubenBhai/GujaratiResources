@@ -1,5 +1,5 @@
 {
- "v": 157,
+ "v": 159,
  "f": "2026-12-28",
  "titulo": "Todo lo nuevo",
  "caps": [
@@ -7,7 +7,7 @@
    "id": "guia",
    "t": "Mi guía",
    "s": "Dices qué quieres lograr, y te arma tu plan",
-   "nuevo": 1,
+   "nuevo": 157,
    "img": "cap_guia",
    "ancho": 1,
    "l": [
@@ -16,6 +16,20 @@
     "guia3"
    ],
    "dur": 44
+  },
+  {
+   "id": "flash",
+   "t": "Lección flash",
+   "s": "Tú escoges qué aprender, y te arma la clase",
+   "nuevo": 159,
+   "img": "cap_flash",
+   "ancho": 1,
+   "l": [
+    "flash1",
+    "flash2",
+    "flash3"
+   ],
+   "dur": 48
   },
   {
    "id": "habla",
@@ -381,6 +395,132 @@
     "h": "guia.html"
    },
    "para": "Tu plan"
+  },
+  {
+   "id": "flash1",
+   "t": "Tú escoges",
+   "audio": "audios/recorrido/flash1.mp3",
+   "dur": 19.73,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Hay algo que quieres decir de memoria? Para eso está la «Lección flash»: tú escoges, y te arma la clase.",
+     "ini": 0.25,
+     "fin": 6.72,
+     "img": "fla1",
+     "foco": [
+      3.6,
+      66.3,
+      46.7,
+      20
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Búscalo en español, o como suena. Hay más de mil ochocientas palabras, frases y oraciones, todas con voz.",
+     "ini": 7.1,
+     "fin": 14.76,
+     "img": "fla2",
+     "foco": [
+      2.6,
+      24.4,
+      94.9,
+      11.1
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Marca hasta siete, toca «Armar mi clase», ¡y listo!",
+     "ini": 15.14,
+     "fin": 19.23,
+     "img": "fla3",
+     "foco": [
+      52.1,
+      82.5,
+      45.3,
+      11.4
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Armar mi mini clase",
+    "h": "flash.html"
+   },
+   "para": "Para aprender de memoria"
+  },
+  {
+   "id": "flash2",
+   "t": "Hasta decirlo sin mirar",
+   "audio": "audios/recorrido/flash2.mp3",
+   "dur": 16.54,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Por ejemplo, esta frase para la reunión:",
+     "ini": 0.25,
+     "fin": 2.69,
+     "img": "fla4"
+    },
+    {
+     "q": "G",
+     "t": "આજે સભામાં તમને જોઈને બહુ આનંદ થયો.",
+     "ini": 2.99,
+     "fin": 5.35,
+     "img": "fla4"
+    },
+    {
+     "q": "L",
+     "t": "«Me alegró mucho verlo hoy en la reunión». Primero la oyes, y la repites por partes.",
+     "ini": 5.65,
+     "fin": 11.35,
+     "img": "fla5"
+    },
+    {
+     "q": "T",
+     "t": "Después se va borrando… ¡hasta que la dices completa, sin mirar!",
+     "ini": 11.73,
+     "fin": 16.04,
+     "img": "fla6"
+    }
+   ],
+   "abrir": {
+    "t": "Armar mi mini clase",
+    "h": "flash.html"
+   },
+   "para": "Para aprender de memoria"
+  },
+  {
+   "id": "flash3",
+   "t": "Para que no se te olvide",
+   "audio": "audios/recorrido/flash3.mp3",
+   "dur": 11.4,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Entre una y otra hay repasos relámpago. Y al final, una ronda con todas.",
+     "ini": 0.25,
+     "fin": 5.95,
+     "img": "fla7"
+    },
+    {
+     "q": "T",
+     "t": "Y otro día, la app te avisa qué te toca repasar. ¡Así se te queda!",
+     "ini": 6.33,
+     "fin": 10.9,
+     "img": "fla8",
+     "foco": [
+      2.6,
+      24.4,
+      94.9,
+      15.8
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Armar mi mini clase",
+    "h": "flash.html"
+   },
+   "para": "Para aprender de memoria"
   },
   {
    "id": "trad1",

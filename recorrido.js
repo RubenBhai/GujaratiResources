@@ -19,8 +19,8 @@
   function vistas() { try { return JSON.parse(localStorage.getItem('recorrido_caps') || '{}') || {}; } catch (e) { return {}; } }
   function anotaVista(id) { var m = vistas(); m[id] = D.v; try { localStorage.setItem('recorrido_caps', JSON.stringify(m)); } catch (e) {} }
   /* 28-dic-2026 (Rubén: «abrí las novedades, no lo vi todo y al regresar ya no me apareció»): una portada FALTA si nunca la vio o si cambió
-     después de verla (c.nuevo). Antes se guardaba un 1: vale como vista en la 155. El aviso del menú (novedades.js, la misma regla) sigue mientras falte alguna. */
-  function falta(c, m) { var s = m[c.id]; if (!s) return true; if (s === 1) s = 155; return !!c.nuevo && s < D.v; }
+     después de verla (c.nuevo). Antes se guardaba un 1: vale como vista en la 155. Desde la 159, c.nuevo es la versión en que salió o cambió. El aviso del menú (novedades.js, la misma regla) sigue mientras falte alguna. */
+  function falta(c, m) { var s = m[c.id]; if (!s) return true; if (s === 1) s = 155; return !!c.nuevo && s < c.nuevo; }
   function enterado() { var m = vistas(); if (D.caps.some(function (c) { return falta(c, m); })) return; try { if (+(localStorage.getItem('novedades_vista') || 0) < D.v) localStorage.setItem('novedades_vista', String(D.v)); } catch (e) {} }   // el aviso del menú cumplió: ya lo vio todo
   function dura(s) { return s < 52 ? Math.round(s / 10) * 10 + ' s' : s < 75 ? '1 min' : Math.round(s / 60) + ' min'; }
   function suena(g) { return window.Romanizar ? Romanizar(g) : ''; }
