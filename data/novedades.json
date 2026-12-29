@@ -1,8 +1,8 @@
 {
  "entregas": [
   {
-   "v": 159,
-   "f": "2026-12-28",
+   "v": 160,
+   "f": "2026-12-29",
    "titulo": "Lección flash",
    "aviso": {
     "t": "Mira lo nuevo",
@@ -10,6 +10,11 @@
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🔍",
+     "q": "En «Lección flash», cada parte de la oración te dice qué es: quién, a quién, qué, cuándo, dónde y el verbo. Si no lo quieres ver, lo ocultas.",
+     "h": "flash.html"
+    },
     {
      "i": "⚡",
      "q": "«Lección flash»: escoges hasta siete palabras, frases u oraciones de la app y te arma una mini clase para decirlas de memoria. Después te avisa cuándo repasarlas.",

@@ -248,8 +248,8 @@
     },
     {
       "url": "flash.js",
-      "lastModified": 1798514189745,
-      "size": 26668
+      "lastModified": 1798556447553,
+      "size": 28418
     },
     {
       "url": "frases.html",
@@ -903,8 +903,8 @@
     },
     {
       "url": "tema-flash.css",
-      "lastModified": 1798514189746,
-      "size": 7018
+      "lastModified": 1798556447555,
+      "size": 8193
     },
     {
       "url": "tema-frases.css",
@@ -1318,8 +1318,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798516551048,
-      "size": 15390
+      "lastModified": 1798556447552,
+      "size": 15614
     },
     {
       "url": "data/petalos.js",
@@ -1378,18 +1378,18 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798516551046,
+      "lastModified": 1798556447551,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798516551047,
+      "lastModified": 1798556447551,
       "size": 150789
     },
     {
       "url": "data/flash/piezas.json",
-      "lastModified": 1798514189743,
-      "size": 315964
+      "lastModified": 1798556447550,
+      "size": 322078
     },
     {
       "url": "data/lectura/etapas.json",

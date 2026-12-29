@@ -6,7 +6,8 @@
    #clase   cada pieza con sus pasos; entre una y otra, repaso relámpago; al final, la ronda con todas
    #fin     el resultado
    Pasos de una pieza: sin bloques, Conócela → Dila tú · 2 bloques, sin «Ármala» · 3 o más, los cinco.
-   Guarda: frasesSRS_flash (el repaso espaciado de frases_srs.js, por identificador de pieza) y punto:flash (la clase a medias, de seguir.js).
+   En «Conócela», las que traen p.r muestran el desglose: quién, a quién, qué, cuándo, dónde, cómo y verbo, con lo que dice cada trozo; 🔍 lo oculta.
+   Guarda: flash_desglose (0: oculto), frasesSRS_flash (el repaso espaciado de frases_srs.js, por identificador de pieza) y punto:flash (la clase a medias, de seguir.js).
    El «suena como» y 🐢 los pone suena.js: .fl-gu lleva la línea completa y .fl-gc la corta. Aquí va a la vista (el fin es decirla, no leerla) y
    desaparece junto con el gujarati cuando toca recordar. */
 (function () {
@@ -86,6 +87,16 @@
 
   /* ---------- pantallas de la clase ---------- */
   function frase(p) { return '<div class="fl-frase' + (nb(p) >= 2 ? '' : ' una') + '">' + (p.m && nb(p) < 2 ? '<img src="' + E(p.m) + '" alt="">' : '') + '<p class="gu fl-gu" lang="gu">' + E(p.g) + '</p><p class="fl-es">' + E(p.e) + '</p></div>'; }
+  /* el desglose (Rubén, 29-dic): cada trozo con su papel y lo que dice. Solo en «Conócela». p.r = [[cuántas palabras, papel, glosa(, etiqueta)], …] sobre las palabras de p.g.
+     Los <small> no los lee suena.js: el «suena como» es el mismo con y sin desglose. */
+  var PAPEL = { q: 'quién', a: 'a quién', o: 'qué', t: 'cuándo', l: 'dónde', m: 'cómo', v: 'verbo' }, TONO = { q: 'q', a: 'a', p: 'a', o: 'o', t: 'c', l: 'c', m: 'c', v: 'v', x: 'x' };
+  var seVe = leer('flash_desglose') !== '0';
+  function desglosada(p) {
+    var w = p.g.split(' '), k = 0; return '<div class="fl-frase' + (seVe ? ' des' : '') + '"><p class="gu fl-gu" lang="gu">' + p.r.map(function (t) {
+      var g = w.slice(k, k += t[0]).join(' '), n = t[3] || PAPEL[t[1]]; return '<span class="fl-dt ' + TONO[t[1]] + '"><span class="fl-dw">' + E(g) + '</span>' + (n ? '<small class="fl-dr" lang="es">' + E(n) + '</small>' : '') + '<small class="fl-dg" lang="es">' + E(t[2]) + '</small></span>';
+    }).join(' ') + '</p><p class="fl-es">' + E(p.e) + '</p></div><button type="button" class="fl-lupa" id="lupa">' + lupa() + '</button>';
+  }
+  function lupa() { return '🔍 ' + (seVe ? 'Ocultar el desglose' : 'Ver el desglose'); }
   function trozo(x, c) { return '<span class="fl-tz ' + (c || '') + '"><span class="gu fl-gc" lang="gu">' + E(x[0]) + '</span></span>'; }
   function tx(g, e, mas) { return '<span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(g) + '</span><span class="fl-es">' + E(e) + '</span>' + (mas || '') + '</span>'; }
   function bt(id, t, c) { return '<button type="button" class="fl-b ' + (c || '') + '" id="' + id + '">' + t + '</button>'; }
@@ -105,8 +116,8 @@
   function pClase() {
     var s = C.S[C.i], p = s.p, n = nb(p), h = cabeza(s), SIG = bt('sig', 'Siguiente ➜');
     if (s.k === 'conoce' && n < 2) return h + '<p class="fl-ins">Óyela y repítela en voz alta tres veces.</p>' + frase(p) + fila(OTRA, SIG);
-    if (s.k === 'conoce') return h + '<p class="fl-ins">Óyela completa. Después toca cada parte para oírla sola.</p>' + frase(p) + fila(bt('otra', '🔊 Oírla completa', 'sec')) + '<div class="fl-partes">' +
-      p.b.map(function (x, i) { return '<button type="button" class="fl-parte" data-i="' + i + '"><b class="fl-n">' + (i + 1) + '</b>' + tx(x[0], x[1]) + '<span aria-hidden="true">🔊</span></button>'; }).join('') + '</div>' + fila(SIG);
+    if (s.k === 'conoce') return h + '<p class="fl-ins">Óyela completa. Después toca cada parte para oírla sola.</p>' + (p.r ? desglosada(p) : frase(p)) + fila(bt('otra', '🔊 Oírla completa', 'sec')) + '<div class="fl-partes">' +
+      p.b.map(function (x, i) { return '<button type="button" class="fl-parte" data-i="' + i + '"><b class="fl-n">' + (i + 1) + '</b>' + tx(x[0], x[1], x[3] ? '<span class="fl-lit">(lit. ' + E(x[3]) + ')</span>' : '') + '<span aria-hidden="true">🔊</span></button>'; }).join('') + '</div>' + fila(SIG);
     if (s.k === 'final') return h + '<p class="fl-ins">Oye y repite en voz alta. En cada vuelta se suma una parte.</p><div class="fl-cadena">' + p.b.map(function (x, i) { return trozo(x, i < s.sub ? 'ap' : i === s.sub ? 'nueva' : ''); }).join('') + '</div>' +
       '<p class="fl-pista">' + E(s.sub ? p.b.slice(s.sub).map(function (x) { return x[1]; }).join(' ') : p.e) + '</p><p class="fl-cuenta">Vuelta ' + (n - s.sub) + ' de ' + n + '</p>' + fila(OTRA, bt('sig', 'Ya la dije ➜'));
     if (s.k === 'arma') return h + '<p class="fl-ins">Toca las partes en orden.</p><p class="fl-pista">' + E(p.e) + '</p><div class="fl-linea">' + (p.b.slice(0, puestos).map(function (x) { return trozo(x, 'ok'); }).join('') || '<span class="fl-vacio">Aquí se va armando</span>') + '</div><div class="fl-cadena">' +
@@ -222,6 +233,9 @@
     if (b.classList.contains('fl-ficha')) {
       if (+i !== puestos) { b.classList.remove('mal'); void b.offsetWidth; b.classList.add('mal'); $('#aviso').textContent = 'Esa va después.'; return; }
       puestos++; app.innerHTML = pClase(); suena(puestos === n ? [p.b[+i][2], p.a] : [p.b[+i][2]]); return;
+    }
+    if (id === 'lupa') {   // solo cambia la tarjeta: la voz no se corta
+      seVe = !seVe; try { localStorage.setItem('flash_desglose', seVe ? '1' : '0'); } catch (e) {} $('.fl-frase').classList.toggle('des', seVe); b.textContent = lupa(); return;
     }
     if (id === 'comp') { visto = true; app.innerHTML = pClase(); suena([p.a]); return; }
     if (id === 'sig') { avanza(); return; }
