@@ -1,6 +1,6 @@
 {
- "v": 159,
- "f": "2026-12-28",
+ "v": 161,
+ "f": "2026-12-29",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
@@ -20,16 +20,17 @@
   {
    "id": "flash",
    "t": "Lección flash",
-   "s": "Tú escoges qué aprender, y te arma la clase",
-   "nuevo": 159,
+   "s": "Escoges, te arma la clase y te dice qué es cada parte",
+   "nuevo": 161,
    "img": "cap_flash",
    "ancho": 1,
    "l": [
     "flash1",
     "flash2",
+    "flash4",
     "flash3"
    ],
-   "dur": 48
+   "dur": 71
   },
   {
    "id": "habla",
@@ -485,6 +486,58 @@
    ],
    "abrir": {
     "t": "Armar mi mini clase",
+    "h": "flash.html"
+   },
+   "para": "Para aprender de memoria"
+  },
+  {
+   "id": "flash4",
+   "t": "Cada parte dice qué es",
+   "audio": "audios/recorrido/flash4.mp3",
+   "dur": 23.18,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¡Y ahora la ves por dentro! Cada parte te dice qué es: cuándo, dónde, a quién… y el verbo, casi siempre al final.",
+     "ini": 0.25,
+     "fin": 9.31,
+     "img": "fla4",
+     "foco": [
+      6.7,
+      38.5,
+      86.7,
+      31.8
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Y más abajo ves cómo lo dice el gujarati, palabra por palabra. Aquí dice «mucha alegría se hizo». O sea: me alegró mucho.",
+     "ini": 9.69,
+     "fin": 19.14,
+     "img": "fla10",
+     "foco": [
+      2.6,
+      66.6,
+      94.9,
+      23.1
+     ]
+    },
+    {
+     "q": "L",
+     "t": "¿No lo quieres ver? Tocas aquí, y se oculta.",
+     "ini": 19.52,
+     "fin": 22.68,
+     "img": "fla4",
+     "foco": [
+      2.6,
+      87.3,
+      41.6,
+      10
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Verlo en una oración",
     "h": "flash.html"
    },
    "para": "Para aprender de memoria"
