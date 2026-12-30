@@ -38,7 +38,7 @@
   /* textos que viven en varias piezas: [contenedor, qué leer, dónde poner la línea] */
   var JUNTAS = [['#kfrase', '.kgu', '#kfrase'], ['#parrafo-contenedor', '.segmento.activo', '#sub-suena-ancla']];
   /* explicaciones donde el gujarati está escrito sin marca, en medio del español: se agrega detrás de cada trozo */
-  var CORRIDO = '.cv-txt, .cv-nota, .dm-sec-nota, .cu-caja p, .ft > span:not(.gu):not(.peq), .bq-caja, .es-p, .es-ojo, .info-box p, .nota-texto, .abre-sub';
+  var CORRIDO = '.cv-txt, .cv-nota, .dm-sec-nota, .cu-caja p, .ft > span:not(.gu):not(.peq), .bq-caja, .es-p, .es-ojo, .info-box p, .nota-texto, .abre-sub, .kahevat-sig dd';
   /* 27-dic-2026 (recorrido de estudiante, con el ✓ de Rubén): en la introducción y en las notas la ayuda no va dentro de la frase, sino chica y en su propio renglón debajo.
      En las tablas, solo si la fila no trae ya su columna de sonido. */
   var PARRAFO = PAG === 'leccion_notas' ? '.nota-texto' : PAG === 'leccion_intro' ? '.info-box, .table-wrap' : '';

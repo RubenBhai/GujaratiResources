@@ -493,13 +493,13 @@
     },
     {
       "url": "leccion_fin.html",
-      "lastModified": 1798434221664,
-      "size": 3622
+      "lastModified": 1798597461045,
+      "size": 3740
     },
     {
       "url": "leccion_fin.js",
-      "lastModified": 1798434221665,
-      "size": 11238
+      "lastModified": 1798597461046,
+      "size": 11924
     },
     {
       "url": "leccion_intro.html",
@@ -763,8 +763,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798514189750,
-      "size": 26872
+      "lastModified": 1798597461047,
+      "size": 26889
     },
     {
       "url": "tarjetas.html",
@@ -943,8 +943,8 @@
     },
     {
       "url": "tema-leccion_fin.css",
-      "lastModified": 1798430748418,
-      "size": 13609
+      "lastModified": 1798597461049,
+      "size": 13853
     },
     {
       "url": "tema-leccion_fin_desktop.css",
@@ -1318,8 +1318,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798557429538,
-      "size": 15614
+      "lastModified": 1798597461044,
+      "size": 15835
     },
     {
       "url": "data/petalos.js",
@@ -1353,7 +1353,7 @@
     },
     {
       "url": "data/frases/assets_frases_versionado.json",
-      "lastModified": 1798347422420,
+      "lastModified": 1798558567827,
       "size": 25749
     },
     {
@@ -1378,12 +1378,12 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798558401209,
+      "lastModified": 1798597461042,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798558401209,
+      "lastModified": 1798597461043,
       "size": 150789
     },
     {

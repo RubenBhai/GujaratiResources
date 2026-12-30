@@ -4,11 +4,12 @@ const _params     = new URLSearchParams(location.search);
 const _leccionRaw = _params.get('leccion') || '1.1.1';
 const _leccion    = _leccionRaw.replace(/\./g, '_');
 const JSON_URL    = 'data/' + _leccion + '/leccion_fin_' + _leccion + '.json';
+const _soloVer    = _params.get('volver') === '1';   // abrió esta pantalla desde Novedades: no da la lección por terminada ni celebra (29-dic-2026)
 
 document.getElementById('nav-mapa').href = 'guia_navegacion.html?leccion=' + _leccionRaw;
 
 /* ── Kahevat (refrán) de la lección ──
-   data.kahevat = { gujarati, literal, significa, equivalente, cuando,
+   data.kahevat = { gujarati, literal, significa, equivalente, cuando, imagen, imagen_alt,
                     audio_m, audio_h, conocidas }   ("conocidas": letras vistas hasta esta lección) */
 function separarGrafemas(texto){
   if(window.Intl && Intl.Segmenter){
@@ -24,6 +25,11 @@ function separarGrafemas(texto){
 function mostrarKahevat(k){
   var caja = document.getElementById('kahevat-box');
   if(!k || !k.gujarati){ return; }
+  if(k.imagen){                                     // el dibujo del refrán (29-dic-2026). Se ve en línea y no se guarda: sin internet, la caja sale sin él
+    var im = document.getElementById('kahevat-img');
+    im.onerror = function(){ im.remove(); };
+    im.alt = k.imagen_alt || ''; im.hidden = false; im.src = k.imagen;
+  }
   var conocidas = k.conocidas || '';
   var cont = document.getElementById('kahevat-gu');
   var total = 0, sabe = 0;
@@ -118,10 +124,10 @@ Promise.all([
     mostrarAbre();
 
     // Marcar lección como completada
-    try { localStorage.setItem('leccion_' + _leccion, 'completada'); } catch(e) {}
+    if(!_soloVer) try { localStorage.setItem('leccion_' + _leccion, 'completada'); } catch(e) {}
 
     // Sonido de triunfo
-    setTimeout(function(){
+    if(!_soloVer) setTimeout(function(){
       var t = document.getElementById('triunfo');
       if(t){ t.volume = 0.7; t.play().catch(function(){}); }
     }, 350);
@@ -133,7 +139,7 @@ Promise.all([
 
     // Efecto victoria (definido en efecto_victoria.js)
     // Sin sonido: #triunfo ya suena arriba; con data.sonido_victoria se solapaban dos audios de victoria
-    revisarVictoria(100, null, data.programa_efecto_victoria, _leccion);
+    if(!_soloVer) revisarVictoria(100, null, data.programa_efecto_victoria, _leccion);
 
     // Subtitle: usa clase .gu-inline en lugar de style= inline
     var r = data.resumen;
@@ -166,6 +172,7 @@ Promise.all([
 
     // Kahevat de la lección (antes de 'Próxima lección', que puede salir antes con return)
     mostrarKahevat(data.kahevat);
+    if(_soloVer && location.hash === '#kahevat-box') setTimeout(function(){ document.getElementById('kahevat-box').scrollIntoView(); }, 80);
 
     // Próxima lección
     var prox = data.proxima_leccion;
