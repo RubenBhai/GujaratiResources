@@ -11,6 +11,16 @@
    },
    "general": [
     {
+     "i": "🖼️",
+     "q": "«Practica con imágenes»: oyes o lees una palabra y escoges su imagen, o ves la imagen y dices la palabra. Diez cada vez.",
+     "h": "mira.html"
+    },
+    {
+     "i": "👀",
+     "q": "Las frases ahora se ven: debajo de cada una hay hasta tres imágenes. Toca una para verla grande con su palabra. Si no las quieres, las ocultas con 🖼️.",
+     "h": "dialogos.html"
+    },
+    {
      "i": "📜",
      "q": "Cada refrán ahora tiene su dibujo, para que se te quede grabado. Está al final de cada lección.",
      "h": "leccion_fin.html?leccion=1.3.2&volver=1#kahevat-box"

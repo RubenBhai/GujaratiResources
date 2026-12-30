@@ -124,7 +124,7 @@
       banco.filter(function (i) { return i >= puestos; }).map(function (i) { return '<button type="button" class="fl-ficha" data-i="' + i + '"><span class="gu fl-gc" lang="gu">' + E(p.b[i][0]) + '</span></button>'; }).join('') + '</div><p class="fl-cuenta" id="aviso" role="status">' + (puestos === n ? '¡Así es!' : '') + '</p>' + (puestos === n ? fila(OTRA, SIG) : '');
     if (s.k === 'borra') return h + '<p class="fl-ins">Dila completa en voz alta, también lo que no se ve.</p><div class="fl-cadena">' + p.b.map(function (x, i) { var o = oculto(i, s.sub, n); return o && !visto ? '<span class="fl-tz hueco"><span class="fl-es">' + E(x[1]) + '</span></span>' : trozo(x, o ? 'ok' : ''); }).join('') + '</div><p class="fl-cuenta">Ronda ' + (s.sub + 1) + ' de 2</p>' +
       (visto ? fila(OTRA, SIG) : fila(bt('comp', 'Ya la dije: comprobar')));
-    h += '<p class="fl-ins">Sin mirar: dila en voz alta.</p><p class="fl-pista">' + E(p.e) + '</p>';
+    h += '<p class="fl-ins">Sin mirar: dila en voz alta.</p><p class="fl-pista"' + (visto ? '' : ' data-idea="' + E(p.g) + '"') + '>' + E(p.e) + '</p>';   // la pista en imágenes (en_imagenes.js), solo mientras no se ve la respuesta
     if (!visto) return h + fila(bt('comp', 'Ya la dije: comprobar'));
     return h + frase(p) + (s.modo === 'uno' || s.modo === 'relampago' ? fila(OTRA, SIG) : fila(OTRA) + califica(s.modo));
   }

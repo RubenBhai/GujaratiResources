@@ -33,8 +33,8 @@
     },
     {
       "url": "bloques.html",
-      "lastModified": 1798393277506,
-      "size": 1311
+      "lastModified": 1798612914236,
+      "size": 1350
     },
     {
       "url": "bloques.js",
@@ -98,8 +98,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798514189746,
-      "size": 38709
+      "lastModified": 1798612914237,
+      "size": 38845
     },
     {
       "url": "contenido.js",
@@ -123,8 +123,8 @@
     },
     {
       "url": "cualva.html",
-      "lastModified": 1798393277509,
-      "size": 1130
+      "lastModified": 1798612914238,
+      "size": 1169
     },
     {
       "url": "cualva.js",
@@ -148,8 +148,8 @@
     },
     {
       "url": "dialogos.html",
-      "lastModified": 1798393277514,
-      "size": 3034
+      "lastModified": 1798612914241,
+      "size": 3073
     },
     {
       "url": "dialogos.js",
@@ -175,6 +175,11 @@
       "url": "en_frases.js",
       "lastModified": 1797892338387,
       "size": 4378
+    },
+    {
+      "url": "en_imagenes.js",
+      "lastModified": 1798612913395,
+      "size": 9000
     },
     {
       "url": "escena_alto.js",
@@ -243,13 +248,13 @@
     },
     {
       "url": "flash.html",
-      "lastModified": 1798514189744,
-      "size": 1292
+      "lastModified": 1798612914242,
+      "size": 1331
     },
     {
       "url": "flash.js",
-      "lastModified": 1798556447553,
-      "size": 28418
+      "lastModified": 1798612914243,
+      "size": 28551
     },
     {
       "url": "frases.html",
@@ -343,8 +348,8 @@
     },
     {
       "url": "frases_presenta.html",
-      "lastModified": 1798405003162,
-      "size": 1219
+      "lastModified": 1798612914244,
+      "size": 1258
     },
     {
       "url": "frases_presenta.js",
@@ -627,6 +632,16 @@
       "size": 4875
     },
     {
+      "url": "mira.html",
+      "lastModified": 1798612914234,
+      "size": 1313
+    },
+    {
+      "url": "mira.js",
+      "lastModified": 1798612914234,
+      "size": 14106
+    },
+    {
       "url": "nav_atras.js",
       "lastModified": 1795293081650,
       "size": 854
@@ -648,8 +663,8 @@
     },
     {
       "url": "pfd.html",
-      "lastModified": 1798393277534,
-      "size": 1338
+      "lastModified": 1798612914245,
+      "size": 1377
     },
     {
       "url": "pfd.js",
@@ -763,13 +778,13 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798597461047,
-      "size": 26889
+      "lastModified": 1798612914246,
+      "size": 26894
     },
     {
       "url": "tarjetas.html",
-      "lastModified": 1798393277544,
-      "size": 4260
+      "lastModified": 1798612914247,
+      "size": 4299
     },
     {
       "url": "tarjetas.js",
@@ -1047,6 +1062,11 @@
       "size": 2677
     },
     {
+      "url": "tema-mira.css",
+      "lastModified": 1798612914235,
+      "size": 3338
+    },
+    {
       "url": "tema-notas.css",
       "lastModified": 1798434221668,
       "size": 11893
@@ -1168,8 +1188,8 @@
     },
     {
       "url": "transforma.html",
-      "lastModified": 1798393277546,
-      "size": 1785
+      "lastModified": 1798612914248,
+      "size": 1824
     },
     {
       "url": "transforma.js",
@@ -1318,8 +1338,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798597461044,
-      "size": 15835
+      "lastModified": 1798612914240,
+      "size": 16265
     },
     {
       "url": "data/petalos.js",
@@ -1378,12 +1398,12 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798597461042,
+      "lastModified": 1798612914239,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798597461043,
+      "lastModified": 1798612914240,
       "size": 150789
     },
     {

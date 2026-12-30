@@ -1,0 +1,19 @@
+/* tema-mira.css (Claude, 30-dic-2026): «🖼️ Practica con imágenes». Va después de tema-pfd.css y tema-flash.css (botones, avance, tarjeta); aquí todo empieza por mi-. */
+.mi-modos{display:grid;gap:8px;margin:14px 0 0}.mi-modo{display:flex;gap:14px;align-items:center;width:100%;min-height:62px;padding:10px 16px;text-align:left;border:1px solid var(--border);border-radius:14px;background:var(--surface);cursor:pointer}
+.mi-modo i{font-style:normal;font-size:1.6rem;line-height:1;flex:none}.mi-modo b,.mi-modo small{display:block}.mi-modo small{color:var(--ink-soft);font-size:.95rem;line-height:1.3}.mi-modo.gran{background:var(--verde-fondo);color:#1B2408;border-color:transparent}.mi-modo.gran small{color:#2A3710}
+.mi label{display:block;color:var(--ink-soft);margin:14px 0 6px}#cuales{display:block;width:100%;min-height:50px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:#241D1A;color:var(--paper);font-size:16px}
+.mi-van{color:var(--ink-soft);margin:14px 0 0}
+/* la pregunta */
+.mi-pide{margin:0 0 10px;font-size:1.25rem;font-weight:700;font-family:'Source Sans 3',system-ui,sans-serif}.mi-oye{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:64px;margin:0 0 12px;border:0;border-radius:16px;background:#4A3B28;color:#FFF3DC;font-weight:700!important;cursor:pointer}
+.mi .fl-frase.una{margin:0 0 12px;padding:10px 16px}.mi .fl-frase.una .suena{margin:0}
+.mi-ims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:480px;margin:0 auto}
+.mi-im{display:flex;flex-direction:column;align-items:stretch;padding:0;border:3px solid transparent;border-radius:18px;background:var(--surface);overflow:hidden;cursor:pointer;text-align:center}.mi-im img,.mi-gran img{display:block;flex:none;width:100%;aspect-ratio:1;object-fit:cover;background:#F3E8D4}.mi-im img.toda,.mi-gran img.toda{object-fit:contain}
+.mi-im:disabled{cursor:default;color:var(--paper)}.mi-im .fl-tx{display:block;padding:6px 8px 10px}.mi-im .fl-tx>.gu{font-size:1.1rem;line-height:1.4}.mi-im .fl-tx .suena{font-size:.9rem}.mi-im .fl-es{font-size:.95rem;line-height:1.25}
+.mi-gran{max-width:300px;margin:0 auto 14px;border-radius:20px;overflow:hidden}.mi-gran.chica{max-width:220px}
+.mi-pals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mi-pal{min-height:76px;padding:10px;border:3px solid var(--border);border-radius:16px;background:var(--surface);cursor:pointer;text-align:center}.mi-pal:disabled{cursor:default;color:var(--paper)}.mi-pal .fl-tx{display:block}.mi-pal .fl-tx>.gu{font-size:1.4rem}
+.mi .si{border-color:var(--verde);background:#3E4A26}.mi .no{border-color:#E08A7E;background:#4A2A25}.mi .fuera{opacity:.72}
+.mi-pide.bien{color:var(--verde)}.mi-pide.mal{color:#F0A79C}
+.mi .fl-bandeja{margin-top:14px}.mi .fl-bandeja .fl-b{flex:1}.mi .fl-bandeja .mi-otra{flex:none;width:64px;padding:10px}
+/* el resultado */
+.mi-lista{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}.mi-lista li{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:8px 12px 8px 8px}.mi-lista img{flex:none;width:72px;height:72px;border-radius:12px;object-fit:cover}.mi-lista .fl-oye{height:52px}
+@media(max-height:700px){.mi-gran{max-width:220px}.mi-ims{max-width:380px}}
