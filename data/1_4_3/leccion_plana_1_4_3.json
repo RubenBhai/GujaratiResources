@@ -7,14 +7,12 @@
   "programa_efecto_victoria": "estrellas",
   "planas": [
     {
-      "roman": "kssa",
-      "pronuncia": "Ksha",
+      "roman": "kssa", "letra": "ક્ષ",
       "imagen": "imagenes/Clase_1_1/img_plana_kssa.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_kssa.mp3"
     },
     {
-      "roman": "jnya",
-      "pronuncia": "Gna",
+      "roman": "jnya", "letra": "જ્ઞ",
       "imagen": "imagenes/Clase_1_1/img_plana_jnya.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_jnya.mp3"
     }

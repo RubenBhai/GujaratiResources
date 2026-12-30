@@ -6,21 +6,21 @@
   "letras": [
     {
       "consonante": "ટ",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">ṭa</strong> con la punta de la lengua doblada hacia atrás, tocando el paladar. La <span class=\"gu\">ત</span> que ya conoces va en los dientes, como la «t» española; <span class=\"gu\">ટ</span> suena más hueca, sin soplo de aire. Se parece a la «t» del inglés: por eso las palabras inglesas se escriben con <span class=\"gu\">ટ</span> y <span class=\"gu\">ડ</span> (<span class=\"gu\">ટીવી</span>, <span class=\"gu\">વીડિયો</span>). Ejemplo: <span class=\"gu\">માટે</span> (para)",
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"ટ\"></strong> con la punta de la lengua doblada hacia atrás, tocando el paladar: el puntito de abajo te avisa. La <span class=\"gu\">ત</span> que ya conoces va en los dientes, como la «t» española; <span class=\"gu\">ટ</span> suena más hueca, sin soplo de aire. Se parece a la «t» del inglés: por eso las palabras inglesas se escriben con <span class=\"gu\">ટ</span> y <span class=\"gu\">ડ</span>, como <span class=\"gu\">ટીવી</span> (<b class=\"su\" data-su=\"ટીવી\"></b>) y <span class=\"gu\">વીડિયો</span> (<b class=\"su\" data-su=\"વીડિયો\"></b>). Ejemplo: <span class=\"gu\">માટે</span> (<b class=\"su\" data-su=\"માટે\"></b>, para)",
       "audio": "audios/clase_1_1/audio_alfa_m_tta.mp3",
       "reto_flash_json": "Leccion_1_3_2_c1",
       "plana": "leccion_plana.html?leccion=1.3.2&item=1"
     },
     {
       "consonante": "ડ",
-      "detalle": "Es la pareja sonora de <span class=\"gu\">ટ</span>: <strong class=\"det-p det-s\">ḍa</strong> con la lengua doblada hacia atrás. No es la <span class=\"gu\">દ</span>, que va en los dientes. Después de una vocal suele sonar más suave, casi como la «r» de «pero», pero con la lengua doblada hacia atrás: <span class=\"gu\">થોડું</span> (un poco), <span class=\"gu\">અડધો</span> (medio). Ejemplo: <span class=\"gu\">ડર</span> (miedo)",
+      "detalle": "Es la pareja sonora de <span class=\"gu\">ટ</span>: <strong class=\"det-p det-s\" data-su=\"ડ\"></strong> con la lengua doblada hacia atrás. No es la <span class=\"gu\">દ</span>, que va en los dientes. Después de una vocal suele sonar más suave, casi como la «r» de «pero», pero con la lengua doblada hacia atrás, y entonces la escribimos «ṛ»: <span class=\"gu\">થોડું</span> (<b class=\"su\" data-su=\"થોડું\"></b>, un poco), <span class=\"gu\">અડધો</span> (<b class=\"su\" data-su=\"અડધો\"></b>, medio). Ejemplo: <span class=\"gu\">ડર</span> (<b class=\"su\" data-su=\"ડર\"></b>, miedo)",
       "audio": "audios/clase_1_1/audio_alfa_m_dda.mp3",
       "reto_flash_json": "Leccion_1_3_2_c2",
       "plana": "leccion_plana.html?leccion=1.3.2&item=2"
     },
     {
       "consonante": "ધ",
-      "detalle": "Es la <span class=\"gu\">દ</span> con un soplo de aire: <strong class=\"det-p det-s\">dha</strong>. Ya la viste en <span class=\"gu\">બધા</span>. Ejemplos: <span class=\"gu\">ધરતી</span> (la tierra) y <span class=\"gu\">વધારે</span> (más). Con <span class=\"gu\">ય</span> se pega igual que <span class=\"gu\">ક્ય</span>: <span class=\"gu\">ધ્યાન</span> (atención)",
+      "detalle": "Es la <span class=\"gu\">દ</span> con un <strong>soplo de aire</strong>: <strong class=\"det-p det-s\" data-su=\"ધ\"></strong>. Ya la viste en <span class=\"gu\">બધા</span> (<b class=\"su\" data-su=\"બધા\"></b>). Ejemplos: <span class=\"gu\">ધરતી</span> (<b class=\"su\" data-su=\"ધરતી\"></b>, la tierra) y <span class=\"gu\">વધારે</span> (<b class=\"su\" data-su=\"વધારે\"></b>, más). Con <span class=\"gu\">ય</span> se pega igual que <span class=\"gu\">ક્ય</span>: <span class=\"gu\">ધ્યાન</span> (<b class=\"su\" data-su=\"ધ્યાન\"></b>, atención)",
       "audio": "audios/clase_1_1/audio_alfa_m_dha.mp3",
       "reto_flash_json": "Leccion_1_3_2_c3",
       "plana": "leccion_plana.html?leccion=1.3.2&item=3",

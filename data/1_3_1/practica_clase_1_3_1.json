@@ -5,43 +5,43 @@
     "frases": [
       {
         "gujarati": "ખ",
-        "espanol": "Consonante kha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ખ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_kha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_kha.mp3"
       },
       {
         "gujarati": "ગ",
-        "espanol": "Consonante ga",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ગ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ga.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ga.mp3"
       },
       {
         "gujarati": "ચ",
-        "espanol": "Consonante cha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ચ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_cha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_cha.mp3"
       },
       {
         "gujarati": "ઋ",
-        "espanol": "Vocal ru",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઋ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ru.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ru.mp3"
       },
       {
         "gujarati": "કૃ",
-        "espanol": "sílaba kru",
+        "espanol": "sílaba <b class=\"su\" data-su=\"કૃ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_kru.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_kru.mp3"
       },
       {
         "gujarati": "હૃ",
-        "espanol": "sílaba hru",
+        "espanol": "sílaba <b class=\"su\" data-su=\"હૃ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_hru.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_hru.mp3"
       },
       {
         "gujarati": "વૃ",
-        "espanol": "sílaba vru",
+        "espanol": "sílaba <b class=\"su\" data-su=\"વૃ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_vru.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_vru.mp3"
       },

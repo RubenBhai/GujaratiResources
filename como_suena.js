@@ -44,7 +44,7 @@
   function flash() {
     var toca = FLASH.findIndex(function (f) { return H.indexOf(f[0]) < 0; });
     return '<h2 class="cs-sec" id="flash">⚡ Lectura flash</h2><p class="cs-sub">¿Quieres reconocer las letras sin hacer todas las lecciones? Haz estos 12 repasos en orden. Cada uno suma letras nuevas y repite las de antes.</p>' +
-      '<p class="cs-ojo">👀 En los repasos las letras se escriben como en las lecciones: «ha», «ja», «kha», «aa»…</p><div class="cs-f">' + FLASH.map(function (f, i) {
+      '<div class="cs-f">' + FLASH.map(function (f, i) {
         var ya = H.indexOf(f[0]) >= 0;
         return '<a class="' + (ya ? 'ya' : i === toca ? 'toca' : '') + '" href="reto_flash.html?repaso=' + f[0] + '&next=' + encodeURIComponent('como_suena.html?flash=' + f[0] + '#flash') + '"><span class="n">' + (ya ? '✓' : i + 1) + '</span><span class="l" lang="gu">' + f[1] +
           '<small lang="es">Repaso de la ' + f[0] + (ya ? ' · hecho' : i === toca ? (i ? ' · sigue por aquí' : ' · empieza por aquí') : '') + '</small></span><span aria-hidden="true">→</span></a>'; }).join('') + '</div>';

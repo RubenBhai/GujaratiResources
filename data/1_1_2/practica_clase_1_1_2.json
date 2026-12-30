@@ -5,91 +5,91 @@
     "frases": [
       {
         "gujarati": "સ",
-        "espanol": "Consonante sa — como la 's' en sapo",
+        "espanol": "Consonante <b class=\"su\" data-su=\"સ\"></b> — como la 's' en sapo",
         "audioClip": "audios/clase_1_1/audio_alfa_m_sa.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_sa.mp3"
       },
       {
         "gujarati": "ર",
-        "espanol": "Consonante ra — 'r' suave, como en cara",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ર\"></b> — 'r' suave, como en cara",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ra.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ra.mp3"
       },
       {
         "gujarati": "હ",
-        "espanol": "Consonante ha — 'h' aspirada",
+        "espanol": "Consonante <b class=\"su\" data-su=\"હ\"></b> — una j muy suave",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ha.mp3"
       },
       {
         "gujarati": "ઉ",
-        "espanol": "Vocal u — como en uva",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઉ\"></b> — como en uva",
         "audioClip": "audios/clase_1_1/audio_alfa_m_u.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_u.mp3"
       },
       {
         "gujarati": "સા",
-        "espanol": "sílaba saa — sa + matra aa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"સા\"></b> — <b class=\"su\" data-su=\"સ\"></b> + matra <b class=\"su\" data-su=\"આ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_saa.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_saa.mp3"
       },
       {
         "gujarati": "સુ",
-        "espanol": "sílaba su — sa + matra u",
+        "espanol": "sílaba <b class=\"su\" data-su=\"સુ\"></b> — <b class=\"su\" data-su=\"સ\"></b> + matra <b class=\"su\" data-su=\"ઉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_su.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_su.mp3"
       },
       {
         "gujarati": "રા",
-        "espanol": "sílaba raa — ra + matra aa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"રા\"></b> — <b class=\"su\" data-su=\"ર\"></b> + matra <b class=\"su\" data-su=\"આ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_raa.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_raa.mp3"
       },
       {
         "gujarati": "રો",
-        "espanol": "sílaba ro — ra + matra o",
+        "espanol": "sílaba <b class=\"su\" data-su=\"રો\"></b> — <b class=\"su\" data-su=\"ર\"></b> + matra <b class=\"su\" data-su=\"ઓ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ro.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ro.mp3"
       },
       {
         "gujarati": "રુ",
-        "espanol": "sílaba ru — ra + matra u",
+        "espanol": "sílaba <b class=\"su\" data-su=\"રુ\"></b> — <b class=\"su\" data-su=\"ર\"></b> + matra <b class=\"su\" data-su=\"ઉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ru.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ru.mp3"
       },
       {
         "gujarati": "હા",
-        "espanol": "sílaba haa — ha + matra aa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"હા\"></b> — <b class=\"su\" data-su=\"હ\"></b> + matra <b class=\"su\" data-su=\"આ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_haa.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_haa.mp3"
       },
       {
         "gujarati": "હુ",
-        "espanol": "sílaba hu — ha + matra u",
+        "espanol": "sílaba <b class=\"su\" data-su=\"હુ\"></b> — <b class=\"su\" data-su=\"હ\"></b> + matra <b class=\"su\" data-su=\"ઉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_hu.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_hu.mp3"
       },
       {
         "gujarati": "હો",
-        "espanol": "sílaba ho — ha + matra o",
+        "espanol": "sílaba <b class=\"su\" data-su=\"હો\"></b> — <b class=\"su\" data-su=\"હ\"></b> + matra <b class=\"su\" data-su=\"ઓ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ho.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ho.mp3"
       },
       {
         "gujarati": "કુ",
-        "espanol": "sílaba ku — ka + matra u",
+        "espanol": "sílaba <b class=\"su\" data-su=\"કુ\"></b> — <b class=\"su\" data-su=\"ક\"></b> + matra <b class=\"su\" data-su=\"ઉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ku.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ku.mp3"
       },
       {
         "gujarati": "મુ",
-        "espanol": "sílaba mu — ma + matra u",
+        "espanol": "sílaba <b class=\"su\" data-su=\"મુ\"></b> — <b class=\"su\" data-su=\"મ\"></b> + matra <b class=\"su\" data-su=\"ઉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_mu.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_mu.mp3"
       },
       {
         "gujarati": "છુ",
-        "espanol": "sílaba chhu — chha + matra u",
+        "espanol": "sílaba <b class=\"su\" data-su=\"છુ\"></b> — <b class=\"su\" data-su=\"છ\"></b> + matra <b class=\"su\" data-su=\"ઉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_chhu.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_chhu.mp3"
       },

@@ -15,12 +15,12 @@
       "gujarati": "ઔ",
       "badge": "Vocal 1 de 4",
       "audio": "audios/clase_1_1/audio_alfa_m_au.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">au</strong>, como en '<span class=\"det-s\">au</span>la'. Es la hermana de <span class=\"gu\">ઓ</span> (o): <span class=\"gu\">ઔ</span> lleva una rayita más arriba. Casi nunca empieza una palabra; la verás sobre todo como matra: <span class=\"gu\">સૌથી</span>"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"ઔ\"></strong>, como en '<span class=\"det-s\">au</span>la'. Es la hermana de <span class=\"gu\">ઓ</span> (o): <span class=\"gu\">ઔ</span> lleva una rayita más arriba. Casi nunca empieza una palabra; la verás sobre todo como matra: <span class=\"gu\">સૌથી</span> (<b class=\"su\" data-su=\"સૌથી\"></b>)"
     },
     {
       "tipo": "plana",
       "vocal": "au",
-      "roman": "au",
+      "roman": "au", "letra": "ઔ",
       "imagen": "imagenes/Clase_1_1/img_plana_au.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_au.mp3"
     },

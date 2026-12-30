@@ -224,7 +224,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     var total  = planas.length;
     var idx    = Math.min(Math.max(_item, 1), total);
     var actual = planas[idx - 1];
-    var label  = actual.pronuncia || capitalize(actual.roman);   // pronuncia (1.3.2): ṭa, ḍa… cuando el nombre del archivo no sirve para leer
+    var label  = actual.letra && window.Romanizar ? Romanizar.letra(actual.letra) : actual.roman;   // cómo se lee: el mismo motor de todo el curso (30-dic-2026); roman es solo el nombre de los archivos
 
     document.getElementById('page-title').textContent  = 'Plana ' + label + ' · Piensa en Gujarati';
     document.getElementById('roman-label').textContent = '"' + label + '"';

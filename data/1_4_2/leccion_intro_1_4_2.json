@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "sha"
+                "valor": "<b class=\"su\" data-su=\"ષ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "pra"
+                "valor": "<b class=\"su\" data-su=\"પ્ર\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "tra"
+                "valor": "<b class=\"su\" data-su=\"ત્ર\"></b>"
               },
               {
                 "tipo": "texto",
@@ -74,7 +74,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "rtha"
+                "valor": "<b class=\"su\" data-su=\"ર્થ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -191,7 +191,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>sha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ષ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -199,7 +199,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ષ + ા  =  ષા (shaa)</strong>"
+                "valor": "<strong>ષ + ા  =  ષા (<b class=\"su\" data-su=\"ષા\"></b>)</strong>"
               }
             ],
             [
@@ -209,7 +209,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>sha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ષ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -217,7 +217,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ષ + ી  =  ષી (shii)</strong>"
+                "valor": "<strong>ષ + ી  =  ષી (<b class=\"su\" data-su=\"ષી\"></b>)</strong>"
               }
             ],
             [
@@ -227,7 +227,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>sha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ષ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -235,7 +235,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ષ + ુ  =  ષુ (shu)</strong>"
+                "valor": "<strong>ષ + ુ  =  ષુ (<b class=\"su\" data-su=\"ષુ\"></b>)</strong>"
               }
             ],
             [
@@ -245,7 +245,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>sha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ષ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -253,7 +253,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ષ + ો  =  ષો (sho)</strong>"
+                "valor": "<strong>ષ + ો  =  ષો (<b class=\"su\" data-su=\"ષો\"></b>)</strong>"
               }
             ]
           ]

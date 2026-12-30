@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "na"
+                "valor": "<b class=\"su\" data-su=\"ન\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ta"
+                "valor": "<b class=\"su\" data-su=\"ત\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "sha"
+                "valor": "<b class=\"su\" data-su=\"શ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -87,7 +87,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p>El gujarati tiene <strong>dos íes</strong>: <span class=\"gu\">ઇ</span> es corta (<strong>i</strong>) y <span class=\"gu\">ઈ</span> es larga (<strong>ii</strong>). Cada una tiene su matra: <span class=\"gu\">િ</span> se escribe <strong>antes</strong> de la consonante aunque suena después, y <span class=\"gu\">ી</span> se escribe después.</p><br><p>Y cuando dos consonantes van seguidas sin vocal en medio, se <strong>pegan</strong>: <span class=\"gu\">સ</span> + <span class=\"gu\">ત</span> = <span class=\"gu\">સ્ત</span> (<strong>st</strong>), como en <span class=\"gu\">નમસ્તે</span>.</p>"
+          "html": "<p>El gujarati tiene <strong>dos íes</strong>: <span class=\"gu\">ઇ</span> es corta y <span class=\"gu\">ઈ</span> es larga. Las dos las escribimos <strong><b class=\"su\" data-su=\"ઈ\"></b></strong>: la letra te dice cuál es. Cada una tiene su matra: <span class=\"gu\">િ</span> se escribe <strong>antes</strong> de la consonante aunque suena después, y <span class=\"gu\">ી</span> se escribe después.</p><br><p>Y cuando dos consonantes van seguidas sin vocal en medio, se <strong>pegan</strong>: <span class=\"gu\">સ</span> + <span class=\"gu\">ત</span> = <span class=\"gu\">સ્ત</span> (<strong><b class=\"su\" data-su=\"સ્ત\"></b></strong>), como en <span class=\"gu\">નમસ્તે</span>.</p>"
         },
         {
           "tipo": "tabla",
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'i' corta"
+                "valor": "'<b class=\"su\" data-su=\"ઇ\"></b>' corta"
               },
               {
                 "tipo": "matra",
@@ -118,7 +118,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'ii' larga"
+                "valor": "'<b class=\"su\" data-su=\"ઈ\"></b>' larga"
               },
               {
                 "tipo": "matra",
@@ -132,7 +132,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'st'"
+                "valor": "'<b class=\"su\" data-su=\"સ્ત\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -177,7 +177,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>na</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ન\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -185,7 +185,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ન + િ  =  નિ (ni)</strong>"
+                "valor": "<strong>ન + િ  =  નિ (<b class=\"su\" data-su=\"નિ\"></b>)</strong>"
               }
             ],
             [
@@ -195,7 +195,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ta</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ત\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -203,7 +203,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ત + ી  =  તી (tii)</strong>"
+                "valor": "<strong>ત + ી  =  તી (<b class=\"su\" data-su=\"તી\"></b>)</strong>"
               }
             ],
             [
@@ -213,7 +213,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>sha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"શ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -221,7 +221,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>શ + ા  =  શા (shaa)</strong>"
+                "valor": "<strong>શ + ા  =  શા (<b class=\"su\" data-su=\"શા\"></b>)</strong>"
               }
             ]
           ]

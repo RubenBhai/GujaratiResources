@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "gha"
+                "valor": "<b class=\"su\" data-su=\"ઘ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,11 +46,11 @@
               },
               {
                 "tipo": "acento",
-                "valor": "jha"
+                "valor": "<b class=\"su\" data-su=\"ઝ\"></b>"
               },
               {
                 "tipo": "texto",
-                "valor": "la <strong>j</strong> del inglés (jeans) con un soplo de aire: <span class=\"gu\">ઝાડ</span>"
+                "valor": "una <strong>ll</strong> fuerte con un soplo de aire: <span class=\"gu\">ઝાડ</span>"
               }
             ],
             [
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ṭha"
+                "valor": "<b class=\"su\" data-su=\"ઠ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -74,7 +74,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ḍha"
+                "valor": "<b class=\"su\" data-su=\"ઢ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -205,7 +205,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>gha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ઘ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -213,7 +213,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ઘ + ા  =  ઘા (ghaa)</strong>"
+                "valor": "<strong>ઘ + ા  =  ઘા (<b class=\"su\" data-su=\"ઘા\"></b>)</strong>"
               }
             ],
             [
@@ -223,7 +223,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>jha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ઝ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -231,7 +231,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ઝ + ી  =  ઝી (jhii)</strong>"
+                "valor": "<strong>ઝ + ી  =  ઝી (<b class=\"su\" data-su=\"ઝી\"></b>)</strong>"
               }
             ],
             [
@@ -241,7 +241,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ṭha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ઠ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -249,7 +249,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ઠ + ો  =  ઠો (ṭho)</strong>"
+                "valor": "<strong>ઠ + ો  =  ઠો (<b class=\"su\" data-su=\"ઠો\"></b>)</strong>"
               }
             ],
             [
@@ -259,7 +259,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ḍha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ઢ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -267,7 +267,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ઢ + ે  =  ઢે (ḍhe)</strong>"
+                "valor": "<strong>ઢ + ે  =  ઢે (<b class=\"su\" data-su=\"ઢે\"></b>)</strong>"
               }
             ]
           ]

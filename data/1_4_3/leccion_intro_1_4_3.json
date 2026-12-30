@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ksha"
+                "valor": "<b class=\"su\" data-su=\"ક્ષ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "gna"
+                "valor": "<b class=\"su\" data-su=\"જ્ઞ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -74,7 +74,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "kta"
+                "valor": "<b class=\"su\" data-su=\"ક્ત\"></b>"
               },
               {
                 "tipo": "texto",
@@ -247,7 +247,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ksha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ક્ષ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -255,7 +255,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ક્ષ + ા  =  ક્ષા (kshaa)</strong>"
+                "valor": "<strong>ક્ષ + ા  =  ક્ષા (<b class=\"su\" data-su=\"ક્ષા\"></b>)</strong>"
               }
             ],
             [
@@ -265,7 +265,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ksha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ક્ષ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -273,7 +273,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ક્ષ + ી  =  ક્ષી (kshii)</strong>"
+                "valor": "<strong>ક્ષ + ી  =  ક્ષી (<b class=\"su\" data-su=\"ક્ષી\"></b>)</strong>"
               }
             ],
             [
@@ -283,7 +283,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>gna</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"જ્ઞ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -291,7 +291,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>જ્ઞ + ા  =  જ્ઞા (gnaa)</strong>"
+                "valor": "<strong>જ્ઞ + ા  =  જ્ઞા (<b class=\"su\" data-su=\"જ્ઞા\"></b>)</strong>"
               }
             ],
             [
@@ -301,7 +301,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>gna</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"જ્ઞ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -309,7 +309,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>જ્ઞ + ે  =  જ્ઞે (gne)</strong>"
+                "valor": "<strong>જ્ઞ + ે  =  જ્ઞે (<b class=\"su\" data-su=\"જ્ઞે\"></b>)</strong>"
               }
             ]
           ]

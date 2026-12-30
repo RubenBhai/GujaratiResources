@@ -32,11 +32,11 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ja"
+                "valor": "<b class=\"su\" data-su=\"જ\"></b>"
               },
               {
                 "tipo": "texto",
-                "valor": "como la <strong>j</strong> de <em>jeans</em>, en <span class=\"gu\">જમીન</span>"
+                "valor": "una <strong>ll</strong> fuerte, como la «j» inglesa de <em>jeans</em>, en <span class=\"gu\">જમીન</span>"
               }
             ],
             [
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "tha"
+                "valor": "<b class=\"su\" data-su=\"થ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ya"
+                "valor": "<b class=\"su\" data-su=\"ય\"></b>"
               },
               {
                 "tipo": "texto",
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'ai'"
+                "valor": "'<b class=\"su\" data-su=\"ઐ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -118,7 +118,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'pr'"
+                "valor": "'<b class=\"su\" data-su=\"પ્ર\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -163,7 +163,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ja</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"જ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -171,7 +171,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>જ + ા  =  જા (jaa)</strong>"
+                "valor": "<strong>જ + ા  =  જા (<b class=\"su\" data-su=\"જા\"></b>)</strong>"
               }
             ],
             [
@@ -181,7 +181,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>tha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"થ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -189,7 +189,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>થ + ી  =  થી (thii)</strong>"
+                "valor": "<strong>થ + ી  =  થી (<b class=\"su\" data-su=\"થી\"></b>)</strong>"
               }
             ],
             [
@@ -199,7 +199,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ya</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ય\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -207,7 +207,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ય + ો  =  યો (yo)</strong>"
+                "valor": "<strong>ય + ો  =  યો (<b class=\"su\" data-su=\"યો\"></b>)</strong>"
               }
             ]
           ]

@@ -5,67 +5,67 @@
     "frases": [
       {
         "gujarati": "ટ",
-        "espanol": "Consonante ṭa",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ટ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_tta.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_tta.mp3"
       },
       {
         "gujarati": "ડ",
-        "espanol": "Consonante ḍa",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ડ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_dda.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_dda.mp3"
       },
       {
         "gujarati": "ધ",
-        "espanol": "Consonante dha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ધ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_dha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_dha.mp3"
       },
       {
         "gujarati": "ઍ",
-        "espanol": "Vocal è",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઍ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ae.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ae.mp3"
       },
       {
         "gujarati": "ઑ",
-        "espanol": "Vocal ò",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઑ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_aw.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_aw.mp3"
       },
       {
         "gujarati": "બૅ",
-        "espanol": "sílaba bè",
+        "espanol": "sílaba <b class=\"su\" data-su=\"બૅ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_bae.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_bae.mp3"
       },
       {
         "gujarati": "કૅ",
-        "espanol": "sílaba kè",
+        "espanol": "sílaba <b class=\"su\" data-su=\"કૅ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_kae.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_kae.mp3"
       },
       {
         "gujarati": "મૅ",
-        "espanol": "sílaba mè",
+        "espanol": "sílaba <b class=\"su\" data-su=\"મૅ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_mae.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_mae.mp3"
       },
       {
         "gujarati": "કૉ",
-        "espanol": "sílaba kò",
+        "espanol": "sílaba <b class=\"su\" data-su=\"કૉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_kaw.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_kaw.mp3"
       },
       {
         "gujarati": "ડૉ",
-        "espanol": "sílaba ḍò",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ડૉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ddaw.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ddaw.mp3"
       },
       {
         "gujarati": "બૉ",
-        "espanol": "sílaba bò",
+        "espanol": "sílaba <b class=\"su\" data-su=\"બૉ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_baw.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_baw.mp3"
       },

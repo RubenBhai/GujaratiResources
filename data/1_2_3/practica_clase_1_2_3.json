@@ -5,61 +5,61 @@
     "frases": [
       {
         "gujarati": "દ",
-        "espanol": "Consonante da",
+        "espanol": "Consonante <b class=\"su\" data-su=\"દ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_da.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_da.mp3"
       },
       {
         "gujarati": "બ",
-        "espanol": "Consonante ba",
+        "espanol": "Consonante <b class=\"su\" data-su=\"બ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ba.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ba.mp3"
       },
       {
         "gujarati": "લ",
-        "espanol": "Consonante la",
+        "espanol": "Consonante <b class=\"su\" data-su=\"લ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_la.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_la.mp3"
       },
       {
         "gujarati": "ઔ",
-        "espanol": "Vocal au",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઔ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_au.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_au.mp3"
       },
       {
         "gujarati": "સૌ",
-        "espanol": "sílaba sau",
+        "espanol": "sílaba <b class=\"su\" data-su=\"સૌ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_sau.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_sau.mp3"
       },
       {
         "gujarati": "દૌ",
-        "espanol": "sílaba dau",
+        "espanol": "sílaba <b class=\"su\" data-su=\"દૌ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_dau.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_dau.mp3"
       },
       {
         "gujarati": "લૌ",
-        "espanol": "sílaba lau",
+        "espanol": "sílaba <b class=\"su\" data-su=\"લૌ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_lau.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_lau.mp3"
       },
       {
         "gujarati": "ત્ય",
-        "espanol": "consonante + ય: tya",
+        "espanol": "consonante + ય: <b class=\"su\" data-su=\"ત્ય\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_tya.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_tya.mp3"
       },
       {
         "gujarati": "ક્ય",
-        "espanol": "consonante + ય: kya",
+        "espanol": "consonante + ય: <b class=\"su\" data-su=\"ક્ય\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_kya.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_kya.mp3"
       },
       {
         "gujarati": "હ્ય",
-        "espanol": "consonante + ય: hya",
+        "espanol": "consonante + ય: <b class=\"su\" data-su=\"હ્ય\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_hya.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_hya.mp3"
       },

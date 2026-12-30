@@ -5,67 +5,67 @@
     "frases": [
       {
         "gujarati": "ન",
-        "espanol": "Consonante na",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ન\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_na.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_na.mp3"
       },
       {
         "gujarati": "ત",
-        "espanol": "Consonante ta",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ત\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ta.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ta.mp3"
       },
       {
         "gujarati": "શ",
-        "espanol": "Consonante sha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"શ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_sha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_sha.mp3"
       },
       {
         "gujarati": "ઇ",
-        "espanol": "Vocal i — corta",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઇ\"></b> — corta",
         "audioClip": "audios/clase_1_1/audio_alfa_m_i.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_i.mp3"
       },
       {
         "gujarati": "ઈ",
-        "espanol": "Vocal ii — larga",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઈ\"></b> — larga",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ii.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ii.mp3"
       },
       {
         "gujarati": "નિ",
-        "espanol": "sílaba ni",
+        "espanol": "sílaba <b class=\"su\" data-su=\"નિ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ni.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ni.mp3"
       },
       {
         "gujarati": "તિ",
-        "espanol": "sílaba ti",
+        "espanol": "sílaba <b class=\"su\" data-su=\"તિ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ti.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ti.mp3"
       },
       {
         "gujarati": "શિ",
-        "espanol": "sílaba shi",
+        "espanol": "sílaba <b class=\"su\" data-su=\"શિ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_shi.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_shi.mp3"
       },
       {
         "gujarati": "ની",
-        "espanol": "sílaba nii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ની\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_nii.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_nii.mp3"
       },
       {
         "gujarati": "તી",
-        "espanol": "sílaba tii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"તી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_tii.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_tii.mp3"
       },
       {
         "gujarati": "શી",
-        "espanol": "sílaba shii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"શી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_shii.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_shii.mp3"
       },

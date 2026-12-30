@@ -482,6 +482,7 @@ if(!JSON_URL){
       letters       = data.letters || [];
       extras        = data.extras  || [];
       LetrasYFrases = letters.concat(extras);
+      LetrasYFrases.forEach(function (x) { if (x.answer && window.Romanizar) x.answer = Romanizar.letra(x.letter); });   /* 30-dic-2026: cómo se lee lo escribe romanizar.js, igual que en todo el curso; en los datos, answer solo dice si la lleva */
       hayFaseC      = LetrasYFrases.length >= 2;
       B_TOTAL       = data.rondas_b || LetrasYFrases.length;
       C_ROUNDS      = data.rondas_c || LetrasYFrases.length;

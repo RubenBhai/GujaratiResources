@@ -5,43 +5,43 @@
     "frases": [
       {
         "gujarati": "જ",
-        "espanol": "Consonante ja",
+        "espanol": "Consonante <b class=\"su\" data-su=\"જ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ja.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ja.mp3"
       },
       {
         "gujarati": "થ",
-        "espanol": "Consonante tha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"થ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_tha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_tha.mp3"
       },
       {
         "gujarati": "ય",
-        "espanol": "Consonante ya",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ય\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ya.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ya.mp3"
       },
       {
         "gujarati": "ઐ",
-        "espanol": "Vocal ai",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઐ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ai.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ai.mp3"
       },
       {
         "gujarati": "પૈ",
-        "espanol": "sílaba pai",
+        "espanol": "sílaba <b class=\"su\" data-su=\"પૈ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_pai.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_pai.mp3"
       },
       {
         "gujarati": "તૈ",
-        "espanol": "sílaba tai",
+        "espanol": "sílaba <b class=\"su\" data-su=\"તૈ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_tai.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_tai.mp3"
       },
       {
         "gujarati": "હૈ",
-        "espanol": "sílaba hai",
+        "espanol": "sílaba <b class=\"su\" data-su=\"હૈ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_hai.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_hai.mp3"
       },

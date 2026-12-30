@@ -5,13 +5,13 @@
     "frases": [
       {
         "gujarati": "ક",
-        "espanol": "Consonante ka — como la 'k' en kilo",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ક\"></b> — como la 'k' en kilo",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ka.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ka.mp3"
       },
       {
         "gujarati": "મ",
-        "espanol": "Consonante ma — como la 'm' en mamá",
+        "espanol": "Consonante <b class=\"su\" data-su=\"મ\"></b> — como la 'm' en mamá",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ma.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ma.mp3"
       },
@@ -35,13 +35,13 @@
       },
       {
         "gujarati": "ઓ",
-        "espanol": "Vocal o — como la 'o' en sol",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઓ\"></b> — como la 'o' en sol",
         "audioClip": "audios/clase_1_1/audio_alfa_m_o.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_o.mp3"
       },
       {
         "gujarati": "કા",
-        "espanol": "sílaba kaa — ka + matra aa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"કા\"></b> — <b class=\"su\" data-su=\"ક\"></b> + matra <b class=\"su\" data-su=\"આ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_kaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_kaa.mp3"
       },
@@ -53,7 +53,7 @@
       },
       {
         "gujarati": "છા",
-        "espanol": "sílaba chhaa — chha + matra aa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"છા\"></b> — <b class=\"su\" data-su=\"છ\"></b> + matra <b class=\"su\" data-su=\"આ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_chhaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_chhaa.mp3"
       },
@@ -65,7 +65,7 @@
       },
       {
         "gujarati": "મે",
-        "espanol": "sílaba me — ma + matra e",
+        "espanol": "sílaba <b class=\"su\" data-su=\"મે\"></b> — <b class=\"su\" data-su=\"મ\"></b> + matra <b class=\"su\" data-su=\"એ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_me.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_me.mp3"
       },
@@ -77,19 +77,19 @@
       },
       {
         "gujarati": "કો",
-        "espanol": "sílaba ko — ka + matra o",
+        "espanol": "sílaba <b class=\"su\" data-su=\"કો\"></b> — <b class=\"su\" data-su=\"ક\"></b> + matra <b class=\"su\" data-su=\"ઓ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ko.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_ko.mp3"
       },
       {
         "gujarati": "મો",
-        "espanol": "sílaba mo — ma + matra o",
+        "espanol": "sílaba <b class=\"su\" data-su=\"મો\"></b> — <b class=\"su\" data-su=\"મ\"></b> + matra <b class=\"su\" data-su=\"ઓ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_mo.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_mo.mp3"
       },
       {
         "gujarati": "છો",
-        "espanol": "sílaba chho — chha + matra o",
+        "espanol": "sílaba <b class=\"su\" data-su=\"છો\"></b> — <b class=\"su\" data-su=\"છ\"></b> + matra <b class=\"su\" data-su=\"ઓ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_chho.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_chho.mp3"
       },

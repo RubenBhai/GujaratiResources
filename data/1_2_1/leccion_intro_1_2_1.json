@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ṇa"
+                "valor": "<b class=\"su\" data-su=\"ણ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "pa"
+                "valor": "<b class=\"su\" data-su=\"પ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "va"
+                "valor": "<b class=\"su\" data-su=\"વ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -87,7 +87,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p>Así como hay dos íes, hay <strong>dos úes</strong>: <span class=\"gu\">ઉ</span> es corta (<strong>u</strong>) y <span class=\"gu\">ઊ</span> es larga (<strong>uu</strong>). Su matra <span class=\"gu\">ૂ</span> se escribe <strong>debajo</strong> de la consonante: <span class=\"gu\">પ</span> + <span class=\"gu\">ૂ</span> = <span class=\"gu\">પૂ</span> (puu).</p><br><p>Y una conjuntiva nueva: <span class=\"gu\">શ</span> + <span class=\"gu\">વ</span> = <span class=\"gu\">શ્વ</span> (<strong>shv</strong>), como en <span class=\"gu\">વિશ્વ</span> (universo).</p>"
+          "html": "<p>Así como hay dos íes, hay <strong>dos úes</strong>: <span class=\"gu\">ઉ</span> es corta y <span class=\"gu\">ઊ</span> es larga. Las dos las escribimos <strong><b class=\"su\" data-su=\"ઊ\"></b></strong>. Su matra <span class=\"gu\">ૂ</span> se escribe <strong>debajo</strong> de la consonante: <span class=\"gu\">પ</span> + <span class=\"gu\">ૂ</span> = <span class=\"gu\">પૂ</span> (<b class=\"su\" data-su=\"પૂ\"></b>).</p><br><p>Y una conjuntiva nueva: <span class=\"gu\">શ</span> + <span class=\"gu\">વ</span> = <span class=\"gu\">શ્વ</span> (<strong><b class=\"su\" data-su=\"શ્વ\"></b></strong>), como en <span class=\"gu\">વિશ્વ</span> (universo).</p>"
         },
         {
           "tipo": "tabla",
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'uu' larga"
+                "valor": "'<b class=\"su\" data-su=\"ઊ\"></b>' larga"
               },
               {
                 "tipo": "matra",
@@ -118,7 +118,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'shv'"
+                "valor": "'<b class=\"su\" data-su=\"શ્વ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -163,7 +163,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ṇa</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ણ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -171,7 +171,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ણ + ી  =  ણી (ṇii)</strong>"
+                "valor": "<strong>ણ + ી  =  ણી (<b class=\"su\" data-su=\"ણી\"></b>)</strong>"
               }
             ],
             [
@@ -181,7 +181,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>pa</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"પ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -189,7 +189,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>પ + ૂ  =  પૂ (puu)</strong>"
+                "valor": "<strong>પ + ૂ  =  પૂ (<b class=\"su\" data-su=\"પૂ\"></b>)</strong>"
               }
             ],
             [
@@ -199,7 +199,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>va</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"વ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -207,7 +207,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>વ + ા  =  વા (vaa)</strong>"
+                "valor": "<strong>વ + ા  =  વા (<b class=\"su\" data-su=\"વા\"></b>)</strong>"
               }
             ]
           ]

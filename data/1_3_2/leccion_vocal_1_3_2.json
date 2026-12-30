@@ -15,13 +15,12 @@
       "gujarati": "ઍ",
       "badge": "Vocal 1 de 2",
       "audio": "audios/clase_1_1/audio_alfa_m_ae.mp3",
-      "detalle": "Una <strong class=\"det-p det-s\">e</strong> bien abierta, como en el inglés «bank» o «cat» (en los juegos la verás escrita «è»). Se usa en palabras del inglés: <span class=\"gu\">બૅંક</span> (banco), <span class=\"gu\">ઍપ</span> (aplicación). Sola aparece poco; lo común es su matra <span class=\"gu\">ૅ</span>. Mucha gente la omite (<span class=\"gu\">બેંક</span>, <span class=\"gu\">મેસેજ</span>); las dos formas se pronuncian igual."
+      "detalle": "Una <strong class=\"det-p det-s\">e</strong> bien abierta, como en el inglés «bank» o «cat» (la escribimos «e», igual que la <span class=\"gu\">એ</span>). Se usa en palabras del inglés: <span class=\"gu\">બૅંક</span> (<b class=\"su\" data-su=\"બૅંક\"></b>, banco), <span class=\"gu\">ઍપ</span> (<b class=\"su\" data-su=\"ઍપ\"></b>, aplicación). Sola aparece poco; lo común es su matra <span class=\"gu\">ૅ</span>. Mucha gente la omite (<span class=\"gu\">બેંક</span>, <span class=\"gu\">મેસેજ</span>); las dos formas se pronuncian igual."
     },
     {
       "tipo": "plana",
       "vocal": "ae",
-      "roman": "ae",
-      "pronuncia": "è",
+      "roman": "ae", "letra": "ઍ",
       "imagen": "imagenes/Clase_1_1/img_plana_ae.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_ae.mp3"
     },
@@ -64,13 +63,12 @@
       "gujarati": "ઑ",
       "badge": "Vocal 2 de 2",
       "audio": "audios/clase_1_1/audio_alfa_m_aw.mp3",
-      "detalle": "Una <strong class=\"det-p det-s\">o</strong> bien abierta, como en el inglés «call» (en los juegos la verás escrita «ò»). También es de palabras del inglés: <span class=\"gu\">ઑડિયો</span> (audio), <span class=\"gu\">કૉલ</span> (llamada). Sin el signo se ve <span class=\"gu\">કોલ</span>."
+      "detalle": "Una <strong class=\"det-p det-s\">o</strong> bien abierta, como en el inglés «call» (la escribimos «o», igual que la <span class=\"gu\">ઓ</span>). También es de palabras del inglés: <span class=\"gu\">ઑડિયો</span> (<b class=\"su\" data-su=\"ઑડિયો\"></b>, audio), <span class=\"gu\">કૉલ</span> (<b class=\"su\" data-su=\"કૉલ\"></b>, llamada). Sin el signo se ve <span class=\"gu\">કોલ</span>."
     },
     {
       "tipo": "plana",
       "vocal": "aw",
-      "roman": "aw",
-      "pronuncia": "ò",
+      "roman": "aw", "letra": "ઑ",
       "imagen": "imagenes/Clase_1_1/img_plana_aw.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_aw.mp3"
     },

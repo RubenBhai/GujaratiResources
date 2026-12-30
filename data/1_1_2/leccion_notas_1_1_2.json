@@ -14,7 +14,7 @@
         {
           "tipo": "texto",
           "gu": "ં",
-          "html": "El signo <span class=\"gu\">ં</span> es el <strong>sonido nasal</strong>.<br>Se llama <em>anusvar</em> y hace que el aire salga también por la nariz. Lo escribimos con una 'n' pequeñita arriba: <span class=\"gu\">હુ</span> (<strong>hu</strong>) se convierte en <span class=\"gu\">હું</span> (<strong>hu<sup class=\"nas\">n</sup></strong>, <strong>yo</strong>)."
+          "html": "El signo <span class=\"gu\">ં</span> es el <strong>sonido nasal</strong>.<br>Se llama <em>anusvar</em> y hace que el aire salga también por la nariz. Al final de la palabra casi no se nota, y por eso no lo escribimos: <span class=\"gu\">હુ</span> se convierte en <span class=\"gu\">હું</span> (<strong><b class=\"su\" data-su=\"હું\"></b></strong>, <strong>yo</strong>)."
         }
       ]
     },

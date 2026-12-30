@@ -251,6 +251,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
     letters       = data.letters;
     extras        = data.extras;
     LetrasYFrases = letters.concat(extras);
+    LetrasYFrases.forEach(function (x) { if (x.answer && window.Romanizar) x.answer = Romanizar.letra(x.letter); });   /* 30-dic-2026: cómo se lee lo escribe romanizar.js; en los datos, answer solo dice si la lleva */
     var faseUrl = _params.get('fase'), p = Seguir.leer(CLAVE);
     /* lo guardado vale si la lección trae las mismas cartas */
     var vale = p && p.n === LetrasYFrases.length && p.orden && p.orden.length === p.n && !p.orden.some(function(i){ return !(i >= 0 && i < p.n); });

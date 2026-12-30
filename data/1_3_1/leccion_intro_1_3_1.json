@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "kha"
+                "valor": "<b class=\"su\" data-su=\"ખ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ga"
+                "valor": "<b class=\"su\" data-su=\"ગ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "cha"
+                "valor": "<b class=\"su\" data-su=\"ચ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -87,7 +87,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p><span class=\"gu\">ઋ</span> suena <strong>ru</strong>, corta. Sola casi no se usa; lo común es su matra <span class=\"gu\">ૃ</span>, que va <strong>debajo</strong> de la consonante: <span class=\"gu\">ક</span> + <span class=\"gu\">ૃ</span> = <span class=\"gu\">કૃ</span> (kru), como en <span class=\"gu\">કૃપા</span>.</p><br><p>El signo <span class=\"gu\">ઃ</span> son <strong>dos puntitos</strong> después de la letra, y casi no se oye: <span class=\"gu\">દુઃખ</span> se dice «dukh». Casi solo lo verás en <span class=\"gu\">દુઃખ</span> y <span class=\"gu\">દુઃખી</span>.</p>"
+          "html": "<p><span class=\"gu\">ઋ</span> suena <strong>ru</strong>, corta. Sola casi no se usa; lo común es su matra <span class=\"gu\">ૃ</span>, que va <strong>debajo</strong> de la consonante: <span class=\"gu\">ક</span> + <span class=\"gu\">ૃ</span> = <span class=\"gu\">કૃ</span> (<b class=\"su\" data-su=\"કૃ\"></b>), como en <span class=\"gu\">કૃપા</span>.</p><br><p>El signo <span class=\"gu\">ઃ</span> son <strong>dos puntitos</strong> después de la letra, y casi no se oye: <span class=\"gu\">દુઃખ</span> se dice «<b class=\"su\" data-su=\"દુઃખ\"></b>». Casi solo lo verás en <span class=\"gu\">દુઃખ</span> y <span class=\"gu\">દુઃખી</span>.</p>"
         },
         {
           "tipo": "tabla",
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'ru'"
+                "valor": "'<b class=\"su\" data-su=\"ઋ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -118,7 +118,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'dukh'"
+                "valor": "'<b class=\"su\" data-su=\"દુઃખ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -163,7 +163,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>kha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ખ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -171,7 +171,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ખ + ુ  =  ખુ (khu)</strong>"
+                "valor": "<strong>ખ + ુ  =  ખુ (<b class=\"su\" data-su=\"ખુ\"></b>)</strong>"
               }
             ],
             [
@@ -181,7 +181,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ga</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ગ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -189,7 +189,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ગ + ી  =  ગી (guii)</strong>"
+                "valor": "<strong>ગ + ી  =  ગી (<b class=\"su\" data-su=\"ગી\"></b>)</strong>"
               }
             ],
             [
@@ -199,7 +199,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>cha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ચ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -207,7 +207,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ચ + ા  =  ચા (chaa)</strong>"
+                "valor": "<strong>ચ + ા  =  ચા (<b class=\"su\" data-su=\"ચા\"></b>)</strong>"
               }
             ]
           ]

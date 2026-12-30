@@ -5,13 +5,13 @@
     "frases": [
       {
         "gujarati": "ક્ષ",
-        "espanol": "Letra ksha",
+        "espanol": "Letra <b class=\"su\" data-su=\"ક્ષ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_kssa.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_kssa.mp3"
       },
       {
         "gujarati": "જ્ઞ",
-        "espanol": "Letra gna",
+        "espanol": "Letra <b class=\"su\" data-su=\"જ્ઞ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_jnya.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_jnya.mp3"
       },
@@ -23,61 +23,61 @@
       },
       {
         "gujarati": "ક્ષા",
-        "espanol": "sílaba kshaa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ક્ષા\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_kssaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_kssaa.mp3"
       },
       {
         "gujarati": "ક્ષી",
-        "espanol": "sílaba kshii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ક્ષી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_kssii.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_kssii.mp3"
       },
       {
         "gujarati": "ક્ષુ",
-        "espanol": "sílaba kshu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ક્ષુ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_kssu.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_kssu.mp3"
       },
       {
         "gujarati": "ક્ષે",
-        "espanol": "sílaba kshe",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ક્ષે\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ksse.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ksse.mp3"
       },
       {
         "gujarati": "ક્ષો",
-        "espanol": "sílaba ksho",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ક્ષો\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ksso.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ksso.mp3"
       },
       {
         "gujarati": "જ્ઞા",
-        "espanol": "sílaba gnaa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"જ્ઞા\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jnyaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jnyaa.mp3"
       },
       {
         "gujarati": "જ્ઞી",
-        "espanol": "sílaba gnii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"જ્ઞી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jnyii.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jnyii.mp3"
       },
       {
         "gujarati": "જ્ઞુ",
-        "espanol": "sílaba gnu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"જ્ઞુ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jnyu.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jnyu.mp3"
       },
       {
         "gujarati": "જ્ઞે",
-        "espanol": "sílaba gne",
+        "espanol": "sílaba <b class=\"su\" data-su=\"જ્ઞે\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jnye.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jnye.mp3"
       },
       {
         "gujarati": "જ્ઞો",
-        "espanol": "sílaba gno",
+        "espanol": "sílaba <b class=\"su\" data-su=\"જ્ઞો\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jnyo.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jnyo.mp3"
       },

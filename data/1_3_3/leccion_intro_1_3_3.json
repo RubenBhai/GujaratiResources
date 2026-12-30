@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "fa"
+                "valor": "<b class=\"su\" data-su=\"ફ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "bha"
+                "valor": "<b class=\"su\" data-su=\"ભ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,11 +60,11 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ḷa"
+                "valor": "<b class=\"su\" data-su=\"ળ\"></b>"
               },
               {
                 "tipo": "texto",
-                "valor": "una <strong>l</strong> con la lengua doblada hacia atrás: <span class=\"gu\">બાળક</span>"
+                "valor": "entre la <strong>l</strong> y la <strong>r</strong>, con la lengua doblada hacia atrás: <span class=\"gu\">બાળક</span>"
               }
             ]
           ]
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'rya'"
+                "valor": "'<b class=\"su\" data-su=\"ર્ય\"></b>'"
               },
               {
                 "tipo": "texto",
@@ -149,7 +149,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>fa</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ફ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -157,7 +157,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ફ + ા  =  ફા (faa)</strong>"
+                "valor": "<strong>ફ + ા  =  ફા (<b class=\"su\" data-su=\"ફા\"></b>)</strong>"
               }
             ],
             [
@@ -167,7 +167,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>bha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ભ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -175,7 +175,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ભ + ી  =  ભી (bhii)</strong>"
+                "valor": "<strong>ભ + ી  =  ભી (<b class=\"su\" data-su=\"ભી\"></b>)</strong>"
               }
             ],
             [
@@ -185,7 +185,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ḷa</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ળ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -193,7 +193,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ળ + ો  =  ળો (ḷo)</strong>"
+                "valor": "<strong>ળ + ો  =  ળો (<b class=\"su\" data-su=\"ળો\"></b>)</strong>"
               }
             ]
           ]

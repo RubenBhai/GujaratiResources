@@ -7,17 +7,17 @@
   "programa_efecto_victoria": "estrellas",
   "planas": [
     {
-      "roman": "nna",
+      "roman": "nna", "letra": "ણ",
       "imagen": "imagenes/Clase_1_1/img_plana_nna.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_nna.mp3"
     },
     {
-      "roman": "pa",
+      "roman": "pa", "letra": "પ",
       "imagen": "imagenes/Clase_1_1/img_plana_pa.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_pa.mp3"
     },
     {
-      "roman": "va",
+      "roman": "va", "letra": "વ",
       "imagen": "imagenes/Clase_1_1/img_plana_va.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_va.mp3"
     }

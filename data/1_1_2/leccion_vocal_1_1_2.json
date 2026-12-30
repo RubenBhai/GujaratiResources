@@ -15,12 +15,12 @@
       "gujarati": "ઉ",
       "badge": "Vocal 1 de 3",
       "audio": "audios/clase_1_1/audio_alfa_m_u.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">u</strong> como en '<strong class=\"det-p\"><span class=\"det-s\">u</span>va</strong>'"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"ઉ\"></strong> como en '<strong class=\"det-p\"><span class=\"det-s\">u</span>va</strong>'"
     },
     {
       "tipo": "plana",
       "vocal": "u",
-      "roman": "u",
+      "roman": "u", "letra": "ઉ",
       "imagen": "imagenes/Clase_1_1/img_plana_u.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_u.mp3"
     },

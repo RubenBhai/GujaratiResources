@@ -46,7 +46,7 @@
     var L = [], w = D.createTreeWalker(b, 4), n, m, re = /[\u0a80-\u0aff\u200c\u200d][\u0a80-\u0aff\u200c\u200d ,]*[\u0a80-\u0aff\u200c\u200d]/g;
     while ((n = w.nextNode())) {
       if (n.parentElement.closest('.suena') || b.matches('.info-box p') && n.parentElement.matches('.info-box p > span:not([class])')) continue; re.lastIndex = 0;
-      while ((m = re.exec(n.data))) { var t = m[0].trim(), tras = n.data.slice(m.index + m[0].length) + (n.nextSibling ? n.nextSibling.textContent : n.parentElement !== b && n.parentElement.nextSibling ? n.parentElement.nextSibling.textContent : ''); if (t.split(/[ ,]+/).some(esPalabra) && L.indexOf(t) < 0 && !/^\s*[+=]/.test(tras) && !yaEscrita(t, tras)) L.push(t); }
+      while ((m = re.exec(n.data))) { var t = m[0].trim(), tras = n.data.slice(m.index + m[0].length) + (n.nextSibling ? n.nextSibling.textContent : n.parentElement !== b && n.parentElement.nextSibling ? n.parentElement.nextSibling.textContent : ''); if (t.split(/[ ,]+/).some(esPalabra) && L.indexOf(t) < 0 && !b.querySelector('[data-su="' + t + '"]') && !/^\s*[+=]/.test(tras) && !yaEscrita(t, tras)) L.push(t); }
     }
     return L;
   }
@@ -74,16 +74,6 @@
   var SUELTA = { leccion_palabra: ['#img-palabra[alt]', '.frame-vocab-audio-top'], video: ['.burbuja.visible:not(.saliente) .gu-texto', '#sub-suena-ancla'], video_interactivo: ['.burbuja.visible:not(.saliente) .gu-texto', '#sub-suena-ancla'], practica: ['.dialogue-line.active .gujarati-text', '.gujarati-frame'] };   // [texto, después de quién]; en «Aprende palabras» la palabra es el texto alternativo de su imagen: la nota 💡 trae más gujarati
 
   /* Las lecciones de letras se quedan como están (Rubén, 27-dic): allí la જ se escribe «ja» y la હ «ha». Para no confundirlas, estas tres llevan una aclaración. */
-  var ACLARA = { 'હ': ['j', 'jamón', 'હું'], 'જ': ['ll', 'lluvia', 'જીવન'], 'ઝ': ['ll', 'lluvia', 'ઝાડ'] };
-  function aclarar() {
-    var l = D.getElementById('q1-letra'), d = D.getElementById('q2-detalle'), x = l && ACLARA[l.textContent.trim()], ya = D.getElementById('ay-aclara');
-    if (ya && (!x || ya.getAttribute('data-de') !== l.textContent.trim())) { ya.remove(); ya = null; }
-    if (!x || !d || ya) return !!x;
-    var p = D.createElement('div'); p.id = 'ay-aclara'; p.className = 'suena ay-aclara'; p.setAttribute('data-de', l.textContent.trim());
-    p.innerHTML = '👄 En «suena como» la escribimos <b>' + x[0] + '</b>, como en «' + x[1] + '»: <span class="ay-gu" lang="gu">' + x[2] + '</span> <b lang="gu-Latn">' + min(R(x[2]), x[2]) + '</b>';
-    (d.closest('.frame-cuadrantes') || d).after(p); return true;
-  }
-
   function gujarati(t) { return /[\u0a85-\u0ab9]/.test(t); }
   function texto(el) {   // lo que se lee, sin botones, marcas ni nuestra propia línea
     var t = '';
@@ -123,8 +113,10 @@
     var t = '', x = el.nextSibling; while (x && t.length < 20) { t += x.textContent; x = x.nextSibling; }
     return /^[\s"'’»]*\(\s*['"]?([a-zṭḍṇḷ-]*(aa|ii|uu|ⁿ|jh|kh|gh|th|dh|bh)[a-zṭḍṇḷⁿ-]*|h[aeiou]n?)['"]?\s*[,)]/.test(t);
   }
+  /* Donde se enseña una letra, los datos no dicen cómo suena: traen data-su="હ" y aquí se escribe con el mismo motor de «suena como» (30-dic-2026; recursos/romanizacion/letras_app.py) */
+  function letras() { D.querySelectorAll('[data-su]').forEach(function (e) { var r = R.letra(e.getAttribute('data-su')); if (e.textContent !== r) { e.textContent = r; e.lang = 'gu-Latn'; } }); }
   function repasar() {
-    var hechos = new Set(), n = parrafos();
+    letras(); var hechos = new Set(), n = parrafos();
     REGLAS.forEach(function (g) {
       D.querySelectorAll(g[0]).forEach(function (el) {
         if (hechos.has(el)) return; hechos.add(el); if (g[1] === 'x') { el.querySelectorAll('.gu').forEach(function (h) { hechos.add(h); }); return; }
@@ -154,11 +146,10 @@
     });
     var u = SUELTA[PAG], x = u && D.querySelector(u[0]);
     if (x) {
-      var d = x.closest(u[1]) || D.querySelector(u[1]), t2 = (x.tagName === 'IMG' ? x.alt : texto(x)).replace(/[^\u0a80-\u0aff\s?!.,]/g, '').trim(); D.querySelectorAll('.suena-suelta').forEach(function (o) { if (o.previousSibling !== d || o.getAttribute('data-de') !== t2) o.remove(); });
+      var d = x.closest(u[1]) || D.querySelector(u[1]), t2 = (x.tagName === 'IMG' ? x.alt : texto(x)).replace(/[^\u0a80-\u0aff\s?!.,]/g, '').trim(); if (t2 && D.querySelector('.spanish-text [data-su="' + t2 + '"]')) t2 = ''; D.querySelectorAll('.suena-suelta').forEach(function (o) { if (o.previousSibling !== d || o.getAttribute('data-de') !== t2) o.remove(); });
       if (d && !(d.nextSibling && d.nextSibling.classList && d.nextSibling.classList.contains('suena-suelta')) && (esPalabra(t2) || x.tagName === 'IMG' && gujarati(t2))) { var s2 = crear('b', t2); s2.classList.add('suena-suelta'); d.after(s2); }
       n++;
     }
-    if (PAG === 'leccion_letra' && aclarar()) n++;
     if (n || D.querySelector('.frase-rom')) mostrar('suena');
   }
 
@@ -204,7 +195,6 @@
     '.suena{font-weight:400;font-style:normal;letter-spacing:0;text-transform:none;color:inherit;-webkit-text-fill-color:currentColor;opacity:.82;line-height:1.4;white-space:pre-line}' +
     '.suena b{font-weight:600;color:inherit}.suena small{font-size:.86em;opacity:.8}.suena-b,.suena-c{display:block}.suena-b{font-size:1rem;margin:4px 0 6px}.barra-inner>.suena,.dialogue-line .suena{text-align:center}.suena-br{display:inline!important}.suena-br:before{content:"\\A";white-space:pre}.sin-suena .suena-br{display:none!important}.suena-c{font-size:.82rem;margin:1px 0 2px}.suena-i{font-size:.9em;font-style:italic;margin-left:.25em}' +
     '.suena-p{display:block;font-size:15px!important;font-weight:400;line-height:1.5;margin-top:6px;opacity:.92}td>.suena{display:block;font-size:15px!important;line-height:1.35}.suena-g{font-family:"Noto Serif Gujarati",serif;opacity:.85}html{touch-action:manipulation}' +
-    '.ay-aclara{display:block;text-align:center;font-size:1.05rem;line-height:1.5;margin:14px auto 16px;max-width:34em;opacity:1}.ay-aclara .ay-gu{font-family:"Noto Serif Gujarati",serif;font-size:1.15em}' +
     '.sin-suena .suena,.sin-suena .frase-rom{display:none!important}' +
     '.ay-barra{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:10px 16px 0;margin:0 auto;width:100%;box-sizing:border-box}.ay-barra[hidden],.ay-b[hidden]{display:none!important}' +
     '.ay-b{font:600 .86rem/1 "Source Sans 3",system-ui,sans-serif;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(190,138,58,.65);background:transparent;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}' +

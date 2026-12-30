@@ -222,6 +222,8 @@
     });
     return marca(r.replace(/।/g, '.'));
   }
+  /* Una letra, una sílaba o una unión sola, como se lee en las pantallas de letras: હ ja, છ ċha, કા kā (30-dic-2026, Rubén: «que quede igual al resto del curso») */
+  frase.letra = function (g) { return frase(g).replace(/[.]$/, '').toLowerCase(); };
   frase.palabra = function (w) { return marca(palabra(w)); }; frase.otra = function (w) { return marca(otra(w)); }; frase.rapida = function (w) { return marca(rapida(w)); }; frase.rapidas = function (t) { return rapidas(t).map(function (p) { return p.map(marca); }); }; frase.juntas = juntas; frase.reglas = function (w) { return marca(reglas(limpia(w))); }; frase.PALABRAS = PALABRAS; frase.RAICES = RAICES; frase.version = 1;
   return frase;
 });

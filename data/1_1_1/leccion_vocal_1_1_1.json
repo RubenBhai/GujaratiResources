@@ -15,12 +15,12 @@
       "gujarati": "અ",
       "badge": "Vocal 1 de 7",
       "audio": "audios/clase_1_1/audio_alfa_m_a.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">a</strong> como en 'a' de '<strong class=\"det-p\">a<span class=\"det-s\">migo</span></strong>' dicho rápido y sin énfasis en la 'a'"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"અ\"></strong> como en 'a' de '<strong class=\"det-p\">a<span class=\"det-s\">migo</span></strong>' dicho rápido y sin énfasis en la 'a'"
     },
     {
       "tipo": "plana",
       "vocal": "a",
-      "roman": "a",
+      "roman": "a", "letra": "અ",
       "imagen": "imagenes/Clase_1_1/img_plana_a.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_a.mp3"
     },
@@ -30,12 +30,12 @@
       "gujarati": "આ",
       "badge": "Vocal 2 de 7",
       "audio": "audios/clase_1_1/audio_alfa_m_aa.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">aa</strong> como en la segunda 'a' de '<strong class=\"det-p\">mam<span class=\"det-s\">á</span></strong>'"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"આ\"></strong>, como la segunda 'a' de '<strong class=\"det-p\">mam<span class=\"det-s\">á</span></strong>': con la boca bien abierta. La rayita de arriba te lo recuerda"
     },
     {
       "tipo": "plana",
       "vocal": "aa",
-      "roman": "aa",
+      "roman": "aa", "letra": "આ",
       "imagen": "imagenes/Clase_1_1/img_plana_aa.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_aa.mp3"
     },
@@ -79,12 +79,12 @@
       "gujarati": "એ",
       "badge": "Vocal 4 de 7",
       "audio": "audios/clase_1_1/audio_alfa_m_e.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">e</strong> como en '<strong class=\"det-p\"><span class=\"det-s\">e</span>lla</strong>'"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"એ\"></strong> como en '<strong class=\"det-p\"><span class=\"det-s\">e</span>lla</strong>'"
     },
     {
       "tipo": "plana",
       "vocal": "e",
-      "roman": "e",
+      "roman": "e", "letra": "એ",
       "imagen": "imagenes/Clase_1_1/img_plana_e.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_e.mp3"
     },
@@ -127,12 +127,12 @@
       "gujarati": "ઓ",
       "badge": "Vocal 6 de 7",
       "audio": "audios/clase_1_1/audio_alfa_m_o.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">o</strong> como en '<strong class=\"det-p\"><span class=\"det-s\">o</span>so</strong>'"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"ઓ\"></strong> como en '<strong class=\"det-p\"><span class=\"det-s\">o</span>so</strong>'"
     },
     {
       "tipo": "plana",
       "vocal": "o",
-      "roman": "o",
+      "roman": "o", "letra": "ઓ",
       "imagen": "imagenes/Clase_1_1/img_plana_o.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_o.mp3"
     },

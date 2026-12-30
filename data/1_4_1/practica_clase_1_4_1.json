@@ -5,145 +5,145 @@
     "frases": [
       {
         "gujarati": "ઘ",
-        "espanol": "Consonante gha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ઘ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_gha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_gha.mp3"
       },
       {
         "gujarati": "ઝ",
-        "espanol": "Consonante jha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ઝ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_jha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_jha.mp3"
       },
       {
         "gujarati": "ઠ",
-        "espanol": "Consonante ṭha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ઠ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ttha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ttha.mp3"
       },
       {
         "gujarati": "ઢ",
-        "espanol": "Consonante ḍha",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ઢ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_ddha.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_ddha.mp3"
       },
       {
         "gujarati": "ઘા",
-        "espanol": "sílaba ghaa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઘા\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ghaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ghaa.mp3"
       },
       {
         "gujarati": "ઘી",
-        "espanol": "sílaba ghii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઘી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ghii.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ghii.mp3"
       },
       {
         "gujarati": "ઘુ",
-        "espanol": "sílaba ghu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઘુ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ghu.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ghu.mp3"
       },
       {
         "gujarati": "ઘે",
-        "espanol": "sílaba ghe",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઘે\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ghe.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ghe.mp3"
       },
       {
         "gujarati": "ઘો",
-        "espanol": "sílaba gho",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઘો\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_gho.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_gho.mp3"
       },
       {
         "gujarati": "ઝા",
-        "espanol": "sílaba jhaa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઝા\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jhaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jhaa.mp3"
       },
       {
         "gujarati": "ઝી",
-        "espanol": "sílaba jhii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઝી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jhii.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jhii.mp3"
       },
       {
         "gujarati": "ઝુ",
-        "espanol": "sílaba jhu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઝુ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jhu.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jhu.mp3"
       },
       {
         "gujarati": "ઝે",
-        "espanol": "sílaba jhe",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઝે\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jhe.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jhe.mp3"
       },
       {
         "gujarati": "ઝો",
-        "espanol": "sílaba jho",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઝો\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_jho.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_jho.mp3"
       },
       {
         "gujarati": "ઠા",
-        "espanol": "sílaba ṭhaa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઠા\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_tthaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_tthaa.mp3"
       },
       {
         "gujarati": "ઠી",
-        "espanol": "sílaba ṭhii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઠી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_tthii.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_tthii.mp3"
       },
       {
         "gujarati": "ઠુ",
-        "espanol": "sílaba ṭhu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઠુ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_tthu.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_tthu.mp3"
       },
       {
         "gujarati": "ઠે",
-        "espanol": "sílaba ṭhe",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઠે\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_tthe.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_tthe.mp3"
       },
       {
         "gujarati": "ઠો",
-        "espanol": "sílaba ṭho",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઠો\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ttho.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ttho.mp3"
       },
       {
         "gujarati": "ઢા",
-        "espanol": "sílaba ḍhaa",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઢા\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ddhaa.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ddhaa.mp3"
       },
       {
         "gujarati": "ઢી",
-        "espanol": "sílaba ḍhii",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઢી\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ddhii.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ddhii.mp3"
       },
       {
         "gujarati": "ઢુ",
-        "espanol": "sílaba ḍhu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઢુ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ddhu.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ddhu.mp3"
       },
       {
         "gujarati": "ઢે",
-        "espanol": "sílaba ḍhe",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઢે\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ddhe.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ddhe.mp3"
       },
       {
         "gujarati": "ઢો",
-        "espanol": "sílaba ḍho",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ઢો\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_ddho.mp3",
         "audioClip2": "audios/clase_1_1/audio_m_ddho.mp3"
       },

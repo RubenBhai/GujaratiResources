@@ -15,12 +15,12 @@
       "gujarati": "ઇ",
       "badge": "Vocal 1 de 5",
       "audio": "audios/clase_1_1/audio_alfa_m_i.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">i</strong> corta, como en '<strong class=\"det-p\"><span class=\"det-s\">i</span>sla</strong>'"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"ઇ\"></strong> corta, como en '<strong class=\"det-p\"><span class=\"det-s\">i</span>sla</strong>'"
     },
     {
       "tipo": "plana",
       "vocal": "i",
-      "roman": "i",
+      "roman": "i", "letra": "ઇ",
       "imagen": "imagenes/Clase_1_1/img_plana_i.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_i.mp3"
     },
@@ -63,12 +63,12 @@
       "gujarati": "ઈ",
       "badge": "Vocal 3 de 5",
       "audio": "audios/clase_1_1/audio_alfa_m_ii.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">ii</strong>, una 'i' <strong>larga</strong>, como si alargaras la de 's<span class=\"det-s\">í</span>'"
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"ઈ\"></strong>: la misma 'i', pero <strong>larga</strong>, como si alargaras la de 's<span class=\"det-s\">í</span>'"
     },
     {
       "tipo": "plana",
       "vocal": "ii",
-      "roman": "ii",
+      "roman": "ii", "letra": "ઈ",
       "imagen": "imagenes/Clase_1_1/img_plana_ii.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_ii.mp3"
     },

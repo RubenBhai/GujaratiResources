@@ -15,12 +15,12 @@
       "gujarati": "ઋ",
       "badge": "Vocal 1 de 3",
       "audio": "audios/clase_1_1/audio_alfa_m_ru.mp3",
-      "detalle": "Se pronuncia <strong class=\"det-p det-s\">ru</strong>, corta. Sola casi no se usa: <span class=\"gu\">ઋતુ</span> (estación del año). Lo común es su matra <span class=\"gu\">ૃ</span>, que va debajo de la consonante."
+      "detalle": "Se pronuncia <strong class=\"det-p det-s\" data-su=\"ઋ\"></strong>, corta. Sola casi no se usa: <span class=\"gu\">ઋતુ</span> (<b class=\"su\" data-su=\"ઋતુ\"></b>, estación del año). Lo común es su matra <span class=\"gu\">ૃ</span>, que va debajo de la consonante."
     },
     {
       "tipo": "plana",
       "vocal": "ru",
-      "roman": "ru",
+      "roman": "ru", "letra": "ઋ",
       "imagen": "imagenes/Clase_1_1/img_plana_ru.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_ru.mp3"
     },

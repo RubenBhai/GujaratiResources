@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "da"
+                "valor": "<b class=\"su\" data-su=\"દ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ba"
+                "valor": "<b class=\"su\" data-su=\"બ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,7 +60,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "la"
+                "valor": "<b class=\"su\" data-su=\"લ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'au'"
+                "valor": "'<b class=\"su\" data-su=\"ઔ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -118,7 +118,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'kya'"
+                "valor": "'<b class=\"su\" data-su=\"ક્ય\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -163,7 +163,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>da</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"દ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -171,7 +171,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>દ + ી  =  દી (dii)</strong>"
+                "valor": "<strong>દ + ી  =  દી (<b class=\"su\" data-su=\"દી\"></b>)</strong>"
               }
             ],
             [
@@ -181,7 +181,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ba</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"બ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -189,7 +189,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>બ + ા  =  બા (baa)</strong>"
+                "valor": "<strong>બ + ા  =  બા (<b class=\"su\" data-su=\"બા\"></b>)</strong>"
               }
             ],
             [
@@ -199,7 +199,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>la</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"લ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -207,7 +207,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>લ + ો  =  લો (lo)</strong>"
+                "valor": "<strong>લ + ો  =  લો (<b class=\"su\" data-su=\"લો\"></b>)</strong>"
               }
             ]
           ]

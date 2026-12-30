@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ka"
+                "valor": "<b class=\"su\" data-su=\"ક\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ma"
+                "valor": "<b class=\"su\" data-su=\"મ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,11 +60,11 @@
               },
               {
                 "tipo": "acento",
-                "valor": "chha"
+                "valor": "<b class=\"su\" data-su=\"છ\"></b>"
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>cha</strong> en <strong>cha</strong>leco"
+                "valor": "<strong>cha</strong> en <strong>cha</strong>leco, con un soplo de aire"
               }
             ]
           ]
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'a'"
+                "valor": "'<b class=\"su\" data-su=\"અ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -118,7 +118,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'aa'"
+                "valor": "'<b class=\"su\" data-su=\"આ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -132,7 +132,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'e'"
+                "valor": "'<b class=\"su\" data-su=\"એ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -146,7 +146,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'o'"
+                "valor": "'<b class=\"su\" data-su=\"ઓ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -173,7 +173,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p>Para cobinar una consonante con una vocal, usamos la matra de la vocal. Por ejemplo, para combinar ક  con con આ  sería ક 'ka' +  ા (matra de 'aa') =  કા 'kaa'.  Mira los siguientes ejemplos:</p>"
+          "html": "<p>Para combinar una consonante con una vocal, usamos la matra de la vocal. Por ejemplo, para combinar ક con આ sería ક '<b class=\"su\" data-su=\"ક\"></b>' + ા (matra de '<b class=\"su\" data-su=\"આ\"></b>') = કા '<b class=\"su\" data-su=\"કા\"></b>'. Mira los siguientes ejemplos:</p>"
         },
         {
           "tipo": "tabla",
@@ -191,7 +191,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ka</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ક\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -199,7 +199,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ક + ા  =  કા (kaa)</strong>"
+                "valor": "<strong>ક + ા  =  કા (<b class=\"su\" data-su=\"કા\"></b>)</strong>"
               }
             ],
             [
@@ -209,7 +209,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ma</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"મ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -217,7 +217,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>મ + ે  =  મે (me)</strong>"
+                "valor": "<strong>મ + ે  =  મે (<b class=\"su\" data-su=\"મે\"></b>)</strong>"
               }
             ],
             [
@@ -227,7 +227,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>chha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"છ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -235,7 +235,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>છ + ો  =  છો (chho)</strong>"
+                "valor": "<strong>છ + ો  =  છો (<b class=\"su\" data-su=\"છો\"></b>)</strong>"
               }
             ]
           ]

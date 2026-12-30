@@ -7,20 +7,17 @@
   "programa_efecto_victoria": "estrellas",
   "planas": [
     {
-      "roman": "fa",
-      "pronuncia": "Fa",
+      "roman": "fa", "letra": "ફ",
       "imagen": "imagenes/Clase_1_1/img_plana_fa.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_fa.mp3"
     },
     {
-      "roman": "bha",
-      "pronuncia": "Bha",
+      "roman": "bha", "letra": "ભ",
       "imagen": "imagenes/Clase_1_1/img_plana_bha.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_bha.mp3"
     },
     {
-      "roman": "lla",
-      "pronuncia": "Ḷa",
+      "roman": "lla", "letra": "ળ",
       "imagen": "imagenes/Clase_1_1/img_plana_lla.jpg",
       "audio": "audios/clase_1_1/audio_alfa_m_lla.mp3"
     }

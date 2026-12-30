@@ -5,43 +5,43 @@
     "frases": [
       {
         "gujarati": "ણ",
-        "espanol": "Consonante ṇa",
+        "espanol": "Consonante <b class=\"su\" data-su=\"ણ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_nna.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_nna.mp3"
       },
       {
         "gujarati": "પ",
-        "espanol": "Consonante pa",
+        "espanol": "Consonante <b class=\"su\" data-su=\"પ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_pa.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_pa.mp3"
       },
       {
         "gujarati": "વ",
-        "espanol": "Consonante va",
+        "espanol": "Consonante <b class=\"su\" data-su=\"વ\"></b>",
         "audioClip": "audios/clase_1_1/audio_alfa_m_va.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_va.mp3"
       },
       {
         "gujarati": "ઊ",
-        "espanol": "Vocal uu — larga",
+        "espanol": "Vocal <b class=\"su\" data-su=\"ઊ\"></b> — larga",
         "audioClip": "audios/clase_1_1/audio_alfa_m_uu.mp3",
         "audioClip2": "audios/clase_1_1/audio_alfa_h_uu.mp3"
       },
       {
         "gujarati": "ણૂ",
-        "espanol": "sílaba ṇuu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"ણૂ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_nnuu.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_nnuu.mp3"
       },
       {
         "gujarati": "પૂ",
-        "espanol": "sílaba puu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"પૂ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_puu.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_puu.mp3"
       },
       {
         "gujarati": "વૂ",
-        "espanol": "sílaba vuu",
+        "espanol": "sílaba <b class=\"su\" data-su=\"વૂ\"></b>",
         "audioClip": "audios/clase_1_1/audio_m_vuu.mp3",
         "audioClip2": "audios/clase_1_1/audio_h_vuu.mp3"
       },

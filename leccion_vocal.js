@@ -354,12 +354,13 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
 
     /* ── plana ── */
     } else if(actual.tipo === 'plana'){
-      document.getElementById('page-title').textContent = 'Plana ' + actual.roman + ' · Piensa en Gujarati';
+      var lectura = actual.letra && window.Romanizar ? Romanizar.letra(actual.letra) : actual.roman;   // cómo se lee: el mismo motor de todo el curso (30-dic-2026)
+      document.getElementById('page-title').textContent = 'Plana ' + lectura + ' · Piensa en Gujarati';
       document.getElementById('badge').style.display    = 'none';
-      document.getElementById('roman-label').textContent = '"' + (actual.pronuncia || actual.roman) + '"';   // pronuncia (1.3.2): è, ò
+      document.getElementById('roman-label').textContent = '"' + lectura + '"';
 
       var img = document.getElementById('img-plana');
-      img.src = actual.imagen; img.alt = 'Plana ' + actual.roman;
+      img.src = actual.imagen; img.alt = 'Plana ' + lectura;
       img.onerror = function(){ img.style.opacity = '0.3'; };
 
       var trazosUrl = 'data/' + _leccion + '/trazos_' + actual.roman + '.json';

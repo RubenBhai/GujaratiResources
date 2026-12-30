@@ -32,7 +32,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "sa"
+                "valor": "<b class=\"su\" data-su=\"સ\"></b>"
               },
               {
                 "tipo": "texto",
@@ -46,7 +46,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ra"
+                "valor": "<b class=\"su\" data-su=\"ર\"></b>"
               },
               {
                 "tipo": "texto",
@@ -60,11 +60,11 @@
               },
               {
                 "tipo": "acento",
-                "valor": "ha"
+                "valor": "<b class=\"su\" data-su=\"હ\"></b>"
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>h</strong> aspirada, como la 'h' inglesa de <strong>h</strong>ello"
+                "valor": "una <strong>j</strong> muy suave, como la 'h' inglesa de <strong>h</strong>ello"
               }
             ]
           ]
@@ -87,7 +87,7 @@
       "bloques": [
         {
           "tipo": "info-box",
-          "html": "<p>La vocal <span class=\"gu\">ઉ</span> ('u') tiene su matra <span class=\"gu\">ુ</span>.<br>El signo nasal <span class=\"gu\">ં</span> (el <em>anusvar</em>) se coloca encima y hace que el aire salga también por la nariz. Lo escribimos con una 'n' pequeñita arriba: <span class=\"gu\">હું</span> = <strong>hu<sup class=\"nas\">n</sup></strong> ('yo').</p>"
+          "html": "<p>La vocal <span class=\"gu\">ઉ</span> ('u') tiene su matra <span class=\"gu\">ુ</span>.<br>El signo nasal <span class=\"gu\">ં</span> (el <em>anusvar</em>) se coloca encima y hace que el aire salga también por la nariz. Al final de la palabra casi no se nota, y por eso no lo escribimos: <span class=\"gu\">હું</span> (yo) suena <strong><b class=\"su\" data-su=\"હું\"></b></strong>.</p>"
         },
         {
           "tipo": "tabla",
@@ -104,7 +104,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "'u'"
+                "valor": "'<b class=\"su\" data-su=\"ઉ\"></b>'"
               },
               {
                 "tipo": "matra",
@@ -118,7 +118,7 @@
               },
               {
                 "tipo": "acento",
-                "valor": "nasal 'ⁿ'"
+                "valor": "por la nariz"
               },
               {
                 "tipo": "matra",
@@ -163,7 +163,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>sa</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"સ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -171,7 +171,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>સ + ુ  =  સુ (su)</strong>"
+                "valor": "<strong>સ + ુ  =  સુ (<b class=\"su\" data-su=\"સુ\"></b>)</strong>"
               }
             ],
             [
@@ -181,7 +181,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ra</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"ર\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -189,7 +189,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ર + ો  =  રો (ro)</strong>"
+                "valor": "<strong>ર + ો  =  રો (<b class=\"su\" data-su=\"રો\"></b>)</strong>"
               }
             ],
             [
@@ -199,7 +199,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>ha</strong>"
+                "valor": "<strong><b class=\"su\" data-su=\"હ\"></b></strong>"
               },
               {
                 "tipo": "gu",
@@ -207,7 +207,7 @@
               },
               {
                 "tipo": "texto",
-                "valor": "<strong>હ + ા  =  હા (haa)</strong>"
+                "valor": "<strong>હ + ા  =  હા (<b class=\"su\" data-su=\"હા\"></b>)</strong>"
               }
             ]
           ]
