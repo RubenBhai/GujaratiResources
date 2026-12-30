@@ -1,8 +1,22 @@
 {
- "v": 161,
- "f": "2026-12-29",
+ "v": 165,
+ "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
+  {
+   "id": "imagenes",
+   "t": "Las frases, en imágenes",
+   "s": "Míralas, y practica con ellas",
+   "nuevo": 165,
+   "img": "cap_imagenes",
+   "ancho": 1,
+   "l": [
+    "imagen1",
+    "imagen2",
+    "imagen3"
+   ],
+   "dur": 51
+  },
   {
    "id": "guia",
    "t": "Mi guía",
@@ -574,6 +588,132 @@
     "h": "flash.html"
    },
    "para": "Para aprender de memoria"
+  },
+  {
+   "id": "imagen1",
+   "t": "Las frases, en imágenes",
+   "audio": "audios/recorrido/imagen1.mp3",
+   "dur": 22.08,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¡Esto te va a encantar! Ahora las frases se ven: debajo de cada una hay hasta tres imágenes.",
+     "ini": 0.25,
+     "fin": 7.48,
+     "img": "ima1",
+     "foco": [
+      7.4,
+      30.1,
+      71.3,
+      15.7
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Toca una, y la ves grande: su palabra, cómo suena, y qué quiere decir.",
+     "ini": 7.86,
+     "fin": 13.7,
+     "img": "ima2"
+    },
+    {
+     "q": "L",
+     "t": "Las tienes en los diálogos, los bloques, las tarjetas, y más. ¿No las quieres ver? Tocas aquí, y se ocultan.",
+     "ini": 14.08,
+     "fin": 21.58,
+     "img": "ima3",
+     "foco": [
+      71,
+      6.1,
+      12.3,
+      8.6
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Verlo en un diálogo",
+    "h": "dialogos.html#h2"
+   },
+   "para": "Para pensar en gujarati"
+  },
+  {
+   "id": "imagen2",
+   "t": "Practica con imágenes",
+   "audio": "audios/recorrido/imagen2.mp3",
+   "dur": 22.39,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Y también practicas con ellas. Oyes una palabra:",
+     "ini": 0.25,
+     "fin": 3.47,
+     "img": "ima4",
+     "foco": [
+      2.6,
+      9.6,
+      94.9,
+      13.6
+     ]
+    },
+    {
+     "q": "G",
+     "t": "રાત",
+     "ini": 3.77,
+     "fin": 4.3,
+     "img": "ima4"
+    },
+    {
+     "q": "L",
+     "t": "Y tocas su imagen. ¡Eso es: la noche!",
+     "ini": 4.6,
+     "fin": 7.99,
+     "img": "ima5"
+    },
+    {
+     "q": "T",
+     "t": "También al revés: ves la imagen, y escoges la palabra. ¡O la dices tú, en voz alta!",
+     "ini": 8.37,
+     "fin": 14.19,
+     "img": "ima6",
+     "foco": [
+      2.6,
+      60.3,
+      94.9,
+      33.1
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Son rondas de diez, y lo que fallas vuelve al final. Así piensas en gujarati, sin pasar por el español.",
+     "ini": 14.57,
+     "fin": 21.89,
+     "img": "ima7"
+    }
+   ],
+   "abrir": {
+    "t": "Practicar con imágenes",
+    "h": "mira.html"
+   },
+   "para": "Para pensar en gujarati"
+  },
+  {
+   "id": "imagen3",
+   "t": "Refranes que se te quedan",
+   "audio": "audios/recorrido/imagen3.mp3",
+   "dur": 6.29,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Y al final de cada lección, el refrán también tiene su dibujo. ¡Vas a reírte un rato!",
+     "ini": 0.25,
+     "fin": 5.79,
+     "img": "ima8"
+    }
+   ],
+   "abrir": {
+    "t": "Ver un refrán",
+    "h": "leccion_fin.html?leccion=1.3.2&volver=1#kahevat-box"
+   },
+   "para": "Para pensar en gujarati"
   },
   {
    "id": "trad1",
