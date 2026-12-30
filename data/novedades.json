@@ -1,15 +1,20 @@
 {
  "entregas": [
   {
-   "v": 168,
+   "v": 169,
    "f": "2026-12-30",
-   "titulo": "Aprende lo de esta semana",
+   "titulo": "Busca una palabra y óyela",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🔎",
+     "q": "Busca una palabra y óyela: escríbela en español, como te suene o en gujarati. Primero la oyes sola y después dentro de una frase. Está en el menú.",
+     "h": "busca.html"
+    },
     {
      "i": "⚡",
      "q": "Las palabras y frases clave del tip de la semana, listas para aprender en clases cortas, con su voz y su imagen. En el tip, toca «Apréndetelas».",

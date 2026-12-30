@@ -1,6 +1,7 @@
 {
  "assets": [
   "audios/recorrido/bloques.mp3",
+  "audios/recorrido/busca1.mp3",
   "audios/recorrido/cierre.mp3",
   "audios/recorrido/crea.mp3",
   "audios/recorrido/cualva.mp3",
@@ -52,6 +53,8 @@
   "audios/recorrido/vuelven.mp3",
   "audios/recorrido/yapuedo.mp3",
   "imagenes/recorrido/bl1.webp",
+  "imagenes/recorrido/bus1.webp",
+  "imagenes/recorrido/bus2.webp",
   "imagenes/recorrido/cap_comenta.webp",
   "imagenes/recorrido/cap_entiende.webp",
   "imagenes/recorrido/cap_escribe.webp",

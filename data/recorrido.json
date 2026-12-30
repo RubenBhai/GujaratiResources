@@ -1,5 +1,5 @@
 {
- "v": 168,
+ "v": 169,
  "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
@@ -78,16 +78,18 @@
   {
    "id": "pronuncia",
    "t": "Pronuncia bien",
-   "s": "Cómo suena todo",
+   "s": "Busca una palabra, y mira cómo suena todo",
    "dice": "કેમ છો?",
    "color": "vino",
    "l": [
+    "busca1",
     "suena",
     "marcas",
     "rapido",
     "lento"
    ],
-   "dur": 60
+   "nuevo": 169,
+   "dur": 74
   },
   {
    "id": "predica",
@@ -945,6 +947,39 @@
     "h": "https://gujaratitraining-production.up.railway.app/traductor"
    },
    "para": "Para traducir"
+  },
+  {
+   "id": "busca1",
+   "t": "Busca una palabra y óyela",
+   "audio": "audios/recorrido/busca1.mp3",
+   "dur": 13.32,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Quieres saber cómo suena una palabra? En el menú, toca «Busca una palabra y óyela».",
+     "ini": 0.25,
+     "fin": 5.91,
+     "img": "bus1",
+     "foco": [
+      3.1,
+      9.4,
+      93.8,
+      11.8
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Escríbela en español, o como te suene. Primero la oyes sola… ¡y después, dentro de una frase!",
+     "ini": 6.29,
+     "fin": 12.82,
+     "img": "bus2"
+    }
+   ],
+   "abrir": {
+    "t": "Buscar una palabra",
+    "h": "busca.html"
+   },
+   "para": "Para pronunciar"
   },
   {
    "id": "suena",

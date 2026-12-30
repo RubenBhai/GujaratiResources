@@ -165,7 +165,7 @@
     var tocar = HTMLMediaElement.prototype.play;
     HTMLMediaElement.prototype.play = function () { try { ajustar(this); if (this.tagName === 'AUDIO' && !NO_VOZ.test(this.src)) mostrar('lento'); } catch (e) {} return tocar.apply(this, arguments); };
   }
-  var CON_AUDIO = /^(flash|mira|tarjetas|tip|bloques|cualva|dialogos|transforma|pfd|pfd_repaso|aprende|compone|generador|piensa|repaso|leccion_notas|vuelven|firme|ya_puedo|video|video_interactivo|dictado|backwards|reto|juego|leccion_letra|leccion_plana|reto_flash|frases_(presenta|dictado|flex|compone|backwards|reto)|especial_.*)$/;
+  var CON_AUDIO = /^(flash|busca|mira|tarjetas|tip|bloques|cualva|dialogos|transforma|pfd|pfd_repaso|aprende|compone|generador|piensa|repaso|leccion_notas|vuelven|firme|ya_puedo|video|video_interactivo|dictado|backwards|reto|juego|leccion_letra|leccion_plana|reto_flash|frases_(presenta|dictado|flex|compone|backwards|reto)|especial_.*)$/;
 
   window.SuenaComo = function (t) { return crear('b', t); };   // para medir cuánto ocupa (escena_alto.js)
   /* ── los botones ── */

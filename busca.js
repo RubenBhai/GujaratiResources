@@ -1,0 +1,108 @@
+/* busca.js · «🔎 Busca y oye» (Claude, Opus 5.6, 30-dic-2026). Rubén, 30-dic, 18:46: «Si quiero buscar cómo suena una palabra, y ya tenemos el audio, ¿tenemos una opción de búsqueda?».
+   Todo lo que ya tiene voz en la app: data/flash/piezas.json (lo de la Lección flash) y data/busca/mas.json (las oraciones largas, las notas, los diálogos, las letras… recursos/busca/construir_busca.py).
+   Se busca en español, por cómo suena (a la española o a la inglesa, con o sin haches) o en gujarati. Primero la palabra sola; después las frases donde se oye, con la palabra marcada.
+   La búsqueda queda en la dirección (?q=…): al volver con «Atrás», sigue ahí. Guarda: busca_ultimas (las últimas seis). La voz: tarjetas_voz, la misma de las tarjetas; si la palabra está con las dos voces, 👨 o 👩 al lado.
+   El «suena como» y 🐢 los pone suena.js (.fl-gc). */
+(function () {
+  'use strict';
+  var D = document, R = window.Romanizar, au = D.getElementById('player'), caja = D.getElementById('q'), sal = D.getElementById('r'), T = [], MAS = 12, muestro = MAS, listo = false, hombre = leer('tarjetas_voz') === 'h', CORTAS = {};
+  var EJ = ['gracias', 'reunión', 'prem', 'predicar', 'jehová', 'ka'];
+  function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function E(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var CON_M = /[\u0300-\u036f]/g;
+  function norm(s) { return String(s).toLowerCase().normalize('NFKD').replace(CON_M, '').replace(/[\u200c\u200d]/g, '').replace(/[^a-z0-9\u0a80-\u0aff ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  /* por cómo suena, como en flash.js: vale escribirlo a la española (llivan, bajen) o a la inglesa (jivan, bahen), con o sin las haches (dhanyavad, daniavad) */
+  function liso(s) { return s.replace(/([bcdgkpst])h+/g, '$1').replace(/w/g, 'v').replace(/aa+/g, 'a').replace(/ee+/g, 'i').replace(/oo+/g, 'u').replace(/y/g, 'i'); }
+  function espanola(s) { return liso(s).replace(/ll/g, '1').replace(/j/g, 'h'); }
+  function inglesa(s) { return liso(s).replace(/j/g, '1'); }
+  function son(g) { return espanola(norm(R ? (g.length < 4 && R.letra ? R.letra(g) : R(g)) : '')); }
+  /* de cada pieza: lo que dice en español y en gujarati, cómo suena y sus significados uno por uno («amor, cariño» son dos) */
+  function prepara(p) { if (p.x) return p; var e = norm(p.e.replace(/\(literal:.*$/, '')); p.x = [' ' + e + ' | ' + norm(p.g) + ' ', ' ' + son(p.g) + ' ', p.e.replace(/\([^)]*\)/g, '').split(/[,;:/·]/).map(norm)]; return p; }
+  function parecido(x, w) { return x.indexOf(' ' + w + ' ') >= 0 ? 3 : x.indexOf(' ' + w) >= 0 ? 2 : w.length > 3 && x.indexOf(w) >= 0 ? 1 : 0; }
+  function puntos(p, W, q) {
+    prepara(p); var t = 0;
+    for (var i = 0; i < W.length; i++) { var w = W[i], e = parecido(p.x[0], w), k = Math.max(e === 2 ? 1.5 : e, parecido(p.x[1], espanola(w)), parecido(p.x[1], inglesa(w)));   /* 1.5: «comer» no es «comerciante» */ if (!k) return 0; t += k; }
+    if (/[pl]/.test(p.t) && p.x[2].indexOf(q) >= 0 || p.x[0].slice(0, q.length + 3) === ' ' + q + ' |' || p.x[0].indexOf('| ' + q + ' ') >= 0 && p.x[0].slice(-q.length - 3) === '| ' + q + ' ' || p.x[1] === ' ' + espanola(q) + ' ' || p.x[1] === ' ' + inglesa(q) + ' ') t += 20;   // es justo eso
+    return t;
+  }
+  /* si no hay nada, lo más parecido: sin la terminación en español (reuniones → reunion, hablamos → habl) */
+  function raiz(w) { return w.length > 5 ? w.replace(/(aciones|iciones|amente|mente|iendo|ando|amos|emos|imos|aron|ieron|ados|adas|idos|idas|ado|ada|ido|ida|es|as|os|ar|er|ir|an|en|a|o|s)$/, '') : w; }
+  function busca(q) {
+    var W = q.split(' ').filter(Boolean); if (!W.length) return [];
+    return T.map(function (p, i) { return { p: p, k: puntos(p, W, q), i: i }; }).filter(function (o) { return o.k; }).sort(function (a, b) { return b.k - a.k || (a.p.t === 'b') - (b.p.t === 'b') || a.p.g.length - b.p.g.length || a.i - b.i; });
+  }
+  /* la palabra, marcada dentro de la frase: la que suena así, la que se escribió en gujarati o la que quiere decir eso */
+  function tronco(g) { return g.replace(/[\u0abe-\u0acd\u0a81-\u0a83]+$/, ''); }
+  function marcaGu(g, W, L) {
+    return g.split(' ').map(function (t) {
+      var n = norm(t), s = n && !/[a-z]/.test(n) ? (CORTAS[n] = CORTAS[n] || son(n)) : '', si = n && (W.some(function (w) { return /[\u0a80-\u0aff]/.test(w) ? n.indexOf(w) === 0 : w.length > 1 && s && (s.indexOf(espanola(w)) === 0 || s.indexOf(inglesa(w)) === 0); }) || L.some(function (r) { return r.length > 1 && n.indexOf(r) === 0; }));
+      return si ? '<mark>' + E(t) + '</mark>' : E(t);
+    }).join(' ');
+  }
+  function marcaEs(e, W) { return e.split(/(\s+)/).map(function (t) { var n = norm(t); return n && W.some(function (w) { return w.length > 2 && n.indexOf(w) === 0; }) ? '<mark>' + E(t) + '</mark>' : E(t); }).join(''); }
+  function voces(p) { return p.h ? (hombre ? [p.h, p.a] : [p.a, p.h]) : [p.a]; }
+  function fila(p, W, L, sola) {
+    var v = voces(p), una = p.t === 'l' && !/[\u0abe-\u0acc]/.test(p.g);
+    return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-a="' + E(v[0]) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + (sola ? E(p.g) : marcaGu(p.g, W, L)) + '</span>' + (una && R && R.letra ? '<span class="bu-letra" lang="gu-Latn">(' + E(R.letra(p.g)) + ')</span>' : '') +
+      (p.e ? '<span class="fl-es">' + (sola ? E(p.e) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + '</div>';
+  }
+  function chips(L, q) { return '<div class="bu-ej">' + L.map(function (x) { return '<button type="button" data-q="' + E(x) + '">' + E(x) + '</button>'; }).join('') + '</div>'; }
+  function inicio() {
+    var u = []; try { u = JSON.parse(leer('busca_ultimas') || '[]'); } catch (e) {}
+    sal.innerHTML = (u.length ? '<h2>Lo último que buscaste</h2>' + chips(u) : '') + '<h2>Por ejemplo</h2>' + chips(EJ) + '<p class="bu-nada">Busca entre ' + T.length.toLocaleString('es-PA') + ' palabras, frases, oraciones y letras que ya tienen voz en la app.</p>';
+  }
+  function pinta() {
+    if (!listo) return; var q = norm(caja.value); if (!q) return inicio();
+    var W = q.split(' '), O = busca(q), cerca = false;
+    if (O.length < 5) {   // pocas o ninguna: también las de la misma raíz
+      var W2 = W.map(raiz), q2 = W2.join(' '), ya = O.map(function (o) { return o.p; }), O2 = q2 === q ? [] : busca(q2).filter(function (o) { return ya.indexOf(o.p) < 0; });
+      if (O2.length) { cerca = !O.length; O = O.concat(O2); W = W.concat(W2); }
+    }
+    if (!O.length) {
+      if (/[\u0a80-\u0aff]/.test(q) && R) { sal.innerHTML = '<p class="bu-nada">Todavía no tiene voz en la app, pero así se lee:</p><div class="bu-r bu-sola"><div class="bu-oye quieta"><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(caja.value.trim()) + '</span></span></div></div>'; return; }
+      sal.innerHTML = '<p class="bu-nada">«' + E(caja.value.trim()) + '» todavía no tiene voz en la app. Prueba con otra parecida, o búscala en el traductor: te dice cómo se escribe y cómo suena.</p><a class="fl-b sec" href="https://gujaratitraining-production.up.railway.app/traductor">🌐 Abrir el traductor</a>'; return;
+    }
+    var pal = O.filter(function (o) { return o.p.t === 'p'; }), let_ = O.filter(function (o) { return o.p.t === 'l'; }), fr = O.filter(function (o) { return /[fob]/.test(o.p.t); }), justo = pal.filter(function (o) { return o.k >= 20; }), buenas = pal.filter(function (o) { return o.k >= (q.length < 3 ? 3 : 2) * W.length; });
+    if (buenas.length) pal = buenas; else if (q.length < 3) pal = [];
+    var L = justo.slice(0, 6).map(function (o) { return tronco(norm(o.p.g)); }), h = '', clv = L.length ? '' : comun(fr), nP = Math.max(5, justo.length);   // las palabras que quieren decir eso: se marcan en las frases
+    if (clv) L = [clv];
+    if (cerca) h += '<p class="bu-nada">Eso exacto no está. Lo más parecido:</p>';
+    if (let_.length && (q.length < 4 || !pal.length)) h += '<h2>' + (let_.length === 1 ? 'La letra' : 'Letras y sílabas') + '</h2>' + let_.slice(0, 6).map(function (o) { return fila(o.p, W, L, true); }).join('');
+    if (pal.length) h += '<h2>' + (pal.length === 1 ? 'La palabra' : 'Palabras') + '</h2>' + pal.slice(0, muestro > MAS ? pal.length : nP).map(function (o) { return fila(o.p, W, L, true); }).join('');
+    else if (fr.length && !let_.length) h += '<p class="bu-nada">Sola no la tenemos, pero la puedes oír en ' + (fr.length === 1 ? 'esta frase.' : 'estas frases.') + '</p>';
+    if (fr.length) h += '<h2>En frases <small>· ' + fr.length + '</small></h2>' + fr.slice(0, muestro).map(function (o) { return fila(o.p, W, L); }).join('');
+    if (fr.length > muestro || pal.length > nP && muestro === MAS) h += '<button type="button" class="fl-b sec" id="mas">Ver más</button>';
+    sal.innerHTML = h;
+  }
+  /* cuando ninguna palabra sola dice eso («predicar»), la que más se repite en esas frases y casi no sale en las demás: પ્રચાર */
+  var DF = null;
+  function trozos(g) { var v = {}; norm(g).split(' ').forEach(function (t) { if (t.length > 3) v[t.slice(0, 4)] = 1; }); return Object.keys(v); }
+  function comun(fr) {
+    if (fr.length < 3) return ''; if (!DF) { DF = {}; T.forEach(function (p) { trozos(p.g).forEach(function (k) { DF[k] = (DF[k] || 0) + 1; }); }); }
+    var n = {}, mejor = '', m = 0; fr.forEach(function (o) { trozos(o.p.g).forEach(function (k) { n[k] = (n[k] || 0) + 1; }); });
+    Object.keys(n).forEach(function (k) { var a = n[k] / fr.length, b = n[k] / DF[k]; if (a >= .4 && b >= .3 && a * b > m) { m = a * b; mejor = k; } }); return mejor;
+  }
+  /* oír */
+  var actual = null;
+  function para() { if (actual) actual.classList.remove('sonando'); actual = null; }
+  au.addEventListener('ended', para); au.addEventListener('error', function () { if (!actual) return; para(); aviso('No se pudo cargar la voz. Revisa tu conexión.'); });
+  function aviso(t) { var a = D.getElementById('fl-voz'); if (!a) { a = D.createElement('p'); a.id = 'fl-voz'; a.setAttribute('role', 'status'); D.body.appendChild(a); } a.textContent = t; a.hidden = !t; clearTimeout(aviso.t); if (t) aviso.t = setTimeout(function () { a.hidden = true; }, 4000); }
+  function oye(b) { para(); actual = b; b.classList.add('sonando'); au.src = b.dataset.a; var x = au.play(); if (x && x.catch) x.catch(function () {}); recuerda(); }
+  function recuerda() { var q = caja.value.trim(), u; if (!q) return; try { u = JSON.parse(leer('busca_ultimas') || '[]').filter(function (x) { return x !== q; }); u.unshift(q); localStorage.setItem('busca_ultimas', JSON.stringify(u.slice(0, 6))); } catch (e) {} }
+  sal.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button'); if (!b) return;
+    if (b.dataset.a) return oye(b); if (b.id === 'mas') { muestro += 30; return pinta(); }
+    if (b.dataset.q) { caja.value = b.dataset.q; cambia(); window.scrollTo(0, 0); }
+  });
+  function cambia() { muestro = MAS; try { history.replaceState(null, '', location.pathname + (caja.value.trim() ? '?q=' + encodeURIComponent(caja.value.trim()) : '')); } catch (e) {} pinta(); }
+  var pausa = 0; caja.addEventListener('input', function () { clearTimeout(pausa); pausa = setTimeout(cambia, 180); });
+  D.getElementById('f').addEventListener('submit', function (ev) { ev.preventDefault(); clearTimeout(pausa); cambia(); recuerda(); caja.blur(); });
+  caja.value = new URLSearchParams(location.search).get('q') || '';
+  function trae(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  Promise.all([trae('data/flash/piezas.json'), trae('data/busca/mas.json')]).then(function (x) {
+    var H = {}; x[1].h.forEach(function (a) { H[a] = 1; }); function otra(a) { return H[a] ? a.replace(/\/(audio_(?:alfa_)?)m_/, '/$1h_') : ''; }
+    T = x[0].piezas.map(function (p) { return { g: p.g, e: p.e, a: p.a, t: p.t, d: x[0].fuentes[p.d], h: otra(p.a) || (p.h && !p.h.g ? p.h.a : '') }; }).concat(x[1].r.map(function (r) { return { g: r[0], e: r[1], a: r[2], t: r[4], d: x[1].f[r[3]], h: otra(r[2]) }; }));
+    listo = true; pinta(); if (!caja.value) caja.focus();
+    var i = 0; (function tanda() { var f = i + 150; for (; i < f && i < T.length; i++) prepara(T[i]); if (i < T.length) setTimeout(tanda, 16); })();   // por tandas, para que la primera búsqueda no espere
+  }).catch(function () { sal.innerHTML = '<p class="bu-nada">No se pudo abrir el buscador. Revisa tu conexión y vuelve a entrar.</p>'; });
+})();
