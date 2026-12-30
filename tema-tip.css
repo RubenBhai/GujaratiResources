@@ -76,3 +76,5 @@ a.semana:hover, a.semana:focus-visible { border-color:var(--saffron); outline:no
 .oye { display:grid; grid-template-columns:44px minmax(0,1fr); gap:4px 10px; align-items:center; margin:10px 0; }
 .oye p { margin:0; }
 .ft > span { min-width:0; overflow-wrap:anywhere; }
+/* «⚡ Apréndetelas»: a las clases de la Lección flash (30-dic) */
+.aprende{display:flex;align-items:center;gap:14px;min-height:64px;margin:14px 0;padding:12px 18px;border-radius:18px;background:linear-gradient(135deg,#C79A4E,#A97A35);color:#241B12;text-decoration:none;text-align:left;line-height:1.25}.aprende>span:nth-child(2){flex:1;min-width:0}.aprende b{display:block;font-size:1.15rem}.aprende small{display:block;font-size:.95rem;margin-top:2px}.aprende .ap-i{flex:none;font-size:1.5rem;line-height:1}.aprende:focus-visible{outline:3px solid #F3E8D4;outline-offset:2px}.aprende[hidden]{display:none}@media print{.aprende{display:none!important}}

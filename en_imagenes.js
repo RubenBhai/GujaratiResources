@@ -27,9 +27,9 @@
     if (el.dataset.idea) return limpio(el.dataset.idea);
     var t = ''; (function v(n) { for (n = n.firstChild; n; n = n.nextSibling) { if (n.nodeType === 3) t += n.data; else if (n.nodeType === 1 && !/^(BUTTON|SMALL|SUP)$/.test(n.tagName) && !/\b(suena|lee)\b/.test(n.className)) v(n); } })(el); return limpio(t);
   }
-  function busca(t) {   // «12.0 5.3»: la imagen 12 por la primera palabra y la 5 por la cuarta. «12.0.7»: además, lo que dice esa palabra con su terminación (M.d[7]: સભામાં, «en la reunión»)
+  function busca(t) {   // «12.0 5.3»: la imagen 12 por la primera palabra y la 5 por la cuarta. «12.f»: la imagen es de la frase entera. «12.0.7»: además, lo que dice esa palabra con su terminación (M.d[7]: સભામાં, «en la reunión»)
     var x = M.t[t]; if (x === undefined) return []; var w = t.split(' ');
-    return String(x).split(' ').map(function (p) { var a = p.split('.'), i = M.i[+a[0]]; return { id: i[0], es: a[2] ? M.d[+a[2]] : i[1], g: w[+a[1] || 0] }; });
+    return String(x).split(' ').map(function (p) { var a = p.split('.'), i = M.i[+a[0]]; return { id: i[0], es: a[2] ? M.d[+a[2]] : i[1], g: a[1] === 'f' ? t : w[+a[1] || 0] }; });
   }
   function tira(L, modo) {
     var d = D.createElement('div'); d.className = 'im-tira' + (modo ? ' ' + modo : ''); d.setAttribute('role', 'group'); d.setAttribute('aria-label', modo === 'muda' ? 'Pista en imágenes' : 'En imágenes');

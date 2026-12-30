@@ -1,8 +1,24 @@
 {
- "v": 165,
+ "v": 168,
  "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
+  {
+   "id": "flash",
+   "t": "Lección flash",
+   "s": "Escoges, y te arma la clase. Y lo de esta semana, ya listo",
+   "nuevo": 168,
+   "img": "cap_flash",
+   "ancho": 1,
+   "l": [
+    "flash1",
+    "flash2",
+    "flash4",
+    "flash3",
+    "flash5"
+   ],
+   "dur": 92
+  },
   {
    "id": "imagenes",
    "t": "Las frases, en imágenes",
@@ -30,21 +46,6 @@
     "guia3"
    ],
    "dur": 44
-  },
-  {
-   "id": "flash",
-   "t": "Lección flash",
-   "s": "Escoges, te arma la clase y te dice qué es cada parte",
-   "nuevo": 161,
-   "img": "cap_flash",
-   "ancho": 1,
-   "l": [
-    "flash1",
-    "flash2",
-    "flash4",
-    "flash3"
-   ],
-   "dur": 71
   },
   {
    "id": "habla",
@@ -107,9 +108,10 @@
    "img": "cap_comenta",
    "l": [
     "tip",
+    "flash5",
     "trad3"
    ],
-   "dur": 32
+   "dur": 53
   },
   {
    "id": "entiende",
@@ -586,6 +588,46 @@
    "abrir": {
     "t": "Armar mi mini clase",
     "h": "flash.html"
+   },
+   "para": "Para aprender de memoria"
+  },
+  {
+   "id": "flash5",
+   "t": "Lo de esta semana, ya listo",
+   "audio": "audios/recorrido/flash5.mp3",
+   "dur": 21.42,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿Y las palabras del tip de la semana? ¡Ya están listas para aprender! Abre el tip, y toca «Apréndetelas».",
+     "ini": 0.25,
+     "fin": 7.0,
+     "img": "fla12",
+     "foco": [
+      2.6,
+      76.9,
+      94.9,
+      17.7
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Son clases cortas, de unos seis minutos. Cada palabra y cada frase, con su voz y su imagen.",
+     "ini": 7.38,
+     "fin": 14.41,
+     "img": "fla13"
+    },
+    {
+     "q": "T",
+     "t": "Y con las tarjetas de la semana, lo mismo: primero lo que dices tú, y después lo que te pueden decir.",
+     "ini": 14.79,
+     "fin": 20.92,
+     "img": "fla14"
+    }
+   ],
+   "abrir": {
+    "t": "Aprender lo del tip",
+    "h": "flash.html?lista=tip"
    },
    "para": "Para aprender de memoria"
   },

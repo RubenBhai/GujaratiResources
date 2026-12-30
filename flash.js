@@ -1,6 +1,8 @@
 /* flash.js · «⚡ Lección flash» (Claude, Opus 5.6, 28-dic-2026). Idea de Rubén (28-dic): «que permita escoger una o varias palabras, frases y oraciones
    de nuestra colección y le arma una mini clase para practicar y aprendérselo». Diseño y muestra aprobados (9 de 9 ✓): _claude/leccion_flash/DISENO.md.
    Datos: data/flash/piezas.json (recursos/flash/construir_flash.py). Todo lo que se escoge ya está en la app y ya tiene voz.
+   ?lista=tip y ?lista=semana (30-dic; Rubén: «una ayuda para aprendernos las palabras y frases claves del tip de la semana… y lo mismo para las tarjetas de la semana»):
+            las clases ya armadas de data/flash/listas.json, en vez de la pantalla de escoger. &clase=M3: solo las de esa tarjeta. Entran por el botón «⚡ Apréndetelas» de tip.html y tarjetas.html.
    (nada)   escoger: buscar en español o por cómo suena, pestañas por tamaño, de dónde sale, 🔊 antes de escoger; hasta MAX piezas
    #plan    la clase armada: de lo pequeño a lo grande, con los minutos
    #clase   cada pieza con sus pasos; entre una y otra, repaso relámpago; al final, la ronda con todas
@@ -16,6 +18,7 @@
   var MAX = 7, TANDA = 30, SET = 'flash', PUNTO = 'flash';
   var NOM = { conoce: 'Conócela', final: 'Desde el final', arma: 'Ármala', borra: 'Se va borrando', dila: 'Dila tú' }, TIPO = { p: 'Palabra', f: 'Frase', o: 'Oración' };
   var PZ = [], POR = {}, FU = [], sel = [], tab = 'p', q = '', de = '', muestro = TANDA, C = null, visto = false, puestos = 0, banco = [];
+  var QS = new URLSearchParams(location.search), CUAL = QS.get('lista'), UNA = QS.get('clase'), LISTAS = {}, LISTA = null;   // LISTA: las clases ya armadas que se están viendo
 
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function $(s) { return app.querySelector(s); }
@@ -73,8 +76,9 @@
 
   /* el repaso espaciado: cuenta la primera respuesta de cada pieza en la clase */
   function apunta(p, bien) { if (!SRS || C.res[p.i]) return; C.res[p.i] = bien ? 'si' : 'no'; var est = SRS.cargar(SET), st = SRS.estadoDe(est, p.i); if (bien) SRS.acierto(st); else SRS.fallo(st); SRS.guardar(SET, est); }
+  function enLista(i) { return !LISTA || LISTA.c.some(function (c) { return c.p.indexOf(i) >= 0; }); }
   function pendientes() {   // las que ya practicó y les toca hoy, primero la que lleva más tiempo esperando
-    var e = SRS ? SRS.cargar(SET) : {}; return PZ.filter(function (p) { return e[p.i] && e[p.i].nivel >= 0 && e[p.i].prox <= Date.now(); }).sort(function (a, b) { return e[a.i].prox - e[b.i].prox; });
+    var e = SRS ? SRS.cargar(SET) : {}; return PZ.filter(function (p) { return e[p.i] && e[p.i].nivel >= 0 && e[p.i].prox <= Date.now() && enLista(p.i); }).sort(function (a, b) { return e[a.i].prox - e[b.i].prox; });
   }
 
   function entra() {
@@ -129,10 +133,39 @@
     return h + frase(p) + (s.modo === 'uno' || s.modo === 'relampago' ? fila(OTRA, SIG) : fila(OTRA) + califica(s.modo));
   }
   function pFin() {
-    var P = C.P, bien = P.filter(function (p) { return C.res[p.i] === 'si'; }).length, una = P.length === 1;
+    var P = C.P, bien = P.filter(function (p) { return C.res[p.i] === 'si'; }).length, una = P.length === 1, sig = siguiente(P);
     return '<span class="badge">⚡ Lección flash</span><h1>' + (C.repaso ? '¡Repaso terminado!' : una ? '¡Ya es tuya!' : '¡Mini clase terminada!') + '</h1>' + (una && !C.repaso ? '' : '<p class="sub">Te salieron ' + bien + ' de ' + P.length + ' a la primera.</p>') + (una ? frase(P[0]) : '<div class="fl-lista">' + P.map(function (p) {
       return '<div class="fl-fila-pz"><div class="fl-elige quieta"><b class="fl-s ' + (C.res[p.i] === 'si' ? 'bien' : '') + '" aria-label="' + (C.res[p.i] === 'si' ? 'Te salió' : 'Por repasar') + '">' + (C.res[p.i] === 'si' ? '✓' : '↻') + '</b>' + tx(p.g, p.e) + '</div><button type="button" class="fl-oye" data-i="' + p.i + '" aria-label="Oír: ' + E(p.e) + '">🔊</button></div>'; }).join('') + '</div>') +
-      '<p class="fl-ins">Para que no se te ' + (una ? 'vaya, dila' : 'vayan, dilas') + ' otra vez esta noche y mañana al despertar. Aquí te esperan en «Repasar».</p>' + fila(bt('otra-clase', una ? 'Escoger otras' : 'Otra mini clase'), bt('repetir', una ? 'Repetirla' : 'Repetir la ronda', 'sec'));
+      '<p class="fl-ins">Para que no se te ' + (una ? 'vaya, dila' : 'vayan, dilas') + ' otra vez esta noche y mañana al despertar. Aquí te esperan en «Repasar».</p>' + (sig >= 0 ? fila('<button type="button" class="fl-b" data-c="' + sig + '">Sigue: ' + E(nombre(LISTA.c[sig])) + ' ➜</button>') : '') + fila(bt('otra-clase', LISTA ? 'Ver las clases' : una ? 'Escoger otras' : 'Otra mini clase', sig >= 0 ? 'sec' : ''), bt('repetir', una ? 'Repetirla' : 'Repetir la ronda', 'sec'));
+  }
+
+  /* ---------- las clases ya armadas: el tip y las tarjetas de la semana ---------- */
+  function abreLista() {
+    var L = LISTAS[CUAL]; if (!L) return null; var c = UNA ? L.c.filter(function (x) { return x.i === UNA; }) : [];
+    return c.length ? { t: c[0].n, s: 'Tarjetas de la semana, en clases cortas.', c: c, sola: true } : L;
+  }
+  function piezas(c) { return c.p.map(function (i) { return POR[i]; }).filter(Boolean); }
+  function nombre(c, toda) { return c.s ? (LISTA.sola && !toda ? '' : c.n + ' · ') + c.s : c.n; }
+  function dichas(c) { return piezas(c).filter(function (p) { return p.ya; }).length; }
+  function claseDe(P) { var L = LISTA ? LISTA.c : []; for (var i = 0; i < L.length; i++) if (P.every(function (p) { return L[i].p.indexOf(p.i) >= 0; })) return i; return -1; }
+  function siguiente(P) {   // la que sigue sin terminar, desde la que acaba de hacer
+    var L = LISTA ? LISTA.c : [], k = claseDe(P); marcaYa(); for (var j = 1; j < L.length; j++) { var i = (k + j) % L.length; if (dichas(L[i]) < piezas(L[i]).length) return i; } return -1;
+  }
+  function botonClase(c, i) {
+    var P = piezas(c), n = dichas(c), pal = P.filter(function (p) { return p.t === 'p'; }).length, fr = P.length - pal, L = [];
+    if (pal) L.push(pal + (pal === 1 ? ' palabra' : ' palabras')); if (fr) L.push(fr + (fr === 1 ? ' frase' : ' frases'));
+    return '<button type="button" class="fl-elige fl-clase" data-c="' + i + '"><b class="fl-s ' + (n === P.length ? 'bien' : '') + '" aria-hidden="true">' + (n === P.length ? '✓' : c.s ? '▶' : i + 1) + '</b><span class="fl-tx"><b>' + E(c.s || c.n) + '</b><small>' + L.join(' y ') + ' · unos ' + minutos(P) + ' min' + (n ? ' · ' + (n === P.length ? 'ya las practicaste' : 'llevas ' + n + ' de ' + P.length) : '') + '</small></span><span aria-hidden="true">›</span></button>';
+  }
+  function pLista() {
+    var pend = pendientes(), medio = C && !C.fin ? C : recupera(), antes = '', h = '<span class="badge">⚡ Lección flash</span><h1>' + E(LISTA.t) + '</h1><p class="sub">' + E(LISTA.s) + '</p>';
+    if (medio && medio.i > 0 && medio.P.every(function (p) { return enLista(p.i); })) { var k = claseDe(medio.P); h += '<button type="button" class="fl-aviso" id="seguir"><b>▶ Seguir tu clase</b><span>' + (medio.repaso || k < 0 ? 'Repaso' : E(nombre(LISTA.c[k]))) + ' · vas por el ' + Math.round(100 * medio.i / medio.S.length) + ' %</span></button>'; }
+    if (pend.length) h += '<button type="button" class="fl-aviso" id="repasar"><b>🔁 Repasar lo que ya practicaste</b><span>' + (pend.length === 1 ? 'Te espera 1 pieza' : 'Te esperan ' + pend.length + ' piezas' + (pend.length > MAX ? '; van de ' + MAX + ' en ' + MAX : '')) + '</span></button>';
+    h += '<div class="fl-clases">' + LISTA.c.map(function (c, i) { var t = c.s && !LISTA.sola && c.i !== antes ? '<h2>' + E(c.n) + '</h2>' : ''; antes = c.i; return t + botonClase(c, i); }).join('') + '</div>';
+    return h + fila(LISTA.sola ? '<a class="fl-b sec" href="flash.html?lista=' + E(CUAL) + '">Ver todas las tarjetas</a>' : '<a class="fl-b sec" href="flash.html">Escoger otras palabras y frases</a>');
+  }
+  function hechas() {   // en la pantalla de escoger, la entrada a las clases ya armadas
+    var L = [['tip', '📖 El tip de la semana'], ['semana', '🗓️ Las tarjetas de la semana']].filter(function (x) { return LISTAS[x[0]]; });
+    return L.length ? '<p class="fl-ins fl-hechas">Clases ya armadas:</p><div class="fl-fila tres">' + L.map(function (x) { return '<a class="fl-b sec" href="flash.html?lista=' + x[0] + '">' + x[1] + '</a>'; }).join('') + '</div>' : '';
   }
 
   /* ---------- escoger ---------- */
@@ -165,7 +198,7 @@
     var pend = pendientes(), medio = C && !C.fin ? C : recupera(), h = '<span class="badge">⚡ Lección flash</span><h1>Tú escoges. Yo armo la clase.</h1><p class="sub">Marca hasta ' + MAX + ' palabras, frases u oraciones que quieras decir de memoria.</p>';
     if (medio && medio.i > 0) h += '<button type="button" class="fl-aviso" id="seguir"><b>▶ Seguir tu clase</b><span>' + (medio.P.length === 1 ? E(medio.P[0].e) : medio.P.length + ' piezas') + ' · vas por el ' + Math.round(100 * medio.i / medio.S.length) + ' %</span></button>';
     if (pend.length) h += '<button type="button" class="fl-aviso" id="repasar"><b>🔁 Repasar lo que ya practicaste</b><span>' + (pend.length === 1 ? 'Te espera 1 pieza' : 'Te esperan ' + pend.length + ' piezas' + (pend.length > MAX ? '; van de ' + MAX + ' en ' + MAX : '')) + '</span></button>';
-    return h + '<input type="search" id="busca" autocomplete="off" aria-label="Buscar en español o por cómo suena" placeholder="Buscar: gracias, biblia, prem…"><select id="de" aria-label="De dónde"><option value="">De toda la app</option>' +
+    return h + hechas() + '<input type="search" id="busca" autocomplete="off" aria-label="Buscar en español o por cómo suena" placeholder="Buscar: gracias, biblia, prem…"><select id="de" aria-label="De dónde"><option value="">De toda la app</option>' +
       origenes().map(function (o) { return '<option value="' + E(o[0]) + '">' + E(o[1]) + '</option>'; }).join('') + '</select><div class="fl-tabs" id="tabs"></div><div class="fl-lista" id="lista"></div><div class="fl-bandeja" id="bandeja"></div>';
   }
   function item(p) {
@@ -195,7 +228,7 @@
   }
   function pPlan() {
     var P = ordena(sel.map(function (i) { return POR[i]; })), v = P.length > 1;
-    return '<span class="badge">⚡ Lección flash</span><h1>Tu mini clase</h1><p class="sub">' + (v ? P.length + ' piezas · unos ' + minutos(P) + ' minutos. Va de lo pequeño a lo grande, con repasos relámpago en el camino y una ronda final con todas.' : '1 pieza · ' + (minutos(P) === 1 ? '1 minuto.' : 'unos ' + minutos(P) + ' minutos.')) + '</p><ol class="fl-plan">' +
+    var k = claseDe(P); return '<span class="badge">⚡ Lección flash</span><h1>' + (k < 0 ? 'Tu mini clase' : E(nombre(LISTA.c[k], true))) + '</h1><p class="sub">' + (v ? P.length + ' piezas · unos ' + minutos(P) + ' minutos. Va de lo pequeño a lo grande, con repasos relámpago en el camino y una ronda final con todas.' : '1 pieza · ' + (minutos(P) === 1 ? '1 minuto.' : 'unos ' + minutos(P) + ' minutos.')) + '</p><ol class="fl-plan">' +
       P.map(function (p) { return '<li>' + tx(p.g, p.e, '<small>' + TIPO[p.t] + ' · ' + pasosNom(p).length + ' pasos</small>') + '<button type="button" class="fl-quita" data-i="' + p.i + '" aria-label="Quitar: ' + E(p.e) + '">✕</button></li>'; }).join('') + '</ol><p class="fl-ins">Hazla en voz alta.</p>' + fila(bt('empezar', '▶ Empezar'));
   }
 
@@ -203,10 +236,10 @@
   function ruta() {
     var h = location.hash.slice(1); calla(); D.title = '⚡ Lección flash · Piensa en Gujarati';
     if (h === 'clase' && (!C || C.fin)) C = recupera();
-    if (h === 'plan' && !sel.length || h === 'clase' && !C || h === 'fin' && !(C && C.fin)) { history.replaceState(null, '', 'flash.html'); h = ''; }
+    if (h === 'plan' && !sel.length || h === 'clase' && !C || h === 'fin' && !(C && C.fin)) { history.replaceState(null, '', location.pathname + location.search); h = ''; }
     app.dataset.v = h || 'escoge';
     if (h === 'clase') return entra();
-    if (h === 'plan') app.innerHTML = pPlan(); else if (h === 'fin') app.innerHTML = pFin(); else { marcaYa(); app.innerHTML = pEscoge(); $('#busca').value = q; $('#de').value = de; if ($('#de').value !== de) de = $('#de').value = ''; muestro = TANDA; lista(); }
+    if (h === 'plan') app.innerHTML = pPlan(); else if (h === 'fin') app.innerHTML = pFin(); else if (LISTA) { marcaYa(); app.innerHTML = pLista(); } else { marcaYa(); app.innerHTML = pEscoge(); $('#busca').value = q; $('#de').value = de; if ($('#de').value !== de) de = $('#de').value = ''; muestro = TANDA; lista(); }
     arriba();
   }
   function marcaYa() { var e = SRS ? SRS.cargar(SET) : {}; PZ.forEach(function (p) { p.ya = !!(e[p.i] && e[p.i].nivel >= 0); }); }
@@ -216,6 +249,7 @@
   app.addEventListener('change', function (ev) { if (ev.target.id !== 'de') return; de = ev.target.value; muestro = TANDA; if (!filtra(tab).length) { var o = ['p', 'f', 'o'].filter(function (t) { return filtra(t).length; }); if (o.length) tab = o[0]; } lista(); });
   app.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b) return; var id = b.id, i = b.dataset.i, k;
+    if (b.dataset.c) { sel = piezas(LISTA.c[+b.dataset.c]).map(function (p) { return p.i; }); location.hash = 'plan'; return; }
     if (b.classList.contains('fl-oye')) { suena([POR[i].a], function () { b.classList.remove('sonando'); }); b.classList.add('sonando'); return; }
     if (b.classList.contains('fl-elige') || b.classList.contains('fl-mas')) { k = sel.indexOf(i); if (k >= 0) sel.splice(k, 1); else if (sel.length < MAX) sel.push(i); retoca(); return; }
     if (b.classList.contains('fl-quita')) { sel.splice(sel.indexOf(i), 1); if (sel.length) app.innerHTML = pPlan(); else history.back(); return; }
@@ -245,8 +279,10 @@
   });
   window.addEventListener('hashchange', ruta);
 
-  fetch('data/flash/piezas.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+  var listas = fetch('data/flash/listas.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return {}; });   // sin ellas, la pantalla de escoger, como siempre
+  Promise.all([fetch('data/flash/piezas.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }), listas]).then(function (x) {
+    var d = x[0]; LISTAS = x[1];
     var hombre = leer('tarjetas_voz') === 'h';   // el que oye las tarjetas con voz de hombre, también aquí
-    FU = d.fuentes; PZ = d.piezas; PZ.forEach(function (p) { if (hombre && p.h) { p.a = p.h.a; p.g = p.h.g || p.g; p.e = p.h.e || p.e; } POR[p.i] = p; }); ruta();
+    FU = d.fuentes; PZ = d.piezas; PZ.forEach(function (p) { if (hombre && p.h) { p.a = p.h.a; p.g = p.h.g || p.g; p.e = p.h.e || p.e; p.b = p.h.b || p.b; p.r = p.h.r || p.r; } POR[p.i] = p; }); LISTA = abreLista(); ruta();
   }).catch(function () { app.innerHTML = '<p class="cargando">No se pudo abrir la lección flash. Revisa tu conexión y vuelve a entrar.</p>'; });
 })();

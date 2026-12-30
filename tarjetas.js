@@ -58,6 +58,7 @@
 
   /* ── vistas ── */
   function pintarLista() {
+    $('aprende').hidden = !esSemana();   // 30-dic (Rubén: «y lo mismo para las tarjetas de la semana»): a las clases de la Lección flash
     var cats = (DATOS.categorias || []).filter(function (c) { return DATOS.momentos.some(function (m) { return m.cat === c.id; }); }), fila = $('cats');
     if (esSemana()) { cats = []; if (fila) fila.hidden = true; } else if (fila) fila.hidden = false;
     if (!fila && cats.length) { fila = document.createElement('div'); fila.id = 'cats'; fila.className = 'cats'; $('momentos').before(fila); }
@@ -84,6 +85,7 @@
     if (pos < 0) { vis = DATOS.momentos.map(function (x, i) { return i; }); pos = actual; }
     $('t-num').textContent = (esSemana() ? 'TARJETA ' : 'MOMENTO ') + (pos + 1) + ' DE ' + vis.length;
     $('t-titulo').textContent = m.titulo;
+    $('btn-aprende').hidden = !esSemana(); $('btn-aprende').href = 'flash.html?lista=semana&clase=' + m.id;
     $('btn-ant').disabled = pos === 0;
     $('btn-sig').disabled = pos === vis.length - 1;
     [].forEach.call(document.querySelectorAll('.cara-btn'), function (b) {

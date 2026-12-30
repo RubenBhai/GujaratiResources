@@ -178,8 +178,8 @@
     },
     {
       "url": "en_imagenes.js",
-      "lastModified": 1798660646891,
-      "size": 9135
+      "lastModified": 1798673637176,
+      "size": 9197
     },
     {
       "url": "escena_alto.js",
@@ -253,8 +253,8 @@
     },
     {
       "url": "flash.js",
-      "lastModified": 1798612914243,
-      "size": 28551
+      "lastModified": 1798673637177,
+      "size": 33662
     },
     {
       "url": "frases.html",
@@ -783,13 +783,13 @@
     },
     {
       "url": "tarjetas.html",
-      "lastModified": 1798612914247,
-      "size": 4299
+      "lastModified": 1798673637178,
+      "size": 4680
     },
     {
       "url": "tarjetas.js",
-      "lastModified": 1798393277545,
-      "size": 19914
+      "lastModified": 1798673637179,
+      "size": 20164
     },
     {
       "url": "tema-amigable_2.css",
@@ -918,8 +918,8 @@
     },
     {
       "url": "tema-flash.css",
-      "lastModified": 1798556447555,
-      "size": 8193
+      "lastModified": 1798673637180,
+      "size": 8700
     },
     {
       "url": "tema-frases.css",
@@ -1123,13 +1123,13 @@
     },
     {
       "url": "tema-tarjetas.css",
-      "lastModified": 1797892338395,
-      "size": 11180
+      "lastModified": 1798673637181,
+      "size": 11902
     },
     {
       "url": "tema-tip.css",
-      "lastModified": 1798436280209,
-      "size": 6430
+      "lastModified": 1798673637181,
+      "size": 7089
     },
     {
       "url": "tema-transforma.css",
@@ -1183,8 +1183,8 @@
     },
     {
       "url": "tip.js",
-      "lastModified": 1797892338396,
-      "size": 3660
+      "lastModified": 1798673637182,
+      "size": 4529
     },
     {
       "url": "transforma.html",
@@ -1338,8 +1338,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798660646890,
-      "size": 16748
+      "lastModified": 1798673637174,
+      "size": 17193
     },
     {
       "url": "data/petalos.js",
@@ -1353,8 +1353,8 @@
     },
     {
       "url": "data/recorrido.json",
-      "lastModified": 1798613830616,
-      "size": 45928
+      "lastModified": 1798673637175,
+      "size": 46899
     },
     {
       "url": "data/sello.js",
@@ -1398,18 +1398,23 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798660646888,
+      "lastModified": 1798673637171,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798660646889,
+      "lastModified": 1798673637172,
       "size": 150789
     },
     {
+      "url": "data/flash/listas.json",
+      "lastModified": 1798673637141,
+      "size": 3233
+    },
+    {
       "url": "data/flash/piezas.json",
-      "lastModified": 1798556447550,
-      "size": 322078
+      "lastModified": 1798673637170,
+      "size": 354812
     },
     {
       "url": "data/lectura/etapas.json",

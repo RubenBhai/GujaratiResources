@@ -1,15 +1,25 @@
 {
  "entregas": [
   {
-   "v": 165,
+   "v": 168,
    "f": "2026-12-30",
-   "titulo": "Las frases, en imágenes",
+   "titulo": "Aprende lo de esta semana",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "⚡",
+     "q": "Las palabras y frases clave del tip de la semana, listas para aprender en clases cortas, con su voz y su imagen. En el tip, toca «Apréndetelas».",
+     "h": "flash.html?lista=tip"
+    },
+    {
+     "i": "🗓️",
+     "q": "Y las tarjetas de la semana, igual: primero lo que dices tú y después lo que te pueden decir. Las frases largas, por partes.",
+     "h": "flash.html?lista=semana"
+    },
     {
      "i": "🖼️",
      "q": "«Practica con imágenes»: oyes o lees una palabra y escoges su imagen, o ves la imagen y dices la palabra. Diez cada vez.",

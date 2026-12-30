@@ -4,6 +4,7 @@
    Audio de la conversación: audios/tarjetas/<audio>_<m|h>.mp3 (tarjeta 12 de las Tarjetas rápidas).
    7-dic-2026: el nivel sale del selector común «Llegué hasta la lección…» (hasta_leccion.js); data-n de cada palabra
    = posición de su lección en data/lectura/etapas.json (recursos/tips/nivelar_tip.py). Ya no usa 'tip_nivel'.
+   30-dic-2026 (Rubén: «una ayuda para aprendernos las palabras y frases claves del tip de la semana»): «⚡ Apréndetelas» lleva a la Lección flash con las clases de esta semana (data/flash/listas.json); si las clases son de otra semana, no sale.
    21-dic-2026 (entrega 5 de los dos filtros): cada frase clave (#b-fra) que sea un bloque de la colección enlaza a su bloque (en_frases.js). */
 (function () {
   'use strict';
@@ -33,6 +34,10 @@
       b.onclick = function () { voz = b.dataset.voz; guardar('tarjetas_voz', voz); marcarVoz(); };
     });
     marcarVoz();
+    fetch('data/flash/listas.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (l) {
+      var pal = $('b-pal'); if (!l.tip || l.tip.id !== tip.id || !pal) return; var n = l.tip.c.length;
+      pal.insertAdjacentHTML('beforebegin', '<a class="aprende" href="flash.html?lista=tip"><span class="ap-i" aria-hidden="true">⚡</span><span><b>Apréndetelas</b><small>Las palabras y frases clave de esta semana, en ' + (n === 1 ? 'una clase corta' : n + ' clases cortas') + '</small></span><span class="ap-i" aria-hidden="true">›</span></a>');
+    }).catch(function () {});
     if (window.EnFrases) EnFrases.cargar().then(function (x) {
       if (!x) return;
       document.querySelectorAll('#b-fra li').forEach(function (li) {
