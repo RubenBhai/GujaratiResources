@@ -1,19 +1,19 @@
 {
- "v": 172,
+ "v": 173,
  "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
    "id": "busca",
    "t": "Busca una palabra y óyela",
-   "s": "Más de 500, en español: las de todos los días y las de la congregación",
-   "nuevo": 172,
+   "s": "En español y por temas, con los números y los libros de la Biblia",
+   "nuevo": 173,
    "img": "cap_busca",
    "ancho": 1,
    "l": [
     "busca1"
    ],
-   "dur": 28
+   "dur": 37
   },
   {
    "id": "flash",
@@ -962,7 +962,7 @@
    "id": "busca1",
    "t": "Busca una palabra y óyela",
    "audio": "audios/recorrido/busca1.mp3",
-   "dur": 28.26,
+   "dur": 36.54,
    "lineas": [
     {
      "q": "L",
@@ -997,6 +997,19 @@
      "ini": 21.59,
      "fin": 27.76,
      "img": "bus4"
+    },
+    {
+     "q": "L",
+     "t": "Y si escoges un tema, lo oyes todo seguido: los números del uno al cien, los ordinales… ¡y los libros de la Biblia!",
+     "ini": 28.14,
+     "fin": 36.04,
+     "img": "bus5",
+     "foco": [
+      2.6,
+      31,
+      94.9,
+      11.4
+     ]
     }
    ],
    "abrir": {

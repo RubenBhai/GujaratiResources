@@ -10,7 +10,7 @@
   function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function E(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var CON_M = /[\u0300-\u036f]/g;
-  function norm(s) { return String(s).toLowerCase().normalize('NFKD').replace(CON_M, '').replace(/[\u200c\u200d]/g, '').replace(/[^a-z0-9\u0a80-\u0aff ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function norm(s) { return String(s).toLowerCase().replace(/(\d)\s*\.?\s*[ºª°]/g, '$1o').replace(/[\u0ae6-\u0aef]/g, function (c) { return c.charCodeAt(0) - 0xAE6; }).normalize('NFKD').replace(CON_M, '').replace(/[\u200c\u200d]/g, '').replace(/[^a-z0-9\u0a80-\u0aff ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
   /* por cómo suena, como en flash.js: vale escribirlo a la española (llivan, bajen) o a la inglesa (jivan, bahen), con o sin las haches (dhanyavad, daniavad) */
   function liso(s) { return s.replace(/([bcdgkpst])h+/g, '$1').replace(/w/g, 'v').replace(/aa+/g, 'a').replace(/ee+/g, 'i').replace(/oo+/g, 'u').replace(/y/g, 'i'); }
   function espanola(s) { return liso(s).replace(/ll/g, '1').replace(/j/g, 'h'); }
@@ -68,13 +68,26 @@
     return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-a="' + E(v[0]) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + (sola ? E(p.g) : marcaGu(p.g, W, L)) + '</span>' + (una && R && R.letra ? '<span class="bu-letra" lang="gu-Latn">(' + E(R.letra(p.g)) + ')</span>' : '') +
       (p.e ? '<span class="fl-es">' + (sola ? E(p.e) + otra1(p) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + '</div>';
   }
+  /* los temas (recursos/flash/comunes.txt): completos, en su orden y, si quiere, todos seguidos. Rubén, 30-dic, 21:03: los números del 1 al 100, los ordinales y los libros de la Biblia */
+  var TEMAS = [], PRIMERO = ['Los números del 1 al 100', 'Los ordinales', 'Los libros de la Biblia'], NOTA = { 'Los ordinales': 'La terminación cambia con la palabra, como «quinto» y «quinta». Mira los tres últimos.', 'Los libros de la Biblia': 'A los que llevan número se les dice «primero», «segundo» o «tercero».' };
+  function sl(t) { return norm(t).replace(/ /g, '-'); }
+  function chipsT(L) { return '<div class="bu-ej">' + L.map(function (x) { return '<button type="button" data-t="' + sl(x[0]) + '">' + E(x[0]) + '</button>'; }).join('') + '</div>'; }
+  function tema(x) {
+    var P = {}; T.forEach(function (p) { if (!P[p.a]) P[p.a] = p; });
+    var L = x[1].map(function (a) { var b = a.split('|'), p = P[b[0]]; return p && b[1] ? { g: p.g, e: b[1], a: p.a, t: p.t, d: p.d, h: p.h, x: [] } : p; }).filter(Boolean);
+    caja.value = ''; sal.innerHTML = '<div class="bu-tema"><button type="button" class="fl-b sec" data-t="">← Los temas</button><h2>' + E(x[0]) + '</h2>' + (NOTA[x[0]] ? '<p class="bu-nada">' + NOTA[x[0]] + '</p>' : '') + '</div><button type="button" class="fl-b" id="seguido">▶ Oír todo seguido</button>' + L.map(function (p) { p.q = 0; return fila(p, [], [], true); }).join('');
+  }
+  function abreTema() { var s = new URLSearchParams(location.search).get('tema'), x = s && TEMAS.filter(function (t) { return sl(t[0]) === s; })[0]; if (x) tema(x); return !!x; }
+  var SEG = null, espera = 0;
+  function paraSeg() { if (!SEG) return; SEG = null; clearTimeout(espera); var b = D.getElementById('seguido'); if (b) b.textContent = '▶ Oír todo seguido'; }
+  function sigueSeg() { if (!SEG) return; var b = SEG.L[SEG.i++]; if (!b) { paraSeg(); return; } b.scrollIntoView({ block: 'center', behavior: 'smooth' }); oye(b); }
   function chips(L, q) { return '<div class="bu-ej">' + L.map(function (x) { return '<button type="button" data-q="' + E(x) + '">' + E(x) + '</button>'; }).join('') + '</div>'; }
   function inicio() {
     var u = []; try { u = JSON.parse(leer('busca_ultimas') || '[]'); } catch (e) {}
-    sal.innerHTML = (u.length ? '<h2>Lo último que buscaste</h2>' + chips(u) : '') + '<h2>Por ejemplo</h2>' + chips(EJ) + '<p class="bu-nada">Busca entre ' + T.length.toLocaleString('es-PA') + ' palabras, frases, oraciones y letras que ya tienen voz en la app.</p>';
+    sal.innerHTML = (u.length ? '<h2>Lo último que buscaste</h2>' + chips(u) : '') + '<h2>Por ejemplo</h2>' + chips(EJ) + '<h2>Por tema</h2>' + chipsT(TEMAS) + '<p class="bu-nada">Busca entre ' + T.length.toLocaleString('es-PA') + ' palabras, frases, oraciones y letras que ya tienen voz en la app.</p>';
   }
   function pinta() {
-    if (!listo) return; var q = norm(caja.value); if (!q) return inicio();
+    if (!listo) return; paraSeg(); var q = norm(caja.value); if (!q) return abreTema() || inicio();
     q = sinArt(q); if (/^como se dice ./.test(q) && !busca(q).length) q = sinArt(q.slice(13));   /* «la casa», «¿cómo se dice casa?» */
     Q = q; var W = q.split(' '), O = busca(q), cerca = false;
     if (/^[a-z ]+$/.test(q) && !O.some(function (o) { return o.k >= 20; })) { var ON = porNasal(q), yaN = ON.map(function (o) { return o.p; }); O = ON.concat(O.filter(function (o) { return yaN.indexOf(o.p) < 0; })); }
@@ -92,6 +105,7 @@
     if (buenas.length) pal = buenas; else if (q.length < 3) pal = [];
     var L = justo.slice(0, 6).map(function (o) { return tronco(norm(o.p.g)); }), h = '', clv = L.length ? '' : comun(fr), nP = Math.max(5, justo.length);   // las palabras que quieren decir eso: se marcan en las frases
     if (clv) L = [clv];
+    var tq = q.length > 3 ? TEMAS.filter(function (x) { return (' ' + norm(x[0])).indexOf(' ' + q) >= 0; }) : []; if (tq.length) h += chipsT(tq);   // «números», «libros de la biblia»
     if (cerca) h += '<p class="bu-nada">Eso exacto no está. Lo más parecido:</p>';
     var hL = let_.length && (q.length < 4 || !pal.length) ? '<h2>' + (let_.length === 1 ? 'La letra' : 'Letras y sílabas') + '</h2>' + let_.slice(0, 6).map(function (o) { return fila(o.p, W, L, true); }).join('') : '', antes = pal.some(function (o) { return o.p.q; });   /* «té» es ચા antes que la sílaba te */
     if (!antes) h += hL;
@@ -113,18 +127,21 @@
   /* oír */
   var actual = null;
   function para() { if (actual) actual.classList.remove('sonando'); actual = null; }
-  au.addEventListener('ended', para); au.addEventListener('error', function () { if (!actual) return; para(); aviso('No se pudo cargar la voz. Revisa tu conexión.'); });
+  au.addEventListener('ended', function () { para(); if (SEG) espera = setTimeout(sigueSeg, 550); }); au.addEventListener('error', function () { if (!actual) return; para(); aviso('No se pudo cargar la voz. Revisa tu conexión.'); });
   function aviso(t) { var a = D.getElementById('fl-voz'); if (!a) { a = D.createElement('p'); a.id = 'fl-voz'; a.setAttribute('role', 'status'); D.body.appendChild(a); } a.textContent = t; a.hidden = !t; clearTimeout(aviso.t); if (t) aviso.t = setTimeout(function () { a.hidden = true; }, 4000); }
   function oye(b) { para(); actual = b; b.classList.add('sonando'); au.src = b.dataset.a; var x = au.play(); if (x && x.catch) x.catch(function () {}); recuerda(); }
   function recuerda() { var q = caja.value.trim(), u; if (!q) return; try { u = JSON.parse(leer('busca_ultimas') || '[]').filter(function (x) { return x !== q; }); u.unshift(q); localStorage.setItem('busca_ultimas', JSON.stringify(u.slice(0, 6))); } catch (e) {} }
   sal.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b) return;
-    if (b.dataset.a) return oye(b); if (b.id === 'mas') { muestro += 30; return pinta(); }
+    if (b.id === 'seguido') { if (SEG) { au.pause(); para(); return paraSeg(); } SEG = { L: [].slice.call(sal.querySelectorAll('.bu-oye[data-a]')), i: 0 }; b.textContent = '⏸ Parar'; return sigueSeg(); }
+    if (b.dataset.t != null) { paraSeg(); au.pause(); para(); if (!b.dataset.t) { if (abreTema.v) { abreTema.v = 0; return history.back(); } history.replaceState(null, '', location.pathname); return inicio(); } caja.value = ''; abreTema.v = 1; history.pushState(null, '', location.pathname + '?tema=' + b.dataset.t); abreTema(); return window.scrollTo(0, 0); }
+    if (b.dataset.a) { paraSeg(); return oye(b); } if (b.id === 'mas') { muestro += 30; return pinta(); }
     if (b.dataset.q) { caja.value = b.dataset.q; cambia(); window.scrollTo(0, 0); }
   });
   function cambia() { muestro = MAS; try { history.replaceState(null, '', location.pathname + (caja.value.trim() ? '?q=' + encodeURIComponent(caja.value.trim()) : '')); } catch (e) {} pinta(); }
   var pausa = 0; caja.addEventListener('input', function () { clearTimeout(pausa); pausa = setTimeout(cambia, 180); });
   D.getElementById('f').addEventListener('submit', function (ev) { ev.preventDefault(); clearTimeout(pausa); cambia(); recuerda(); caja.blur(); });
+  window.addEventListener('popstate', function () { paraSeg(); au.pause(); para(); caja.value = new URLSearchParams(location.search).get('q') || ''; pinta(); });
   caja.value = new URLSearchParams(location.search).get('q') || '';
   function trae(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
   Promise.all([trae('data/flash/piezas.json'), trae('data/busca/mas.json')]).then(function (x) {
@@ -132,7 +149,8 @@
     T = x[0].piezas.map(function (p) { return { g: p.g, e: p.e, a: p.a, t: p.t, d: x[0].fuentes[p.d], h: otra(p.a) || (p.h && !p.h.g ? p.h.a : '') }; }).concat(x[1].r.map(function (r) { return { g: r[0], e: r[1], a: r[2], t: r[4], d: x[1].f[r[3]], h: otra(r[2]) }; }));
     T.forEach(function (p) { if (x[1].s && x[1].s[p.a]) p.s = x[1].s[p.a]; if (/^Palabras comunes/.test(p.d)) p.w = 1; });   // w: es el nombre de algo, tenga las palabras que tenga («reunión de entre semana»)
       // otras maneras de pedirla en español (recursos/busca/alias.txt)
-    listo = true; pinta(); if (!caja.value) caja.focus();
+    TEMAS = (x[1].t || []).slice().sort(function (a, b) { function o(t) { var i = PRIMERO.indexOf(t[0]); return i < 0 ? 9 : i; } return o(a) - o(b); });
+    listo = true; pinta(); if (!caja.value && !D.getElementById('seguido')) caja.focus();
     var i = 0; (function tanda() { var f = i + 150; for (; i < f && i < T.length; i++) prepara(T[i]); if (i < T.length) setTimeout(tanda, 16); })();   // por tandas, para que la primera búsqueda no espere
   }).catch(function () { sal.innerHTML = '<p class="bu-nada">No se pudo abrir el buscador. Revisa tu conexión y vuelve a entrar.</p>'; });
 })();

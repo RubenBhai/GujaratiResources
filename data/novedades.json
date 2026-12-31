@@ -1,15 +1,20 @@
 {
  "entregas": [
   {
-   "v": 172,
+   "v": 173,
    "f": "2026-12-30",
-   "titulo": "Las palabras que más usamos, con su voz",
+   "titulo": "Los números y los libros de la Biblia, con su voz",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🔢",
+     "q": "Los números del 1 al 100, los ordinales del 1 al 20 y los 66 libros de la Biblia: óyelos uno por uno o todos seguidos.",
+     "h": "busca.html?tema=los-numeros-del-1-al-100"
+    },
     {
      "i": "🔎",
      "q": "Busca una palabra y óyela: en español, como te suene o en gujarati. Están las de todos los días y también las que más usamos en la congregación: siervo ministerial, precursor regular, reunión de entre semana, Conmemoración… Son más de 500.",
