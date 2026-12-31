@@ -2,11 +2,12 @@
    Todo lo que ya tiene voz en la app: data/flash/piezas.json (lo de la Lección flash) y data/busca/mas.json (las oraciones largas, las notas, los diálogos, las letras… recursos/busca/construir_busca.py).
    Se busca en español, por cómo suena (a la española o a la inglesa, con o sin haches) o en gujarati. Primero la palabra sola; después las frases donde se oye, con la palabra marcada.
    La búsqueda queda en la dirección (?q=…): al volver con «Atrás», sigue ahí. Guarda: busca_ultimas (las últimas seis). La voz: tarjetas_voz, la misma de las tarjetas; si la palabra está con las dos voces, 👨 o 👩 al lado.
+   Una cita de la Biblia («Gál 1:8», «1 corintios 13 4 al 8») la resuelve cita_voz.js, lo mismo que «Arma tu cita»: sale como una palabra más, con su audio, y con ordinales o cardinales (Rubén, 30-dic, 23:40 y 23:41).
    El «suena como» y 🐢 los pone suena.js (.fl-gc). */
 (function () {
   'use strict';
   var D = document, R = window.Romanizar, au = D.getElementById('player'), caja = D.getElementById('q'), sal = D.getElementById('r'), T = [], MAS = 12, muestro = MAS, listo = false, hombre = leer('tarjetas_voz') === 'h', CORTAS = {};
-  var EJ = ['gracias', 'buenos días', 'lunes', 'reunión', 'prem', 'dhanyavad', 'ka'], Q = '';
+  var EJ = ['gracias', 'buenos días', 'lunes', 'reunión', 'Juan 3:16', 'prem', 'dhanyavad', 'ka'], Q = '', X = window.Citas, CI = [];
   function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function E(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var CON_M = /[\u0300-\u036f]/g;
@@ -86,8 +87,18 @@
     var u = []; try { u = JSON.parse(leer('busca_ultimas') || '[]'); } catch (e) {}
     sal.innerHTML = (u.length ? '<h2>Lo último que buscaste</h2>' + chips(u) : '') + '<h2>Por ejemplo</h2>' + chips(EJ) + '<h2>Por tema</h2>' + chipsT(TEMAS) + '<p class="bu-nada">Busca entre ' + T.length.toLocaleString('es-PA') + ' palabras, frases, oraciones y letras que ya tienen voz en la app.</p>';
   }
+  /* una cita: la cita entera, como una palabra; debajo, sus partes */
+  function filaCita(L, i, gu, es, d, sola) { return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-c="' + (CI.push(L) - 1) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(gu) + '</span>' + (es ? '<span class="fl-es">' + E(es) + '</span>' : '') + (d ? '<small>' + E(d) + '</small>' : '') + '</span></button></div>'; }
+  function pintaCita(c) {
+    var card = X.card(), q = c.L[0], h = '<h2>' + (c.L.length > 1 ? '¿Cuál de estas?' : 'La cita') + '</h2>'; CI = [];
+    c.L.forEach(function (x, i) { var L = X.trozos(x, 3, card); h += filaCita(L, i, X.gu(x, 3, card), X.corta(x), 'Citas de la Biblia', true); X.une(L).catch(function () {}); });
+    if (q.tope) h += '<p class="bu-nada">Del 90 en adelante, la voz los dice de uno en uno.</p>'; h += X.botones();
+    if (c.L.length === 1) h += '<h2>Por partes</h2>' + X.trozos(q, 3, card).map(function (x, i) { return filaCita([x], i, x.g, '', x.n); }).join('') + '<p class="ci-lee"><a href="' + E(X.enlace(q)) + '" target="_blank" rel="noopener">📖 Leerla en gujarati, en jw.org</a></p>';
+    sal.innerHTML = h + (q.b === 3 && !q.v ? chipsT(TEMAS.filter(function (x) { return x[0] === PRIMERO[0]; })) : '') + '<p class="ci-lee"><a href="citas.html">👂 Practica las citas de oído</a></p>';
+  }
   function pinta() {
     if (!listo) return; paraSeg(); var q = norm(caja.value); if (!q) return abreTema() || inicio();
+    var c = X && X.entiende(caja.value); if (c && !c.nada) { if (c.L.length) return pintaCita(c); sal.innerHTML = '<p class="bu-nada">' + E(c.mal) + '</p>'; return; }
     q = sinArt(q); if (/^como se dice ./.test(q) && !busca(q).length) q = sinArt(q.slice(13));   /* «la casa», «¿cómo se dice casa?» */
     Q = q; var W = q.split(' '), O = busca(q), cerca = false;
     if (/^[a-z ]+$/.test(q) && !O.some(function (o) { return o.k >= 20; })) { var ON = porNasal(q), yaN = ON.map(function (o) { return o.p; }); O = ON.concat(O.filter(function (o) { return yaN.indexOf(o.p) < 0; })); }
@@ -127,14 +138,17 @@
   /* oír */
   var actual = null;
   function para() { if (actual) actual.classList.remove('sonando'); actual = null; }
-  au.addEventListener('ended', function () { para(); if (SEG) espera = setTimeout(sigueSeg, 550); }); au.addEventListener('error', function () { if (!actual) return; para(); aviso('No se pudo cargar la voz. Revisa tu conexión.'); });
+  function mudo() { return /^data:/.test(au.src); }
+  au.addEventListener('ended', function () { if (mudo()) return; para(); if (SEG) espera = setTimeout(sigueSeg, 550); }); au.addEventListener('error', function () { if (!actual || mudo()) return; para(); aviso('No se pudo cargar la voz. Revisa tu conexión.'); });
   function aviso(t) { var a = D.getElementById('fl-voz'); if (!a) { a = D.createElement('p'); a.id = 'fl-voz'; a.setAttribute('role', 'status'); D.body.appendChild(a); } a.textContent = t; a.hidden = !t; clearTimeout(aviso.t); if (t) aviso.t = setTimeout(function () { a.hidden = true; }, 4000); }
   function oye(b) { para(); actual = b; b.classList.add('sonando'); au.src = b.dataset.a; var x = au.play(); if (x && x.catch) x.catch(function () {}); recuerda(); }
+  function oyeCita(b) { var L = CI[+b.dataset.c]; if (!L) return; para(); actual = b; b.classList.add('sonando'); X.despierta(au); recuerda(); X.une(L).then(function (u) { if (actual !== b) return; au.src = u; var x = au.play(); if (x && x.catch) x.catch(function () {}); }).catch(function () { if (actual === b) { para(); aviso('No se pudo cargar la voz. Revisa tu conexión.'); } }); }
   function recuerda() { var q = caja.value.trim(), u; if (!q) return; try { u = JSON.parse(leer('busca_ultimas') || '[]').filter(function (x) { return x !== q; }); u.unshift(q); localStorage.setItem('busca_ultimas', JSON.stringify(u.slice(0, 6))); } catch (e) {} }
   sal.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b) return;
     if (b.id === 'seguido') { if (SEG) { au.pause(); para(); return paraSeg(); } SEG = { L: [].slice.call(sal.querySelectorAll('.bu-oye[data-a]')), i: 0 }; b.textContent = '⏸ Parar'; return sigueSeg(); }
     if (b.dataset.t != null) { paraSeg(); au.pause(); para(); if (!b.dataset.t) { if (abreTema.v) { abreTema.v = 0; return history.back(); } history.replaceState(null, '', location.pathname); return inicio(); } caja.value = ''; abreTema.v = 1; history.pushState(null, '', location.pathname + '?tema=' + b.dataset.t); abreTema(); return window.scrollTo(0, 0); }
+    if (b.dataset.c) return oyeCita(b); if (b.dataset.num) { X.pon(b.dataset.num); pinta(); b = sal.querySelectorAll('.bu-sola .bu-oye'); if (b.length === 1) oyeCita(b[0]); b = sal.querySelector('[data-num][aria-pressed=true]'); return b && b.focus({ preventScroll: true }); }
     if (b.dataset.a) { paraSeg(); return oye(b); } if (b.id === 'mas') { muestro += 30; return pinta(); }
     if (b.dataset.q) { caja.value = b.dataset.q; cambia(); window.scrollTo(0, 0); }
   });
@@ -144,7 +158,7 @@
   window.addEventListener('popstate', function () { paraSeg(); au.pause(); para(); caja.value = new URLSearchParams(location.search).get('q') || ''; pinta(); });
   caja.value = new URLSearchParams(location.search).get('q') || '';
   function trae(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
-  Promise.all([trae('data/flash/piezas.json'), trae('data/busca/mas.json')]).then(function (x) {
+  Promise.all([trae('data/flash/piezas.json'), trae('data/busca/mas.json'), X ? X.trae().catch(function () {}) : 0]).then(function (x) {
     var H = {}; x[1].h.forEach(function (a) { H[a] = 1; }); function otra(a) { return H[a] ? a.replace(/\/(audio_(?:alfa_)?)m_/, '/$1h_') : ''; }
     T = x[0].piezas.map(function (p) { return { g: p.g, e: p.e, a: p.a, t: p.t, d: x[0].fuentes[p.d], h: otra(p.a) || (p.h && !p.h.g ? p.h.a : '') }; }).concat(x[1].r.map(function (r) { return { g: r[0], e: r[1], a: r[2], t: r[4], d: x[1].f[r[3]], h: otra(r[2]) }; }));
     T.forEach(function (p) { if (x[1].s && x[1].s[p.a]) p.s = x[1].s[p.a]; if (/^Palabras comunes/.test(p.d)) p.w = 1; });   // w: es el nombre de algo, tenga las palabras que tenga («reunión de entre semana»)

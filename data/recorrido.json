@@ -1,19 +1,20 @@
 {
- "v": 174,
- "f": "2026-12-30",
+ "v": 175,
+ "f": "2026-12-31",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
    "id": "citas",
    "t": "Citas de la Biblia",
-   "s": "Reconócelas cuando las dice el discursante",
-   "nuevo": 174,
+   "s": "Reconócelas al oírlas, o escribe una y óyela",
+   "nuevo": 175,
    "img": "cap_citas",
    "ancho": 1,
    "l": [
-    "citas1"
+    "citas1",
+    "citas2"
    ],
-   "dur": 29
+   "dur": 53
   },
   {
    "id": "busca",
@@ -1027,6 +1028,72 @@
    "abrir": {
     "t": "Reconocer citas",
     "h": "citas.html"
+   },
+   "para": "Para la reunión"
+  },
+  {
+   "id": "citas2",
+   "t": "Escribe una cita y óyela",
+   "audio": "audios/recorrido/citas2.mp3",
+   "dur": 24.53,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Quieres saber cómo se dice una cita? Escríbela en el buscador, como si fuera una palabra… ¡y la oyes!",
+     "ini": 0.25,
+     "fin": 6.59,
+     "img": "cit5"
+    },
+    {
+     "q": "G",
+     "t": "યોહાન, ત્રીજો અધ્યાય, સોળમી કલમ",
+     "ini": 6.89,
+     "fin": 10.05,
+     "img": "cit5",
+     "foco": [
+      2.6,
+      38.8,
+      94.9,
+      31.6
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Así, con números ordinales. ¿La prefieres con cardinales? La cambias ahí mismo.",
+     "ini": 10.35,
+     "fin": 15.68,
+     "img": "cit6",
+     "foco": [
+      2.6,
+      69.7,
+      94.9,
+      13.6
+     ]
+    },
+    {
+     "q": "G",
+     "t": "યોહાન, અધ્યાય ત્રણ, કલમ સોળ",
+     "ini": 15.98,
+     "fin": 19.0,
+     "img": "cit6",
+     "foco": [
+      2.6,
+      69.7,
+      94.9,
+      13.6
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Y en «Arma tu cita» también puedes escoger. ¡Óyelas de las dos maneras!",
+     "ini": 19.3,
+     "fin": 24.03,
+     "img": "cit4"
+    }
+   ],
+   "abrir": {
+    "t": "Buscar una cita",
+    "h": "busca.html?q=Juan%203%3A16"
    },
    "para": "Para la reunión"
   },

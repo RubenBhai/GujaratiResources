@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Serif+Gujarati:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tema-pfd.css">
 <link rel="stylesheet" href="tema-flash.css">
+<link rel="stylesheet" href="tema-citas.css">
 <link rel="stylesheet" href="tema-busca.css">
 </head>
 <body>
@@ -19,13 +20,14 @@
 </nav>
 <div class="wrap fl bu" id="app">
   <h1>Busca y oye</h1>
-  <p class="sub">Escríbela en español, como suena o en gujarati. O escoge un tema.</p>
-  <form id="f" role="search" autocomplete="off"><input type="search" id="q" enterkeyhint="search" autocapitalize="none" spellcheck="false" aria-label="Buscar una palabra y oírla" placeholder="gracias, prem, આભાર…"></form>
+  <p class="sub">Una palabra en español, como suena o en gujarati. O una cita, como Juan 3:16.</p>
+  <form id="f" role="search" autocomplete="off"><input type="search" id="q" enterkeyhint="search" autocapitalize="none" spellcheck="false" aria-label="Buscar una palabra o una cita de la Biblia y oírla" placeholder="gracias, prem, Juan 3:16…"></form>
   <div id="r" aria-live="polite"><p class="cargando">Cargando…</p></div>
 </div>
 <audio id="player" preload="none"></audio>
 <script src="romanizar.js"></script>
 <script src="suena.js"></script>
+<script src="cita_voz.js"></script>
 <script src="busca.js"></script>
 <script src="nav_atras.js"></script>
 </body>

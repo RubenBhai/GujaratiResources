@@ -1,15 +1,25 @@
 {
  "entregas": [
   {
-   "v": 174,
-   "f": "2026-12-30",
-   "titulo": "Reconoce las citas de la Biblia al oírlas",
+   "v": 175,
+   "f": "2026-12-31",
+   "titulo": "Escribe una cita y óyela",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🔎",
+     "q": "Escribe una cita en el buscador, como Juan 3:16, y óyela en gujarati, como si fuera una palabra. Te entiende aunque la escribas de otra manera: «1 cor 13 4 al 8» o «Gálatas, primer capítulo, octavo versículo».",
+     "h": "busca.html?q=Juan%203%3A16"
+    },
+    {
+     "i": "🔢",
+     "q": "Y escoges cómo oír los números de la cita: ordinales («primer capítulo») o cardinales («capítulo uno»). También en «Arma tu cita».",
+     "h": "citas.html#arma"
+    },
     {
      "i": "📖",
      "q": "«Citas de la Biblia»: oyes al discursante decir la cita y encuentras el libro, el capítulo y el versículo. Va por niveles. También puedes armar cualquier cita y oír cómo se dice.",

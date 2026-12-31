@@ -1,7 +1,7 @@
 /* citas.js · «📖 Citas de la Biblia» (Claude, Opus 5.6, 30-dic-2026). Rubén, 21:22: «podemos simular cita de la biblia: 1 Corintios Capítulo 1 versículo 2 al 5; Gálatas primer capítulo octavo versículo»;
    21:25: «Puedes hacer una herramienta que entrene reconocer citas de la Biblia cuando el discursante lo dice».
    Datos: data/citas/citas.json (recursos/citas/construir_citas.py): los 66 libros con sus versículos por capítulo, cómo se dice cada número y las citas dichas como en un discurso.
-   La voz: audios/citas/ (manan, hombre adulto; las frases del nivel 4, cuatro voces). Una cita se arma con sus trozos (libro + capítulo + versículo) y se une aquí en un solo audio.
+   La voz: audios/citas/ (manan, hombre adulto; las frases del nivel 4, cuatro voces). Una cita se arma con sus trozos (libro + capítulo + versículo) y se une en un solo audio en cita_voz.js. «Arma tu cita» la dice con ordinales o con cardinales (Rubén, 23:41).
    (nada)   escoger      #oye   reconocerla: ocho citas      #dila   decirla      #arma   armar la propia      #fin   el resultado
    Niveles de «Reconócela»: 1 solo el libro · 2 libro y capítulo · 3 la cita completa · 4 como en un discurso (una frase entera, sin pausas entre las partes).
    Guarda: citas_mejor {nivel: aciertos a la primera}. El «suena como» y 🐢 los pone suena.js. */
@@ -15,40 +15,13 @@
   function azar(n) { return Math.floor(Math.random() * n); }
   function mezcla(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = azar(i + 1), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
-  /* ---------- cómo se dice ---------- */
-  function orden(n, t) { return DT.irr[n] ? DT.irr[n] + t : DT.n[n - 1] + 'મ' + t; }   /* del 5 en adelante, el número y la misma terminación (Rubén); cambian del 1 al 4 y el 6 */
-  function solo1(b) { return LB[b][3].length === 1; }   // Abdías, Filemón, 2 y 3 Juan, Judas: sin capítulo
-  function trozos(q, hasta) {   // hasta: 1 libro · 2 capítulo · 3 todo
-    var L = [{ g: LB[q.b][0], a: 'l' + ('0' + (q.b + 1)).slice(-2), n: 'El libro', p: .2 }];
-    if (hasta > 1 && !solo1(q.b)) L.push({ g: orden(q.c, 'ો') + ' અધ્યાય', a: 'c' + q.c, n: 'El capítulo', p: .2 });
-    if (hasta > 2 && q.v) { if (!q.w) L.push({ g: orden(q.v, 'ી') + ' કલમ', a: 'v' + q.v, n: 'El versículo' }); else { var y = q.w === q.v + 1; L.push({ g: DT.n[q.v - 1] + (y ? ' અને' : 'થી'), a: (y ? 'y' : 'd') + q.v, n: y ? 'El primero, y…' : 'Desde', p: .03, u: 1 }, { g: DT.n[q.w - 1] + ' કલમ', a: 'h' + q.w, n: 'Hasta' }); } }
-    return L;
-  }
-  function gu(q, hasta) { var L = trozos(q, hasta || 3); return L.map(function (x, i) { return x.g + (i + 1 < L.length ? x.u ? ' ' : ', ' : ''); }).join(''); }
-  function corta(q, hasta) { var s = LB[q.b][1]; if (hasta === 1) return s; if (hasta === 2 || !q.v) return s + (solo1(q.b) ? '' : ' ' + q.c); return s + ' ' + (solo1(q.b) ? '' : q.c + ':') + ver(q); }
-  function ver(q) { return q.v + (!q.w ? '' : (q.w === q.v + 1 ? ', ' : '-') + q.w); }
-  function larga(q) { return LB[q.b][1] + (solo1(q.b) ? '' : ', capítulo ' + q.c) + (!q.v ? '' : !q.w ? ', versículo ' + q.v : ', versículos ' + q.v + (q.w === q.v + 1 ? ' y ' : ' al ') + q.w); }
-  function enlace(q) { var c = q.c || 1; return 'https://wol.jw.org/gu/wol/b/r73/lp-gu/nwt/' + (q.b + 1) + '/' + c + (q.v ? '#study=discover&v=' + (q.b + 1) + ':' + c + ':' + q.v : ''); }
-
-  /* ---------- la voz: los trozos de una cita, unidos en un solo audio (así 🐢 y «otra vez» valen para toda) ---------- */
-  var CX = null, BUF = {}, HECHO = {}, turno = 0, MUDO = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
-  function cx() { if (!CX) { var A = window.AudioContext || window.webkitAudioContext; try { CX = new A({ sampleRate: 24000 }); } catch (e) { CX = new A(); } } return CX; }
-  function trae(a) { return BUF[a] || (BUF[a] = fetch('audios/citas/' + a + '.mp3').then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) { return new Promise(function (ok, no) { var p = cx().decodeAudioData(b, ok, no); if (p && p.catch) p.catch(no); }); }).catch(function (e) { delete BUF[a]; throw e; })); }
-  function une(L) {
-    var k = L.map(function (x) { return x.a; }).join('+'); if (HECHO[k]) return Promise.resolve(HECHO[k]);
-    return Promise.all(L.map(function (x) { return trae(x.a); })).then(function (B) {
-      var h = cx().sampleRate, n = 0, i; B.forEach(function (b, j) { n += b.length + (j + 1 < B.length ? Math.round(h * (L[j].p || 0)) : 0); });
-      var v = new DataView(new ArrayBuffer(44 + n * 2)), o = 44; function s(p, t) { for (var j = 0; j < t.length; j++) v.setUint8(p + j, t.charCodeAt(j)); }
-      s(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); s(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, h, true); v.setUint32(28, h * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); s(36, 'data'); v.setUint32(40, n * 2, true);
-      B.forEach(function (b, j) { var c = b.getChannelData(0); for (i = 0; i < c.length; i++, o += 2) v.setInt16(o, Math.max(-1, Math.min(1, c[i])) * 32767, true); if (j + 1 < B.length) o += 2 * Math.round(h * (L[j].p || 0)); });
-      return (HECHO[k] = URL.createObjectURL(new Blob([v.buffer], { type: 'audio/wav' })));
-    });
-  }
+  /* ---------- cómo se dice, cómo se entiende y su voz: cita_voz.js, que también usa el buscador ---------- */
+  var X = window.Citas, trozos = X.trozos, gu = X.gu, corta = X.corta, ver = X.ver, larga = X.larga, enlace = X.enlace, solo1 = X.solo1, une = X.une, entiende = X.entiende, turno = 0;
   function avisa(t) { var a = D.getElementById('fl-voz'); if (!a) { if (!t) return; a = D.createElement('p'); a.id = 'fl-voz'; a.setAttribute('role', 'status'); D.body.appendChild(a); } a.textContent = t; a.hidden = !t; }
   function toca(u) { au.src = u; var x = au.play(); if (x && x.catch) x.catch(function () {}); }
   function suena(L) { var t = ++turno; avisa(''); if (typeof L === 'string') return toca('audios/citas/' + L + '.mp3'); une(L).then(function (u) { if (t === turno) toca(u); }).catch(function () { if (t === turno) avisa('No se pudo cargar la voz. Revisa tu conexión y toca 🔊.'); }); }
   function calla() { turno++; try { au.pause(); } catch (e) {} avisa(''); }
-  function despierta() { try { au.src = MUDO; var x = au.play(); if (x && x.catch) x.catch(function () {}); if (cx().state === 'suspended') cx().resume(); } catch (e) {} }   // en el iPhone, el primer sonido tiene que salir del toque
+  function despierta() { X.despierta(au); }
   au.addEventListener('error', function () { if (/audios\//.test(au.getAttribute('src') || '')) avisa('No se pudo cargar la voz. Revisa tu conexión y toca 🔊.'); });
 
   /* ---------- inventar citas ---------- */
@@ -110,7 +83,7 @@
     if (Object.keys(C.p).every(function (x) { return C.p[x].ya; })) resuelta(); else dice('✓ Bien. Falta lo demás.', 'bien');
   }
   function dice(t, c) { var d = D.getElementById('dice'); d.textContent = t; d.className = 'mi-pide ' + c; }
-  function tarjeta(q, hasta, frase) { return '<div class="fl-frase una"><p class="gu fl-gu" lang="gu">' + E(frase || gu(q, hasta)) + '</p><p class="fl-es">' + E(corta(q, hasta)) + '</p></div>'; }
+  function tarjeta(q, hasta, frase, card) { return '<div class="fl-frase una"><p class="gu fl-gu" lang="gu">' + E(frase || gu(q, hasta, card)) + '</p><p class="fl-es">' + E(corta(q, hasta)) + '</p></div>'; }
   function resuelta() {
     var q = C.L[C.i], bien = !C.fallo && !C.visto; if (bien) C.bien++; else C.mal.push(q);
     dice(bien ? '✓ ¡Eso es!' : '✓ Esa era.', 'bien'); var h = Math.min(C.niv, 3); D.getElementById('ci-res').innerHTML = tarjeta(q, h, q.f); [].forEach.call(app.querySelectorAll('.ci-g, #verla, #oir'), function (x) { x.remove(); });
@@ -133,23 +106,15 @@
   function ops(a, b, s, ex) { var h = ex || ''; for (var i = a; i <= b; i++) h += '<option' + (i === s ? ' selected' : '') + '>' + i + '</option>'; return h; }
   function pArma() {
     if (!ARMA) { try { ARMA = JSON.parse(leer('citas_arma') || 'null'); } catch (e) {} if (!ARMA || !LB[ARMA.b] || !LB[ARMA.b][3][ARMA.c - 1]) ARMA = { b: 47, c: 1, v: 8, w: 0 }; }
-    var q = ARMA, V = LB[q.b][3], m = V[q.c - 1]; if (q.v > m) q.v = m; if (q.w <= q.v || q.w > m || q.w > DT.max2) q.w = 0;
+    var q = ARMA, V = LB[q.b][3], m = V[q.c - 1], card = X.card(); if (q.v > m) q.v = m; if (q.w <= q.v || q.w > m || q.w > DT.max2) q.w = 0;
     function g(d, h, t) { return '<optgroup label="' + t + '">' + LB.slice(d, h).map(function (x, i) { return '<option value="' + (d + i) + '"' + (d + i === q.b ? ' selected' : '') + '>' + E(x[1]) + '</option>'; }).join('') + '</optgroup>'; }
     app.innerHTML = '<span class="badge">📖 Citas de la Biblia</span><h1>Arma tu cita</h1><form id="ci-f" autocomplete="off"><label for="ci-t">Escríbela</label><input type="text" id="ci-t" enterkeyhint="done" autocapitalize="none" spellcheck="false" placeholder="Gál 1:8, 1 Cor 1:2-5…"></form>' +
       '<label for="ci-b">O escógela</label><select id="ci-b">' + g(0, 39, 'Escrituras Hebreas') + g(39, 66, 'Escrituras Griegas') + '</select><div class="ci-tres">' +
       (V.length > 1 ? '<div><label for="ci-c">Capítulo</label><select id="ci-c">' + ops(1, V.length, q.c) + '</select></div>' : '') + '<div><label for="ci-v">Versículo</label><select id="ci-v">' + ops(1, m, q.v, '<option value="0"' + (q.v ? '' : ' selected') + '>—</option>') + '</select></div><div><label for="ci-w">Hasta el</label><select id="ci-w"' + (!q.v || q.v >= Math.min(m, DT.max2) ? ' disabled' : '') + '>' + ops(q.v + 1, Math.min(m, DT.max2), q.w, '<option value="0">—</option>') + '</select></div></div>' +
-      '<div id="ci-res">' + tarjeta(q, 3) + '</div><button type="button" class="fl-b ci-todo" id="oir">🔊 Oírla</button><p class="ci-lee"><a href="' + E(enlace(q)) + '" target="_blank" rel="noopener">📖 Leerla en gujarati, en jw.org</a></p><h2 class="ci-h">Por partes</h2><div class="fl-partes">' +
-      trozos(q, 3).map(function (x, i) { return '<button type="button" class="fl-parte" data-tz="' + i + '"><span aria-hidden="true">🔊</span><span class="fl-tx"><small>' + x.n + '</small><span class="gu fl-gc" lang="gu">' + E(x.g) + '</span></span></button>'; }).join('') + '</div>';
-    guardar('citas_arma', JSON.stringify(q)); une(trozos(q, 3)).catch(function () {});
+      '<div id="ci-res">' + X.botones() + tarjeta(q, 3, '', card) + '</div>' + (q.tope ? '<p class="fl-ins">Del 90 en adelante, la voz los dice de uno en uno.</p>' : '') + '<button type="button" class="fl-b ci-todo" id="oir">🔊 Oírla</button><p class="ci-lee"><a href="' + E(enlace(q)) + '" target="_blank" rel="noopener">📖 Leerla en gujarati, en jw.org</a></p><h2 class="ci-h">Por partes</h2><div class="fl-partes">' +
+      trozos(q, 3, card).map(function (x, i) { return '<button type="button" class="fl-parte" data-tz="' + i + '"><span aria-hidden="true">🔊</span><span class="fl-tx"><small>' + x.n + '</small><span class="gu fl-gc" lang="gu">' + E(x.g) + '</span></span></button>'; }).join('') + '</div>';
+    guardar('citas_arma', JSON.stringify(q)); une(trozos(q, 3, card)).catch(function () {});
   }
-  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f.]/g, '').replace(/\s+/g, ' ').trim(); }
-  function entiende(t) {   // «Gál 1:8», «1 cor 1 2-5», «mateo 24 14», «judas 3»
-    var m = /^([1-3]?\s*[a-zñ][a-zñ ]*?)\s*(\d+)?(?:\s*[:, ]\s*(\d+))?(?:\s*(?:-|–|,|al|a|y)\s*(\d+))?$/.exec(norm(t)); if (!m) return null; var n = m[1].replace(/^([1-3])\s*/, '$1 ').trim(), i = -1;
-    [function (x) { return norm(x[2]) === n; }, function (x) { return norm(x[1]).indexOf(n) === 0; }, function (x) { return n.length > 3 && norm(x[1]).indexOf(n) >= 0; }].some(function (f) { return LB.some(function (x, k) { if (f(x)) { i = k; return true; } return false; }); }); if (i < 0) return null;
-    var c = +m[2] || 1, v = +m[3] || 0, w = +m[4] || 0; if (solo1(i) && !v) { v = +m[2] || 0; c = 1; } if (!LB[i][3][c - 1]) return { mal: LB[i][1] + ' tiene ' + LB[i][3].length + (solo1(i) ? ' capítulo.' : ' capítulos.') }; if (v > LB[i][3][c - 1] || w > LB[i][3][c - 1]) return { mal: LB[i][1] + ' ' + c + ' tiene ' + LB[i][3][c - 1] + ' versículos.' };
-    return { b: i, c: c, v: v, w: w > v && v ? w : 0 };
-  }
-
   function arriba() { window.scrollTo(0, 0); var h = app.querySelector('h1, h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }
   function ruta() {   // cada pantalla es una vuelta del botón «Atrás»
     var h = location.hash.slice(1); calla();
@@ -157,14 +122,14 @@
     app.dataset.v = h || 'inicio'; if (h === 'oye') return pOye(); if (h === 'dila') return pDila(); if (h === 'fin') pFin(); else if (h === 'arma') pArma(); else pInicio(); arriba();
   }
   app.addEventListener('change', function (ev) {
-    var id = ev.target.id, n = +ev.target.value; if (id === 'ci-b') ARMA = { b: n, c: 1, v: 1, w: 0 }; else if (id === 'ci-c') { ARMA.c = n; ARMA.v = 1; ARMA.w = 0; } else if (id === 'ci-v') { ARMA.v = n; ARMA.w = 0; } else if (id === 'ci-w') ARMA.w = n; else return;
+    var id = ev.target.id, n = +ev.target.value; if (id === 'ci-b') ARMA = { b: n, c: 1, v: 1, w: 0 }; else if (id === 'ci-c') { ARMA.c = n; ARMA.v = 1; ARMA.w = 0; } else if (id === 'ci-v') { ARMA.v = n; ARMA.w = 0; } else if (id === 'ci-w') ARMA.w = n; else return; ARMA.s = 0;
     calla(); pArma(); var x = D.getElementById(id); if (x) x.focus({ preventScroll: true });
   });
-  app.addEventListener('submit', function (ev) { ev.preventDefault(); var x = D.getElementById('ci-t'), t = x.value, q = entiende(t); if (!t.trim()) return; if (!q || q.mal) { x.blur(); avisa(q ? q.mal : 'No la entendí. Escríbela así: Gál 1:8'); return setTimeout(function () { avisa(''); }, 4500); } despierta(); ARMA = q; pArma(); suena(trozos(q, 3)); D.getElementById('ci-res').scrollIntoView({ block: 'center' }); });
+  app.addEventListener('submit', function (ev) { ev.preventDefault(); var x = D.getElementById('ci-t'), t = x.value, q = entiende(t); if (!t.trim()) return; if (!q || !q.L.length) { x.blur(); avisa(q ? q.mal : 'No la entendí. Escríbela así: Gál 1:8'); return setTimeout(function () { avisa(''); }, 4500); } despierta(); ARMA = q.L[0]; pArma(); suena(trozos(ARMA, 3, X.card())); D.getElementById('ci-res').scrollIntoView({ block: 'center' }); });
   app.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'), id = b && b.id; if (!b) return;
     if (b.dataset.niv) return empieza(+b.dataset.niv); if (b.dataset.ir === 'dila') return empieza(0); if (b.dataset.ir) { location.hash = b.dataset.ir; return; }
-    if (app.dataset.v === 'arma') { if (id === 'oir') { despierta(); return suena(trozos(ARMA, 3)); } if (b.dataset.tz) { despierta(); return suena([trozos(ARMA, 3)[+b.dataset.tz]]); } return; }
+    if (app.dataset.v === 'arma') { if (b.dataset.num) { X.pon(b.dataset.num); pArma(); id = 'oir'; app.querySelector('[data-num][aria-pressed=true]').focus({ preventScroll: true }); } var card = X.card(); if (id === 'oir') { despierta(); return suena(trozos(ARMA, 3, card)); } if (b.dataset.tz) { despierta(); return suena([trozos(ARMA, 3, card)[+b.dataset.tz]]); } return; }
     if (!C) return; if (b.dataset.mal) return suena(vozDe(C.mal[+b.dataset.mal]));
     if (id === 'otra') return empieza(C.niv); if (id === 'solo-mal') { var L = mezcla(C.mal), n = C.niv; empieza(n, L); C.repite = 1; return; } if (id === 'cambiar') { location.hash = ''; return; }
     if (C.fin) return; if (b.dataset.p) return escoge(b); if (id === 'oir') return suena(vozDe(C.L[C.i])); if (id === 'sig') return avanza(); if (id === 'comp') return comprueba();
@@ -172,6 +137,6 @@
     if (b.dataset.r) { if (b.dataset.r === 'si') C.bien++; else C.mal.push(C.L[C.i]); avanza(); }
   });
   window.addEventListener('hashchange', ruta);
-  fetch('data/citas/citas.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (x) { DT = x; LB = x.l; ruta(); })
+  X.trae().then(function (x) { DT = x; LB = x.l; ruta(); })
     .catch(function () { app.innerHTML = '<p class="cargando">No se pudieron abrir las citas. Revisa tu conexión y vuelve a entrar.</p>'; });
 })();
