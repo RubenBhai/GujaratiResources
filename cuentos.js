@@ -12,5 +12,6 @@
     var g = el('span', 'cu-gu', q.gu); g.lang = 'gu'; b.append(g, el('span', 'cu-su', '(suena como: ' + Romanizar(q.gu) + ')'), el('b', 'cu-es', q.es), el('span', 'cu-d', q.d), el('span', 'cu-p', 'Practicas: ' + q.p), el('span', 'cu-ir', '▶ Abrir el cuento'));
     a.append(i, b); L.appendChild(a);
   });
+  var h = el('a', 'cu-como', '✨ ¿Cómo se juega? Míralo aquí'); h.href = 'recorrido.html#cuento3'; L.appendChild(h);
   var t = el('div', 'cu-telon'); t.append(el('span', '', 'Se está preparando otro cuento')); L.appendChild(t);
 })();

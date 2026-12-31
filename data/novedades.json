@@ -1,15 +1,25 @@
 {
  "entregas": [
   {
-   "v": 180,
+   "v": 181,
    "f": "2026-12-31",
-   "titulo": "Cuentos para jugar",
+   "titulo": "Cuentos para jugar: las palabras, y cómo se juega",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🥭",
+     "q": "En el cuento del ratón, empieza por «Aprende las palabras»: tocas el mango, la taza, el ratón… y oyes cómo se dicen. Son 39, y al final te pregunta. Además, «Atrás» y «Menú» ya están siempre a la mano.",
+     "h": "cuento_01.html"
+    },
+    {
+     "i": "✨",
+     "q": "¿Cómo se juega? Lucía y Tomás te lo enseñan, paso por paso.",
+     "h": "recorrido.html#cuento1"
+    },
     {
      "i": "🎭",
      "q": "Nuevo: «Cuentos para jugar». El primero es el del ratón de siete colas. Ves la película, cuentas las colas de oído, atrapas a la coneja cuando dice una mentira, le cambias la historia… ¡y sales tú, con tu voz!",

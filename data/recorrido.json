@@ -1,20 +1,25 @@
 {
- "v": 180,
+ "v": 181,
  "f": "2026-12-31",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
    "id": "cuentos",
    "t": "Cuentos para jugar",
-   "s": "El ratón de siete colas, ¡y tu voz en la película!",
-   "nuevo": 180,
+   "s": "Cómo se juega, paso por paso",
+   "nuevo": 181,
    "img": "cap_cuentos",
    "ancho": 1,
    "l": [
     "cuento1",
-    "cuento2"
+    "cuento3",
+    "cuento4",
+    "cuento5",
+    "cuento6",
+    "cuento2",
+    "cuento7"
    ],
-   "dur": 44
+   "dur": 125
   },
   {
    "id": "busca",
@@ -988,42 +993,35 @@
    "id": "cuento1",
    "t": "Cuentos para jugar",
    "audio": "audios/recorrido/cuento1.mp3",
-   "dur": 28.45,
+   "dur": 22.79,
    "lineas": [
     {
      "q": "L",
      "t": "¡Esto es nuevo, y es pura diversión! Ahora hay cuentos animados, en gujarati.",
      "ini": 0.25,
      "fin": 6.08,
-     "img": "cue1"
+     "img": "cu_menu"
     },
     {
      "q": "T",
      "t": "El primero es el de un ratoncito que tiene siete colas. ¡Siete!",
      "ini": 6.46,
      "fin": 11.26,
-     "img": "cue2"
+     "img": "cu_cine"
     },
     {
      "q": "G",
      "t": "સાત પૂંછડી છે, ભાઈ, સાત પૂંછડી છે!",
      "ini": 11.56,
      "fin": 14.73,
-     "img": "cue3"
+     "img": "cu_rie"
     },
     {
      "q": "L",
-     "t": "Eso le cantan los niños: «¡Hay siete colas, hermano!». Primero ves la película… y después, ¡juegas con ella!",
+     "t": "Eso le cantan los niños: «¡Hay siete colas, hermano!». ¿Y cómo se juega? Te lo enseñamos, paso por paso.",
      "ini": 15.03,
-     "fin": 22.62,
-     "img": "cue4"
-    },
-    {
-     "q": "T",
-     "t": "Cuentas las colas de oído. Y descubres cuándo la coneja dice una mentira.",
-     "ini": 23.0,
-     "fin": 27.95,
-     "img": "cue5"
+     "fin": 22.29,
+     "img": "cu_portada"
     }
    ],
    "abrir": {
@@ -1033,36 +1031,252 @@
    "para": "Para divertirte"
   },
   {
+   "id": "cuento3",
+   "t": "Primero, las palabras",
+   "audio": "audios/recorrido/cuento3.mp3",
+   "dur": 15.4,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Empieza por «Aprende las palabras». Toca el mango, la taza, el ratón… y oyes cómo se dice cada uno.",
+     "ini": 0.25,
+     "fin": 8.05,
+     "img": "cu_pal1"
+    },
+    {
+     "q": "L",
+     "t": "Cuando las tengas, toca «¿Te las sabes?». Ahora oyes la palabra, ¡y tú buscas el dibujo!",
+     "ini": 8.43,
+     "fin": 14.9,
+     "img": "cu_pal1",
+     "foco": [
+      45.4,
+      88.9,
+      52,
+      9.5
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Aprender las palabras",
+    "h": "cuento_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "cuento4",
+   "t": "Después, la película",
+   "audio": "audios/recorrido/cuento4.mp3",
+   "dur": 14.14,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "Luego toca «Ver la película». Abajo tienes la frase, y cómo suena.",
+     "ini": 0.25,
+     "fin": 5.1,
+     "img": "cu_cine",
+     "foco": [
+      2.6,
+      65.1,
+      94.7,
+      14.3
+     ]
+    },
+    {
+     "q": "L",
+     "t": "¿No entendiste algo? Toca «Español», y te lo traduce. Y los puntitos son las escenas: toca uno, y la ves otra vez.",
+     "ini": 5.48,
+     "fin": 13.64,
+     "img": "cu_es",
+     "foco": [
+      37.7,
+      0.3,
+      23.4,
+      8.9
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Ver la película",
+    "h": "cuento_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "cuento5",
+   "t": "Juego: ¿Cuántas colas?",
+   "audio": "audios/recorrido/cuento5.mp3",
+   "dur": 23.2,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¡Y ahora, a jugar! En «¿Cuántas colas?», la voz dice un número. Por ejemplo:",
+     "ini": 0.25,
+     "fin": 6.14,
+     "img": "cu_jue1"
+    },
+    {
+     "q": "G",
+     "t": "પાંચ પૂંછડી છે.",
+     "ini": 6.44,
+     "fin": 7.51,
+     "img": "cu_jue1",
+     "foco": [
+      2.6,
+      66.7,
+      94.7,
+      14.3
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Son cinco colas. Toca una línea de puntitos, y sale una cola. Si tocas una cola, se esconde.",
+     "ini": 7.81,
+     "fin": 14.81,
+     "img": "cu_jue3"
+    },
+    {
+     "q": "T",
+     "t": "Cuando el ratón tenga cinco, toca «¡Ya está!». Las últimas son solo de oído, ¡y el ratón no se queda quieto!",
+     "ini": 15.19,
+     "fin": 22.7,
+     "img": "cu_jue4",
+     "foco": [
+      52.7,
+      88.9,
+      44.6,
+      9.5
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Jugar",
+    "h": "cuento_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "cuento6",
+   "t": "Juego: ¡Así no fue!",
+   "audio": "audios/recorrido/cuento6.mp3",
+   "dur": 18.33,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "En «¡Así no fue!», la coneja te dice algo del dibujo. ¡Pero a veces se lo inventa!",
+     "ini": 0.25,
+     "fin": 6.17,
+     "img": "cu_asi1"
+    },
+    {
+     "q": "T",
+     "t": "Mira bien. ¿Es verdad? Toca el botón verde, que dice «sí». ¿Es mentira? El rojo, que dice «no».",
+     "ini": 6.55,
+     "fin": 13.74,
+     "img": "cu_asi1",
+     "foco": [
+      2.6,
+      85.4,
+      94.7,
+      13
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Si la atrapas en una mentira… ¡se cae de cabeza!",
+     "ini": 14.12,
+     "fin": 17.83,
+     "img": "cu_asi3"
+    }
+   ],
+   "abrir": {
+    "t": "Jugar",
+    "h": "cuento_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
    "id": "cuento2",
    "t": "Tu voz en la película",
    "audio": "audios/recorrido/cuento2.mp3",
-   "dur": 15.28,
+   "dur": 18.37,
    "lineas": [
     {
      "q": "L",
      "t": "¿Quieres salir en la película? Escoge un personaje, y di sus frases con tu voz.",
      "ini": 0.25,
      "fin": 4.88,
-     "img": "cue6"
+     "img": "cu_papel"
+    },
+    {
+     "q": "T",
+     "t": "Cuando te toca, la película se detiene y te graba. Dila, y toca «Ya la dije». Si no sabes cómo se dice, ahí mismo la oyes.",
+     "ini": 5.26,
+     "fin": 14.2,
+     "img": "cu_graba",
+     "foco": [
+      55.6,
+      88.9,
+      41.7,
+      9.5
+     ]
     },
     {
      "q": "T",
      "t": "Después la ves completa… ¡y el que habla eres tú!",
-     "ini": 5.26,
-     "fin": 8.55,
-     "img": "cue7"
-    },
-    {
-     "q": "L",
-     "t": "¿Y si quieres otra historia? ¡Cámbiala! Nueve colas, de colores, y con mangos.",
-     "ini": 8.93,
-     "fin": 14.78,
-     "img": "cue8"
+     "ini": 14.58,
+     "fin": 17.87,
+     "img": "cu_mia",
+     "foco": [
+      2.6,
+      70.6,
+      47.9,
+      9.8
+     ]
     }
    ],
    "abrir": {
     "t": "Poner mi voz",
-    "h": "cuentos.html"
+    "h": "cuento_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "cuento7",
+   "t": "Cámbiale la historia",
+   "audio": "audios/recorrido/cuento7.mp3",
+   "dur": 12.53,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Y si quieres otra historia? ¡Cámbiala! Escoge cuántas colas tiene, qué lleva en ellas, y de qué color son.",
+     "ini": 0.25,
+     "fin": 7.19,
+     "img": "cu_cam1",
+     "foco": [
+      2.6,
+      70.3,
+      94.7,
+      19.5
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Toca «Ver mi película», y sale tal como la escogiste. ¡Que te diviertas!",
+     "ini": 7.57,
+     "fin": 12.03,
+     "img": "cu_cam1",
+     "foco": [
+      48.8,
+      88.9,
+      48.6,
+      9.5
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Cambiar la historia",
+    "h": "cuento_01.html"
    },
    "para": "Para divertirte"
   },

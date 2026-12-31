@@ -79,7 +79,7 @@ function pintaCola(a,c,w){const q=curva(a,c,w),N=q.length-1,b=a.h*.024,I=[],D=[]
   c.q=q;c.punta=t}
 /* la cola escondida se adivina: una línea de puntos por donde puede salir */
 function fantasma(a,c,w){const l=c.l;c.l=1;const q=curva(a,c,w);c.l=l;cx.save();cx.lineCap='round';cx.setLineDash([2,a.h*.034]);for(const [g,k] of [[.021,'rgba(75,48,41,.55)'],[.012,'#fffaf0']]){cx.lineWidth=a.h*g;cx.strokeStyle=k;cx.beginPath();q.forEach((p,i)=>i?cx.lineTo(...p):cx.moveTo(...p));cx.stroke()}cx.restore()}
-function pinta(a,am){const im=IM[a.img];if(!im)return;const h=a.h,w=h*im.width/im.height,ha=HAB.includes(a)?am:0;let sy=a.sy*(1+.012*Math.sin(S.T*2.3+a.f)),sx=a.sx,dy=0,rot=a.rot;
+function pinta(a,am){const im=IM[a.img];if(!im&&!a.dibuja)return;const h=a.h,w=ancho(a),ha=HAB.includes(a)?am:0;let sy=a.sy*(1+.012*Math.sin(S.T*2.3+a.f)),sx=a.sx,dy=0,rot=a.rot;
   if(!quieto){if(a.modo==='anda'){dy=-Math.abs(Math.sin(S.T*11+a.f))*h*.055;rot+=Math.sin(S.T*11+a.f)*.045}
   if(a.modo==='salta'){const s=Math.abs(Math.sin(S.T*6.2+a.f));dy=-s*h*.2;sy*=1+.09*(s-.35);sx*=1-.06*(s-.35)}
   if(a.modo==='rie'){rot+=Math.sin(S.T*17+a.f)*.05;dy=-Math.abs(Math.sin(S.T*17+a.f))*h*.03}
@@ -89,10 +89,17 @@ function pinta(a,am){const im=IM[a.img];if(!im)return;const h=a.h,w=h*im.width/i
   cx.save();cx.globalAlpha*=a.a;if(a.sombra!==0){cx.save();cx.globalAlpha*=.22;cx.fillStyle='#3a1c10';cx.beginPath();cx.ellipse(a.x,a.y,w*.34*(1+dy/h),h*.032,0,0,7);cx.fill();cx.restore()}
   cx.translate(a.x,a.y+dy);if(a.r0){cx.translate(0,-h/2);cx.rotate(a.r0);cx.translate(0,h/2)}cx.rotate(rot);cx.scale(a.flip*sx*a.esc,sy*a.esc);
   if(a.colas){a.M=cx.getTransform();if(a.fantasmas)for(const c of a.colas)if(c.m<.5)fantasma(a,c,w);for(const c of a.colas)if(c.l>.02)pintaCola(a,c,w)}
-  cx.drawImage(im,-w/2,-h,w,h);
+  if(a.dibuja)a.dibuja(cx,w,h,a);else cx.drawImage(im,-w/2,-h,w,h);
   if(a.colas)for(const c of a.colas)if(c.lleva&&c.le>.02&&c.punta){const o=IM[c.lleva],oh=h*.235*c.le,ow=oh*o.width/o.height;cx.save();cx.translate(c.punta[0],c.punta[1]+h*.012);cx.rotate(Math.sin(S.T*2.6+c.f)*.09);cx.scale(a.flip,1);cx.drawImage(o,-ow/2,-oh,ow,oh);cx.restore()}
   if(a.lleva){const o=IM[a.lleva],oh=h*.36*(a.le??1),ow=oh*o.width/o.height;cx.scale(a.flip,1);cx.drawImage(o,-ow/2,-h*.52-oh*.3,ow,oh)}
   cx.restore()}
+const ancho=a=>a.dibuja?a.h*a.prop:IM[a.img]?a.h*IM[a.img].width/IM[a.img].height:0;
+/* un cuadro en la pared con un pedazo de otro fondo; y un globo con su número */
+const retrato=(bg,sx,sy,sw,sh)=>({prop:sw/sh,sombra:0,dibuja(cx,w,h){cx.fillStyle='rgba(60,25,12,.28)';cx.fillRect(-w/2-8,-h+2,w+30,h+22);cx.fillStyle='#8a5230';cx.fillRect(-w/2-14,-h-14,w+28,h+28);cx.fillStyle='#fffaf0';cx.fillRect(-w/2-4,-h-4,w+8,h+8);if(IM[bg])cx.drawImage(IM[bg],sx,sy,sw,sh,-w/2,-h,w,h)}});
+const globo=(n,txt,col)=>({prop:.86,sombra:0,dibuja(cx,w,h,a){cx.strokeStyle='#6b4a3a';cx.lineWidth=3;cx.beginPath();cx.moveTo(0,-h*.12);cx.quadraticCurveTo(12*Math.sin(S.T*2+a.f),h*.1,0,h*.3);cx.stroke();cx.fillStyle=col;cx.strokeStyle='#4b2f25';cx.lineWidth=5;cx.beginPath();cx.ellipse(0,-h*.56,w/2,h*.44,0,0,7);cx.fill();cx.stroke();cx.beginPath();cx.moveTo(-h*.06,-h*.04);cx.lineTo(0,-h*.13);cx.lineTo(h*.06,-h*.04);cx.closePath();cx.fill();cx.stroke();cx.fillStyle='rgba(255,255,255,.55)';cx.beginPath();cx.ellipse(-w*.25,-h*.8,w*.09,h*.07,-.6,0,7);cx.fill();cx.fillStyle='#fff';cx.strokeStyle='rgba(50,20,15,.55)';cx.textAlign='center';cx.textBaseline='middle';cx.lineJoin='round';
+  cx.font=`800 ${h*.42}px "Baloo Bhai 2",sans-serif`;cx.lineWidth=7;cx.strokeText(n,0,-h*.64);cx.fillText(n,0,-h*.64);cx.font=`700 ${h*.2}px "Baloo Bhai 2","Noto Sans Gujarati",sans-serif`;cx.lineWidth=5;cx.strokeText(txt,0,-h*.3);cx.fillText(txt,0,-h*.3)}});
+/* la figura que está debajo del dedo: la de más adelante, entre las que tienen palabra (pal) */
+const tocado=(x,y,m=14)=>S.A.filter(a=>a.pal&&a.esc>.3&&Math.abs(x-a.x)<ancho(a)/2+m&&y<a.y+m&&y>a.y-a.h-m).sort((p,q)=>(q.z??q.y)-(p.z??p.y))[0]||null;
 /* ---- brillo: palabras que saltan, confeti, corazones ---- */
 const palabra=(txt,x,y,t=90,d=1.1)=>FX.push({txt,x,y,t,t0:S.T,d});
 const llueve=(n=70)=>{for(let i=0;i<n;i++)PA.push({x:Math.random()*W,y:-20-Math.random()*380,vx:(Math.random()-.5)*60,vy:210+Math.random()*190,g:0,r:Math.random()*6,vr:(Math.random()-.5)*9,c:COL.arco[i%9],s:13+Math.random()*13,v:6})};
@@ -120,11 +127,11 @@ function telon(k){const an=W/2*k+6*k;for(const l of [0,1]){cx.save();if(l){cx.tr
   cx.fillStyle='#7c1c2a';const c=9;for(let i=0;i<c;i++){cx.beginPath();cx.ellipse((i+.5)*W/c,-6,W/c/2+3,64*Math.min(1,k*3),0,0,Math.PI);cx.fill();cx.strokeStyle='#ffc23d';cx.lineWidth=7;cx.stroke()}}
 cv.addEventListener('pointerdown',ev=>{despierta();if(!S.toque)return;const r=cv.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width*W,y=(ev.clientY-r.top)/r.height*H;S.toque(x,y)});
 /* la cola más cercana al dedo: mide contra la cola entera, aunque esté escondida */
-function colaCerca(a,x,y,max=62){if(!a.M)return null;const e=cv.width/W,M=a.M;let mejor=null,md=max;const im=IM[a.img],w=a.h*im.width/im.height;
+function colaCerca(a,x,y,max=62){if(!a.M)return null;const e=cv.width/W,M=a.M;let mejor=null,md=max;const w=ancho(a);
   for(const c of a.colas){const l=c.l;c.l=1;const q=curva(a,c,w);c.l=l;for(let k=l>.5?5:7;k<q.length;k++){const X=(M.a*q[k][0]+M.c*q[k][1]+M.e)/e,Y=(M.b*q[k][0]+M.d*q[k][1]+M.f)/e,d=Math.hypot(X-x,Y-y);if(d<md){md=d;mejor=c}}}return mejor}
 const punta=(a,c)=>{const e=cv.width/W,M=a.M,p=c.punta;return[(M.a*p[0]+M.c*p[1]+M.e)/e,(M.b*p[0]+M.d*p[1]+M.f)/e]};
 const imagenes=(L,av)=>{let n=0;return Promise.all(L.map(k=>new Promise(r=>{const i=new Image();i.onload=()=>{IM[k]=i;av(++n/L.length);r()};i.onerror=()=>{av(++n/L.length);r()};i.src=RUTA.i+k+'.webp'})))};
 function pausa(v){S.pausa=v;if(AC)v?AC.suspend():AC.resume()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&!S.pausa&&AC)AC.suspend();else if(!S.pausa&&AC)AC.resume()});
 requestAnimationFrame(cuadro);
-return{S,W,H,CORTE,MIAS,oye,sesion,suave,rebote,sale,espera,anima,corta,despierta,carga,voz,son,musica,actor,una,quita,palabra,llueve,chispa,colaCerca,punta,imagenes,pausa,calla,IM,turno:()=>turno,ac:()=>AC}})();
+return{S,W,H,CORTE,COL,MIAS,oye,sesion,retrato,globo,tocado,ancho,suave,rebote,sale,espera,anima,corta,despierta,carga,voz,son,musica,actor,una,quita,palabra,llueve,chispa,colaCerca,punta,imagenes,pausa,calla,IM,turno:()=>turno,ac:()=>AC}})();

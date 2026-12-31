@@ -3,7 +3,7 @@
    C guarda lo que se puede cambiar: cuántas colas (3, 5, 7, 9), qué lleva en cada una y de qué color son. «yo» es el papel de quien juega a poner la voz. */
 window.RUTA={i:'imagenes/cuentos/01/',a:'audios/cuentos/01/'};
 fetch('data/cuentos/01.json').then(r=>r.json()).then(DATO=>{'use strict';window.VOZ=DATO.voces;const FIG=DATO.figuras;for(const v of Object.values(VOZ))v.s=Romanizar(v.g);
-const {S,CORTE,suave,rebote,sale,espera,anima,corta,despierta,carga,voz,son,musica,actor,una,palabra,llueve,chispa,colaCerca,punta,imagenes,pausa,MIAS,oye}=Teatro;
+const {S,CORTE,suave,rebote,sale,espera,anima,corta,despierta,carga,voz,son,musica,actor,una,palabra,llueve,chispa,colaCerca,punta,imagenes,pausa,MIAS,oye,retrato,globo,tocado}=Teatro;
 document.querySelectorAll('[data-suena]').forEach(e=>{const t=Romanizar(e.dataset.suena);e.textContent='solo' in e.dataset?t:'(suena como: '+t+')'});
 const $=s=>document.querySelector(s),NUM=['','એક','બે','ત્રણ','ચાર','પાંચ','છ','સાત','આઠ','નવ'],C={n:7,obj:'cha',col:'rosa',yo:null},azar=n=>Math.floor(Math.random()*n),baraja=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=azar(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 let modo='inicio',esc=0,listo=false;
@@ -14,10 +14,10 @@ const limpia=()=>{for(const k of ['quien','gu','su','es'])$('#'+k).textContent='
 let oir=false,ya=false;
 async function di(id,quien,o={}){texto(id);if(C.yo&&C.yo===de(id)&&!/^risa/.test(id)&&modo==='cine'){return turnoTuyo(id,quien)}await voz(id,quien,o)}
 async function turnoTuyo(id,quien){texto(id,true);const a=[].concat(quien||[]),an=a.map(q=>q.modo),d=VOZ[id].d*1.35+1.6,ar=$('#aro'),k=Teatro.turno(),abre=async()=>{if(Micro.sin||C.sinGrabar)return null;const r=await oye().catch(()=>null);if(k!==Teatro.turno()){r&&r.tira();throw CORTE}return r};let g=null;S.callado=true;
-  try{g=await abre();let fin=S.T+d;ar.hidden=false;ar.classList.toggle('graba',!!g);$('#oirme').hidden=false;$('#lista').hidden=false;oir=ya=false;a.forEach(q=>q.modo='tiembla');
+  try{g=await abre();let fin=S.T+d;ar.hidden=false;ar.classList.toggle('graba',!!g);$('#oirme').hidden=false;$('#lista').hidden=false;$('#antes').hidden=$('#pausa').hidden=$('#despues').hidden=true;oir=ya=false;a.forEach(q=>q.modo='tiembla');
     while(S.T<fin&&!ya){ar.style.setProperty('--p',Math.max(0,(fin-S.T)/d));if(oir){oir=false;g&&g.tira();g=null;a.forEach((q,i)=>q.modo=an[i]);await voz(id,quien);g=await abre();a.forEach(q=>q.modo='tiembla');fin=S.T+d}await espera(.05)}
     if(g){const q=g;g=null;q.fin().then(b=>{if(b){MIAS[id]=b;C.grabadas=(C.grabadas||0)+1}})}
-  }finally{g&&g.tira();S.callado=false;ar.hidden=true;$('#oirme').hidden=$('#lista').hidden=true;a.forEach((q,i)=>q.modo=an[i])}
+  }finally{g&&g.tira();S.callado=false;ar.hidden=true;$('#oirme').hidden=$('#lista').hidden=true;$('#antes').hidden=$('#pausa').hidden=$('#despues').hidden=false;a.forEach((q,i)=>q.modo=an[i])}
   son.bien();if(a[0])chispa('estrella',Math.max(120,Math.min(780,a[0].x)),a[0].y-a[0].h,5,52);await espera(.35)}
 /* ---- ayudas de escena ---- */
 function pon(bg,o={}){S.A=[];S.bg=bg;S.cam={x:450,y:600,z:1};S.tinte=o.tinte||[20,24,60,0];S.sol=-1;S.color=C.col}
@@ -76,7 +76,7 @@ async function dice(id,ver=true){if(ver)texto(id);else{limpia();$('#quien').text
 async function responde(){if(!J||J.ocupado)return;J.ocupado=true;const n=vis();if(n===J.n){(J.gan||=[])[J.ron]=J.fallos===0;if(!J.fallos)J.est++;texto('d_'+n);son.bien();J.r.modo='salta';J.K.forEach(k=>k.modo='salta');chispa('estrella',J.r.x,560,12);palabra(NUM[n],450,270,190,1.5);await voz('si');await espera(.3);J.r.modo='';J.K.forEach(k=>k.modo='');J.ron++;marcador();await ronda()}
   else{J.fallos++;son.mal();S.tiembla=.7;NIN.forEach((q,i)=>{J.K[i].img=q+'_r';J.K[i].modo='rie'});await voz('no');NIN.forEach((q,i)=>{J.K[i].img=q+'_a';J.K[i].modo=''});const l=J.r.colas.filter(c=>n>J.n?c.m<.5:c.m>.5);if(J.fallos===1&&l.length){const c=l[azar(l.length)];c.m=n>J.n?1:0;n>J.n?son.boing(6):son.plop();await espera(.4)}await dice('d_'+J.n,true);J.ocupado=false}}
 async function finJuego(){J.ocupado=true;musica('fiesta');J.r.paso=null;J.r.x=450;J.r.colas.forEach(c=>c.m=1);J.r.modo='baila';J.K.forEach(k=>k.modo='salta');llueve(120);son.aplauso(2.4);resultado(J.est,8,'juego');await di('r05',J.r)}
-function resultado(a,b,q){vista('res');$('#res-n').textContent=a+' de '+b;$('#res-t').textContent=a===b?'¡Perfecto! Ni una equivocada.':a>=b*.7?'¡Muy bien! Casi todas a la primera.':a>=b*.4?'¡Vas bien! Otra vuelta y las dominas.':'La próxima sale mejor. ¡Otra vez!';$('#res-otra').dataset.ir=q}
+function resultado(a,b,q){vista('res');$('#res-va').dataset.ir=q==='examen'?'palabras':'inicio';$('#res-va').textContent=q==='examen'?'Más palabras':'Elegir otro juego';$('#res-n').textContent=a+' de '+b;$('#res-t').textContent=a===b?'¡Perfecto! Ni una equivocada.':a>=b*.7?'¡Muy bien! Casi todas a la primera.':a>=b*.4?'¡Vas bien! Otra vuelta y las dominas.':'La próxima sale mejor. ¡Otra vez!';$('#res-otra').dataset.ir=q}
 /* ---- ¡Así no fue!: la coneja a veces se equivoca ---- */
 let N=null;
 function preguntas(){const a=(id,ok,f,ver)=>({id,ok,f,ver}),L=[];const cola=(k,ok)=>{const d=1+azar(9);let x=d;while(!ok&&x===d)x=1+azar(9);return a('d_'+x,ok,()=>{pon('f_camino');const r=actor('raton_gana',520,1050,470,{colas:[],menea:.16});brotan(r,d,.07).catch(()=>{})},'d_'+d)},inv=ok=>{const V=[3,5,7,9],d=V[azar(4)];let x=d;while(!ok&&x===d)x=V[azar(4)];return a('inv_'+x,ok,()=>{pon('f_casa');visita(d)},'inv_'+d)};
@@ -95,21 +95,83 @@ async function contesta(si){if(!N||N.ocupado)return;N.ocupado=true;Teatro.calla(
 function cambia(){corta();limpia();modo='cambia';vista('cambia');C.yo=null;pon('f_casa');S.iris=1;S.telon=0;musica('suave');actor('raton_gana',450,1130,480,{colas:C.n,menea:.1,agita:2});muestra()}
 function muestra(){S.color=C.col;const r=S.A.find(a=>a.colas);if(r)r.colas.forEach(c=>{if(c.lleva!==C.obj){c.lleva=C.obj;c.le=0;anima(c,{le:1},.3,rebote)}});document.querySelectorAll('#cambia [data-n],#cambia [data-obj],#cambia [data-col]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.n?+b.dataset.n===C.n:b.dataset.obj?b.dataset.obj===C.obj:b.dataset.col===C.col)))}
 async function elige(d){Teatro.calla();const r=S.A.find(a=>a.colas);if(d.n){C.n=+d.n;const v=r.colas.filter(c=>c.m>0);if(v.length>C.n)v.slice(C.n).forEach(c=>c.m=0);else for(let i=v.length;i<C.n;i++)r.colas.push(una(i,0));son.boing(C.n);muestra();await di('tiene_'+C.n)}else if(d.obj){C.obj=d.obj;son.clin(3);muestra();await di(C.obj+'_'+C.n)}else{C.col=d.col;son.sube();muestra();r.modo='salta';await espera(.7);r.modo=''}}
+/* ---- las palabras del cuento (Rubén, 31-dic, 14:02: «No vi una sección para aprender las palabras que se usan en el juego: ratón, cola, vaso, mango, etc»).
+   «Cosas» y «Números»: se tocan en el dibujo. «Cómo es» y «Qué dicen»: una escenita por palabra. En todas, «¿Te las sabes?» pregunta. ---- */
+const PAL={cosas:['raton','cola','mama','visita','mano','casa','escuela','taza','te','vaso','agua','mango'],numeros:['1','2','3','4','5','6','7','8','9'],como:['pequeno','grande','buena','muy','adentro','donde','hay','nohay','mi','tu'],dicen:['chao','quepaso','mira','comoesta','guau','bravo','gracias','divertiste']};
+const L={g:'cosas',i:0,q:null,n:0},IGUAL={taza:['taza','te'],agua:['agua','vaso']};
+function dibujaCosas(){pon('f_casa');actor(null,140,400,215,{pal:'casa',...retrato('f_camino',0,372,330,360),z:1});actor(null,742,395,205,{pal:'escuela',...retrato('f_escuela',420,300,480,400),z:1});
+  actor('mama_adios',155,880,410,{pal:'mama'});L.r=actor('raton_feliz',425,890,330,{pal:'raton',colas:1,menea:.22});actor('inv1',792,850,290,{pal:'visita',flip:-1});actor('mano',446,475,170,{pal:'mano',sombra:0,z:1});
+  actor('taza',110,1120,140,{pal:'taza'});actor('cha',285,1125,190,{pal:'te'});actor('pani',455,1125,185,{pal:'vaso'});actor('gota',612,1120,165,{pal:'agua'});actor('keri',785,1125,165,{pal:'mango'})}
+function dibujaNumeros(){pon('f_camino');PAL.numeros.forEach((n,i)=>actor(null,190+(i%3)*260,235+Math.floor(i/3)*215,190,{pal:n,...globo(n,NUM[+n],Teatro.COL.arco[i]),paso:q=>{q.rot=Math.sin(S.T*1.6+i)*.05},z:1}));L.r=actor('raton_gana',450,1140,420,{colas:[],menea:.16,z:900})}
+const deja=(r,n)=>{const v=r.colas.filter(c=>c.m>0);v.slice(n).forEach(c=>c.m=0);for(let i=v.length;i<n;i++){const c=una(i,0);r.colas.push(c)}};
+const CARTA={
+  pequeno(){pon('f_escuela');actor('elefanta_a',620,1090,760);return actor('raton_gana',270,1080,200,{colas:7,z:3000,modo:'salta'})},
+  grande(){pon('f_escuela');actor('raton_gana',180,1100,200,{colas:7,z:3000});return actor('elefanta_a',560,1090,780,{modo:'salta'})},
+  buena(){pon('f_casa');actor('mama_aplaude',700,1060,560);const r=actor('raton_gana',330,1090,430,{colas:1});chispa('estrella',560,700,9);chispa('corazon',330,600,6);return r},
+  muy(){pon('f_camino');const r=actor('raton_gana',450,1090,470,{colas:[],menea:.16});brotan(r,9,.1).catch(()=>{});return r},
+  adentro(){pon('f_camino');const r=actor('raton_feliz',450,1090,500,{colas:3});r.paso=()=>{const t=Math.floor(S.T*.9)%2;if(r.t!==t){r.t=t;if(t)esconde(r);else if(r.colas.filter(c=>c.m>0).length<3){r.colas.push(una(2,0));son.boing(4)}}};return r},
+  donde(){pon('f_escuela');const a=actor('ardilla_a',330,1080,470);a.paso=()=>{a.flip=Math.sin(S.T*2.2)>0?1:-1};const r=actor('raton_triste',760,905,190,{z:1});r.paso=()=>{r.y=980-120*Math.max(0,Math.sin(S.T*1.1))};for(let i=0;i<3;i++)palabra('?',200+i*170,520-i%2*70,120,1.6);return a},
+  hay(){pon('f_casa');const m=actor('keri',450,960,360,{modo:'baila'});chispa('estrella',450,760,10);return m},
+  nohay(){pon('f_casa');const m=actor('keri',450,960,360);const r=actor('raton_triste',790,1100,330,{colas:[]});(async()=>{await espera(.45);son.plop();await anima(m,{esc:0},.25);Teatro.quita(m)})().catch(()=>{});return r},
+  mi(){pon('f_camino');const r=actor('raton_feliz',450,1090,500,{colas:3});chispa('corazon',450,640,10);return r},
+  tu(){pon('f_casa');actor('raton_feliz',290,1090,390,{colas:3});const m=actor('mama_oye',660,1050,590);chispa('corazon',300,650,6);return m},
+  chao(){pon('f_casa');const m=actor('mama_adios',270,1030,570);const r=actor('raton_feliz',630,1090,400,{colas:7,modo:'salta'});return[m,r]},
+  quepaso(){pon('f_casa',{tinte:[56,38,92,.22]});actor('raton_triste',290,1090,390);return actor('mama_oye',650,1050,590)},
+  mira(){pon('f_casa');return actor('raton_gana',450,1100,460,{colas:7,menea:.1,modo:'salta'})},
+  comoesta(){pon('f_casa');actor('mama_adios',230,1050,540);return actor('inv1',640,1060,520,{flip:-1})},
+  guau(){pon('f_escuela');actor('raton_gana',620,1100,380,{colas:7});return actor('coneja_a',260,1090,470,{modo:'salta',flip:-1})},
+  bravo(){pon('f_casa');actor('raton_gana',270,1090,380,{colas:7});son.aplauso(1.2);return actor('mama_aplaude',650,1060,580)},
+  gracias(){pon('f_casa');return actor('inv7',450,1060,600,{lleva:C.obj})},
+  divertiste(){pon('f_escuela');const K=ninos('a',{modo:'salta'});llueve(60);actor('raton_gana',450,1130,390,{colas:7,modo:'baila'});return K}};
+function botones(){const c=L.g==='como'||L.g==='dicen',q=!!L.q;$('#pal-antes').hidden=$('#pal-sigue').hidden=!c||q;$('#pal-todas').hidden=c||q;$('#opc').hidden=!(q&&c);$('#pal-g').hidden=q&&c;$('#pal-juega').textContent=q?'Volver a las palabras':'¿Te las sabes?';$('#frase').classList.toggle('una',q&&c);$('#pal-juega').classList.toggle('fuerte',!q);
+  let s={};try{s=JSON.parse(localStorage.getItem('cuento01_pal')||'{}')}catch(e){}document.querySelectorAll('#pal-g button').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.g===L.g));b.classList.toggle('sabe',!!s[b.dataset.g])})}
+const pide=t=>{limpia();$('#quien').textContent=t;$('#repite').hidden=true};
+function grupo(g){corta();limpia();modo='palabras';L.g=g;L.q=null;vista('palabras');S.iris=1;S.telon=0;S.mias=false;musica(null);botones();
+  if(g==='como'||g==='dicen')return carta(0);
+  g==='cosas'?dibujaCosas():dibujaNumeros();pide(g==='cosas'?'Toca un dibujo y oye cómo se dice':'Toca un número');$('#gu').textContent='👆';
+  S.toque=(x,y)=>{const t=queToca(x,y);if(t&&!L.q)lanza(()=>dice1(t));else if(t&&L.q)lanza(()=>marca(t))}}
+/* qué palabra hay debajo del dedo: la cola se toca aparte del ratón */
+function queToca(x,y){const a=tocado(x,y);if(L.g==='cosas'&&L.r&&Math.abs(x-L.r.x)>70&&(colaCerca(L.r,x,y,24)||colaCerca(L.r,x,y,44)&&(!a||a===L.r)))return'cola';return a?a.pal:null}
+const quienEs=t=>t==='cola'?L.r:S.A.find(a=>a.pal===t);
+async function dice1(t,o={}){const n=++L.n,a=quienEs(t);Teatro.calla();S.A.forEach(q=>{if(q.pal)q.modo=''});texto('p_'+t);$('#quien').textContent='';$('#repite').hidden=false;
+  if(t==='cola'){L.r.menea=.75;L.r.agita=9;const p=L.r.colas[0]&&L.r.colas[0].punta;if(p)chispa('estrella',...punta(L.r,L.r.colas[0]),6,46)}else if(a)a.modo='salta';
+  if(L.g==='numeros'){deja(L.r,+t);son.boing(+t);L.r.modo='salta'}else if(!o.callado)son.clin(3);
+  if(a&&L.g==='cosas')palabra(VOZ['p_'+t].g,Math.max(150,Math.min(750,t==='cola'?a.x+190:a.x)),(t==='cola'?a.y-a.h*.6:a.y-a.h)-40,84,1.3);
+  await voz('p_'+t,a);await espera(.35);if(n===L.n){if(a)a.modo='';L.r.modo='';L.r.menea=.22;L.r.agita=3.2}}
+async function todas(){if(L.q)return;const k=Teatro.turno(),n0=L.n+1;for(const t of PAL[L.g]){if(L.n>n0+PAL[L.g].indexOf(t)-1)return;await dice1(t);if(k!==Teatro.turno())return;await espera(.25)}}
+async function carta(i){const P=PAL[L.g];corta();L.i=(i+P.length)%P.length;const t=P[L.i],n=++L.n;L.a=CARTA[t]();S.iris=1;texto('p_'+t);$('#quien').textContent=(L.i+1)+' de '+P.length;$('#repite').hidden=false;await espera(.35);palabra(VOZ['p_'+t].g,450,250,VOZ['p_'+t].g.length>8?110:150,1.6);await voz('p_'+t,L.a)}
+function repite(){if(L.q){if(!L.q.ocupado)return pregunta(true);return}const t=($('#frase').dataset.id||'').slice(2);if(!t)return;return L.g==='cosas'||L.g==='numeros'?dice1(t):voz('p_'+t,L.a)}
+/* ---- ¿Te las sabes? ---- */
+async function examen(){const g=L.g,c=g==='como'||g==='dicen';Promise.resolve(grupo(g)).catch(()=>{});L.q={L:baraja(PAL[g]).slice(0,g==='numeros'?9:8),i:0,est:0,f:0,c};if(c)corta();botones();musica('juego');await pregunta()}
+async function pregunta(otra){const q=L.q;if(q.i>=q.L.length)return finExamen();const t=q.L[q.i];q.ocupado=true;Teatro.calla();
+  if(q.c){if(!otra){corta();musica('juego');L.a=CARTA[t]();S.iris=1;q.f=0;const o=baraja([t,...baraja(PAL[L.g].filter(x=>x!==t)).slice(0,2)]);$('#opc').replaceChildren(...o.map(x=>{const b=document.createElement('button');b.type='button';b.dataset.op=x;b.lang='gu';b.textContent=VOZ['p_'+x].g;const s=document.createElement('small');s.textContent=VOZ['p_'+x].s;b.append(s);return b}))}pide((q.i+1)+' de '+q.L.length+' · ¿Cómo se dice?');$('#gu').textContent=VOZ['p_'+t].e;q.ocupado=false;return}
+  if(!otra)q.f=0;const ver=q.i<3||q.f>0;pide((q.i+1)+' de '+q.L.length+(L.g==='cosas'?' · ¿Dónde está?':' · Toca el número'));if(ver){$('#gu').textContent=VOZ['p_'+t].g;$('#su').textContent='(suena como: '+VOZ['p_'+t].s+')'}else $('#gu').textContent='👂';$('#repite').hidden=false;q.ocupado=false;await voz('p_'+t)}
+async function acierta(t){const q=L.q;q.ocupado=true;Teatro.calla();if(!q.f)q.est++;son.bien();texto('p_'+t);$('#quien').textContent=q.f?'¡Eso es!':'¡Muy bien!'}
+async function marca(t){const q=L.q;if(q.ocupado)return;const b=q.L[q.i],a=quienEs(t);if(t===b||(IGUAL[b]||[]).includes(t)){await acierta(b);const x=quienEs(b);if(b==='cola'){L.r.menea=.75;L.r.agita=9}else x.modo='salta';chispa('estrella',x.x,x.y-x.h*.6,10);
+    if(L.g==='numeros'){deja(L.r,+b);L.r.modo='salta';son.plop();anima(x,{esc:0},.22).catch(()=>{});chispa('corazon',x.x,x.y-x.h*.5,5)}
+    await voz('p_'+b);await espera(.5);x.modo='';L.r.modo='';L.r.menea=.22;L.r.agita=3.2;q.i++;return pregunta()}
+  q.ocupado=true;q.f++;son.mal();Teatro.calla();a.modo='tiembla';texto('p_'+t);$('#quien').textContent='Esa es otra:';await voz('p_'+t,a);await espera(.45);a.modo='';await pregunta(true)}
+async function opina(t,b){const q=L.q;if(!q||q.ocupado)return;const x=q.L[q.i];if(t===x){b.classList.add('bien');await acierta(t);[].concat(L.a).forEach(a=>a.modo='salta');chispa('estrella',450,600,12);await voz('p_'+t,L.a);await espera(.6);q.i++;return pregunta()}
+  q.ocupado=true;q.f++;b.classList.add('mal');son.mal();texto('p_'+t);$('#quien').textContent='Esa es otra:';await voz('p_'+t);await espera(.5);await pregunta(true)}
+async function finExamen(){const q=L.q,b=q.est>=q.L.length*.8;if(b)try{const s=JSON.parse(localStorage.getItem('cuento01_pal')||'{}');s[L.g]=1;localStorage.setItem('cuento01_pal',JSON.stringify(s))}catch(e){}
+  corta();pon('f_escuela');S.iris=1;ninos('a',{modo:'salta'});const r=actor('raton_gana',450,1130,400,{colas:7,modo:'baila'});musica('fiesta');llueve(110);son.aplauso(2.2);resultado(q.est,q.L.length,'examen');L.q=null;await voz('p_bravo',r)}
 /* ---- vistas y botones ---- */
-const V=['inicio','cine','fin','juego','asino','res','cambia','papel'];
-function vista(v){V.forEach(k=>$('#'+k).hidden=k!==v);$('#frase').hidden=['inicio','papel','fin','res'].includes(v);$('#barra').hidden=v==='inicio';$('#arriba').hidden=v!=='inicio';$('#repite').hidden=v!=='asino';document.body.dataset.v=v;if(v!=='cine'){$('#aro').hidden=true;$('#oirme').hidden=true}ponPausa(false)}
+const V=['inicio','palabras','cine','fin','juego','asino','res','cambia','papel'];
+function vista(v){V.forEach(k=>$('#'+k).hidden=k!==v);$('#frase').hidden=['inicio','papel','fin','res'].includes(v);$('#espanol').hidden=!['cine','juego','asino','cambia'].includes(v);$('#repite').hidden=!['asino','palabras'].includes(v);$('#lado').scrollTop=0;document.body.dataset.v=v;if(v!=='cine'){$('#aro').hidden=true;$('#oirme').hidden=true}ponPausa(false);if(listo&&v!=='palabras')$('#opc').hidden=true}
 const pinta=()=>{$('#graba-si').hidden=!Micro.sin;$('#graba-no').hidden=!!Micro.sin};
 function ponPausa(v){pausa(v);$('#pausa').setAttribute('aria-label',v?'Seguir':'Pausa');$('#pausa').classList.toggle('en',v)}
 function puntos(){$('#puntos').replaceChildren(...ESC.map((e,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Escena '+(i+1)+': '+e[0]);b.className=i===esc?'va':i<esc?'ya':'';b.onclick=()=>lanza(()=>cine(i));return b}))}
 const lanza=f=>{despierta();Promise.resolve().then(f).catch(e=>{if(e!==CORTE)console.error(e)})};
-const IR={cine:()=>{C.yo=null;S.mias=false;Object.assign(C,{n:7,obj:'cha',col:'rosa'});return cine()},otra:()=>cine(),mia:()=>{C.yo=null;S.mias=false;return cine()},conmivoz:()=>{C.yo=null;S.mias=true;return cine()},juego,asino,cambia,papel:()=>{S.mias=false;pinta();corta();limpia();modo='papel';vista('papel');pon('f_casa');S.iris=1;S.telon=0;musica('suave');actor('mama_adios',210,1010,560);actor('raton_feliz',520,1110,430,{colas:C.n});actor('pajaro_a',770,1000,280,{modo:'baila',flip:-1})}};
+const IR={palabras:()=>grupo(L.g),examen:()=>examen(),cine:()=>{C.yo=null;S.mias=false;Object.assign(C,{n:7,obj:'cha',col:'rosa'});return cine()},otra:()=>cine(),mia:()=>{C.yo=null;S.mias=false;return cine()},conmivoz:()=>{C.yo=null;S.mias=true;return cine()},juego,asino,cambia,papel:()=>{S.mias=false;pinta();corta();limpia();modo='papel';vista('papel');pon('f_casa');S.iris=1;S.telon=0;musica('suave');actor('mama_adios',210,1010,560);actor('raton_feliz',520,1110,430,{colas:C.n});actor('pajaro_a',770,1000,280,{modo:'baila',flip:-1})}};
 /* el botón «atrás» del teléfono (y «Salir») vuelve a la portada del cuento: al entrar a una parte se suma una sola página al historial */
+$('#atras').addEventListener('click',e=>{if(modo!=='inicio'){e.preventDefault();e.stopImmediatePropagation();va('inicio')}},true);
 function va(q){if(q==='inicio'){if(location.hash)history.back();else lanza(portada);return}if(!location.hash)history.pushState({c:1},'','#'+q);else history.replaceState(history.state,'','#'+q);lanza(IR[q])}
 addEventListener('popstate',()=>{if(!location.hash&&modo!=='inicio'&&listo)lanza(portada)});
 function papel(yo){const v=()=>{for(const k in MIAS)delete MIAS[k];C.yo=yo;lanza(()=>cine())};if(Micro.sin)return v();despierta();Teatro.sesion('play-and-record');Micro.abrir(v).then(s=>{s.getTracks().forEach(t=>t.stop());Teatro.sesion('playback');v()}).catch(()=>Teatro.sesion('playback'))}
 document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset;if(d.ir&&listo)va(d.ir);else if(d.yo)papel(d.yo);else if(b.id==='graba-otra'){Micro.con();pinta()}else if(b.id==='lista')ya=true;else if(d.n||d.obj||d.col)lanza(()=>elige(d));else if(d.r)lanza(()=>contesta(d.r==='si'));
   else if(b.id==='pausa'){despierta();ponPausa(!S.pausa)}else if(b.id==='antes')lanza(()=>cine(Math.max(0,esc-1)));else if(b.id==='despues')lanza(()=>esc<ESC.length-1?cine(esc+1):(corta(),finCine()));
-  else if(b.id==='ya')lanza(responde);else if(b.id==='otravez')lanza(()=>J&&!J.ocupado&&dice('d_'+J.n,J.ron<3||J.fallos>0));else if(b.id==='repite')lanza(()=>N&&!N.ocupado&&di(N.L[N.i].id,N.c));
+  else if(b.id==='ya')lanza(responde);else if(b.id==='otravez')lanza(()=>J&&!J.ocupado&&dice('d_'+J.n,J.ron<3||J.fallos>0));else if(b.id==='repite')lanza(()=>modo==='palabras'?repite():N&&!N.ocupado&&di(N.L[N.i].id,N.c));
+  else if(d.g)lanza(()=>grupo(d.g));else if(d.op)lanza(()=>opina(d.op,b));else if(b.id==='pal-todas')lanza(todas);else if(b.id==='pal-juega')lanza(()=>L.q?grupo(L.g):examen());else if(b.id==='pal-antes'||b.id==='pal-sigue')lanza(()=>carta(L.i+(b.id==='pal-sigue'?1:-1)));
   else if(b.id==='oirme')oir=true;else if(b.id==='espanol'){const v=document.body.classList.toggle('es');b.setAttribute('aria-pressed',String(v));try{localStorage.setItem('cuento-es',v?'1':'')}catch(e){}}
   else if(b.id==='sorpresa'){const n=[3,5,7,9].filter(q=>q!==C.n),o=['cha','pani','keri'].filter(q=>q!==C.obj),c=['rosa','arco','mar'].filter(q=>q!==C.col);C.obj=o[azar(o.length)];C.col=c[azar(c.length)];lanza(()=>elige({n:n[azar(n.length)]}))}});
 document.addEventListener('keydown',e=>{if(e.key===' '&&modo==='cine'&&!e.target.closest('button')){e.preventDefault();ponPausa(!S.pausa)}});
@@ -117,6 +179,6 @@ try{if(localStorage.getItem('cuento-es')){document.body.classList.add('es');$('#
 if(location.hash)history.replaceState(null,'',location.pathname+location.search);
 S.iris=0;vista('inicio');try{document.fonts.load('800 90px "Baloo Bhai 2"',NUM.join(''))}catch(e){}
 const primero=['f_camino','raton_feliz','raton_gana','pajaro_a','coneja_a','estrella'],resto=FIG.filter(k=>!primero.includes(k));
-imagenes(primero,()=>{}).then(()=>{portada();anima(S,{iris:1},.01);S.iris=0;anima(S,{iris:1},.8).catch(()=>{});return imagenes(resto,p=>{$('#carga').textContent='Preparando el teatro… '+Math.round(p*100)+' %'})}).then(()=>{listo=true;$('#carga').textContent='Toca las colas del ratón: ¡se esconden!';document.querySelectorAll('[data-ir]').forEach(b=>b.disabled=false);Object.keys(VOZ).reduce((p,k)=>p.then(()=>carga(k)),Promise.resolve())});
-window.CUENTO={C,ESC,estado:()=>({modo,esc,J,N})};
+imagenes(primero,()=>{}).then(()=>{portada();anima(S,{iris:1},.01);S.iris=0;anima(S,{iris:1},.8).catch(()=>{});return imagenes(resto,p=>{$('#carga').textContent='Preparando el teatro… '+Math.round(p*100)+' %'})}).then(()=>{listo=true;$('#carga').hidden=true;$('#como').hidden=false;document.querySelectorAll('[data-ir]').forEach(b=>b.disabled=false);Object.keys(VOZ).reduce((p,k)=>p.then(()=>carga(k)),Promise.resolve())});
+window.CUENTO={C,L,ESC,estado:()=>({modo,esc,J,N})};
 }).catch(e=>{console.error(e);document.getElementById('carga').textContent='No se pudo abrir el cuento. Revisa tu conexión y vuelve a entrar.'});
