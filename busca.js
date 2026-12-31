@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var D = document, R = window.Romanizar, au = D.getElementById('player'), caja = D.getElementById('q'), sal = D.getElementById('r'), T = [], MAS = 12, muestro = MAS, listo = false, hombre = leer('tarjetas_voz') === 'h', CORTAS = {};
-  var EJ = ['gracias', 'reunión', 'prem', 'predicar', 'jehová', 'ka'];
+  var EJ = ['gracias', 'buenos días', 'lunes', 'reunión', 'prem', 'dhanyavad', 'ka'], Q = '';
   function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function E(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var CON_M = /[\u0300-\u036f]/g;
@@ -17,19 +17,22 @@
   function inglesa(s) { return liso(s).replace(/j/g, '1'); }
   function son(g) { return espanola(norm(R ? (g.length < 4 && R.letra ? R.letra(g) : R(g)) : '')); }
   /* de cada pieza: lo que dice en español y en gujarati, cómo suena y sus significados uno por uno («amor, cariño» son dos) */
-  function prepara(p) { if (p.x) return p; var e = norm(p.e.replace(/\(literal:.*$/, '')); p.x = [' ' + e + ' | ' + norm(p.g) + ' ', ' ' + son(p.g) + ' ', p.e.replace(/\([^)]*\)/g, '').split(/[,;:/·]/).map(norm)]; return p; }
-  function parecido(x, w) { return x.indexOf(' ' + w + ' ') >= 0 ? 3 : x.indexOf(' ' + w) >= 0 ? 2 : w.length > 3 && x.indexOf(w) >= 0 ? 1 : 0; }
+  function prepara(p) { if (p.x) return p; var e = norm(p.e.replace(/\(literal:.*$/, '')); p.x = [' ' + e + (p.s ? ' ; ' + norm(p.s) : '') + ' | ' + norm(p.g) + ' ', ' ' + son(p.g) + ' ', []]; var sin = p.e.replace(/\([^)]*\)/g, ''), S = (p.t !== 'p' && /[.!?¡¿]/.test(sin) ? [sin] : sin.split(/[,;:/·]/)).map(norm).filter(Boolean); /* «Hola, Ritu.» no es hola */ p.m = S.length; p.x[2] = S.concat((p.s || '').split(',').map(norm).filter(Boolean)).map(sinArt); p.n = norm(p.g).split(' ').length; return p; }
+  function sinArt(s) { return s.replace(/^(el|la|los|las|un|una|unos|unas|lo) (?=.)/, ''); }
+  function mismo(a, b) { return a === b || a === b + 's' || a === b + 'es' || b === a + 's' || b === a + 'es'; }   /* verdura = verduras, flor = flores */
+  function dice(p, q) { return p.t !== 'b' && (/[pl]/.test(p.t) || p.n < 4 || p.s) ? Math.max.apply(null, p.x[2].map(function (s) { return s === q ? 2 : mismo(s, q) ? 1 : 0; }).concat(0)) : 0; }
+  function parecido(x, w) { return x.indexOf(' ' + w + ' ') >= 0 || w.length > 2 && (x.indexOf(' ' + w + 's ') >= 0 || x.indexOf(' ' + w + 'es ') >= 0) ? 3 : x.indexOf(' ' + w) >= 0 ? 2 : w.length > 3 && x.indexOf(w) >= 0 ? 1 : 0; }
   function puntos(p, W, q) {
-    prepara(p); var t = 0;
+    prepara(p); p.q = dice(p, q); if (p.q) return 24 + p.q + 3 * W.length; var t = 0;   // es justo eso en español
     for (var i = 0; i < W.length; i++) { var w = W[i], e = parecido(p.x[0], w), k = Math.max(e === 2 ? 1.5 : e, parecido(p.x[1], espanola(w)), parecido(p.x[1], inglesa(w)));   /* 1.5: «comer» no es «comerciante» */ if (!k) return 0; t += k; }
-    if (/[pl]/.test(p.t) && p.x[2].indexOf(q) >= 0 || p.x[0].slice(0, q.length + 3) === ' ' + q + ' |' || p.x[0].indexOf('| ' + q + ' ') >= 0 && p.x[0].slice(-q.length - 3) === '| ' + q + ' ' || p.x[1] === ' ' + espanola(q) + ' ' || p.x[1] === ' ' + inglesa(q) + ' ') t += 20;   // es justo eso
+    if (p.x[0].slice(0, q.length + 3) === ' ' + q + ' |' || p.x[0].indexOf('| ' + q + ' ') >= 0 && p.x[0].slice(-q.length - 3) === '| ' + q + ' ' || p.x[1] === ' ' + espanola(q) + ' ' || p.x[1] === ' ' + inglesa(q) + ' ') t += 20;   // es justo eso
     return t;
   }
   /* si no hay nada, lo más parecido: sin la terminación en español (reuniones → reunion, hablamos → habl) */
   function raiz(w) { return w.length > 5 ? w.replace(/(aciones|iciones|amente|mente|iendo|ando|amos|emos|imos|aron|ieron|ados|adas|idos|idas|ado|ada|ido|ida|es|as|os|ar|er|ir|an|en|a|o|s)$/, '') : w; }
   function busca(q) {
     var W = q.split(' ').filter(Boolean); if (!W.length) return [];
-    return T.map(function (p, i) { return { p: p, k: puntos(p, W, q), i: i }; }).filter(function (o) { return o.k; }).sort(function (a, b) { return b.k - a.k || (a.p.t === 'b') - (b.p.t === 'b') || a.p.g.length - b.p.g.length || a.i - b.i; });
+    return T.map(function (p, i) { var k = puntos(p, W, q); return { p: p, k: k, i: i, q: p.q }; }).filter(function (o) { return o.k; }).sort(function (a, b) { return b.k - a.k || (a.p.t === 'b') - (b.p.t === 'b') || a.p.g.length - b.p.g.length || a.i - b.i; });
   }
   /* la palabra, marcada dentro de la frase: la que suena así, la que se escribió en gujarati o la que quiere decir eso */
   function tronco(g) { return g.replace(/[\u0abe-\u0acd\u0a81-\u0a83]+$/, ''); }
@@ -41,10 +44,11 @@
   }
   function marcaEs(e, W) { return e.split(/(\s+)/).map(function (t) { var n = norm(t); return n && W.some(function (w) { return w.length > 2 && n.indexOf(w) === 0; }) ? '<mark>' + E(t) + '</mark>' : E(t); }).join(''); }
   function voces(p) { return p.h ? (hombre ? [p.h, p.a] : [p.a, p.h]) : [p.a]; }
+  function otra1(p) { if (!p.s || !p.q || p.x[2].slice(0, p.m).some(function (s) { return mismo(s, Q); })) return ''; var s = p.s.split(', ').filter(function (s) { return mismo(sinArt(norm(s)), Q); })[0]; return s ? ' <i>· también: ' + E(s) + '</i>' : ''; }   /* se encontró por alias.txt: que se vea por qué */
   function fila(p, W, L, sola) {
-    var v = voces(p), una = p.t === 'l' && !/[\u0abe-\u0acc]/.test(p.g);
+    var v = voces(p), una = (p.t === 'l' || p.g.length === 1) && !/[\u0abe-\u0acc]/.test(p.g);
     return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-a="' + E(v[0]) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + (sola ? E(p.g) : marcaGu(p.g, W, L)) + '</span>' + (una && R && R.letra ? '<span class="bu-letra" lang="gu-Latn">(' + E(R.letra(p.g)) + ')</span>' : '') +
-      (p.e ? '<span class="fl-es">' + (sola ? E(p.e) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + '</div>';
+      (p.e ? '<span class="fl-es">' + (sola ? E(p.e) + otra1(p) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + '</div>';
   }
   function chips(L, q) { return '<div class="bu-ej">' + L.map(function (x) { return '<button type="button" data-q="' + E(x) + '">' + E(x) + '</button>'; }).join('') + '</div>'; }
   function inicio() {
@@ -53,7 +57,8 @@
   }
   function pinta() {
     if (!listo) return; var q = norm(caja.value); if (!q) return inicio();
-    var W = q.split(' '), O = busca(q), cerca = false;
+    q = sinArt(q); if (/^como se dice ./.test(q) && !busca(q).length) q = sinArt(q.slice(13));   /* «la casa», «¿cómo se dice casa?» */
+    Q = q; var W = q.split(' '), O = busca(q), cerca = false;
     if (O.length < 5) {   // pocas o ninguna: también las de la misma raíz
       var W2 = W.map(raiz), q2 = W2.join(' '), ya = O.map(function (o) { return o.p; }), O2 = q2 === q ? [] : busca(q2).filter(function (o) { return ya.indexOf(o.p) < 0; });
       if (O2.length) { cerca = !O.length; O = O.concat(O2); W = W.concat(W2); }
@@ -62,14 +67,17 @@
       if (/[\u0a80-\u0aff]/.test(q) && R) { sal.innerHTML = '<p class="bu-nada">Todavía no tiene voz en la app, pero así se lee:</p><div class="bu-r bu-sola"><div class="bu-oye quieta"><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(caja.value.trim()) + '</span></span></div></div>'; return; }
       sal.innerHTML = '<p class="bu-nada">«' + E(caja.value.trim()) + '» todavía no tiene voz en la app. Prueba con otra parecida, o búscala en el traductor: te dice cómo se escribe y cómo suena.</p><a class="fl-b sec" href="https://gujaratitraining-production.up.railway.app/traductor">🌐 Abrir el traductor</a>'; return;
     }
-    var pal = O.filter(function (o) { return o.p.t === 'p'; }), let_ = O.filter(function (o) { return o.p.t === 'l'; }), fr = O.filter(function (o) { return /[fob]/.test(o.p.t); }), justo = pal.filter(function (o) { return o.k >= 20; }), buenas = pal.filter(function (o) { return o.k >= (q.length < 3 ? 3 : 2) * W.length; });
+    O.forEach(function (o) { o.p.q = o.q; }); var esP = function (o) { return o.p.t === 'p' || o.q && o.p.t !== 'l' && (o.p.n < 4 || o.p.s); };   /* «derecha» es જમણી બાજુ: dos palabras que juntas dicen justo eso */
+    var pal = O.filter(esP), let_ = O.filter(function (o) { return o.p.t === 'l'; }), fr = O.filter(function (o) { return o.p.t !== 'l' && !esP(o); }), justo = pal.filter(function (o) { return o.k >= 20; }), buenas = pal.filter(function (o) { return o.k >= (q.length < 3 ? 3 : 2) * W.length; });
     if (buenas.length) pal = buenas; else if (q.length < 3) pal = [];
     var L = justo.slice(0, 6).map(function (o) { return tronco(norm(o.p.g)); }), h = '', clv = L.length ? '' : comun(fr), nP = Math.max(5, justo.length);   // las palabras que quieren decir eso: se marcan en las frases
     if (clv) L = [clv];
     if (cerca) h += '<p class="bu-nada">Eso exacto no está. Lo más parecido:</p>';
-    if (let_.length && (q.length < 4 || !pal.length)) h += '<h2>' + (let_.length === 1 ? 'La letra' : 'Letras y sílabas') + '</h2>' + let_.slice(0, 6).map(function (o) { return fila(o.p, W, L, true); }).join('');
-    if (pal.length) h += '<h2>' + (pal.length === 1 ? 'La palabra' : 'Palabras') + '</h2>' + pal.slice(0, muestro > MAS ? pal.length : nP).map(function (o) { return fila(o.p, W, L, true); }).join('');
+    var hL = let_.length && (q.length < 4 || !pal.length) ? '<h2>' + (let_.length === 1 ? 'La letra' : 'Letras y sílabas') + '</h2>' + let_.slice(0, 6).map(function (o) { return fila(o.p, W, L, true); }).join('') : '', antes = pal.some(function (o) { return o.p.q; });   /* «té» es ચા antes que la sílaba te */
+    if (!antes) h += hL;
+    if (pal.length) h += '<h2>' + (pal.length > 1 ? 'Palabras' : pal[0].p.n > 1 ? 'Se dice así' : 'La palabra') + '</h2>' + pal.slice(0, muestro > MAS ? pal.length : nP).map(function (o) { return fila(o.p, W, L, true); }).join('');
     else if (fr.length && !let_.length) h += '<p class="bu-nada">Sola no la tenemos, pero la puedes oír en ' + (fr.length === 1 ? 'esta frase.' : 'estas frases.') + '</p>';
+    if (antes) h += hL;
     if (fr.length) h += '<h2>En frases <small>· ' + fr.length + '</small></h2>' + fr.slice(0, muestro).map(function (o) { return fila(o.p, W, L); }).join('');
     if (fr.length > muestro || pal.length > nP && muestro === MAS) h += '<button type="button" class="fl-b sec" id="mas">Ver más</button>';
     sal.innerHTML = h;
@@ -102,6 +110,7 @@
   Promise.all([trae('data/flash/piezas.json'), trae('data/busca/mas.json')]).then(function (x) {
     var H = {}; x[1].h.forEach(function (a) { H[a] = 1; }); function otra(a) { return H[a] ? a.replace(/\/(audio_(?:alfa_)?)m_/, '/$1h_') : ''; }
     T = x[0].piezas.map(function (p) { return { g: p.g, e: p.e, a: p.a, t: p.t, d: x[0].fuentes[p.d], h: otra(p.a) || (p.h && !p.h.g ? p.h.a : '') }; }).concat(x[1].r.map(function (r) { return { g: r[0], e: r[1], a: r[2], t: r[4], d: x[1].f[r[3]], h: otra(r[2]) }; }));
+    T.forEach(function (p) { if (x[1].s && x[1].s[p.a]) p.s = x[1].s[p.a]; });   // otras maneras de pedirla en español (recursos/busca/alias.txt)
     listo = true; pinta(); if (!caja.value) caja.focus();
     var i = 0; (function tanda() { var f = i + 150; for (; i < f && i < T.length; i++) prepara(T[i]); if (i < T.length) setTimeout(tanda, 16); })();   // por tandas, para que la primera búsqueda no espere
   }).catch(function () { sal.innerHTML = '<p class="bu-nada">No se pudo abrir el buscador. Revisa tu conexión y vuelve a entrar.</p>'; });

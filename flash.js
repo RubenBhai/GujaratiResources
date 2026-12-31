@@ -189,7 +189,7 @@
     return L.map(function (p, i) { return { p: p, k: puntos(p, W), i: i }; }).filter(function (o) { return o.k; }).sort(function (a, b) { return b.k - a.k || a.p.g.length - b.p.g.length || a.i - b.i; }).map(function (o) { return o.p; });
   }
   function origenes() {
-    var L = []; FU.forEach(function (f) { var a = f.split(' · '), v = a[0] === 'Lecciones' ? 'Lecciones' : f, t = a[0] === 'Lecciones' ? 'Palabras y frases de las lecciones' : a[1] || a[0]; if (!L.some(function (x) { return x[0] === v; })) L.push([v, a[0] === 'Diálogos maestros' ? a[0] + ': ' + t.charAt(0).toLowerCase() + t.slice(1) : t]); });
+    var L = []; FU.forEach(function (f) { var a = f.split(' · '), v = a[0] === 'Lecciones' ? 'Lecciones' : f, t = a[0] === 'Lecciones' ? 'Palabras y frases de las lecciones' : a[1] || a[0], M = { 'Diálogos maestros': 1, 'Palabras comunes': 1 }[a[0]]; if (!L.some(function (x) { return x[0] === v; })) L.push([v, M ? a[0] + ': ' + t.charAt(0).toLowerCase() + t.slice(1) : t]); });
     if (HL && HL.valor() && HL.valor() !== '0') L.unshift(['mias', '⭐ De mis lecciones, hasta la ' + HL.valor()]);
     if (PZ.some(function (p) { return p.ya; })) L.unshift(['ya', '🔁 Las que ya practiqué']);
     return L;

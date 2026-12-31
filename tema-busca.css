@@ -6,3 +6,4 @@
 .bu-h{flex:none;width:56px;border-radius:16px;border:1px solid var(--border);background:var(--surface);cursor:pointer;font-size:1.3rem;line-height:1.1}.bu-h small{display:block;font-size:.78rem;color:var(--ink-soft)}
 .bu mark{background:none;color:#F0C064;border-bottom:2px solid rgba(240,192,100,.65)}.bu .fl-es mark{color:var(--paper);font-weight:600;border:0}
 .bu-ej{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.bu-ej button{min-height:46px;padding:6px 16px;border-radius:50px;border:1px solid var(--border);background:var(--surface);cursor:pointer}.bu-nada{color:var(--ink-soft);margin:6px 0 14px}.bu-letra{font-size:1.02rem;color:#E9BE79}
+.bu .fl-es i{color:var(--ink-soft);font-style:normal}

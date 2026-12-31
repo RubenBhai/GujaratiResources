@@ -1,5 +1,5 @@
 {
- "v": 169,
+ "v": 170,
  "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
@@ -88,8 +88,8 @@
     "rapido",
     "lento"
    ],
-   "nuevo": 169,
-   "dur": 74
+   "nuevo": 170,
+   "dur": 82
   },
   {
    "id": "predica",
@@ -952,7 +952,7 @@
    "id": "busca1",
    "t": "Busca una palabra y óyela",
    "audio": "audios/recorrido/busca1.mp3",
-   "dur": 13.32,
+   "dur": 21.71,
    "lineas": [
     {
      "q": "L",
@@ -964,7 +964,7 @@
       3.1,
       9.4,
       93.8,
-      11.8
+      12.5
      ]
     },
     {
@@ -973,6 +973,13 @@
      "ini": 6.29,
      "fin": 12.82,
      "img": "bus2"
+    },
+    {
+     "q": "L",
+     "t": "Y ya están más de trescientas palabras de todos los días: los números, la comida, la familia… Búscalas en español.",
+     "ini": 13.2,
+     "fin": 21.21,
+     "img": "bus3"
     }
    ],
    "abrir": {
