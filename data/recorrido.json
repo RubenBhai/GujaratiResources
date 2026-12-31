@@ -1,8 +1,20 @@
 {
- "v": 175,
+ "v": 176,
  "f": "2026-12-31",
  "titulo": "Todo lo nuevo",
  "caps": [
+  {
+   "id": "busca",
+   "t": "Busca una palabra y óyela",
+   "s": "Ahora también las palabras para dar un curso bíblico",
+   "nuevo": 176,
+   "img": "cap_busca",
+   "ancho": 1,
+   "l": [
+    "busca1"
+   ],
+   "dur": 44
+  },
   {
    "id": "citas",
    "t": "Citas de la Biblia",
@@ -15,18 +27,6 @@
     "citas2"
    ],
    "dur": 53
-  },
-  {
-   "id": "busca",
-   "t": "Busca una palabra y óyela",
-   "s": "En español y por temas, con los números y los libros de la Biblia",
-   "nuevo": 173,
-   "img": "cap_busca",
-   "ancho": 1,
-   "l": [
-    "busca1"
-   ],
-   "dur": 37
   },
   {
    "id": "flash",
@@ -1101,7 +1101,7 @@
    "id": "busca1",
    "t": "Busca una palabra y óyela",
    "audio": "audios/recorrido/busca1.mp3",
-   "dur": 36.54,
+   "dur": 43.99,
    "lineas": [
     {
      "q": "L",
@@ -1148,6 +1148,19 @@
       31,
       94.9,
       11.4
+     ]
+    },
+    {
+     "q": "T",
+     "t": "¿Das un curso bíblico? Hay temas solo para eso: casi trescientas palabras y expresiones, ¡con su voz!",
+     "ini": 36.42,
+     "fin": 43.49,
+     "img": "bus6",
+     "foco": [
+      2.6,
+      32,
+      94.9,
+      77.9
      ]
     }
    ],

@@ -70,6 +70,8 @@
       (p.e ? '<span class="fl-es">' + (sola ? E(p.e) + otra1(p) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + '</div>';
   }
   /* los temas (recursos/flash/comunes.txt): completos, en su orden y, si quiere, todos seguidos. Rubén, 30-dic, 21:03: los números del 1 al 100, los ordinales y los libros de la Biblia */
+  var CURSO = ['Para dirigir el curso', 'Para unir ideas', 'Dios y la adoración', 'Jesús, el rescate y las profecías', 'El Reino, la muerte y la esperanza', 'El bien y el mal', 'La familia, los amigos y el trabajo', 'Cómo somos y qué sentimos', 'Otras palabras que se usan mucho'];   // del libro con que se dan los cursos (Rubén, 31-dic): van juntos
+  function delCurso(x) { return CURSO.indexOf(x[0]) >= 0; }
   var TEMAS = [], PRIMERO = ['Los números del 1 al 100', 'Los ordinales', 'Los libros de la Biblia'], NOTA = { 'Los ordinales': 'La terminación cambia con la palabra, como «quinto» y «quinta». Mira los tres últimos.', 'Los libros de la Biblia': 'A los que llevan número se les dice «primero», «segundo» o «tercero». <a href="citas.html">📖 Practica las citas</a>' };
   function sl(t) { return norm(t).replace(/ /g, '-'); }
   function chipsT(L) { return '<div class="bu-ej">' + L.map(function (x) { return '<button type="button" data-t="' + sl(x[0]) + '">' + E(x[0]) + '</button>'; }).join('') + '</div>'; }
@@ -85,7 +87,7 @@
   function chips(L, q) { return '<div class="bu-ej">' + L.map(function (x) { return '<button type="button" data-q="' + E(x) + '">' + E(x) + '</button>'; }).join('') + '</div>'; }
   function inicio() {
     var u = []; try { u = JSON.parse(leer('busca_ultimas') || '[]'); } catch (e) {}
-    sal.innerHTML = (u.length ? '<h2>Lo último que buscaste</h2>' + chips(u) : '') + '<h2>Por ejemplo</h2>' + chips(EJ) + '<h2>Por tema</h2>' + chipsT(TEMAS) + '<p class="bu-nada">Busca entre ' + T.length.toLocaleString('es-PA') + ' palabras, frases, oraciones y letras que ya tienen voz en la app.</p>';
+    sal.innerHTML = (u.length ? '<h2>Lo último que buscaste</h2>' + chips(u) : '') + '<h2>Por ejemplo</h2>' + chips(EJ) + '<h2>Por tema</h2>' + chipsT(TEMAS.filter(function (x) { return !delCurso(x); })) + (TEMAS.some(delCurso) ? '<h2>Para dar un curso bíblico</h2>' + chipsT(TEMAS.filter(delCurso)) : '') + '<p class="bu-nada">Busca entre ' + T.length.toLocaleString('es-PA') + ' palabras, frases, oraciones y letras que ya tienen voz en la app.</p>';
   }
   /* una cita: la cita entera, como una palabra; debajo, sus partes */
   function filaCita(L, i, gu, es, d, sola) { return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-c="' + (CI.push(L) - 1) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(gu) + '</span>' + (es ? '<span class="fl-es">' + E(es) + '</span>' : '') + (d ? '<small>' + E(d) + '</small>' : '') + '</span></button></div>'; }
