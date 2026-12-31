@@ -1,19 +1,19 @@
 {
- "v": 176,
+ "v": 177,
  "f": "2026-12-31",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
    "id": "busca",
    "t": "Busca una palabra y óyela",
-   "s": "Ahora también las palabras para dar un curso bíblico",
-   "nuevo": 176,
+   "s": "Más palabras para el curso bíblico, y la señal «mus»",
+   "nuevo": 177,
    "img": "cap_busca",
    "ancho": 1,
    "l": [
     "busca1"
    ],
-   "dur": 44
+   "dur": 49
   },
   {
    "id": "citas",
@@ -1101,7 +1101,7 @@
    "id": "busca1",
    "t": "Busca una palabra y óyela",
    "audio": "audios/recorrido/busca1.mp3",
-   "dur": 43.99,
+   "dur": 49.33,
    "lineas": [
     {
      "q": "L",
@@ -1152,15 +1152,28 @@
     },
     {
      "q": "T",
-     "t": "¿Das un curso bíblico? Hay temas solo para eso: casi trescientas palabras y expresiones, ¡con su voz!",
+     "t": "¿Das un curso bíblico? Hay temas solo para eso: unas cuatrocientas palabras y expresiones, ¡con su voz!",
      "ini": 36.42,
-     "fin": 43.49,
+     "fin": 43.47,
      "img": "bus6",
      "foco": [
       2.6,
       32,
       94.9,
       77.9
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Y si al lado de una palabra ves «mus», es que así lo dicen los musulmanes.",
+     "ini": 43.85,
+     "fin": 48.83,
+     "img": "bus7",
+     "foco": [
+      2.6,
+      51.3,
+      94.9,
+      25
      ]
     }
    ],

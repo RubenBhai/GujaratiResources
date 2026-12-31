@@ -1,9 +1,9 @@
 {
  "entregas": [
   {
-   "v": 176,
+   "v": 177,
    "f": "2026-12-31",
-   "titulo": "Palabras para dar un curso bíblico, con su voz",
+   "titulo": "Más palabras para el curso bíblico, y la señal «mus»",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
@@ -12,13 +12,18 @@
    "general": [
     {
      "i": "📚",
-     "q": "Para dar un curso bíblico: 282 palabras y expresiones con su voz, por temas. Para dirigir el curso, para unir ideas, Dios y la adoración, Jesús y el rescate, la familia, cómo nos sentimos… Óyelas una por una o todas seguidas.",
+     "q": "Para dar un curso bíblico: ya son 402 palabras y expresiones con su voz, por temas. Para dirigir el curso, para unir ideas, Dios y la adoración, Jesús y el rescate, la familia, cómo nos sentimos… Óyelas una por una o todas seguidas.",
      "h": "busca.html?tema=para-dirigir-el-curso"
     },
     {
      "i": "🖼️",
-     "q": "Y 37 imágenes nuevas: abrazar, romper, manejar, sorprenderse, poco a poco… También salen en «Practica con imágenes».",
+     "q": "Y 61 imágenes nuevas: abrazar, romper, sorprenderse, quedarse callado, tropezar, recordarle algo a alguien… También salen en «Practica con imágenes».",
      "h": "mira.html"
+    },
+    {
+     "i": "🤝",
+     "q": "La señal «mus» al lado de una palabra quiere decir que así lo dicen los musulmanes. Mira cómo dicen «Dios», «amor» o «gracias».",
+     "h": "busca.html?q=dios"
     },
     {
      "i": "🔎",

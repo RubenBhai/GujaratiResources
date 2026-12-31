@@ -43,8 +43,8 @@
     },
     {
       "url": "busca.html",
-      "lastModified": 1798694063289,
-      "size": 1682
+      "lastModified": 1798699537397,
+      "size": 1713
     },
     {
       "url": "busca.js",
@@ -173,8 +173,8 @@
     },
     {
       "url": "dialogos.html",
-      "lastModified": 1798612914241,
-      "size": 3073
+      "lastModified": 1798699537405,
+      "size": 3104
     },
     {
       "url": "dialogos.js",
@@ -273,8 +273,8 @@
     },
     {
       "url": "flash.html",
-      "lastModified": 1798612914242,
-      "size": 1331
+      "lastModified": 1798699537406,
+      "size": 1362
     },
     {
       "url": "flash.js",
@@ -658,13 +658,18 @@
     },
     {
       "url": "mira.html",
-      "lastModified": 1798612914234,
-      "size": 1313
+      "lastModified": 1798699537406,
+      "size": 1344
     },
     {
       "url": "mira.js",
       "lastModified": 1798612914234,
       "size": 14106
+    },
+    {
+      "url": "mus.js",
+      "lastModified": 1798699537395,
+      "size": 3900
     },
     {
       "url": "nav_atras.js",
@@ -1373,8 +1378,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798698007376,
-      "size": 19251
+      "lastModified": 1798699537403,
+      "size": 19519
     },
     {
       "url": "data/petalos.js",
@@ -1388,8 +1393,8 @@
     },
     {
       "url": "data/recorrido.json",
-      "lastModified": 1798698007377,
-      "size": 51756
+      "lastModified": 1798699537404,
+      "size": 52004
     },
     {
       "url": "data/sello.js",
@@ -1433,12 +1438,12 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798698007373,
+      "lastModified": 1798699537400,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798698007374,
+      "lastModified": 1798699537400,
       "size": 150789
     },
     {
@@ -1448,8 +1453,8 @@
     },
     {
       "url": "data/flash/piezas.json",
-      "lastModified": 1798698007372,
-      "size": 477204
+      "lastModified": 1798699537399,
+      "size": 492597
     },
     {
       "url": "data/lectura/etapas.json",
