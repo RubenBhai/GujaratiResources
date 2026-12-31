@@ -1,19 +1,19 @@
 {
- "v": 171,
+ "v": 172,
  "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
    "id": "busca",
    "t": "Busca una palabra y óyela",
-   "s": "Más de 300 palabras de todos los días, en español",
-   "nuevo": 171,
+   "s": "Más de 500, en español: las de todos los días y las de la congregación",
+   "nuevo": 172,
    "img": "cap_busca",
    "ancho": 1,
    "l": [
     "busca1"
    ],
-   "dur": 22
+   "dur": 28
   },
   {
    "id": "flash",
@@ -962,7 +962,7 @@
    "id": "busca1",
    "t": "Busca una palabra y óyela",
    "audio": "audios/recorrido/busca1.mp3",
-   "dur": 21.71,
+   "dur": 28.26,
    "lineas": [
     {
      "q": "L",
@@ -990,6 +990,13 @@
      "ini": 13.2,
      "fin": 21.21,
      "img": "bus3"
+    },
+    {
+     "q": "T",
+     "t": "¡Y también las de la congregación: siervo ministerial, precursor regular, reunión de entre semana!",
+     "ini": 21.59,
+     "fin": 27.76,
+     "img": "bus4"
     }
    ],
    "abrir": {

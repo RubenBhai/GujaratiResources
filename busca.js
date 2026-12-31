@@ -20,7 +20,7 @@
   function prepara(p) { if (p.x) return p; var e = norm(p.e.replace(/\(literal:.*$/, '')); p.x = [' ' + e + (p.s ? ' ; ' + norm(p.s) : '') + ' | ' + norm(p.g) + ' ', ' ' + son(p.g) + ' ', []]; var sin = p.e.replace(/\([^)]*\)/g, ''), S = (p.t !== 'p' && /[.!?¡¿]/.test(sin) ? [sin] : sin.split(/[,;:/·]/)).map(norm).filter(Boolean); /* «Hola, Ritu.» no es hola */ p.m = S.length; p.x[2] = S.concat((p.s || '').split(',').map(norm).filter(Boolean)).map(sinArt); p.n = norm(p.g).split(' ').length; return p; }
   function sinArt(s) { return s.replace(/^(el|la|los|las|un|una|unos|unas|lo) (?=.)/, ''); }
   function mismo(a, b) { return a === b || a === b + 's' || a === b + 'es' || b === a + 's' || b === a + 'es'; }   /* verdura = verduras, flor = flores */
-  function dice(p, q) { return p.t !== 'b' && (/[pl]/.test(p.t) || p.n < 4 || p.s) ? Math.max.apply(null, p.x[2].map(function (s) { return s === q ? 2 : mismo(s, q) ? 1 : 0; }).concat(0)) : 0; }
+  function dice(p, q) { return p.t !== 'b' && (/[pl]/.test(p.t) || p.n < 4 || p.s || p.w) ? Math.max.apply(null, p.x[2].map(function (s) { return s === q ? 2 : mismo(s, q) ? 1 : 0; }).concat(0)) : 0; }
   function parecido(x, w) { return x.indexOf(' ' + w + ' ') >= 0 || w.length > 2 && (x.indexOf(' ' + w + 's ') >= 0 || x.indexOf(' ' + w + 'es ') >= 0) ? 3 : x.indexOf(' ' + w) >= 0 ? 2 : w.length > 3 && x.indexOf(w) >= 0 ? 1 : 0; }
   function puntos(p, W, q) {
     prepara(p); p.q = dice(p, q); if (p.q) return 24 + p.q + 3 * W.length; var t = 0;   // es justo eso en español
@@ -28,11 +28,29 @@
     if (p.x[0].slice(0, q.length + 3) === ' ' + q + ' |' || p.x[0].indexOf('| ' + q + ' ') >= 0 && p.x[0].slice(-q.length - 3) === '| ' + q + ' ' || p.x[1] === ' ' + espanola(q) + ' ' || p.x[1] === ' ' + inglesa(q) + ' ') t += 20;   // es justo eso
     return t;
   }
+  /* «sonpani» es સોંપણી, que se lee «sopaṇi»: la nasal (el punto de encima) unos la escriben y otros no. Solo si suena justo así */
+  function sinNasal(s) { return s.replace(/n(?=[^aeiou ]|$)|m(?=[pb])/g, ''); }
+  function porNasal(q) {
+    var a = sinNasal(espanola(q)), b = sinNasal(inglesa(q)); if (a.length < 2 || q.length < 3) return [];
+    return T.map(function (p, i) { var s = sinNasal(prepara(p).x[1].trim()); p.q = 0; return { p: p, k: s === a || s === b ? 20 : 0, i: i, q: 0 }; }).filter(function (o) { return o.k; });
+  }
+  /* una letra de más, de menos o cambiada (dos, si es larga): «asignasion», «sompni» */
+  function dista(a, b, m) {
+    if (Math.abs(a.length - b.length) > m) return 9; var v = [], i, j; for (j = 0; j <= b.length; j++) v[j] = j;
+    for (i = 1; i <= a.length; i++) { var x = v[0], mn = v[0] = i; for (j = 1; j <= b.length; j++) { var y = v[j]; v[j] = Math.min(v[j] + 1, v[j - 1] + 1, x + (a[i - 1] === b[j - 1] ? 0 : 1)); x = y; mn = Math.min(mn, v[j]); } if (mn > m) return 9; }
+    return v[b.length];
+  }
+  function casi(q) {
+    if (q.length < 4) return []; var m = q.length > 6 ? 2 : 1, a = sinNasal(espanola(q)), b = sinNasal(inglesa(q));
+    return T.map(function (p, i) { if (p.t !== 'p' && !(p.t === 'f' && prepara(p).n < 4)) return { k: 0 }; prepara(p); var s = sinNasal(p.x[1].trim()), d = Math.min(dista(a, s, m), dista(b, s, m)); p.x[2].forEach(function (e) { d = Math.min(d, dista(q, e, m)); }); return { p: p, k: d <= m ? 10 - d : 0, i: i, q: 0, c: 1 }; })
+      .filter(function (o) { return o.k; }).sort(function (x, y) { return y.k - x.k || x.i - y.i; }).slice(0, 6);
+  }
   /* si no hay nada, lo más parecido: sin la terminación en español (reuniones → reunion, hablamos → habl) */
   function raiz(w) { return w.length > 5 ? w.replace(/(aciones|iciones|amente|mente|iendo|ando|amos|emos|imos|aron|ieron|ados|adas|idos|idas|ado|ada|ido|ida|es|as|os|ar|er|ir|an|en|a|o|s)$/, '') : w; }
+  function solo1(p) { return /musulman/.test(p.d) || /así lo dicen los (musulm|hind)/.test(p.e) ? 1 : 0; }   // lo que solo dice un grupo, después
   function busca(q) {
     var W = q.split(' ').filter(Boolean); if (!W.length) return [];
-    return T.map(function (p, i) { var k = puntos(p, W, q); return { p: p, k: k, i: i, q: p.q }; }).filter(function (o) { return o.k; }).sort(function (a, b) { return b.k - a.k || (a.p.t === 'b') - (b.p.t === 'b') || a.p.g.length - b.p.g.length || a.i - b.i; });
+    return T.map(function (p, i) { var k = puntos(p, W, q); return { p: p, k: k, i: i, q: p.q }; }).filter(function (o) { return o.k; }).sort(function (a, b) { return b.k - a.k || solo1(a.p) - solo1(b.p) || (a.p.t === 'b') - (b.p.t === 'b') || a.p.g.length - b.p.g.length || a.i - b.i; });
   }
   /* la palabra, marcada dentro de la frase: la que suena así, la que se escribió en gujarati o la que quiere decir eso */
   function tronco(g) { return g.replace(/[\u0abe-\u0acd\u0a81-\u0a83]+$/, ''); }
@@ -59,15 +77,17 @@
     if (!listo) return; var q = norm(caja.value); if (!q) return inicio();
     q = sinArt(q); if (/^como se dice ./.test(q) && !busca(q).length) q = sinArt(q.slice(13));   /* «la casa», «¿cómo se dice casa?» */
     Q = q; var W = q.split(' '), O = busca(q), cerca = false;
+    if (/^[a-z ]+$/.test(q) && !O.some(function (o) { return o.k >= 20; })) { var ON = porNasal(q), yaN = ON.map(function (o) { return o.p; }); O = ON.concat(O.filter(function (o) { return yaN.indexOf(o.p) < 0; })); }
     if (O.length < 5) {   // pocas o ninguna: también las de la misma raíz
       var W2 = W.map(raiz), q2 = W2.join(' '), ya = O.map(function (o) { return o.p; }), O2 = q2 === q ? [] : busca(q2).filter(function (o) { return ya.indexOf(o.p) < 0; });
       if (O2.length) { cerca = !O.length; O = O.concat(O2); W = W.concat(W2); }
     }
+    if (!O.length) { O = casi(q); cerca = !!O.length; }
     if (!O.length) {
       if (/[\u0a80-\u0aff]/.test(q) && R) { sal.innerHTML = '<p class="bu-nada">Todavía no tiene voz en la app, pero así se lee:</p><div class="bu-r bu-sola"><div class="bu-oye quieta"><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(caja.value.trim()) + '</span></span></div></div>'; return; }
       sal.innerHTML = '<p class="bu-nada">«' + E(caja.value.trim()) + '» todavía no tiene voz en la app. Prueba con otra parecida, o búscala en el traductor: te dice cómo se escribe y cómo suena.</p><a class="fl-b sec" href="https://gujaratitraining-production.up.railway.app/traductor">🌐 Abrir el traductor</a>'; return;
     }
-    O.forEach(function (o) { o.p.q = o.q; }); var esP = function (o) { return o.p.t === 'p' || o.q && o.p.t !== 'l' && (o.p.n < 4 || o.p.s); };   /* «derecha» es જમણી બાજુ: dos palabras que juntas dicen justo eso */
+    O.forEach(function (o) { o.p.q = o.q; }); var esP = function (o) { return o.p.t === 'p' || o.c || o.q && o.p.t !== 'l' && (o.p.n < 4 || o.p.s || o.p.w); };   /* «derecha» es જમણી બાજુ: dos palabras que juntas dicen justo eso */
     var pal = O.filter(esP), let_ = O.filter(function (o) { return o.p.t === 'l'; }), fr = O.filter(function (o) { return o.p.t !== 'l' && !esP(o); }), justo = pal.filter(function (o) { return o.k >= 20; }), buenas = pal.filter(function (o) { return o.k >= (q.length < 3 ? 3 : 2) * W.length; });
     if (buenas.length) pal = buenas; else if (q.length < 3) pal = [];
     var L = justo.slice(0, 6).map(function (o) { return tronco(norm(o.p.g)); }), h = '', clv = L.length ? '' : comun(fr), nP = Math.max(5, justo.length);   // las palabras que quieren decir eso: se marcan en las frases
@@ -110,7 +130,8 @@
   Promise.all([trae('data/flash/piezas.json'), trae('data/busca/mas.json')]).then(function (x) {
     var H = {}; x[1].h.forEach(function (a) { H[a] = 1; }); function otra(a) { return H[a] ? a.replace(/\/(audio_(?:alfa_)?)m_/, '/$1h_') : ''; }
     T = x[0].piezas.map(function (p) { return { g: p.g, e: p.e, a: p.a, t: p.t, d: x[0].fuentes[p.d], h: otra(p.a) || (p.h && !p.h.g ? p.h.a : '') }; }).concat(x[1].r.map(function (r) { return { g: r[0], e: r[1], a: r[2], t: r[4], d: x[1].f[r[3]], h: otra(r[2]) }; }));
-    T.forEach(function (p) { if (x[1].s && x[1].s[p.a]) p.s = x[1].s[p.a]; });   // otras maneras de pedirla en español (recursos/busca/alias.txt)
+    T.forEach(function (p) { if (x[1].s && x[1].s[p.a]) p.s = x[1].s[p.a]; if (/^Palabras comunes/.test(p.d)) p.w = 1; });   // w: es el nombre de algo, tenga las palabras que tenga («reunión de entre semana»)
+      // otras maneras de pedirla en español (recursos/busca/alias.txt)
     listo = true; pinta(); if (!caja.value) caja.focus();
     var i = 0; (function tanda() { var f = i + 150; for (; i < f && i < T.length; i++) prepara(T[i]); if (i < T.length) setTimeout(tanda, 16); })();   // por tandas, para que la primera búsqueda no espere
   }).catch(function () { sal.innerHTML = '<p class="bu-nada">No se pudo abrir el buscador. Revisa tu conexión y vuelve a entrar.</p>'; });

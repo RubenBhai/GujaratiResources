@@ -1,9 +1,9 @@
 {
  "entregas": [
   {
-   "v": 171,
+   "v": 172,
    "f": "2026-12-30",
-   "titulo": "Palabras de todos los días, con su voz",
+   "titulo": "Las palabras que más usamos, con su voz",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
@@ -12,12 +12,12 @@
    "general": [
     {
      "i": "🔎",
-     "q": "Busca una palabra y óyela: en español, como te suene o en gujarati. Ahora también están 324 palabras de todos los días: saludos, números, días, comida, familia, colores y verbos.",
+     "q": "Busca una palabra y óyela: en español, como te suene o en gujarati. Están las de todos los días y también las que más usamos en la congregación: siervo ministerial, precursor regular, reunión de entre semana, Conmemoración… Son más de 500.",
      "h": "busca.html"
     },
     {
      "i": "⚡",
-     "q": "Esas palabras de todos los días también están en «Lección flash», por temas: escoges hasta siete y te arma la clase.",
+     "q": "Esas palabras también están en «Lección flash», por temas: escoges hasta siete y te arma la clase.",
      "h": "flash.html"
     },
     {

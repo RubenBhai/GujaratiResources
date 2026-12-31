@@ -48,8 +48,8 @@
     },
     {
       "url": "busca.js",
-      "lastModified": 1798677565990,
-      "size": 14855
+      "lastModified": 1798680860481,
+      "size": 17117
     },
     {
       "url": "cache_admin.html",
@@ -1353,8 +1353,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798678708855,
-      "size": 17659
+      "lastModified": 1798680860486,
+      "size": 17707
     },
     {
       "url": "data/petalos.js",
@@ -1368,8 +1368,8 @@
     },
     {
       "url": "data/recorrido.json",
-      "lastModified": 1798678708862,
-      "size": 48045
+      "lastModified": 1798680860487,
+      "size": 48268
     },
     {
       "url": "data/sello.js",
@@ -1413,12 +1413,12 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798677565993,
+      "lastModified": 1798680860483,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798677565994,
+      "lastModified": 1798680860484,
       "size": 150789
     },
     {
@@ -1428,8 +1428,8 @@
     },
     {
       "url": "data/flash/piezas.json",
-      "lastModified": 1798677565992,
-      "size": 394302
+      "lastModified": 1798680860482,
+      "size": 420814
     },
     {
       "url": "data/lectura/etapas.json",
