@@ -1,8 +1,20 @@
 {
- "v": 173,
+ "v": 174,
  "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
+  {
+   "id": "citas",
+   "t": "Citas de la Biblia",
+   "s": "Reconócelas cuando las dice el discursante",
+   "nuevo": 174,
+   "img": "cap_citas",
+   "ancho": 1,
+   "l": [
+    "citas1"
+   ],
+   "dur": 29
+  },
   {
    "id": "busca",
    "t": "Busca una palabra y óyela",
@@ -957,6 +969,66 @@
     "h": "https://gujaratitraining-production.up.railway.app/traductor"
    },
    "para": "Para traducir"
+  },
+  {
+   "id": "citas1",
+   "t": "Citas de la Biblia",
+   "audio": "audios/recorrido/citas1.mp3",
+   "dur": 28.89,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Te ha pasado? El discursante dice la cita, y cuando la encuentras… ¡ya la leyó! Ahora puedes entrenar el oído.",
+     "ini": 0.25,
+     "fin": 8.01,
+     "img": "cit1"
+    },
+    {
+     "q": "G",
+     "t": "ચાલો આપણે ગલાતીઓનો પહેલો અધ્યાય અને આઠમી કલમ વાંચીએ.",
+     "ini": 8.31,
+     "fin": 12.02,
+     "img": "cit2",
+     "foco": [
+      2.6,
+      26.7,
+      94.9,
+      28.4
+     ]
+    },
+    {
+     "q": "T",
+     "t": "¿Qué cita dijo? Tú encuentras el libro, el capítulo y el versículo.",
+     "ini": 12.32,
+     "fin": 16.85,
+     "img": "cit2",
+     "foco": [
+      2.6,
+      26.7,
+      94.9,
+      28.4
+     ]
+    },
+    {
+     "q": "L",
+     "t": "¡Gálatas uno ocho! Empiezas solo con el libro, y subes hasta reconocerla como en un discurso.",
+     "ini": 17.23,
+     "fin": 24.08,
+     "img": "cit3"
+    },
+    {
+     "q": "T",
+     "t": "Y también puedes armar cualquier cita, y oír cómo se dice.",
+     "ini": 24.46,
+     "fin": 28.39,
+     "img": "cit4"
+    }
+   ],
+   "abrir": {
+    "t": "Reconocer citas",
+    "h": "citas.html"
+   },
+   "para": "Para la reunión"
   },
   {
    "id": "busca1",

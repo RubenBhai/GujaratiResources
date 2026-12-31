@@ -69,7 +69,7 @@
       (p.e ? '<span class="fl-es">' + (sola ? E(p.e) + otra1(p) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + '</div>';
   }
   /* los temas (recursos/flash/comunes.txt): completos, en su orden y, si quiere, todos seguidos. Rubén, 30-dic, 21:03: los números del 1 al 100, los ordinales y los libros de la Biblia */
-  var TEMAS = [], PRIMERO = ['Los números del 1 al 100', 'Los ordinales', 'Los libros de la Biblia'], NOTA = { 'Los ordinales': 'La terminación cambia con la palabra, como «quinto» y «quinta». Mira los tres últimos.', 'Los libros de la Biblia': 'A los que llevan número se les dice «primero», «segundo» o «tercero».' };
+  var TEMAS = [], PRIMERO = ['Los números del 1 al 100', 'Los ordinales', 'Los libros de la Biblia'], NOTA = { 'Los ordinales': 'La terminación cambia con la palabra, como «quinto» y «quinta». Mira los tres últimos.', 'Los libros de la Biblia': 'A los que llevan número se les dice «primero», «segundo» o «tercero». <a href="citas.html">📖 Practica las citas</a>' };
   function sl(t) { return norm(t).replace(/ /g, '-'); }
   function chipsT(L) { return '<div class="bu-ej">' + L.map(function (x) { return '<button type="button" data-t="' + sl(x[0]) + '">' + E(x[0]) + '</button>'; }).join('') + '</div>'; }
   function tema(x) {

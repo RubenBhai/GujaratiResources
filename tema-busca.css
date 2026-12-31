@@ -8,3 +8,4 @@
 .bu-ej{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.bu-ej button{min-height:46px;padding:6px 16px;border-radius:50px;border:1px solid var(--border);background:var(--surface);cursor:pointer}.bu-nada{color:var(--ink-soft);margin:6px 0 14px}.bu-letra{font-size:1.02rem;color:#E9BE79}
 .bu .fl-es i{color:var(--ink-soft);font-style:normal}
 .bu-tema h2{margin:14px 0 8px}.bu-tema .fl-b{margin:0}.bu #seguido{position:sticky;top:76px;z-index:3;width:100%;margin:0 0 12px;box-shadow:0 0 0 6px var(--bg,#2C2420)}#seguido~.bu-r small{display:none}
+.bu-tema .bu-nada a{color:#F0C064}
