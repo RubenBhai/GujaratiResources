@@ -1438,12 +1438,12 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798699537400,
+      "lastModified": 1798723629449,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798699537400,
+      "lastModified": 1798723629450,
       "size": 150789
     },
     {
@@ -1453,8 +1453,8 @@
     },
     {
       "url": "data/flash/piezas.json",
-      "lastModified": 1798699537399,
-      "size": 492597
+      "lastModified": 1798723629448,
+      "size": 492861
     },
     {
       "url": "data/lectura/etapas.json",
