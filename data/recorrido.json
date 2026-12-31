@@ -1,8 +1,21 @@
 {
- "v": 179,
+ "v": 180,
  "f": "2026-12-31",
  "titulo": "Todo lo nuevo",
  "caps": [
+  {
+   "id": "cuentos",
+   "t": "Cuentos para jugar",
+   "s": "El ratón de siete colas, ¡y tu voz en la película!",
+   "nuevo": 180,
+   "img": "cap_cuentos",
+   "ancho": 1,
+   "l": [
+    "cuento1",
+    "cuento2"
+   ],
+   "dur": 44
+  },
   {
    "id": "busca",
    "t": "Busca una palabra y óyela",
@@ -970,6 +983,88 @@
     "h": "https://gujaratitraining-production.up.railway.app/traductor"
    },
    "para": "Para traducir"
+  },
+  {
+   "id": "cuento1",
+   "t": "Cuentos para jugar",
+   "audio": "audios/recorrido/cuento1.mp3",
+   "dur": 28.45,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¡Esto es nuevo, y es pura diversión! Ahora hay cuentos animados, en gujarati.",
+     "ini": 0.25,
+     "fin": 6.08,
+     "img": "cue1"
+    },
+    {
+     "q": "T",
+     "t": "El primero es el de un ratoncito que tiene siete colas. ¡Siete!",
+     "ini": 6.46,
+     "fin": 11.26,
+     "img": "cue2"
+    },
+    {
+     "q": "G",
+     "t": "સાત પૂંછડી છે, ભાઈ, સાત પૂંછડી છે!",
+     "ini": 11.56,
+     "fin": 14.73,
+     "img": "cue3"
+    },
+    {
+     "q": "L",
+     "t": "Eso le cantan los niños: «¡Hay siete colas, hermano!». Primero ves la película… y después, ¡juegas con ella!",
+     "ini": 15.03,
+     "fin": 22.62,
+     "img": "cue4"
+    },
+    {
+     "q": "T",
+     "t": "Cuentas las colas de oído. Y descubres cuándo la coneja dice una mentira.",
+     "ini": 23.0,
+     "fin": 27.95,
+     "img": "cue5"
+    }
+   ],
+   "abrir": {
+    "t": "Ver el cuento",
+    "h": "cuentos.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "cuento2",
+   "t": "Tu voz en la película",
+   "audio": "audios/recorrido/cuento2.mp3",
+   "dur": 15.28,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¿Quieres salir en la película? Escoge un personaje, y di sus frases con tu voz.",
+     "ini": 0.25,
+     "fin": 4.88,
+     "img": "cue6"
+    },
+    {
+     "q": "T",
+     "t": "Después la ves completa… ¡y el que habla eres tú!",
+     "ini": 5.26,
+     "fin": 8.55,
+     "img": "cue7"
+    },
+    {
+     "q": "L",
+     "t": "¿Y si quieres otra historia? ¡Cámbiala! Nueve colas, de colores, y con mangos.",
+     "ini": 8.93,
+     "fin": 14.78,
+     "img": "cue8"
+    }
+   ],
+   "abrir": {
+    "t": "Poner mi voz",
+    "h": "cuentos.html"
+   },
+   "para": "Para divertirte"
   },
   {
    "id": "citas1",

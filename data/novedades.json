@@ -1,15 +1,20 @@
 {
  "entregas": [
   {
-   "v": 179,
+   "v": 180,
    "f": "2026-12-31",
-   "titulo": "Copia la palabra en gujarati",
+   "titulo": "Cuentos para jugar",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🎭",
+     "q": "Nuevo: «Cuentos para jugar». El primero es el del ratón de siete colas. Ves la película, cuentas las colas de oído, atrapas a la coneja cuando dice una mentira, le cambias la historia… ¡y sales tú, con tu voz!",
+     "h": "cuentos.html"
+    },
     {
      "i": "📋",
      "q": "En «Busca una palabra y óyela», toca 📋 y copias la palabra en gujarati, para pegarla en un mensaje. También sirve con las frases y las citas.",

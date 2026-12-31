@@ -1,0 +1,8 @@
+/* tema-cuentos.css (Claude, 31-dic-2026): el menú de los cuentos animados. Va después de tema-pfd.css; aquí todo empieza por cu-. */
+#app h1{text-wrap:balance}.cu-lista{display:grid;gap:18px;max-width:560px}
+.cu{display:block;border-radius:22px;overflow:hidden;background:#123c40;color:#FFF3DC;text-decoration:none;border:5px solid #c4462f;box-shadow:0 0 0 3px #ffc23d}
+.cu:focus-visible{outline:3px solid #fff;outline-offset:5px}.cu img{display:block;width:100%;height:auto;aspect-ratio:900/640;object-fit:cover;background:#e9d6b8}
+.cu-tx{display:grid;gap:2px;padding:14px 18px 18px}.cu-gu{font:800 1.75rem/1.2 "Baloo Bhai 2","Noto Serif Gujarati",sans-serif;color:#ffc23d}.cu-su{color:#f7a8a0}.cu-es{font-size:1.25rem}
+.cu-d{margin-top:6px;line-height:1.4}.cu-p{color:#bfdad4;font-size:.95rem;margin-top:4px}.cu-ir{margin-top:14px;justify-self:start;background:#ffc23d;color:#2c1810;font-weight:700;font-size:1.1rem;border-radius:50px;padding:12px 24px}
+.cu-telon{height:120px;border-radius:18px;display:grid;place-items:center;border:5px solid #7c1c2a;background:repeating-linear-gradient(90deg,#7c1c2a 0,#cf4147 18px,#8f2430 38px,#7c1c2a 40px)}
+.cu-telon span{background:#2C2420;color:#E8D9C0;border-radius:50px;padding:8px 18px;font-weight:600}

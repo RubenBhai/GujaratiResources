@@ -123,8 +123,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798685440314,
-      "size": 39722
+      "lastModified": 1798742608833,
+      "size": 39857
     },
     {
       "url": "contenido.js",
@@ -155,6 +155,26 @@
       "url": "cualva.js",
       "lastModified": 1797889079185,
       "size": 15234
+    },
+    {
+      "url": "cuento_01.html",
+      "lastModified": 1798742608788,
+      "size": 7825
+    },
+    {
+      "url": "cuento_01.js",
+      "lastModified": 1798742608789,
+      "size": 25848
+    },
+    {
+      "url": "cuentos.html",
+      "lastModified": 1798742608790,
+      "size": 1435
+    },
+    {
+      "url": "cuentos.js",
+      "lastModified": 1798742608791,
+      "size": 1399
     },
     {
       "url": "curiosos.html",
@@ -822,6 +842,11 @@
       "size": 20164
     },
     {
+      "url": "teatro.js",
+      "lastModified": 1798742608830,
+      "size": 18709
+    },
+    {
       "url": "tema-amigable_2.css",
       "lastModified": 1794604187604,
       "size": 13311
@@ -915,6 +940,16 @@
       "url": "tema-cualva.css",
       "lastModified": 1797889079190,
       "size": 3886
+    },
+    {
+      "url": "tema-cuento.css",
+      "lastModified": 1798742608831,
+      "size": 6680
+    },
+    {
+      "url": "tema-cuentos.css",
+      "lastModified": 1798742608832,
+      "size": 1254
     },
     {
       "url": "tema-dictado.css",
@@ -1378,8 +1413,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798739321111,
-      "size": 19711
+      "lastModified": 1798742608841,
+      "size": 19994
     },
     {
       "url": "data/petalos.js",
@@ -1393,8 +1428,8 @@
     },
     {
       "url": "data/recorrido.json",
-      "lastModified": 1798739321112,
-      "size": 52244
+      "lastModified": 1798742608842,
+      "size": 54382
     },
     {
       "url": "data/sello.js",
@@ -1438,12 +1473,12 @@
     },
     {
       "url": "data/guia/banco.json",
-      "lastModified": 1798739321109,
+      "lastModified": 1798742608838,
       "size": 173653
     },
     {
       "url": "data/guia/catalogo.json",
-      "lastModified": 1798739321110,
+      "lastModified": 1798742608839,
       "size": 150789
     },
     {
@@ -1453,8 +1488,8 @@
     },
     {
       "url": "data/flash/piezas.json",
-      "lastModified": 1798723629448,
-      "size": 492861
+      "lastModified": 1798742608836,
+      "size": 492973
     },
     {
       "url": "data/lectura/etapas.json",

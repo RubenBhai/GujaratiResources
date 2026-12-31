@@ -1,0 +1,45 @@
+/* tema-cuento.css (Claude, 31-dic-2026): el teatrillo de los cuentos animados. En el teléfono, el escenario arriba y los botones abajo, sin tener que bajar; en pantalla ancha, uno al lado del otro. */
+:root{color-scheme:dark;--al:40;--re:48px;--noche:#123c40;--puerta:#1d565b;--claro:#2c7177;--crema:#fff3dc;--mango:#ffc23d;--rosa:#f7a8a0;--tinta:#2c1810;--teja:#c4462f}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}img{max-width:100%}
+html,body{height:100%}
+body{margin:0;background:var(--noche);color:var(--crema);font:16px/1.45 "Mukta Vaani","Noto Sans Gujarati",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{min-height:100%;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;gap:12px;padding-block:12px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,.gu,button{font-family:"Baloo Bhai 2","Noto Sans Gujarati",sans-serif}
+.arriba{display:flex;justify-content:space-between;width:100%}.arriba a{color:var(--crema);text-decoration:none;font-weight:600;padding:9px 16px;border:2px solid var(--claro);border-radius:50px;min-height:44px;display:grid;place-items:center}
+#marco{position:relative;width:min(100%,max(var(--al)*1vh,205px),520px);width:min(100%,max(var(--al)*1dvh,205px),520px);aspect-ratio:3/4;border-radius:20px;overflow:hidden;border:6px solid var(--teja);box-shadow:0 0 0 3px var(--mango),0 14px 30px rgba(0,0,0,.35);background:#e9d6b8}
+#cv{display:block;width:100%;height:100%;touch-action:manipulation}
+#aro{--p:1;position:absolute;right:12px;top:12px;width:58px;height:58px;border-radius:50%;background:conic-gradient(var(--mango) calc(var(--p)*360deg),rgba(18,60,64,.55) 0);display:grid;place-items:center}
+#aro.graba svg{color:#fff;background:#c4462f}#aro svg{width:42px;height:42px;padding:9px;border-radius:50%;background:var(--noche);color:var(--mango)}
+#lado{width:100%;max-width:560px;align-self:center;display:grid;gap:12px;align-content:start}
+h1{font-size:clamp(30px,7.6vw,40px);line-height:1.08;margin:0;font-weight:800;color:var(--mango);text-wrap:balance}
+h2{font-size:26px;line-height:1.1;margin:0;font-weight:800;color:var(--mango)}
+p{margin:0}.suena{color:var(--rosa)}.chica{font-size:15px;color:#cfe3dd}
+button{font-size:18px;font-weight:700;line-height:1.15;border:0;border-radius:16px;padding:10px 16px;min-height:48px;cursor:pointer;background:var(--claro);color:var(--crema);box-shadow:0 4px 0 rgba(0,0,0,.28);touch-action:manipulation}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.28)}button:disabled{opacity:.5;cursor:default}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.fuerte{background:var(--mango);color:var(--tinta)}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.menu button{display:flex;align-items:center;gap:10px;text-align:left;padding:6px 12px 6px 8px;min-height:68px}
+.menu img{width:50px;height:56px;object-fit:contain;flex:none}.menu .fuerte{grid-column:1/-1;font-size:22px;min-height:76px}.menu .fuerte img{width:62px;height:66px}
+#frase{min-height:112px;border-radius:18px;padding:10px 16px 12px;background:var(--puerta);width:100%;text-align:center}
+#frase.tuya{background:var(--mango);color:var(--tinta)}#frase.tuya .suena,#frase.tuya #quien,#frase.tuya #es{color:#6b2a16}
+#quien{font-size:14px;color:#a9d0c8;min-height:20px}#gu{font-size:clamp(24px,6.6vw,31px);line-height:1.2;font-weight:700;min-height:1.2em}#su{font-size:17px;min-height:1.4em}#es{display:none;font-size:16px;color:#e4efe9;min-height:1.4em}.es #es{display:block}
+.fila{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.fila button{flex:1 1 auto}.icono{flex:0 0 auto!important;width:56px;display:grid;place-items:center;padding:0}.icono svg{width:26px;height:26px}
+#pausa .d{display:none}#pausa.en .d{display:block}#pausa.en .p{display:none}
+#puntos{display:flex;gap:0;justify-content:center}#puntos button{width:32px;min-height:36px;padding:0;background:none;box-shadow:none;display:grid;place-items:center}
+#puntos button::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--claro)}#puntos .ya::before{background:var(--rosa)}#puntos .va::before{background:var(--mango);width:18px;height:18px}
+#barra{display:flex;justify-content:space-between;gap:10px;width:100%}#barra button{min-height:44px;font-size:16px;padding:8px 14px;box-shadow:none;background:none;border:2px solid var(--claro)}#barra [aria-pressed=true]{background:var(--crema);color:var(--tinta);border-color:var(--crema)}
+#estrellas{display:flex;gap:7px;justify-content:center}#estrellas i{width:20px;height:20px;border-radius:50%;background:var(--claro)}#estrellas .si{background:var(--mango)}#estrellas .no{background:var(--rosa)}#estrellas .va{outline:3px solid var(--crema);outline-offset:1px}
+.sino{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sino button{min-height:84px;font-size:32px;color:#fff}.sino small{display:block;font:15px "Mukta Vaani",sans-serif}.sino [data-r=si]{background:#2f8a4e}.sino [data-r=no]{background:var(--teja)}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.chips.tres{grid-template-columns:repeat(3,minmax(0,1fr))}
+.chips button{padding:8px 4px;min-height:60px;box-shadow:none;border:3px solid transparent;display:grid;place-items:center}.chips small{display:block;font:14px "Mukta Vaani",sans-serif;color:var(--rosa)}.chips img{height:44px}
+.chips [aria-pressed=true]{border-color:var(--mango);background:var(--puerta)}.muestra{width:56px;height:16px;border-radius:9px}
+.privado{font-size:15px;color:#cfe3dd}
+.papeles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.papeles button{display:grid;justify-items:center;gap:4px;padding:8px 4px}.papeles img{height:84px;width:100%;object-fit:contain}
+section{display:grid;gap:12px}#res{text-align:center}#res-n{font:800 56px/1 "Baloo Bhai 2",sans-serif;color:var(--mango)}
+[data-v=inicio]{--al:35;--re:120px}[data-v=cine]{--al:39}[data-v=cambia]{--al:33}[data-v=cambia] .chips button{min-height:52px;padding:4px}[data-v=cambia] #quien{display:none}[data-v=cambia] #frase{min-height:88px}
+@media(max-height:700px){body{--al:32!important}#frase{min-height:96px;padding-block:6px}.sino button{min-height:64px}#gu{font-size:23px}}
+@media(min-width:760px){.arriba{grid-column:1/-1}main{grid-template-columns:auto minmax(300px,460px);justify-content:center;align-content:center;gap:clamp(20px,4vw,48px)}#marco{width:min(48vw,calc((100vh - var(--re))*.75),640px)}h1{font-size:44px}}
+@media(prefers-reduced-motion:reduce){button:active{transform:none}}
