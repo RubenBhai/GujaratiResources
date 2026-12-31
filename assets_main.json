@@ -67,6 +67,21 @@
       "size": 747
     },
     {
+      "url": "cancion.js",
+      "lastModified": 1798756711712,
+      "size": 15454
+    },
+    {
+      "url": "cancion_01.html",
+      "lastModified": 1798756711713,
+      "size": 5479
+    },
+    {
+      "url": "cancion_01.js",
+      "lastModified": 1798756711713,
+      "size": 4830
+    },
+    {
       "url": "cantar_jw.html",
       "lastModified": 1798405003148,
       "size": 3258
@@ -108,8 +123,8 @@
     },
     {
       "url": "como_suena.js",
-      "lastModified": 1798632821277,
-      "size": 9520
+      "lastModified": 1798756711722,
+      "size": 9696
     },
     {
       "url": "compone.html",
@@ -158,8 +173,8 @@
     },
     {
       "url": "cuento_01.html",
-      "lastModified": 1798746039331,
-      "size": 9177
+      "lastModified": 1798756711723,
+      "size": 9333
     },
     {
       "url": "cuento_01.js",
@@ -168,13 +183,13 @@
     },
     {
       "url": "cuentos.html",
-      "lastModified": 1798742608790,
-      "size": 1435
+      "lastModified": 1798756711724,
+      "size": 1419
     },
     {
       "url": "cuentos.js",
-      "lastModified": 1798746039332,
-      "size": 1521
+      "lastModified": 1798756711725,
+      "size": 1693
     },
     {
       "url": "curiosos.html",
@@ -298,8 +313,8 @@
     },
     {
       "url": "flash.js",
-      "lastModified": 1798698007379,
-      "size": 33729
+      "lastModified": 1798756711728,
+      "size": 34512
     },
     {
       "url": "frases.html",
@@ -813,8 +828,8 @@
     },
     {
       "url": "romanizar.js",
-      "lastModified": 1798632821342,
-      "size": 25333
+      "lastModified": 1798756711728,
+      "size": 26195
     },
     {
       "url": "seguir.js",
@@ -828,8 +843,8 @@
     },
     {
       "url": "suena.js",
-      "lastModified": 1798685440319,
-      "size": 26306
+      "lastModified": 1798756711729,
+      "size": 26521
     },
     {
       "url": "tarjetas.html",
@@ -892,6 +907,11 @@
       "size": 7590
     },
     {
+      "url": "tema-cancion.css",
+      "lastModified": 1798756711722,
+      "size": 2550
+    },
+    {
       "url": "tema-cantar-jw.css",
       "lastModified": 1798405003202,
       "size": 5450
@@ -943,13 +963,13 @@
     },
     {
       "url": "tema-cuento.css",
-      "lastModified": 1798746039343,
-      "size": 7978
+      "lastModified": 1798756711731,
+      "size": 8349
     },
     {
       "url": "tema-cuentos.css",
-      "lastModified": 1798746039344,
-      "size": 1348
+      "lastModified": 1798756711731,
+      "size": 1626
     },
     {
       "url": "tema-dictado.css",
@@ -1413,8 +1433,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798746039339,
-      "size": 20467
+      "lastModified": 1798756711725,
+      "size": 21180
     },
     {
       "url": "data/petalos.js",
@@ -1428,8 +1448,8 @@
     },
     {
       "url": "data/recorrido.json",
-      "lastModified": 1798746039340,
-      "size": 58686
+      "lastModified": 1798756711726,
+      "size": 61344
     },
     {
       "url": "data/sello.js",

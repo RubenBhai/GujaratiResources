@@ -7,3 +7,4 @@
 .cu-telon{height:120px;border-radius:18px;display:grid;place-items:center;border:5px solid #7c1c2a;background:repeating-linear-gradient(90deg,#7c1c2a 0,#cf4147 18px,#8f2430 38px,#7c1c2a 40px)}
 .cu-telon span{background:#2C2420;color:#E8D9C0;border-radius:50px;padding:8px 18px;font-weight:600}
 .cu-como{justify-self:center;color:#ffc23d;font-weight:600;font-size:1.1rem;padding:8px 14px}
+.cu-canta{display:grid;place-items:center;min-height:56px;background:#ffc23d;color:#2c1810;font:800 1.25rem/1.2 "Baloo Bhai 2","Source Sans 3",sans-serif;border-radius:50px;text-decoration:none;padding:8px 20px}.cu-canta:focus-visible{outline:3px solid #fff;outline-offset:3px}

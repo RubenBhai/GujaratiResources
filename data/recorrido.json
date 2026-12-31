@@ -1,8 +1,22 @@
 {
- "v": 181,
+ "v": 182,
  "f": "2026-12-31",
  "titulo": "Todo lo nuevo",
  "caps": [
+  {
+   "id": "canta",
+   "t": "Aprende cantando",
+   "s": "La canción del ratoncito, ¡y te toca cantar!",
+   "nuevo": 182,
+   "img": "cap_canta",
+   "ancho": 1,
+   "l": [
+    "canta1",
+    "canta2",
+    "canta3"
+   ],
+   "dur": 48
+  },
   {
    "id": "cuentos",
    "t": "Cuentos para jugar",
@@ -1021,7 +1035,7 @@
      "t": "Eso le cantan los niños: «¡Hay siete colas, hermano!». ¿Y cómo se juega? Te lo enseñamos, paso por paso.",
      "ini": 15.03,
      "fin": 22.29,
-     "img": "cu_portada"
+     "img": "cu_portada2"
     }
    ],
    "abrir": {
@@ -1277,6 +1291,124 @@
    "abrir": {
     "t": "Cambiar la historia",
     "h": "cuento_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "canta1",
+   "t": "Aprende cantando",
+   "audio": "audios/recorrido/canta1.mp3",
+   "dur": 18.99,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "¡Y ahora también se aprende cantando! El ratoncito ya tiene su propia canción.",
+     "ini": 0.25,
+     "fin": 5.46,
+     "img": "ca_portada"
+    },
+    {
+     "q": "G",
+     "t": "સાત પૂંછડી છે, ભાઈ, સાત પૂંછડી છે!",
+     "ini": 5.76,
+     "fin": 10.51,
+     "img": "ca_coro"
+    },
+    {
+     "q": "T",
+     "t": "Toca «Mírala», y la letra se enciende, palabra por palabra. Y en «Ensáyala», la practicas línea por línea.",
+     "ini": 10.81,
+     "fin": 18.49,
+     "img": "ca_portada",
+     "foco": [
+      2.6,
+      74.4,
+      94.7,
+      9.8
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Oír la canción",
+    "h": "cancion_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "canta2",
+   "t": "¡Te toca cantar!",
+   "audio": "audios/recorrido/canta2.mp3",
+   "dur": 14.92,
+   "lineas": [
+    {
+     "q": "L",
+     "t": "Luego toca «¡Te toca cantar!». El ratoncito canta un pedacito, y se calla. La música sigue… ¡y cantas tú!",
+     "ini": 0.25,
+     "fin": 9.11,
+     "img": "ca_toca",
+     "foco": [
+      2.6,
+      68.5,
+      94.7,
+      19.3
+     ]
+    },
+    {
+     "q": "T",
+     "t": "Te graba mientras cantas. Y al final la oyes completa, ¡con tu voz!",
+     "ini": 9.49,
+     "fin": 14.42,
+     "img": "ca_fin",
+     "foco": [
+      2.6,
+      72.5,
+      94.7,
+      9.5
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Cantar",
+    "h": "cancion_01.html"
+   },
+   "para": "Para divertirte"
+  },
+  {
+   "id": "canta3",
+   "t": "Atrapa las palabras",
+   "audio": "audios/recorrido/canta3.mp3",
+   "dur": 13.81,
+   "lineas": [
+    {
+     "q": "T",
+     "t": "¿Qué tal tu oído? En «Atrapa las palabras» suena la canción, y tú tocas el dibujo cuando oyes su palabra.",
+     "ini": 0.25,
+     "fin": 7.12,
+     "img": "ca_atrapa",
+     "foco": [
+      2.6,
+      64.7,
+      94.7,
+      23.2
+     ]
+    },
+    {
+     "q": "L",
+     "t": "Y cuando cuenta del uno al siete, tú tocas al ritmo. ¡Cada número le saca una cola!",
+     "ini": 7.5,
+     "fin": 13.31,
+     "img": "ca_ritmo",
+     "foco": [
+      2.6,
+      64.7,
+      94.7,
+      23.2
+     ]
+    }
+   ],
+   "abrir": {
+    "t": "Jugar",
+    "h": "cancion_01.html"
    },
    "para": "Para divertirte"
   },

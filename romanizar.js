@@ -108,7 +108,11 @@
   /* El habla rápida, con lo que Rubén aceptó y rechazó en las 50 oraciones (27-dic). Al principio de la palabra la હ y la વ nunca se omiten.
      હ  «a» corta + હે → e: bajen → ben, rajevāno → revāno, kajevāṫi → kevāṫi (no en સહેલો); કહ્યું kaiu; નહિ nai, બહુ bau, સહન saan.  En las demás se queda: rajio, saji, chāje
      ય  consonante sin vocal abierta y ય: gaiā → guiā, ṫaio → ṫio, daiā → diā
-     વ  la de llamvā → llamuā (trasCons) y la de કરવામાં → karāmā, કરવાનું → karānu */
+     વ  la de llamvā → llamuā (trasCons) y la de કરવામાં → karāmā, કરવાનું → karānu
+     વ  muda (Rubén, 31-dic, 14:47): tras una consonante sin vocal, «en muchas palabras la v es muda y la vocal se le asigna a la consonante anterior»: યાદ રાખવું rāk̇vu → rāk̇u.
+        No en todas: solo en las que él oyó (VA_MUDA; el comienzo hasta la વ). Se pillan cada lunes en las palabras del tip, con va_muda.js; las que dijo que no, en VA_SUENA. */
+  var VA_MUDA = ['રાખવ'], VA_SUENA = ['કરવ', 'પાડવ', 'કાઢવ', 'મળવ', 'વાંચવ'];   // «Esas 5 no las cambies» (Rubén, 31-dic, 14:56)
+  function vaMuda(w) { return VA_MUDA.some(function (k) { return w.indexOf(k) === 0 && /^(ું|ુ|ો|ી)$/.test(w.slice(k.length)); }); }
   function acelerar(P, w) {
     var Q = P.slice(), i;
     for (i = 1; i < Q.length; i++) {
@@ -119,6 +123,7 @@
         else if (/^(કહ|નહ[િી]|બહુ|સહન)/.test(w) && !b.larga) { Q.splice(i, 1); if (Q[i].x === 'y') i++; i--; }
       } else if (p.x === 'y' && a.t === 'v' && a.x === 'a' && !a.larga && i > 1 && Q[i - 2].t === 'c' && b && b.t === 'v' && (b.x !== 'a' || b.larga)) { Q.splice(i - 1, 1); i--; }
       else if (p.x === 'v' && a.x === 'r' && b && b.larga && i + 2 < Q.length && /^કરવા/.test(w)) { Q.splice(i, 1); i--; }
+      else if (p.x === 'v' && a.t === 'c' && b && b.t === 'v' && vaMuda(w)) { Q.splice(i, 1); i--; }
     }
     return Q;
   }
@@ -224,6 +229,6 @@
   }
   /* Una letra, una sílaba o una unión sola, como se lee en las pantallas de letras: હ ja, છ ċha, કા kā (30-dic-2026, Rubén: «que quede igual al resto del curso») */
   frase.letra = function (g) { return frase(g).replace(/[.]$/, '').toLowerCase(); };
-  frase.palabra = function (w) { return marca(palabra(w)); }; frase.otra = function (w) { return marca(otra(w)); }; frase.rapida = function (w) { return marca(rapida(w)); }; frase.rapidas = function (t) { return rapidas(t).map(function (p) { return p.map(marca); }); }; frase.juntas = juntas; frase.reglas = function (w) { return marca(reglas(limpia(w))); }; frase.PALABRAS = PALABRAS; frase.RAICES = RAICES; frase.version = 1;
+  frase.palabra = function (w) { return marca(palabra(w)); }; frase.otra = function (w) { return marca(otra(w)); }; frase.rapida = function (w) { return marca(rapida(w)); }; frase.rapidas = function (t) { return rapidas(t).map(function (p) { return p.map(marca); }); }; frase.juntas = juntas; frase.reglas = function (w) { return marca(reglas(limpia(w))); }; frase.PALABRAS = PALABRAS; frase.VA_MUDA = VA_MUDA; frase.VA_SUENA = VA_SUENA; frase.RAICES = RAICES; frase.version = 1;
   return frase;
 });

@@ -86,7 +86,7 @@
   }
   function crear(modo, t) {
     var s = D.createElement('span'), r = R(t).replace(/\s*…\s*$/, '…'); s.className = 'suena suena-' + modo; s.lang = 'gu-Latn'; s.setAttribute('data-de', t);
-    if (modo === 'i' || modo === 'c') { r = r.replace(/[.]$/, ''); if (!/[.?!]/.test(t)) r = min(r, t); s.textContent = '(' + r + (modo === 'c' ? dos(t) + (rapido(t) && /^[^ ]+$/.test(t) ? ' · rápido: ' + rapido(t) : '') : '') + ')'; }
+    if (modo === 'i' || modo === 'c') { r = r.replace(/[.]$/, ''); if (!/[.?!]/.test(t)) r = min(r, t); var q2 = t.split(' ').length < 4 && (modo === 'c' || PAG === 'tip') ? rapido(t) : ''; s.textContent = '(' + r + (modo === 'c' ? dos(t) : '') + (q2 ? ' · rápido: ' + q2 : '') + ')'; }   // en el buscador y en las palabras del tip, también cómo queda al hablar rápido (Rubén, 31-dic, 14:47: «la pillamos en las palabras del tip de la semana»)
     else { s.innerHTML = '(<small>suena como:</small> <b></b>)'; s.lastElementChild.textContent = (!/[.?!,]/.test(t) && t.split(' ').length < 3 ? min(r, t) : r) + dos(t); var q = rapido(t); if (q) { var e = D.createElement('span'); e.className = 'suena-r'; e.innerHTML = ' · <small>rápido:</small> <i></i>'; e.lastElementChild.textContent = q; s.lastElementChild.after(e); } }
     return s;
   }

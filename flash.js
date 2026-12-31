@@ -141,9 +141,10 @@
 
   /* ---------- las clases ya armadas: el tip y las tarjetas de la semana ---------- */
   function abreLista() {
-    var L = LISTAS[CUAL]; if (!L) return null; var c = UNA ? L.c.filter(function (x) { return x.i === UNA; }) : [];
+    var L = LISTAS[CUAL] || previos().filter(function (x) { return 'tip-' + x.id === CUAL; })[0]; if (!L || !L.c) return null; var c = UNA ? L.c.filter(function (x) { return x.i === UNA; }) : [];
     return c.length ? { t: c[0].n, s: 'Tarjetas de la semana, en clases cortas.', c: c, sola: true } : L;
   }
+  function previos() { return LISTAS.antes || []; }   // los tips de otras semanas (Rubén, 31-dic, 14:40: «¿se suman a la colección y no se pierden con el nuevo tip de la siguiente semana?»): ?lista=tip-2026-12-28
   function piezas(c) { return c.p.map(function (i) { return POR[i]; }).filter(Boolean); }
   function nombre(c, toda) { return c.s ? (LISTA.sola && !toda ? '' : c.n + ' · ') + c.s : c.n; }
   function dichas(c) { return piezas(c).filter(function (p) { return p.ya; }).length; }
@@ -161,6 +162,8 @@
     if (medio && medio.i > 0 && medio.P.every(function (p) { return enLista(p.i); })) { var k = claseDe(medio.P); h += '<button type="button" class="fl-aviso" id="seguir"><b>▶ Seguir tu clase</b><span>' + (medio.repaso || k < 0 ? 'Repaso' : E(nombre(LISTA.c[k]))) + ' · vas por el ' + Math.round(100 * medio.i / medio.S.length) + ' %</span></button>'; }
     if (pend.length) h += '<button type="button" class="fl-aviso" id="repasar"><b>🔁 Repasar lo que ya practicaste</b><span>' + (pend.length === 1 ? 'Te espera 1 pieza' : 'Te esperan ' + pend.length + ' piezas' + (pend.length > MAX ? '; van de ' + MAX + ' en ' + MAX : '')) + '</span></button>';
     h += '<div class="fl-clases">' + LISTA.c.map(function (c, i) { var t = c.s && !LISTA.sola && c.i !== antes ? '<h2>' + E(c.n) + '</h2>' : ''; antes = c.i; return t + botonClase(c, i); }).join('') + '</div>';
+    if (/^tip/.test(CUAL)) { var otros = previos().filter(function (x) { return 'tip-' + x.id !== CUAL; }).map(function (x) { return ['tip-' + x.id, x.d]; }); if (CUAL !== 'tip' && LISTAS.tip) otros.unshift(['tip', 'El de esta semana']);
+      if (otros.length) h += '<h2>' + (CUAL === 'tip' ? 'Semanas anteriores' : 'Otras semanas') + '</h2>' + otros.map(function (x) { return '<a class="fl-b sec fl-otra" href="flash.html?lista=' + E(x[0]) + '">' + E(x[1]) + '</a>'; }).join(''); }
     return h + fila(LISTA.sola ? '<a class="fl-b sec" href="flash.html?lista=' + E(CUAL) + '">Ver todas las tarjetas</a>' : '<a class="fl-b sec" href="flash.html">Escoger otras palabras y frases</a>');
   }
   function hechas() {   // en la pantalla de escoger, la entrada a las clases ya armadas

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Las siete colas, la canción · Piensa en Gujarati</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@500;700;800&family=Mukta+Vaani:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tema-cuento.css">
+<link rel="stylesheet" href="tema-cancion.css">
+</head>
+<body>
+<main>
+<nav id="arriba"><a href="cuento_01.html" id="atras" data-atras>← Atrás</a><button type="button" id="espanol" aria-pressed="true">Español</button><a href="contenido.html" aria-label="Inicio">🏠 Menú</a></nav>
+<div id="hueco"><div id="marco"><canvas id="cv" width="900" height="1200" role="img" aria-label="Teatrillo de la canción"></canvas></div></div>
+<div id="lado">
+<div id="frase" hidden><p id="quien"></p><p id="gu" class="gu" lang="gu"></p><p id="su" class="suena"></p><p id="es"></p></div>
+<section id="inicio">
+<div><h1 lang="gu">સાત પૂંછડી</h1><p class="suena" data-suena="સાત પૂંછડી"></p><p>Las siete colas, la canción</p></div>
+<div class="menu" id="menu">
+<button type="button" class="fuerte" data-ir="mira" disabled><img src="imagenes/cuentos/01/raton_gana.webp" alt=""><span>Mírala</span></button>
+<button type="button" data-ir="ensaya" disabled><img src="imagenes/cuentos/01/raton_feliz.webp" alt=""><span>Ensáyala<small>línea por línea</small></span></button>
+<button type="button" class="fuerte" data-ir="toca" disabled><img src="imagenes/cuentos/01/pajaro_a.webp" alt=""><span>¡Te toca cantar!</span></button>
+<button type="button" data-ir="atrapa" disabled><img src="imagenes/cuentos/01/keri.webp" alt=""><span>Atrapa las palabras</span></button></div>
+<p class="chica" id="carga" aria-live="polite">Preparando la canción…</p><p class="chica" id="como" hidden><a href="recorrido.html#canta1">¿Cómo se canta? Míralo aquí</a></p></section>
+<section id="antes" hidden><h2>¡Te toca cantar!</h2><p class="chica">El ratoncito canta un pedacito y se calla. La música sigue, ¡y cantas tú! Al final la oyes <b>con tu voz</b>. Con audífonos queda mejor.</p>
+<div class="fila"><button type="button" class="fuerte" data-turno="poco">Contestarle al ratoncito</button><button type="button" data-turno="toda">Cantarla toda yo</button></div>
+<p class="privado" id="graba-no">Tu voz se queda en este teléfono: no se guarda ni se le envía a nadie.</p><div id="graba-si" hidden><p class="privado">Ahora estás sin micrófono: cantas, pero no te grabo.</p><button type="button" id="graba-otra">Quiero grabar mi voz</button></div></section>
+<section id="canto" hidden>
+<div id="caja" hidden><div id="marca"><span id="pista">Toca el dibujo cuando oigas su palabra</span><span id="puntaje">0</span></div>
+<div id="caza"><button type="button" data-id="raton" aria-label="Ratón"><img src="imagenes/cuentos/01/raton_feliz.webp" alt=""></button><button type="button" data-id="cola" aria-label="Cola"><svg viewBox="0 0 90 70" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M10 60C40 66 62 52 58 34S34 14 40 24s30 6 40-14" stroke="#4b3029" stroke-width="15"/><path d="M10 60C40 66 62 52 58 34S34 14 40 24s30 6 40-14" stroke="#efaaa4" stroke-width="9"/></svg></button><button type="button" data-id="visita" aria-label="Invitados"><img src="imagenes/cuentos/01/inv3.webp" alt=""></button><button type="button" data-id="te" aria-label="Té"><img src="imagenes/cuentos/01/cha.webp" alt=""></button><button type="button" data-id="agua" aria-label="Agua"><img src="imagenes/cuentos/01/pani.webp" alt=""></button><button type="button" data-id="mango" aria-label="Mango"><img src="imagenes/cuentos/01/keri.webp" alt=""></button></div>
+<button type="button" class="fuerte" id="golpe" hidden><b lang="gu">…</b>¡Toca con cada número!</button></div>
+<div id="barra"><i></i></div>
+<div class="fila"><button type="button" id="pausa">Pausa</button></div></section>
+<section id="ensayo" hidden><div class="fila"><button type="button" class="icono" id="en-antes" aria-label="Línea anterior"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 5v14L6 12z"/></svg></button><button type="button" class="fuerte" id="en-oye">Oír otra vez</button><button type="button" class="icono" id="en-sigue" aria-label="Línea siguiente"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5v14l11-7z"/></svg></button></div><div class="fila"><button type="button" id="conmusica" aria-pressed="false">Con música</button><button type="button" data-ir="toca">¡Te toca cantar!</button></div></section>
+<section id="fin" hidden><p id="fin-n" hidden></p><h2 id="fin-t"></h2><button type="button" class="fuerte" id="fin-mia" data-ir="mia" hidden>▶ Oírla con tu voz</button><div class="fila"><button type="button" class="fuerte" id="fin-va" data-ir="toca"></button><button type="button" id="fin-otra" data-ir="mira">Otra vez</button></div><p class="privado" id="fin-p" hidden></p></section>
+</div></main>
+<script src="romanizar.js"></script>
+<script src="ultima_posicion.js"></script>
+<script src="micro.js"></script>
+<script src="teatro.js"></script>
+<script src="cancion.js"></script>
+<script src="cancion_01.js"></script>
+<script src="nav_atras.js"></script>
+</body>
+</html>

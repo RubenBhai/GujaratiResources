@@ -1,15 +1,35 @@
 {
  "entregas": [
   {
-   "v": 181,
+   "v": 182,
    "f": "2026-12-31",
-   "titulo": "Cuentos para jugar: las palabras, y cómo se juega",
+   "titulo": "Aprende cantando",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "🎵",
+     "q": "¡Ahora también se aprende cantando! El ratoncito tiene su canción: la miras mientras la letra se enciende, la ensayas línea por línea, y después te toca a ti. Al final la oyes con tu voz.",
+     "h": "cancion_01.html"
+    },
+    {
+     "i": "👂",
+     "q": "Y juegas con ella: suena la canción, y tocas el dibujo cuando oyes su palabra.",
+     "h": "cancion_01.html"
+    },
+    {
+     "i": "✨",
+     "q": "¿Cómo se canta? Lucía y Tomás te lo enseñan en un minuto.",
+     "h": "recorrido.html#canta1"
+    },
+    {
+     "i": "🗣️",
+     "q": "«Suena como» ahora también te dice cómo suena «recordar» cuando la gente habla rápido.",
+     "h": "como_suena.html"
+    },
     {
      "i": "🥭",
      "q": "En el cuento del ratón, empieza por «Aprende las palabras»: tocas el mango, la taza, el ratón… y oyes cómo se dicen. Son 39, y al final te pregunta. Además, «Atrás» y «Menú» ya están siempre a la mano.",

@@ -20,14 +20,15 @@ h1,h2,.gu,button,#arriba a{font-family:"Baloo Bhai 2","Noto Sans Gujarati",sans-
 section{display:grid;gap:10px}
 h1{font-size:clamp(25px,7vw,38px);line-height:1.1;margin:0;font-weight:800;color:var(--mango);text-wrap:balance}
 h2{font-size:26px;line-height:1.1;margin:0;font-weight:800;color:var(--mango)}
-p{margin:0}.suena{color:var(--rosa)}.chica{font-size:15px;color:#cfe3dd}.chica a{color:var(--mango)}#como{text-align:center}#como a{display:inline-block;padding:3px 10px}.privado{font-size:15px;color:#cfe3dd}
+p{margin:0}.suena{color:var(--rosa)}.chica{font-size:15px;color:#cfe3dd}.chica a{color:var(--mango)}p#como{text-align:center}p#como a{display:inline-block;padding:3px 10px}.privado{font-size:15px;color:#cfe3dd}
 button{font-size:18px;font-weight:700;line-height:1.12;border:0;border-radius:16px;padding:8px 14px;min-height:48px;cursor:pointer;background:var(--claro);color:var(--crema);box-shadow:0 4px 0 rgba(0,0,0,.28);touch-action:manipulation}
 button:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.28)}button:disabled{opacity:.5;cursor:default}
 button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .fuerte{background:var(--mango);color:var(--tinta)}
 .menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.menu button{display:flex;align-items:center;gap:8px;text-align:left;padding:4px 10px 4px 7px;min-height:58px;font-size:17px}
+.menu button,.menu a{display:flex;align-items:center;gap:8px;text-align:left;padding:4px 10px 4px 7px;min-height:58px;font-size:17px}
 .menu img{width:44px;height:48px;object-fit:contain;flex:none}
+.menu a{font:700 17px/1.12 "Baloo Bhai 2","Noto Sans Gujarati",sans-serif;text-decoration:none;border-radius:16px;color:var(--crema);background:var(--claro);box-shadow:0 4px 0 rgba(0,0,0,.28);touch-action:manipulation}.menu a.fuerte{background:var(--mango);color:var(--tinta)}.menu a:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
 #frase{position:relative;min-height:88px;border-radius:18px;padding:8px 14px;background:var(--puerta);width:100%;text-align:center}
 #frase.tuya{background:var(--mango);color:var(--tinta)}#frase.tuya .suena,#frase.tuya #quien,#frase.tuya #es{color:#6b2a16}
 #quien{font-size:14px;color:#a9d0c8;min-height:19px}#gu{font-size:clamp(23px,6.4vw,30px);line-height:1.2;font-weight:700;min-height:1.2em}#su{font-size:16px;min-height:1.4em}#es{display:none;font-size:16px;color:#e4efe9;min-height:1.4em}.es #es{display:block}
@@ -48,6 +49,6 @@ button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .papeles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.papeles button{display:grid;justify-items:center;gap:4px;padding:8px 4px}.papeles img{height:72px;width:100%;object-fit:contain}
 [data-v=cambia] #quien{display:none}[data-v=cambia] #frase{min-height:70px}
 #res{text-align:center}#res-n{font:800 52px/1 "Baloo Bhai 2",sans-serif;color:var(--mango)}
-@media(max-height:700px){main{gap:7px}#lado,section{gap:7px}.menu{gap:7px}.menu button{min-height:50px;font-size:16px}.menu img{width:36px;height:40px}#frase{min-height:76px;padding:5px 12px}.sino button{min-height:58px;font-size:26px}h1{font-size:24px}#gu{font-size:22px}.papeles img{height:54px}#como,#carga{font-size:14px}}
+@media(max-height:700px){main{gap:7px}#lado,section{gap:7px}.menu{gap:7px}.menu button,.menu a{min-height:50px;font-size:16px}.menu img{width:36px;height:40px}#frase{min-height:76px;padding:5px 12px}.sino button{min-height:58px;font-size:26px}h1{font-size:24px}#gu{font-size:22px}.papeles img{height:54px}#como,#carga{font-size:14px}}
 @media(orientation:landscape) and (min-width:560px){main{grid-template:auto minmax(0,1fr)/minmax(0,1.1fr) minmax(300px,460px);column-gap:clamp(18px,4vw,48px)}#arriba{grid-column:1/-1}#hueco{justify-items:end}#lado{align-self:center;justify-self:start;max-height:100%}h1{font-size:clamp(28px,3.4vw,42px)}}
 @media(prefers-reduced-motion:reduce){button:active{transform:none}}
