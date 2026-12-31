@@ -1,19 +1,19 @@
 {
- "v": 177,
+ "v": 179,
  "f": "2026-12-31",
  "titulo": "Todo lo nuevo",
  "caps": [
   {
    "id": "busca",
    "t": "Busca una palabra y óyela",
-   "s": "Más palabras para el curso bíblico, y la señal «mus»",
-   "nuevo": 177,
+   "s": "Copia la palabra en gujarati, y la señal «mus»",
+   "nuevo": 179,
    "img": "cap_busca",
    "ancho": 1,
    "l": [
     "busca1"
    ],
-   "dur": 49
+   "dur": 54
   },
   {
    "id": "citas",
@@ -1101,7 +1101,7 @@
    "id": "busca1",
    "t": "Busca una palabra y óyela",
    "audio": "audios/recorrido/busca1.mp3",
-   "dur": 49.33,
+   "dur": 54.04,
    "lineas": [
     {
      "q": "L",
@@ -1173,6 +1173,19 @@
       2.6,
       51.3,
       94.9,
+      32.9
+     ]
+    },
+    {
+     "q": "T",
+     "t": "¡Y con el botón de al lado la copias en gujarati, para pegarla en un mensaje!",
+     "ini": 49.21,
+     "fin": 53.54,
+     "img": "bus8",
+     "foco": [
+      83.1,
+      16.3,
+      14.4,
       25
      ]
     }

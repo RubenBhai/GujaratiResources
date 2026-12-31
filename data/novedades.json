@@ -1,15 +1,20 @@
 {
  "entregas": [
   {
-   "v": 177,
+   "v": 179,
    "f": "2026-12-31",
-   "titulo": "Más palabras para el curso bíblico, y la señal «mus»",
+   "titulo": "Copia la palabra en gujarati",
    "aviso": {
     "t": "Mira lo nuevo",
     "s": "Escoge lo que te interese: un minuto cada tema.",
     "h": "recorrido.html"
    },
    "general": [
+    {
+     "i": "📋",
+     "q": "En «Busca una palabra y óyela», toca 📋 y copias la palabra en gujarati, para pegarla en un mensaje. También sirve con las frases y las citas.",
+     "h": "busca.html"
+    },
     {
      "i": "📚",
      "q": "Para dar un curso bíblico: ya son 402 palabras y expresiones con su voz, por temas. Para dirigir el curso, para unir ideas, Dios y la adoración, Jesús y el rescate, la familia, cómo nos sentimos… Óyelas una por una o todas seguidas.",

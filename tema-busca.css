@@ -9,3 +9,4 @@
 .bu .fl-es i{color:var(--ink-soft);font-style:normal}
 .bu-tema h2{margin:14px 0 8px}.bu-tema .fl-b{margin:0}.bu #seguido{position:sticky;top:76px;z-index:3;width:100%;margin:0 0 12px;box-shadow:0 0 0 6px var(--bg,#2C2420)}#seguido~.bu-r small{display:none}
 .bu-tema .bu-nada a{color:#F0C064}
+.bu-cp{flex:none;width:48px;border-radius:16px;border:1px solid var(--border);background:var(--surface);cursor:pointer;font-size:1.15rem;line-height:1.1}.bu-cp.ya{border-color:var(--verde);color:var(--verde);font-weight:700;font-size:1.4rem}@media(max-width:480px){.bu-oye{gap:10px;padding:10px}.bu-ico{width:40px;height:40px}.bu-h,.bu-cp{width:44px}}

@@ -64,10 +64,11 @@
   function marcaEs(e, W) { return e.split(/(\s+)/).map(function (t) { var n = norm(t); return n && W.some(function (w) { return w.length > 2 && n.indexOf(w) === 0; }) ? '<mark>' + E(t) + '</mark>' : E(t); }).join(''); }
   function voces(p) { return p.h ? (hombre ? [p.h, p.a] : [p.a, p.h]) : [p.a]; }
   function otra1(p) { if (!p.s || !p.q || p.x[2].slice(0, p.m).some(function (s) { return mismo(s, Q); })) return ''; var s = p.s.split(', ').filter(function (s) { return mismo(sinArt(norm(s)), Q); })[0]; return s ? ' <i>· también: ' + E(s) + '</i>' : ''; }   /* se encontró por alias.txt: que se vea por qué */
+  function copia(g) { return '<button type="button" class="bu-cp" data-g="' + E(g) + '" aria-label="Copiar en gujarati">📋</button>'; }   // Rubén, 31-dic, 12:31: «que pueda copiar la palabra»: solo el gujarati, sin «suena como»
   function fila(p, W, L, sola) {
     var v = voces(p), una = (p.t === 'l' || p.g.length === 1) && !/[\u0abe-\u0acc]/.test(p.g);
     return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-a="' + E(v[0]) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + (sola ? E(p.g) : marcaGu(p.g, W, L)) + '</span>' + (una && R && R.letra ? '<span class="bu-letra" lang="gu-Latn">(' + E(R.letra(p.g)) + ')</span>' : '') +
-      (p.e ? '<span class="fl-es">' + (sola ? E(p.e) + otra1(p) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + '</div>';
+      (p.e ? '<span class="fl-es">' + (sola ? E(p.e) + otra1(p) : marcaEs(p.e, W)) + '</span>' : '') + '<small>' + E(p.d) + '</small></span></button>' + (v[1] ? '<button type="button" class="bu-h" data-a="' + E(v[1]) + '" aria-label="Oírla con voz de ' + (hombre ? 'mujer' : 'hombre') + '">' + (hombre ? '👩' : '👨') + '</button>' : '') + copia(p.g) + '</div>';
   }
   /* los temas (recursos/flash/comunes.txt): completos, en su orden y, si quiere, todos seguidos. Rubén, 30-dic, 21:03: los números del 1 al 100, los ordinales y los libros de la Biblia */
   var CURSO = ['Para dirigir el curso', 'Para unir ideas', 'Dios y la adoración', 'Jesús, el rescate y las profecías', 'El Reino, la muerte y la esperanza', 'El bien y el mal', 'La familia, los amigos y el trabajo', 'Cómo somos y qué sentimos', 'Otras palabras que se usan mucho'];   // del libro con que se dan los cursos (Rubén, 31-dic): van juntos
@@ -90,7 +91,7 @@
     sal.innerHTML = (u.length ? '<h2>Lo último que buscaste</h2>' + chips(u) : '') + '<h2>Por ejemplo</h2>' + chips(EJ) + '<h2>Por tema</h2>' + chipsT(TEMAS.filter(function (x) { return !delCurso(x); })) + (TEMAS.some(delCurso) ? '<h2>Para dar un curso bíblico</h2>' + chipsT(TEMAS.filter(delCurso)) : '') + '<p class="bu-nada">Busca entre ' + T.length.toLocaleString('es-PA') + ' palabras, frases, oraciones y letras que ya tienen voz en la app.</p>';
   }
   /* una cita: la cita entera, como una palabra; debajo, sus partes */
-  function filaCita(L, i, gu, es, d, sola) { return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-c="' + (CI.push(L) - 1) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(gu) + '</span>' + (es ? '<span class="fl-es">' + E(es) + '</span>' : '') + (d ? '<small>' + E(d) + '</small>' : '') + '</span></button></div>'; }
+  function filaCita(L, i, gu, es, d, sola) { return '<div class="bu-r' + (sola ? ' bu-sola' : '') + '"><button type="button" class="bu-oye" data-c="' + (CI.push(L) - 1) + '"><span class="bu-ico" aria-hidden="true">🔊</span><span class="fl-tx"><span class="gu fl-gc" lang="gu">' + E(gu) + '</span>' + (es ? '<span class="fl-es">' + E(es) + '</span>' : '') + (d ? '<small>' + E(d) + '</small>' : '') + '</span></button>' + copia(gu) + '</div>'; }
   function pintaCita(c) {
     var card = X.card(), q = c.L[0], h = '<h2>' + (c.L.length > 1 ? '¿Cuál de estas?' : 'La cita') + '</h2>'; CI = [];
     c.L.forEach(function (x, i) { var L = X.trozos(x, 3, card); h += filaCita(L, i, X.gu(x, 3, card), X.corta(x), 'Citas de la Biblia', true); X.une(L).catch(function () {}); });
@@ -146,8 +147,13 @@
   function oye(b) { para(); actual = b; b.classList.add('sonando'); au.src = b.dataset.a; var x = au.play(); if (x && x.catch) x.catch(function () {}); recuerda(); }
   function oyeCita(b) { var L = CI[+b.dataset.c]; if (!L) return; para(); actual = b; b.classList.add('sonando'); X.despierta(au); recuerda(); X.une(L).then(function (u) { if (actual !== b) return; au.src = u; var x = au.play(); if (x && x.catch) x.catch(function () {}); }).catch(function () { if (actual === b) { para(); aviso('No se pudo cargar la voz. Revisa tu conexión.'); } }); }
   function recuerda() { var q = caja.value.trim(), u; if (!q) return; try { u = JSON.parse(leer('busca_ultimas') || '[]').filter(function (x) { return x !== q; }); u.unshift(q); localStorage.setItem('busca_ultimas', JSON.stringify(u.slice(0, 6))); } catch (e) {} }
+  function copiar(b) {
+    function fin(ok) { b.textContent = ok ? '✓' : '✗'; b.classList.toggle('ya', ok); b.setAttribute('aria-label', ok ? 'Copiada' : 'No se pudo copiar'); clearTimeout(b._t); b._t = setTimeout(function () { b.textContent = '📋'; b.classList.remove('ya'); b.setAttribute('aria-label', 'Copiar en gujarati'); }, 1600); }
+    function vieja() { var t = D.createElement('textarea'), ok = false; t.value = b.dataset.g; t.style.cssText = 'position:fixed;top:0;opacity:0;font-size:16px'; t.readOnly = true; D.body.appendChild(t); t.select(); try { ok = D.execCommand('copy'); } catch (e) {} t.remove(); b.focus({ preventScroll: true }); fin(ok); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(b.dataset.g).then(function () { fin(true); }, vieja); else vieja();
+  }
   sal.addEventListener('click', function (ev) {
-    var b = ev.target.closest('button'); if (!b) return;
+    var b = ev.target.closest('button'); if (!b) return; if (b.dataset.g) return copiar(b);
     if (b.id === 'seguido') { if (SEG) { au.pause(); para(); return paraSeg(); } SEG = { L: [].slice.call(sal.querySelectorAll('.bu-oye[data-a]')), i: 0 }; b.textContent = '⏸ Parar'; return sigueSeg(); }
     if (b.dataset.t != null) { paraSeg(); au.pause(); para(); if (!b.dataset.t) { if (abreTema.v) { abreTema.v = 0; return history.back(); } history.replaceState(null, '', location.pathname); return inicio(); } caja.value = ''; abreTema.v = 1; history.pushState(null, '', location.pathname + '?tema=' + b.dataset.t); abreTema(); return window.scrollTo(0, 0); }
     if (b.dataset.c) return oyeCita(b); if (b.dataset.num) { X.pon(b.dataset.num); pinta(); b = sal.querySelectorAll('.bu-sola .bu-oye'); if (b.length === 1) oyeCita(b[0]); b = sal.querySelector('[data-num][aria-pressed=true]'); return b && b.focus({ preventScroll: true }); }
