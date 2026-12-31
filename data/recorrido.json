@@ -1,8 +1,20 @@
 {
- "v": 170,
+ "v": 171,
  "f": "2026-12-30",
  "titulo": "Todo lo nuevo",
  "caps": [
+  {
+   "id": "busca",
+   "t": "Busca una palabra y óyela",
+   "s": "Más de 300 palabras de todos los días, en español",
+   "nuevo": 171,
+   "img": "cap_busca",
+   "ancho": 1,
+   "l": [
+    "busca1"
+   ],
+   "dur": 22
+  },
   {
    "id": "flash",
    "t": "Lección flash",
@@ -78,18 +90,16 @@
   {
    "id": "pronuncia",
    "t": "Pronuncia bien",
-   "s": "Busca una palabra, y mira cómo suena todo",
+   "s": "Cómo suena todo",
    "dice": "કેમ છો?",
    "color": "vino",
    "l": [
-    "busca1",
     "suena",
     "marcas",
     "rapido",
     "lento"
    ],
-   "nuevo": 170,
-   "dur": 82
+   "dur": 60
   },
   {
    "id": "predica",
