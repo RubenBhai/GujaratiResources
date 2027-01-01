@@ -83,8 +83,8 @@
     },
     {
       "url": "canciones.html",
-      "lastModified": 1798814035605,
-      "size": 1405
+      "lastModified": 1798826499312,
+      "size": 2238
     },
     {
       "url": "canciones.js",
@@ -148,8 +148,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798814035617,
-      "size": 39995
+      "lastModified": 1798826499313,
+      "size": 40854
     },
     {
       "url": "contenido.js",
@@ -513,8 +513,8 @@
     },
     {
       "url": "guia_navegacion.js",
-      "lastModified": 1798405003167,
-      "size": 9101
+      "lastModified": 1798826499314,
+      "size": 9932
     },
     {
       "url": "guia_navegacion_common.css",
@@ -658,13 +658,13 @@
     },
     {
       "url": "leccion_plana.html",
-      "lastModified": 1798405003187,
-      "size": 2471
+      "lastModified": 1798826499314,
+      "size": 3304
     },
     {
       "url": "leccion_plana.js",
-      "lastModified": 1798632821339,
-      "size": 12022
+      "lastModified": 1798826499315,
+      "size": 12959
     },
     {
       "url": "leccion_vocal.html",
@@ -673,8 +673,8 @@
     },
     {
       "url": "leccion_vocal.js",
-      "lastModified": 1798632821340,
-      "size": 18072
+      "lastModified": 1798826499316,
+      "size": 18905
     },
     {
       "url": "lectura.html",
@@ -818,8 +818,8 @@
     },
     {
       "url": "reto.html",
-      "lastModified": 1798405003196,
-      "size": 10252
+      "lastModified": 1798826499316,
+      "size": 11079
     },
     {
       "url": "reto.js",
@@ -1443,8 +1443,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798814035619,
-      "size": 21225
+      "lastModified": 1798826499313,
+      "size": 22109
     },
     {
       "url": "data/petalos.js",

@@ -373,7 +373,7 @@ fetch(JSON_URL + '?t=' + Date.now(), { cache: 'no-store' })
       document.getElementById('bloque-plana').style.display = '';
 
       var btnEsc     = document.getElementById('btn-escuchar-plana');
-      var labelHtml  = '🎵 Escucha';
+      var labelHtml  = '<svg width="20" height="20" style="vertical-align:-4px" viewBox="0 0 48 48" aria-hidden="true"><path fill="#e08a12" d="M17.4 12.6 43 6v25.6h-4.6V16L22 20.3v18h-4.6z"/><path fill="#ffc83d" d="M17.4 10.4 43 3.8v25.6h-3.6V13.2L21 18v18.3h-3.6z"/><g fill="#e08a12"><ellipse cx="14" cy="39" rx="8.4" ry="6.4" transform="rotate(-20 14 39)"/><ellipse cx="35.4" cy="33" rx="8.4" ry="6.4" transform="rotate(-20 35.4 33)"/></g><g fill="#ffc83d"><ellipse cx="13.8" cy="37.4" rx="7.8" ry="5.8" transform="rotate(-20 13.8 37.4)"/><ellipse cx="35.2" cy="31.4" rx="7.8" ry="5.8" transform="rotate(-20 35.2 31.4)"/></g><g fill="#fff0b8"><ellipse cx="11.6" cy="35.8" rx="2.9" ry="1.7" transform="rotate(-25 11.6 35.8)"/><ellipse cx="33" cy="29.8" rx="2.9" ry="1.7" transform="rotate(-25 33 29.8)"/><path d="M19.6 12.3 40.6 6.9v1.8L19.6 14.1z"/></g></svg> Escucha';
       btnEsc.innerHTML = labelHtml;
       btnEsc.onclick = function(){ playSimple(actual.audio, btnEsc, labelHtml); };
 
