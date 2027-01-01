@@ -73,13 +73,23 @@
     },
     {
       "url": "cancion_01.html",
-      "lastModified": 1798756711713,
+      "lastModified": 1798814035616,
       "size": 5479
     },
     {
       "url": "cancion_01.js",
       "lastModified": 1798756711713,
       "size": 4830
+    },
+    {
+      "url": "canciones.html",
+      "lastModified": 1798814035605,
+      "size": 1405
+    },
+    {
+      "url": "canciones.js",
+      "lastModified": 1798814035606,
+      "size": 1711
     },
     {
       "url": "cantar_jw.html",
@@ -138,8 +148,8 @@
     },
     {
       "url": "contenido.html",
-      "lastModified": 1798742608833,
-      "size": 39857
+      "lastModified": 1798814035617,
+      "size": 39995
     },
     {
       "url": "contenido.js",
@@ -183,13 +193,13 @@
     },
     {
       "url": "cuentos.html",
-      "lastModified": 1798756711724,
-      "size": 1419
+      "lastModified": 1798814035617,
+      "size": 1435
     },
     {
       "url": "cuentos.js",
-      "lastModified": 1798756711725,
-      "size": 1693
+      "lastModified": 1798814035618,
+      "size": 1626
     },
     {
       "url": "curiosos.html",
@@ -968,8 +978,8 @@
     },
     {
       "url": "tema-cuentos.css",
-      "lastModified": 1798756711731,
-      "size": 1626
+      "lastModified": 1798814035620,
+      "size": 1370
     },
     {
       "url": "tema-dictado.css",
@@ -1433,8 +1443,8 @@
     },
     {
       "url": "data/novedades.json",
-      "lastModified": 1798756711725,
-      "size": 21180
+      "lastModified": 1798814035619,
+      "size": 21225
     },
     {
       "url": "data/petalos.js",

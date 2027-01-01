@@ -1,8 +1,8 @@
 {
  "entregas": [
   {
-   "v": 182,
-   "f": "2026-12-31",
+   "v": 183,
+   "f": "2027-01-01",
    "titulo": "Aprende cantando",
    "aviso": {
     "t": "Mira lo nuevo",
@@ -12,8 +12,8 @@
    "general": [
     {
      "i": "🎵",
-     "q": "¡Ahora también se aprende cantando! El ratoncito tiene su canción: la miras mientras la letra se enciende, la ensayas línea por línea, y después te toca a ti. Al final la oyes con tu voz.",
-     "h": "cancion_01.html"
+     "q": "¡Ahora también se aprende cantando! En el menú, toca 🎵 «Canta en gujarati». La primera es la del ratoncito: la miras mientras la letra se enciende, la ensayas línea por línea, y después te toca a ti. Al final la oyes con tu voz.",
+     "h": "canciones.html"
     },
     {
      "i": "👂",
